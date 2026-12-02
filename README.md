@@ -1,0 +1,21 @@
+# Hiren Buy Shortterm – 15-min Scan Logger
+
+Runs the Chartink scan **"Hiren Buy shortterm"** (Nifty 500, all conditions must pass) every 15 minutes
+during market hours using GitHub Actions, stores every result, and shows it in a mobile app (GitHub Pages PWA).
+
+## How it works
+- `.github/workflows/scan.yml` – runs every 5 min on weekdays; the script scans only 9:15–15:30 IST.
+  The last run inside each 15-min candle is kept (closest to candle close).
+- `scanner/scan.py` – calls Chartink, saves to `data/hits.csv` + `data/log.csv`, builds `docs/data.json`.
+- `docs/` – the app (Strong now · All · Timeline). Install from Chrome → *Install app*.
+- `config.json` – scan condition, alert streak, NSE holidays.
+
+## App
+`https://hirendotmehta-arch.github.io/Hiren-Short-term--Buy/`
+
+## Test manually
+Actions → **Scan every 15 min** → *Run workflow* → tick **force** → Run.
+
+## Optional Telegram alert
+Settings → Secrets and variables → Actions → add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+Alert fires when a stock is in the scan `alert_streak` candles in a row.

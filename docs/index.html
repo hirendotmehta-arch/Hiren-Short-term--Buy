@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Buy Shortterm Scanner</title>
+<style>
+  :root { --bg:#f8fbff; --card:#fff; --ink:#111827; --mute:#64748b; --line:rgba(100,116,157,.15);
+          --green:#96D04E; --greenDk:#648F21; --greenBg:#E8F6D5; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 14px 8px; background:#0b1220; color:#fff; }
+  h1 { font-size:18px; margin:0; }
+  .sub { color:#cbd5e1; font-size:12px; margin-top:4px; }
+  .bar { display:flex; gap:8px; padding:10px 14px; align-items:center; flex-wrap:wrap; }
+  .tabs { display:flex; background:#eef2ff; border-radius:10px; padding:3px; }
+  .tabs button { border:0; background:transparent; padding:7px 11px; border-radius:8px; font-weight:600; color:var(--mute); font-size:13px; }
+  .tabs button.on { background:#fff; color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.1); }
+  select, .btn { border:1px solid var(--line); background:#fff; border-radius:8px; padding:7px 10px; font-size:13px; color:var(--ink); }
+  .search { flex:1; min-width:120px; }
+  .stats { display:flex; gap:8px; padding:0 14px 10px; }
+  .stat { flex:1; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 10px; }
+  .stat b { font-size:18px; display:block; }
+  .stat span { font-size:11px; color:var(--mute); }
+  .list { padding:0 14px 10px; }
+  .row { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:8px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .sym { font-weight:700; font-size:15px; }
+  .sym a { color:inherit; text-decoration:none; }
+  .nm { font-size:11px; color:var(--mute); }
+  .chg { font-weight:700; font-size:13px; text-align:right; white-space:nowrap; }
+  .up { color:#16a34a; } .dn { color:#dc2626; }
+  .meter { height:8px; background:#eef2f7; border-radius:6px; margin:8px 0 6px; overflow:hidden; }
+  .meter i { display:block; height:100%; background:var(--green); border-radius:6px; }
+  .tags { display:flex; gap:8px; font-size:11px; color:var(--mute); flex-wrap:wrap; align-items:center; }
+  .tag { background:var(--greenBg); color:var(--greenDk); border-radius:8px; padding:2px 7px; font-weight:700; }
+  .live { color:#16a34a; font-weight:700; }
+  .spark { display:flex; gap:1px; margin-top:6px; }
+  .spark i { flex:1; height:6px; border-radius:2px; background:#e5eaf1; }
+  .spark i.on { background:var(--green); }
+  .empty { text-align:center; color:var(--mute); padding:40px 16px; font-size:14px; line-height:1.5; }
+  .tl { overflow:auto; margin:0 14px 10px; border:1px solid var(--line); border-radius:12px; background:#fff; max-height:72vh; }
+  .tlrow { display:flex; height:26px; border-bottom:1px solid var(--line); width:max-content; }
+  .tlrow:nth-child(odd) { background:#f5f9ff; }
+  .tlname { position:sticky; left:0; z-index:2; width:118px; min-width:118px; background:inherit; display:flex; align-items:center;
+            justify-content:space-between; padding:0 6px 0 8px; font-size:11px; font-weight:600; border-right:1px solid var(--line); }
+  .tlrow:nth-child(even) .tlname { background:#fff; }
+  .tlname .tag { font-size:10px; padding:1px 6px; }
+  .tlhead { position:sticky; top:0; z-index:3; background:#edf4ff !important; height:34px; }
+  .tlhead .tlname { background:#edf4ff !important; }
+  .tltrack { position:relative; }
+  .day { position:absolute; top:0; bottom:0; border-left:2px solid #94a3b8; }
+  .dlbl { position:absolute; top:3px; font-size:10px; font-weight:700; padding-left:3px; white-space:nowrap; }
+  .tlbl { position:absolute; top:18px; font-size:9px; color:var(--mute); padding-left:3px; white-space:nowrap; }
+  .gb { position:absolute; top:4px; height:18px; background:var(--green); border-radius:7px; }
+  .note { font-size:11px; color:var(--mute); padding:4px 14px 24px; line-height:1.5; }
+  .err { color:#fca5a5; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Buy Shortterm Scanner</h1>
+  <div class="sub" id="sub">Loading…</div>
+</header>
+
+<div class="bar">
+  <div class="tabs">
+    <button id="t-now" class="on" onclick="setTab('now')">Strong now</button>
+    <button id="t-all" onclick="setTab('all')">All</button>
+    <button id="t-tl" onclick="setTab('tl')">Timeline</button>
+  </div>
+  <select id="days" onchange="render()">
+    <option value="1">1 day</option><option value="3">3 days</option>
+    <option value="7" selected>7 days</option><option value="30">30 days</option>
+  </select>
+  <button class="btn" onclick="load(true)">↻</button>
+  <input class="btn search" id="q" placeholder="Search stock" oninput="render()">
+</div>
+
+<div class="stats" id="stats"></div>
+<div id="view"></div>
+<div class="note">
+  A stock appears only when ALL scan conditions pass (Nifty 500).<br>
+  <b>Streak</b> = candles in a row up to the latest candle · <b>Total</b> = candles in the scan (same as Chartink's number) · <b>Longest</b> = longest bar.<br>
+  Scans run automatically every 15 min, 9:15–3:30 on weekdays. App refreshes every 2 min.
+</div>
+
+<script>
+let RAW = null, TAB = 'now';
+const CW = 14;
+const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtC = c => c.slice(8,10) + '-' + M[+c.slice(5,7) - 1] + ' ' + c.slice(11);
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+
+async function load(manual) {
+  try {
+    const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    RAW = await r.json();
+    render();
+  } catch (e) {
+    document.getElementById('sub').innerHTML = '<span class="err">Could not load data (' + esc(e.message) + ')</span>';
+  }
+}
+
+// Re-slice to the selected number of days and recompute streaks on the phone
+function view() {
+  const days = +document.getElementById('days').value;
+  const allC = RAW.candles || [];
+  const dates = [...new Set(allC.map(c => c.slice(0,10)))];
+  const keep = new Set(dates.slice(-days));
+  const off = allC.findIndex(c => keep.has(c.slice(0,10)));
+  const candles = off < 0 ? [] : allC.slice(off);
+  const n = candles.length;
+  const stocks = [];
+  for (const s of RAW.stocks || []) {
+    const on = new Array(n).fill(false);
+    for (const [st, len] of s.runs) for (let i = st; i < st + len; i++) if (i - off >= 0 && i - off < n) on[i - off] = true;
+    const runs = []; let total = 0, longest = 0, i = 0;
+    while (i < n) { if (on[i]) { let j = i; while (j < n && on[j]) j++; runs.push([i, j - i]); total += j - i; longest = Math.max(longest, j - i); i = j; } else i++; }
+    if (!total) continue;
+    let cur = 0; for (let k = n - 1; k >= 0 && on[k]; k--) cur++;
+    stocks.push({ ...s, on, runs, total, longest, cur, active: on[n - 1], lastI: runs[runs.length - 1][0] + runs[runs.length - 1][1] - 1 });
+  }
+  stocks.sort((a, b) => b.lastI - a.lastI || b.total - a.total);
+  return { candles, stocks };
+}
+
+function setTab(t) {
+  TAB = t;
+  ['now','all','tl'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
+  render();
+}
+const stat = (b, s) => '<div class="stat"><b>' + b + '</b><span>' + s + '</span></div>';
+
+function render() {
+  if (!RAW) return;
+  document.getElementById('title').textContent = RAW.scanName || 'Buy Shortterm Scanner';
+  const lr = RAW.lastRun;
+  document.getElementById('sub').innerHTML = lr
+    ? 'Last scan ' + esc(lr.run_time) + ' · candle ' + fmtC(lr.candle) + ' · ' +
+      (lr.status === 'OK' ? lr.count + ' stocks' : '<span class="err">' + esc(lr.message) + '</span>')
+    : 'No scans yet – first scan at next market open (9:15).';
+
+  const d = view(), n = d.candles.length;
+  const q = document.getElementById('q').value.trim().toUpperCase();
+  const active = d.stocks.filter(s => s.active);
+  document.getElementById('stats').innerHTML =
+    stat(active.length, 'In last candle') + stat(d.stocks.length, 'Stocks seen') + stat(n, 'Candles');
+  const v = document.getElementById('view');
+  if (!n) { v.innerHTML = '<div class="empty">No data yet.<br>Results appear here automatically once the market opens and the first scan runs.</div>'; return; }
+
+  let list = (TAB === 'now' ? active : d.stocks).filter(s => !q || s.s.includes(q) || s.name.toUpperCase().includes(q));
+  if (TAB === 'tl') { v.innerHTML = timeline(d, list); const b = document.getElementById('tlbox'); b.scrollLeft = b.scrollWidth; return; }
+  if (TAB === 'now') list.sort((a,b) => b.cur - a.cur || b.total - a.total);
+  else list.sort((a,b) => b.total - a.total || b.longest - a.longest);
+  if (!list.length) { v.innerHTML = '<div class="empty">' + (TAB === 'now' ? 'No stock passes all conditions in the latest candle.' : 'No match.') + '</div>'; return; }
+  const maxv = Math.max(...list.map(s => TAB === 'now' ? s.cur : s.total), 1);
+  const lastN = Math.min(n, 25);
+  v.innerHTML = '<div class="list">' + list.map((s, i) => {
+    const val = TAB === 'now' ? s.cur : s.total;
+    const spark = s.on.slice(n - lastN).map(x => '<i' + (x ? ' class="on"' : '') + '></i>').join('');
+    return '<div class="row"><div class="top"><div><div class="sym"><a href="https://www.tradingview.com/chart/?symbol=NSE:' + encodeURIComponent(s.s) + '" target="_blank">' + (i+1) + '. ' + esc(s.s) + '</a></div><div class="nm">' + esc(s.name) + '</div></div>' +
+      '<div class="chg ' + (s.chg >= 0 ? 'up' : 'dn') + '">₹' + s.close + '<br>' + (s.chg >= 0 ? '+' : '') + s.chg + '%</div></div>' +
+      '<div class="meter"><i style="width:' + (100 * val / maxv) + '%"></i></div>' +
+      '<div class="tags"><span class="tag">Streak ' + s.cur + '</span><span>Total ' + s.total + '</span><span>Longest ' + s.longest + '</span>' +
+      (s.active ? '<span class="live">● live</span>' : '') + '</div>' +
+      '<div class="spark" title="last ' + lastN + ' candles">' + spark + '</div></div>';
+  }).join('') + '</div>';
+}
+
+function timeline(d, list) {
+  const n = d.candles.length, W = n * CW;
+  const isNewDay = i => i === 0 || d.candles[i].slice(0,10) !== d.candles[i-1].slice(0,10);
+  let head = '<div class="tlrow tlhead"><div class="tlname">Stock</div><div class="tltrack" style="width:' + W + 'px">';
+  d.candles.forEach((c, i) => {
+    if (isNewDay(i)) head += '<div class="day" style="left:' + (i*CW) + 'px"></div><div class="dlbl" style="left:' + (i*CW) + 'px">' + fmtC(c).slice(0,6) + '</div>';
+    if (i % 4 === 0) head += '<div class="tlbl" style="left:' + (i*CW) + 'px">' + c.slice(11) + '</div>';
+  });
+  head += '</div></div>';
+  const dayLines = d.candles.map((c,i) => isNewDay(i) ? '<div class="day" style="left:' + (i*CW) + 'px"></div>' : '').join('');
+  const rows = list.map(s =>
+    '<div class="tlrow"><div class="tlname"><span>' + esc(s.s) + '</span><span class="tag">' + s.total + '</span></div>' +
+    '<div class="tltrack" style="width:' + W + 'px">' + dayLines +
+    s.runs.map(r => '<div class="gb" style="left:' + (r[0]*CW + 1) + 'px;width:' + (r[1]*CW - 2) + 'px" title="' +
+      fmtC(d.candles[r[0]]) + ' · ' + r[1] + ' candles"></div>').join('') + '</div></div>').join('');
+  return '<div class="tl" id="tlbox">' + head + rows + '</div>';
+}
+
+load();
+setInterval(load, 120000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

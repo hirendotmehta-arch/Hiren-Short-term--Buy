@@ -1,0 +1,50 @@
+name: Scan every 15 min
+
+on:
+  schedule:
+    # Every 5 min, Mon–Fri, 03:00–10:55 UTC (= 08:30–16:25 IST).
+    # The script itself only scans 09:15–15:30 IST; later runs in a candle overwrite earlier ones.
+    - cron: "*/5 3-10 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if market is closed (test)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Run scan
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scanner/scan.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          git add data docs/data.json || true
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "scan $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M')"
+          git pull --rebase -X ours || true
+          git push
