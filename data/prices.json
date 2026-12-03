@@ -33,7 +33,7 @@
 "chg": 4.08,
 "close": 770.65,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 2.3,
-"close": 1872.1,
+"chg": 2.44,
+"close": 1874.7,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "BBOX": {
 "chg": 4.08,
@@ -63,13 +63,13 @@
 "chg": 0.38,
 "close": 480,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "BIOCON": {
-"chg": 4.04,
-"close": 380,
+"chg": 3.97,
+"close": 379.75,
 "name": "Biocon Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -102,10 +102,10 @@
 "time": "2026-12-03 10:36"
 },
 "DRREDDY": {
-"chg": 2.39,
-"close": 1398.4,
+"chg": 2.53,
+"close": 1400.4,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "ENGINERSIN": {
 "chg": 2.43,
@@ -138,10 +138,10 @@
 "time": "2026-12-03 11:46"
 },
 "FORTIS": {
-"chg": 7.57,
-"close": 867,
+"chg": 7.83,
+"close": 869.1,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "FSL": {
 "chg": 5.67,
@@ -156,10 +156,10 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 2.31,
-"close": 2951,
+"chg": 2.27,
+"close": 2949.9,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -174,10 +174,10 @@
 "time": "2026-12-03 10:41"
 },
 "IGIL": {
-"chg": 1.21,
-"close": 499.7,
+"chg": 1.24,
+"close": 499.85,
 "name": "International Gemmological Institute (India) Ltd",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:46"
 },
 "INDHOTEL": {
 "chg": 0.33,
@@ -186,10 +186,10 @@
 "time": "2026-12-03 08:51"
 },
 "ITI": {
-"chg": 1.2,
-"close": 265.45,
+"chg": 1.98,
+"close": 267.5,
 "name": "Iti Limited",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:46"
 },
 "JKTYRE": {
 "chg": 3.04,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.91,
-"close": 1502,
+"chg": 3.94,
+"close": 1502.4,
 "name": "Global Health Ltd",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 0.93,
-"close": 21720,
+"chg": 0.84,
+"close": 21700,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "NH": {
 "chg": 2.79,
@@ -294,10 +294,10 @@
 "time": "2026-12-03 12:01"
 },
 "RAINBOW": {
-"chg": 4.75,
-"close": 1332.6,
+"chg": 4.8,
+"close": 1333.3,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:46"
 },
 "SANSERA": {
 "chg": 2.33,
