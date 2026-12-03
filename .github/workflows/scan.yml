@@ -2,18 +2,19 @@ name: Scan every 15 min
 
 on:
   schedule:
-    # Every 5 min, Mon–Fri, 03:00–10:55 UTC (= 08:30–16:25 IST).
-    # The script itself only scans 09:15–15:30 IST; later runs in a candle overwrite earlier ones.
-    - cron: "*/5 3-10 * * 1-5"
+    # Backup starters only (GitHub cron is unreliable). Any run that starts during
+    # 08:30–15:40 IST stays alive and scans every 5 min until 15:40.
+    - cron: "*/10 3-9 * * 1-5"
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if market is closed (test)"
+        description: "One-off test run (no loop, no saving outside market hours)"
         type: boolean
         default: false
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: scan
@@ -22,7 +23,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
@@ -32,19 +33,19 @@ jobs:
 
       - run: pip install requests
 
-      - name: Run scan
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python scanner/scan.py ${{ inputs.force && '--force' || '' }}
-
-      - name: Save results
-        if: always()
+      - name: Configure git
         run: |
           git config user.name "scan-bot"
           git config user.email "scan-bot@users.noreply.github.com"
-          git add data docs || true
-          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "scan $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M')"
-          git pull --rebase -X ours || true
-          git push
+
+      - name: One-off test
+        if: ${{ inputs.force }}
+        run: python scanner/scan.py --force
+
+      - name: Market session loop
+        if: ${{ !inputs.force }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scanner/loop.py
