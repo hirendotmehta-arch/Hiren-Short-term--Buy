@@ -108,10 +108,10 @@
 "time": "2026-12-03 11:21"
 },
 "GILLETTE": {
-"chg": 1.29,
-"close": 7408.5,
+"chg": 1.26,
+"close": 7406,
 "name": "Gillette India Limited",
-"time": "2026-12-03 12:36"
+"time": "2026-12-03 12:41"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 09:49"
 },
 "KAJARIACER": {
-"chg": 0.44,
-"close": 1243.1,
+"chg": 0.75,
+"close": 1247,
 "name": "Kajaria Ceramics Limited",
-"time": "2026-12-03 12:36"
+"time": "2026-12-03 12:41"
 },
 "KIMS": {
 "chg": 3.53,
@@ -204,10 +204,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.03,
-"close": 364.1,
+"chg": 1.07,
+"close": 364.25,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 12:31"
+"time": "2026-12-03 12:41"
 },
 "PGEL": {
 "chg": 2.44,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 11:16"
 },
 "TATACOMM": {
-"chg": 2.68,
-"close": 1767.7,
+"chg": 2.69,
+"close": 1767.8,
 "name": "Tata Communications Limited",
-"time": "2026-12-03 12:36"
+"time": "2026-12-03 12:41"
 },
 "TRIDENT": {
 "chg": 1.04,
