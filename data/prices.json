@@ -6,16 +6,22 @@
 "time": "2026-12-03 08:51"
 },
 "CYIENT": {
-"chg": 4.2,
-"close": 1277.3,
+"chg": 5.68,
+"close": 1295.4,
 "name": "Cyient Limited",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
 },
 "DEEPAKNTR": {
-"chg": 1.87,
-"close": 1591.4,
+"chg": 2.43,
+"close": 1600.1,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
+},
+"DIVISLAB": {
+"chg": 0.35,
+"close": 12494,
+"name": "Divi's Laboratories Limited",
+"time": "2026-12-03 10:01"
 },
 "ENRIN": {
 "chg": 4.06,
@@ -36,10 +42,10 @@
 "time": "2026-12-03 09:51"
 },
 "HONASA": {
-"chg": 1.11,
-"close": 544.9,
+"chg": 1.32,
+"close": 546,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
 },
 "INDHOTEL": {
 "chg": 0.33,
@@ -54,10 +60,10 @@
 "time": "2026-12-03 09:49"
 },
 "MAXHEALTH": {
-"chg": 2.96,
-"close": 1079,
+"chg": 2.94,
+"close": 1078.8,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -90,10 +96,10 @@
 "time": "2026-12-03 09:51"
 },
 "PPLPHARMA": {
-"chg": 3.12,
-"close": 255.16,
+"chg": 2.99,
+"close": 254.85,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-03 09:51"
+"time": "2026-12-03 10:01"
 },
 "PTCIL": {
 "chg": 1.21,
@@ -102,10 +108,10 @@
 "time": "2026-12-03 09:56"
 },
 "RAINBOW": {
-"chg": 2.04,
-"close": 1298.2,
+"chg": 1.89,
+"close": 1296.3,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
 },
 "SONACOMS": {
 "chg": 1.99,
@@ -114,21 +120,21 @@
 "time": "2026-12-03 09:51"
 },
 "UNOMINDA": {
-"chg": 2.86,
-"close": 1419.5,
+"chg": 2.75,
+"close": 1418,
 "name": "Uno Minda Ltd",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
 },
 "VEDPOWER": {
-"chg": 1.24,
-"close": 35.1,
+"chg": 1.1,
+"close": 35.05,
 "name": "Vedanta Power Ltd",
-"time": "2026-12-03 09:56"
+"time": "2026-12-03 10:01"
 },
 "VOLTAS": {
-"chg": 3.76,
-"close": 1232.1,
+"chg": 3.71,
+"close": 1231.5,
 "name": "Voltas Limited",
-"time": "2026-12-03 09:51"
+"time": "2026-12-03 10:01"
 }
 }

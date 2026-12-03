@@ -2184,6 +2184,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,ITI,Aerospace & Defence,Largecap
 2026-12-03 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:15,MOTHERSON,Auto,Largecap
+2026-12-03 09:15,NEULANDLAB,Healthcare,Largecap
 2026-12-03 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
 2026-12-03 09:15,TARIL,Industrials,Midcap
@@ -2196,6 +2197,7 @@ candle,symbol,sector,cap
 2026-12-03 09:30,GLAXO,Healthcare,Largecap
 2026-12-03 09:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:30,MOTHERSON,Auto,Largecap
+2026-12-03 09:30,NEULANDLAB,Healthcare,Largecap
 2026-12-03 09:30,RAINBOW,Healthcare,Midcap
 2026-12-03 09:30,SONACOMS,Auto,Largecap
 2026-12-03 09:30,UNOMINDA,Auto,Largecap
@@ -2203,10 +2205,10 @@ candle,symbol,sector,cap
 2026-12-03 09:30,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:45,CYIENT,I.T,Midcap
 2026-12-03 09:45,DEEPAKNTR,Chemicals,Largecap
-2026-12-03 09:45,GLAXO,Healthcare,Largecap
+2026-12-03 09:45,DIVISLAB,Healthcare,Largecap
 2026-12-03 09:45,HONASA,Services,Midcap
 2026-12-03 09:45,MAXHEALTH,Healthcare,Largecap
-2026-12-03 09:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 09:45,RAINBOW,Healthcare,Midcap
 2026-12-03 09:45,UNOMINDA,Auto,Largecap
 2026-12-03 09:45,VEDPOWER,Power & Utilities,Midcap
+2026-12-03 09:45,VOLTAS,Consumer Discretionary,Largecap
