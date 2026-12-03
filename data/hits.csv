@@ -2193,6 +2193,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
 2026-12-03 09:15,TARIL,Industrials,Midcap
 2026-12-03 09:15,UNOMINDA,Auto,Largecap
+2026-12-03 09:15,VAML,Metals & Mining,Largecap
 2026-12-03 09:15,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:15,ZENSARTECH,I.T,Midcap
 2026-12-03 09:30,BEL,Aerospace & Defence,Largecap
@@ -2378,4 +2379,6 @@ candle,symbol,sector,cap
 2026-12-03 12:30,NYKAA,I.T,Largecap
 2026-12-03 12:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 12:45,BERGEPAINT,Building Materials,Largecap
+2026-12-03 12:45,IGIL,Miscellaneous,Largecap
 2026-12-03 12:45,MEDANTA,Healthcare,Largecap
+2026-12-03 12:45,TATACOMM,Telecom-Service,Largecap

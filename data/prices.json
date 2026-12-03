@@ -30,10 +30,10 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.38,
-"close": 480,
+"chg": 0.39,
+"close": 480.05,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 13:01"
+"time": "2026-12-03 13:06"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -131,6 +131,12 @@
 "name": "Honasa Consumer Ltd",
 "time": "2026-12-03 10:41"
 },
+"IGIL": {
+"chg": 1.23,
+"close": 499.8,
+"name": "International Gemmological Institute (India) Ltd",
+"time": "2026-12-03 13:06"
+},
 "INDHOTEL": {
 "chg": 0.33,
 "close": 921,
@@ -162,10 +168,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.65,
-"close": 1498.2,
+"chg": 3.36,
+"close": 1494.1,
 "name": "Global Health Ltd",
-"time": "2026-12-03 13:01"
+"time": "2026-12-03 13:06"
 },
 "MEESHO": {
 "chg": 6.01,
