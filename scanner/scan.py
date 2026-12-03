@@ -51,7 +51,7 @@ def market_open(now):
     if now.weekday() >= 5 or now.strftime("%Y-%m-%d") in CONFIG.get("holidays", []):
         return False
     m = now.hour * 60 + now.minute
-    return OPEN_MIN <= m < CLOSE_MIN + 5   # +5 min to catch the final state of the 15:15 candle
+    return OPEN_MIN <= m < CLOSE_MIN + 12   # +12: 15:15 candle is visible in 5-min-delayed data at 15:36
 
 
 class Chartink:

@@ -8,6 +8,10 @@ Rules are evaluated once per COMPLETED 15-min candle, so there is no in-candle f
   * last_entry  : (optional) no new entries on signal candles after this time
   * square_off  : (optional) exit everything when this candle completes (intraday only)
 Buy = floor(capital_per_trade / price) shares.
+Free Chartink data is 5 min delayed, so:
+  * a candle is judged only once it is complete in the delayed data (close + 6 min)
+  * orders are decided at one check and FILLED at the next check (5 min later), whose
+    delayed price equals the real market price at the decision moment.
 Fill price = Chartink LTP at the moment the candle is processed (~next candle open).
 Charges = approximate NSE delivery (CNC) costs, editable in config.json -> paper.charges.
 """
@@ -123,8 +127,10 @@ def process(ck, bt, now, cfg, live_syms=None):
     now_s = now.strftime("%Y-%m-%d %H:%M")
     now_full = now.strftime("%Y-%m-%d %H:%M:%S")
 
-    def done(lbl):
-        end = datetime.strptime(lbl, "%Y-%m-%d %H:%M") + timedelta(minutes=15)
+    delay = int(pcfg.get("data_delay_min", 5)) + 1   # free Chartink data is 5 min behind
+
+    def done(lbl):  # candle complete AND visible in delayed data
+        end = datetime.strptime(lbl, "%Y-%m-%d %H:%M") + timedelta(minutes=15 + delay)
         return end.strftime("%Y-%m-%d %H:%M") <= now_s
 
     start_all = min(x.get("start", pcfg.get("start", "2000")) for x in strategies)
@@ -149,6 +155,25 @@ def process(ck, bt, now, cfg, live_syms=None):
         return n
 
     books = {x["id"]: _read(x["id"]) for x in strategies}
+
+    # ---- fill orders decided at the previous check --------------------------------
+    # Chartink (free) prices are 5 min old, so the price seen NOW is the real market
+    # price at the moment the order was decided (one check ago). That is the fill.
+    filled = 0
+    for sid, trades in books.items():
+        for t in trades:
+            if t["status"] == "PENDING_BUY":
+                p = prices.get(t["symbol"])
+                if p:
+                    t.update(entry_price=f"{p:.2f}", qty=max(1, math.floor(capital / p)),
+                             entry_time=now_full, status="OPEN")
+                    filled += 1
+            elif t["status"] == "PENDING_SELL":
+                p = prices.get(t["symbol"])
+                if p:
+                    t.update(exit_price=f"{p:.2f}", exit_time=now_full, status="CLOSED")
+                    filled += 1
+    ACTIVE = ("OPEN", "PENDING_BUY", "PENDING_SELL")
     candle_strats = [x for x in strategies if x.get("mode") != "live5"]
     live5 = [x for x in strategies if x.get("mode") == "live5"]
     for lbl, stocks in todo:
@@ -160,37 +185,28 @@ def process(ck, bt, now, cfg, live_syms=None):
             if lbl < strat.get("start", pcfg.get("start", "2000")):
                 continue
             trades = books[strat["id"]]
-            held = {t["symbol"]: t for t in trades if t["status"] == "OPEN"}
+            held = {t["symbol"]: t for t in trades if t["status"] in ACTIVE}
             sq = strat.get("square_off")
             square = bool(sq) and lbl[11:] >= sq
-            for sym, t in held.items():                       # exits
-                if square or run_len(sym, i, False) >= int(strat.get("out_after", 1)):
-                    p = prices.get(sym)
-                    if p is None:
-                        print(f"PAPER {strat['id']}: no price for exit {sym}")
-                        continue
-                    t.update(exit_candle=lbl, exit_time=now_full, exit_price=f"{p:.2f}", status="CLOSED")
+            for sym, t in held.items():                       # exits -> pending sell
+                if t["status"] == "OPEN" and (square or run_len(sym, i, False) >= int(strat.get("out_after", 1))):
+                    t.update(exit_candle=lbl, status="PENDING_SELL")
             if square or (strat.get("last_entry") and lbl[11:] > strat["last_entry"]):
                 continue
-            for sym in in_scan:                               # entries
-                if sym in held and held[sym]["status"] == "OPEN":
+            for sym in in_scan:                               # entries -> pending buy
+                if sym in held:
                     continue
                 if run_len(sym, i, True) < int(strat.get("confirm", 1)):
                     continue
-                p = prices.get(sym)
-                if not p:
-                    print(f"PAPER {strat['id']}: no price for entry {sym}")
-                    continue
                 cap, sec = info.get(sym, ("", ""))
                 trades.append({"id": len(trades) + 1, "symbol": sym, "sector": sec, "cap": cap,
-                               "entry_candle": lbl, "entry_time": now_full, "entry_price": f"{p:.2f}",
-                               "qty": max(1, math.floor(capital / p)), "exit_candle": "", "exit_time": "",
-                               "exit_price": "", "status": "OPEN"})
+                               "entry_candle": lbl, "entry_time": "", "entry_price": "", "qty": "",
+                               "exit_candle": "", "exit_time": "", "exit_price": "", "status": "PENDING_BUY"})
         st["last_candle"] = lbl
     # ---- 5-minute strategies: act on every live scan check (forming candle) ----
     if live_syms is not None and live5:
         cnt = st.setdefault("live5", {"in": {}, "out": {}})
-        held_any = {t["symbol"] for x in live5 for t in books[x["id"]] if t["status"] == "OPEN"}
+        held_any = {t["symbol"] for x in live5 for t in books[x["id"]] if t["status"] in ACTIVE}
         for sym in set(cnt["in"]) | set(cnt["out"]) | live_syms | held_any:
             if sym in live_syms:
                 cnt["in"][sym] = cnt["in"].get(sym, 0) + 1
@@ -205,32 +221,25 @@ def process(ck, bt, now, cfg, live_syms=None):
             if now_s < strat.get("start", "2000"):
                 continue
             trades = books[strat["id"]]
-            held = {t["symbol"]: t for t in trades if t["status"] == "OPEN"}
+            held = {t["symbol"]: t for t in trades if t["status"] in ACTIVE}
             for sym, t in held.items():
-                if cnt["out"].get(sym, 0) >= int(strat.get("out_after", 1)):
-                    p = prices.get(sym)
-                    if p is None:
-                        continue
-                    t.update(exit_candle=lbl_now, exit_time=now_full, exit_price=f"{p:.2f}", status="CLOSED")
+                if t["status"] == "OPEN" and cnt["out"].get(sym, 0) >= int(strat.get("out_after", 1)):
+                    t.update(exit_candle=lbl_now, status="PENDING_SELL")
             if m >= 15 * 60 + 30:
                 continue
             for sym in live_syms:
-                if sym in held and held[sym]["status"] == "OPEN":
+                if sym in held:
                     continue
                 if cnt["in"].get(sym, 0) < int(strat.get("confirm", 1)):
                     continue
-                p = prices.get(sym)
-                if not p:
-                    continue
                 cap, sec = info.get(sym, ("", ""))
                 trades.append({"id": len(trades) + 1, "symbol": sym, "sector": sec, "cap": cap,
-                               "entry_candle": lbl_now, "entry_time": now_full, "entry_price": f"{p:.2f}",
-                               "qty": max(1, math.floor(capital / p)), "exit_candle": "", "exit_time": "",
-                               "exit_price": "", "status": "OPEN"})
+                               "entry_candle": lbl_now, "entry_time": "", "entry_price": "", "qty": "",
+                               "exit_candle": "", "exit_time": "", "exit_price": "", "status": "PENDING_BUY"})
         print("PAPER 5-min: " + ", ".join(
             f"{x['id']} open={sum(t['status'] == 'OPEN' for t in books[x['id']])}" for x in live5))
 
-    if todo or (live_syms is not None and live5):
+    if todo or filled or (live_syms is not None and live5):
         for strat in strategies:
             _write(strat["id"], books[strat["id"]])
         with open(STATE, "w") as f:
@@ -267,6 +276,7 @@ def report(trades, prices, pcfg, bt, now):
     c = pcfg.get("charges", {})
     order = {l: i for i, (l, _) in enumerate(bt)}
     closed, opened = [], []
+    trades = [t for t in trades if t["status"] != "PENDING_BUY"]
     for t in trades:
         ep, q = float(t["entry_price"]), int(t["qty"])
         buy = ep * q

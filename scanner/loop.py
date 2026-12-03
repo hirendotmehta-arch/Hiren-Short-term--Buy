@@ -1,7 +1,7 @@
 """
 Market-session loop for GitHub Actions (GitHub's cron is too unreliable on its own).
 Runs scan.py every 5 minutes (at :01, :06, :11 ... so each 15-min candle is processed
-~1 min after it closes), commits results, and stops after 15:40 IST.
+~1 min after it closes), commits results, and stops after 15:46 IST.
 If the job gets close to GitHub's 6-hour limit it re-dispatches this workflow to continue.
 """
 import os
@@ -11,7 +11,7 @@ import time
 from datetime import datetime, timedelta, timezone
 
 IST = timezone(timedelta(hours=5, minutes=30))
-STOP = (15, 40)
+STOP = (15, 46)
 MAX_RUNTIME = 5 * 3600 + 30 * 60
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 start = time.time()
@@ -47,7 +47,7 @@ def redispatch():
 while True:
     now = datetime.now(IST)
     if now.weekday() >= 5 or after_stop(now):
-        r = subprocess.run([sys.executable, "scanner/scan.py"], cwd=ROOT)  # final after-close sync
+        r = subprocess.run([sys.executable, "scanner/scan.py", "--force"], cwd=ROOT)  # final sync + fill pending orders
         save()
         print("Session over.")
         break
