@@ -183,6 +183,25 @@ def notify(data):
         print("Telegram failed:", e)
 
 
+def stored_bt(n=160):
+    candles = sorted(known_candles())[-n:]
+    hm = {}
+    for h in read_csv(HITS):
+        hm.setdefault(h["candle"], []).append((h["symbol"], h["cap"], h["sector"]))
+    return [(c, hm.get(c, [])) for c in candles]
+
+
+def quick():
+    """1-minute check: live scan only, feeds the live (screener-style) paper strategy."""
+    now = datetime.now(IST)
+    if not market_open(now):
+        return
+    import paper
+    ck = Chartink()
+    live = ck.live()
+    paper.process(ck, stored_bt(), now, CONFIG, live_syms={r.get("nsecode", "") for r in live}, candles=False)
+
+
 def main():
     force = "--force" in sys.argv
     now = datetime.now(IST)
@@ -236,7 +255,8 @@ def main():
     data = build_json()
     try:
         import paper
-        paper.process(ck, bt, now, CONFIG, live_syms={r.get('nsecode', '') for r in live} if is_open else None)
+        paper.process(ck, bt, now, CONFIG, live_syms={r.get('nsecode', '') for r in live} if is_open else None,
+                      fill_all=force and not is_open)
     except Exception as e:  # paper trading must never break the scan logger
         print("PAPER ERROR:", e)
     print(f"Synced {len(bt)} candles ({bt[0][0] if bt else '-'} -> {last_lbl}); "
@@ -246,4 +266,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--quick" in sys.argv:
+        try:
+            quick()
+        except Exception as e:
+            print("QUICK ERROR:", e)
+    else:
+        main()

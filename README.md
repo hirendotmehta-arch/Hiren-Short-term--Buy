@@ -9,7 +9,7 @@ during market hours using GitHub Actions, stores every result, and shows it in a
 - `scanner/scan.py` – pulls Chartink backtest (last 160 candles) + live prices, stores history in `data/`, builds `docs/data.json`.
 - `docs/` – the app (Strong now · All · Timeline). Install from Chrome → *Install app*.
 - `config.json` – scan condition, alert streak, NSE holidays, paper strategies A–D and charges.
-- `scanner/paper.py` – paper trading (4 strategies side by side), trades in `data/paper/`.
+- `scanner/paper.py` – paper trading: S (screener, every 1 min) vs C (benchmark, 15-min candles); trades in `data/paper/`.
 
 ## App
 `https://hirendotmehta-arch.github.io/Hiren-Short-term--Buy/docs/`

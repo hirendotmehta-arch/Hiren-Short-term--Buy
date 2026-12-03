@@ -22,52 +22,22 @@
     },
     "strategies": [
       {
-        "id": "A",
-        "name": "A · Current: enter 1st candle, exit 1 candle out",
+        "id": "S",
+        "name": "S · Screener every 1 min: buy when it appears, sell when it is removed",
+        "mode": "live1",
         "confirm": 1,
         "out_after": 1,
-        "start": "2026-12-03 09:15"
-      },
-      {
-        "id": "B",
-        "name": "B · Enter 1st candle, exit after 2 candles out",
-        "confirm": 1,
-        "out_after": 2,
         "start": "2026-12-04 09:15"
       },
       {
         "id": "C",
-        "name": "C · Enter after 2 in a row, exit after 2 out",
-        "confirm": 2,
-        "out_after": 2,
-        "start": "2026-12-04 09:15"
-      },
-      {
-        "id": "D",
-        "name": "D · C + no entry after 14:30, square off 15:15 (intraday)",
-        "confirm": 2,
-        "out_after": 2,
-        "last_entry": "14:00",
-        "square_off": "15:00",
-        "start": "2026-12-04 09:15"
-      },
-      {
-        "id": "E",
-        "name": "E · Every 5 min: enter when in scan, exit when out",
-        "mode": "live5",
-        "confirm": 1,
-        "out_after": 1,
-        "start": "2026-12-04 09:15"
-      },
-      {
-        "id": "F",
-        "name": "F · Every 5 min: enter after 2 checks in, exit after 2 checks out",
-        "mode": "live5",
+        "name": "C · Benchmark: enter after 2 candles (15 min) in a row, exit after 2 out",
         "confirm": 2,
         "out_after": 2,
         "start": "2026-12-04 09:15"
       }
     ],
-    "data_delay_min": 5
+    "data_delay_min": 5,
+    "archived_strategies_note": "A, B, D, E, F were removed on 2026-12-03; their trade files stay in data/paper/ for reference."
   }
 }
