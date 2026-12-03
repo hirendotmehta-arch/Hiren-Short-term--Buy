@@ -3,14 +3,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 import scan
 full = scan.CONFIG["scan_clause"]
 tests = {
- "daily_cash": "( {cash} ( daily close > 100 ) )",
- "daily_57960": "( {57960} ( daily close > 100 ) )",
- "15min_57960": "( {57960} ( [0] 15 minute close > 100 ) )",
- "75min_57960": "( {57960} ( [0] 75 minute close > 100 ) )",
- "15min_rsi": "( {57960} ( [0] 15 minute rsi ( 14 ) > 60 ) )",
- "15min_wr": "( {57960} ( [0] 15 minute williams %r ( 14 ) > -80 ) )",
- "15min_stochrsi": "( {57960} ( [0] 15 minute stochrsi ( 14 ) >= 80 ) )",
- "full": full,
+ "daily_rsi": "( {57960} ( daily rsi ( 14 ) > 60 ) )",
+ "daily_cci": "( {57960} ( daily cci ( 50 ) > 0 ) )",
+ "15_rsi_noidx": "( {57960} ( 15 minute rsi ( 14 ) > 60 ) )",
+ "15_rsi_1ago": "( {57960} ( [-1] 15 minute rsi ( 14 ) > 60 ) )",
+ "15_sma": "( {57960} ( [0] 15 minute close > [0] 15 minute sma ( close , 20 ) ) )",
+ "75_rsi": "( {57960} ( [0] 75 minute rsi ( 14 ) > 60 ) )",
+ "1h_rsi": "( {57960} ( [0] 1 hour rsi ( 14 ) > 60 ) )",
 }
 for k, c in tests.items():
     scan.CONFIG["scan_clause"] = c
