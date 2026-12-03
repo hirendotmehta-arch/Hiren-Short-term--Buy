@@ -113,7 +113,7 @@ def charges(buy_val, sell_val, c, intraday=False):
     return brokerage + stt + exch + sebi + stamp + gst + dp
 
 
-def process(ck, bt, now, cfg):
+def process(ck, bt, now, cfg, live_syms=None):
     """bt = backtest list [(candle_label, [(sym, cap, sector)])] oldest first."""
     _migrate()
     pcfg = cfg.get("paper", {})
@@ -149,12 +149,14 @@ def process(ck, bt, now, cfg):
         return n
 
     books = {x["id"]: _read(x["id"]) for x in strategies}
+    candle_strats = [x for x in strategies if x.get("mode") != "live5"]
+    live5 = [x for x in strategies if x.get("mode") == "live5"]
     for lbl, stocks in todo:
         in_scan = {sym for sym, _, _ in stocks}
         _save_signal(lbl, in_scan, now_full)
         live[lbl] = in_scan
         i = order.index(lbl)
-        for strat in strategies:
+        for strat in candle_strats:
             if lbl < strat.get("start", pcfg.get("start", "2000")):
                 continue
             trades = books[strat["id"]]
@@ -185,7 +187,50 @@ def process(ck, bt, now, cfg):
                                "qty": max(1, math.floor(capital / p)), "exit_candle": "", "exit_time": "",
                                "exit_price": "", "status": "OPEN"})
         st["last_candle"] = lbl
-    if todo:
+    # ---- 5-minute strategies: act on every live scan check (forming candle) ----
+    if live_syms is not None and live5:
+        cnt = st.setdefault("live5", {"in": {}, "out": {}})
+        held_any = {t["symbol"] for x in live5 for t in books[x["id"]] if t["status"] == "OPEN"}
+        for sym in set(cnt["in"]) | set(cnt["out"]) | live_syms | held_any:
+            if sym in live_syms:
+                cnt["in"][sym] = cnt["in"].get(sym, 0) + 1
+                cnt["out"].pop(sym, None)
+            else:
+                cnt["out"][sym] = cnt["out"].get(sym, 0) + 1
+                cnt["in"].pop(sym, None)
+        cnt["out"] = {k: v for k, v in cnt["out"].items() if k in held_any and v < 50}
+        m = now.hour * 60 + now.minute
+        lbl_now = f"{now:%Y-%m-%d} {(m - (m - 555) % 15) // 60:02d}:{(m - (m - 555) % 15) % 60:02d}"
+        for strat in live5:
+            if now_s < strat.get("start", "2000"):
+                continue
+            trades = books[strat["id"]]
+            held = {t["symbol"]: t for t in trades if t["status"] == "OPEN"}
+            for sym, t in held.items():
+                if cnt["out"].get(sym, 0) >= int(strat.get("out_after", 1)):
+                    p = prices.get(sym)
+                    if p is None:
+                        continue
+                    t.update(exit_candle=lbl_now, exit_time=now_full, exit_price=f"{p:.2f}", status="CLOSED")
+            if m >= 15 * 60 + 30:
+                continue
+            for sym in live_syms:
+                if sym in held and held[sym]["status"] == "OPEN":
+                    continue
+                if cnt["in"].get(sym, 0) < int(strat.get("confirm", 1)):
+                    continue
+                p = prices.get(sym)
+                if not p:
+                    continue
+                cap, sec = info.get(sym, ("", ""))
+                trades.append({"id": len(trades) + 1, "symbol": sym, "sector": sec, "cap": cap,
+                               "entry_candle": lbl_now, "entry_time": now_full, "entry_price": f"{p:.2f}",
+                               "qty": max(1, math.floor(capital / p)), "exit_candle": "", "exit_time": "",
+                               "exit_price": "", "status": "OPEN"})
+        print("PAPER 5-min: " + ", ".join(
+            f"{x['id']} open={sum(t['status'] == 'OPEN' for t in books[x['id']])}" for x in live5))
+
+    if todo or (live_syms is not None and live5):
         for strat in strategies:
             _write(strat["id"], books[strat["id"]])
         with open(STATE, "w") as f:

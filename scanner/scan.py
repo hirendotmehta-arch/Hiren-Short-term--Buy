@@ -236,7 +236,7 @@ def main():
     data = build_json()
     try:
         import paper
-        paper.process(ck, bt, now, CONFIG)
+        paper.process(ck, bt, now, CONFIG, live_syms={r.get('nsecode', '') for r in live} if is_open else None)
     except Exception as e:  # paper trading must never break the scan logger
         print("PAPER ERROR:", e)
     print(f"Synced {len(bt)} candles ({bt[0][0] if bt else '-'} -> {last_lbl}); "
