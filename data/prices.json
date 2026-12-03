@@ -30,10 +30,10 @@
 "time": "2026-12-03 14:51"
 },
 "ASTERDM": {
-"chg": 4.17,
-"close": 771.3,
+"chg": 4.13,
+"close": 771,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 2.5,
-"close": 1875.7,
+"chg": 2.43,
+"close": 1874.4,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
 },
 "BBOX": {
 "chg": 4.08,
@@ -60,16 +60,16 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.38,
-"close": 480,
+"chg": 0.61,
+"close": 481.1,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:56"
 },
 "BIOCON": {
-"chg": 3.78,
-"close": 379.05,
+"chg": 3.49,
+"close": 378,
 "name": "Biocon Limited",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -102,10 +102,10 @@
 "time": "2026-12-03 10:36"
 },
 "DRREDDY": {
-"chg": 2.54,
-"close": 1400.5,
+"chg": 2.47,
+"close": 1399.6,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
 },
 "ENGINERSIN": {
 "chg": 2.43,
@@ -156,16 +156,28 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 2.27,
-"close": 2949.9,
+"chg": 2.15,
+"close": 2946.2,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
+},
+"GPIL": {
+"chg": 5.43,
+"close": 217.6,
+"name": "Godawari Power And Ispat Limited",
+"time": "2026-12-03 14:56"
 },
 "GRAPHITE": {
 "chg": 1.48,
 "close": 832.1,
 "name": "Graphite India Limited",
 "time": "2026-12-03 09:51"
+},
+"GROWW": {
+"chg": 1.22,
+"close": 228.88,
+"name": "Billionbrains Garage Ventures Ltd",
+"time": "2026-12-03 14:56"
 },
 "HONASA": {
 "chg": 1.66,
@@ -216,10 +228,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.89,
-"close": 1501.7,
+"chg": 3.9,
+"close": 1501.9,
 "name": "Global Health Ltd",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -252,10 +264,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 0.86,
-"close": 21705,
+"chg": 1.05,
+"close": 21745,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-03 14:51"
+"time": "2026-12-03 14:56"
 },
 "NH": {
 "chg": 2.79,
