@@ -2265,7 +2265,6 @@ candle,symbol,sector,cap
 2026-12-03 10:30,NETWEB,I.T,Largecap
 2026-12-03 10:30,NH,Healthcare,Largecap
 2026-12-03 10:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
-2026-12-03 10:30,PVRINOX,Media,Midcap
 2026-12-03 10:30,RAINBOW,Healthcare,Midcap
 2026-12-03 10:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:30,UNOMINDA,Auto,Largecap
@@ -2283,7 +2282,6 @@ candle,symbol,sector,cap
 2026-12-03 10:45,MEESHO,Transportation,Largecap
 2026-12-03 10:45,NETWEB,I.T,Largecap
 2026-12-03 10:45,NH,Healthcare,Largecap
-2026-12-03 10:45,PVRINOX,Media,Midcap
 2026-12-03 10:45,RAINBOW,Healthcare,Midcap
 2026-12-03 10:45,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:45,UNOMINDA,Auto,Largecap
@@ -2301,7 +2299,6 @@ candle,symbol,sector,cap
 2026-12-03 11:00,MEESHO,Transportation,Largecap
 2026-12-03 11:00,NETWEB,I.T,Largecap
 2026-12-03 11:00,NH,Healthcare,Largecap
-2026-12-03 11:00,PVRINOX,Media,Midcap
 2026-12-03 11:00,RAINBOW,Healthcare,Midcap
 2026-12-03 11:00,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:00,UNOMINDA,Auto,Largecap
@@ -2319,7 +2316,6 @@ candle,symbol,sector,cap
 2026-12-03 11:15,NETWEB,I.T,Largecap
 2026-12-03 11:15,NH,Healthcare,Largecap
 2026-12-03 11:15,NYKAA,I.T,Largecap
-2026-12-03 11:15,PVRINOX,Media,Midcap
 2026-12-03 11:15,RAINBOW,Healthcare,Midcap
 2026-12-03 11:15,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:15,UNOMINDA,Auto,Largecap
@@ -2338,7 +2334,6 @@ candle,symbol,sector,cap
 2026-12-03 11:30,NH,Healthcare,Largecap
 2026-12-03 11:30,NYKAA,I.T,Largecap
 2026-12-03 11:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
-2026-12-03 11:30,PVRINOX,Media,Midcap
 2026-12-03 11:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:30,UNOMINDA,Auto,Largecap
 2026-12-03 11:30,URBANCO,I.T,Largecap
@@ -2386,6 +2381,7 @@ candle,symbol,sector,cap
 2026-12-03 13:00,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:00,ENGINERSIN,Realty,Midcap
 2026-12-03 13:00,GILLETTE,FMCG,Largecap
-2026-12-03 13:00,ITI,Aerospace & Defence,Largecap
 2026-12-03 13:00,MEDANTA,Healthcare,Largecap
+2026-12-03 13:00,NYKAA,I.T,Largecap
 2026-12-03 13:00,SRF,Chemicals,Largecap
+2026-12-03 13:00,TATACOMM,Telecom-Service,Largecap

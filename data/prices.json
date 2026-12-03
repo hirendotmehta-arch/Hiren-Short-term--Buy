@@ -30,10 +30,10 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.43,
-"close": 480.25,
+"chg": 0.44,
+"close": 480.3,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 13:16"
+"time": "2026-12-03 13:21"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -66,10 +66,10 @@
 "time": "2026-12-03 10:36"
 },
 "ENGINERSIN": {
-"chg": 2.01,
-"close": 312.4,
+"chg": 2.43,
+"close": 313.7,
 "name": "Engineers India Limited",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 13:21"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -111,7 +111,7 @@
 "chg": 1.29,
 "close": 7408,
 "name": "Gillette India Limited",
-"time": "2026-12-03 13:16"
+"time": "2026-12-03 13:21"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -169,9 +169,9 @@
 },
 "MEDANTA": {
 "chg": 3.29,
-"close": 1493,
+"close": 1493.1,
 "name": "Global Health Ltd",
-"time": "2026-12-03 13:16"
+"time": "2026-12-03 13:21"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.05,
-"close": 364.2,
+"chg": 1.08,
+"close": 364.3,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 13:11"
+"time": "2026-12-03 13:21"
 },
 "PGEL": {
 "chg": 2.44,
@@ -258,22 +258,22 @@
 "time": "2026-12-03 10:36"
 },
 "SONACOMS": {
-"chg": 2.04,
-"close": 958.3,
+"chg": 2.42,
+"close": 961.9,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-03 11:16"
+"time": "2026-12-03 13:21"
 },
 "SRF": {
-"chg": 0.23,
-"close": 2617.9,
+"chg": 0.51,
+"close": 2625.3,
 "name": "Srf Limited",
-"time": "2026-12-03 13:16"
+"time": "2026-12-03 13:21"
 },
 "TATACOMM": {
-"chg": 2.93,
-"close": 1772,
+"chg": 2.75,
+"close": 1768.8,
 "name": "Tata Communications Limited",
-"time": "2026-12-03 12:51"
+"time": "2026-12-03 13:21"
 },
 "TRIDENT": {
 "chg": 1.04,
