@@ -1,15 +1,15 @@
 {
 "ABDL": {
-"chg": 1,
-"close": 890.25,
+"chg": 1.13,
+"close": 891.35,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-03 10:26"
+"time": "2026-12-03 10:36"
 },
 "BEL": {
-"chg": 2.4,
-"close": 427.5,
+"chg": 2.25,
+"close": 426.9,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "BERGEPAINT": {
 "chg": 1.27,
@@ -18,16 +18,16 @@
 "time": "2026-12-03 08:51"
 },
 "COHANCE": {
-"chg": 8.23,
-"close": 526.15,
+"chg": 8.5,
+"close": 527.45,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "CYIENT": {
-"chg": 5.75,
-"close": 1296.3,
+"chg": 5.86,
+"close": 1297.6,
 "name": "Cyient Limited",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "DEEPAKNTR": {
 "chg": 2.6,
@@ -36,10 +36,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 0.2,
-"close": 12475,
+"chg": 0.22,
+"close": 12477,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:36"
 },
 "ENGINERSIN": {
 "chg": 2.14,
@@ -52,6 +52,12 @@
 "close": 3445.9,
 "name": "Siemens Energy India Ltd",
 "time": "2026-12-03 10:21"
+},
+"FSL": {
+"chg": 4.7,
+"close": 285.2,
+"name": "Firstsource Solutions Limited",
+"time": "2026-12-03 10:36"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -66,10 +72,10 @@
 "time": "2026-12-03 09:51"
 },
 "HONASA": {
-"chg": 1.7,
-"close": 548.05,
+"chg": 1.74,
+"close": 548.25,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "INDHOTEL": {
 "chg": 0.33,
@@ -84,16 +90,22 @@
 "time": "2026-12-03 09:49"
 },
 "KIMS": {
-"chg": 2.89,
-"close": 796.5,
+"chg": 3.02,
+"close": 797.55,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "MAXHEALTH": {
-"chg": 3.1,
-"close": 1080.5,
+"chg": 3.42,
+"close": 1083.8,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
+},
+"MEESHO": {
+"chg": 3.48,
+"close": 267.7,
+"name": "Meesho Ltd",
+"time": "2026-12-03 10:36"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -120,10 +132,10 @@
 "time": "2026-12-03 09:51"
 },
 "NH": {
-"chg": 2.24,
-"close": 2025.9,
+"chg": 2.39,
+"close": 2029,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "PGEL": {
 "chg": 2.44,
@@ -138,16 +150,22 @@
 "time": "2026-12-03 10:01"
 },
 "PTCIL": {
-"chg": 1.96,
-"close": 26985,
+"chg": 1.83,
+"close": 26950,
 "name": "PTC Industries Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "RAINBOW": {
-"chg": 2.01,
-"close": 1297.8,
+"chg": 1.97,
+"close": 1297.2,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
+},
+"SANSERA": {
+"chg": 2.33,
+"close": 5119.7,
+"name": "Sansera Engineering Ltd",
+"time": "2026-12-03 10:36"
 },
 "SONACOMS": {
 "chg": 1.83,
@@ -156,10 +174,10 @@
 "time": "2026-12-03 10:06"
 },
 "UNOMINDA": {
-"chg": 4.53,
-"close": 1442.5,
+"chg": 4.28,
+"close": 1439,
 "name": "Uno Minda Ltd",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "VEDPOWER": {
 "chg": 1.04,
@@ -174,10 +192,10 @@
 "time": "2026-12-03 10:06"
 },
 "ZENSARTECH": {
-"chg": 3.26,
-"close": 549.65,
+"chg": 3.3,
+"close": 549.85,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-03 10:31"
+"time": "2026-12-03 10:36"
 },
 "ZENTEC": {
 "chg": 1.64,
