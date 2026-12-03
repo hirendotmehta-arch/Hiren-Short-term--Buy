@@ -6,22 +6,28 @@
 "time": "2026-12-03 08:51"
 },
 "CYIENT": {
-"chg": 4.53,
-"close": 1281.3,
+"chg": 4.16,
+"close": 1276.8,
 "name": "Cyient Limited",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "ENRIN": {
-"chg": 3.98,
-"close": 3452,
+"chg": 4.06,
+"close": 3454.9,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "GLAXO": {
-"chg": 2.16,
-"close": 2946.6,
+"chg": 2.14,
+"close": 2946.1,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
+},
+"GRAPHITE": {
+"chg": 1.48,
+"close": 832.1,
+"name": "Graphite India Limited",
+"time": "2026-12-03 09:51"
 },
 "INDHOTEL": {
 "chg": 0.33,
@@ -39,7 +45,7 @@
 "chg": 2.81,
 "close": 1077.5,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -48,10 +54,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 1.64,
-"close": 170.25,
+"chg": 1.72,
+"close": 170.38,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "NAVINFLUOR": {
 "chg": 2.84,
@@ -60,39 +66,51 @@
 "time": "2026-12-03 08:51"
 },
 "NEULANDLAB": {
-"chg": 0.46,
-"close": 21620,
+"chg": 0.37,
+"close": 21600,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
+},
+"PGEL": {
+"chg": 2.44,
+"close": 588.2,
+"name": "Pg Electroplast Limited",
+"time": "2026-12-03 09:51"
+},
+"PPLPHARMA": {
+"chg": 3.12,
+"close": 255.16,
+"name": "Piramal Pharma Ltd",
+"time": "2026-12-03 09:51"
 },
 "RAINBOW": {
-"chg": 1.67,
-"close": 1293.4,
+"chg": 1.88,
+"close": 1296.1,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "SONACOMS": {
-"chg": 1.69,
-"close": 955,
+"chg": 1.99,
+"close": 957.85,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "UNOMINDA": {
-"chg": 3.46,
-"close": 1427.8,
+"chg": 3.09,
+"close": 1422.6,
 "name": "Uno Minda Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "VEDPOWER": {
-"chg": 1.07,
-"close": 35.04,
+"chg": 1.24,
+"close": 35.1,
 "name": "Vedanta Power Ltd",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 },
 "VOLTAS": {
-"chg": 3.55,
-"close": 1229.5,
+"chg": 3.76,
+"close": 1232.1,
 "name": "Voltas Limited",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 09:51"
 }
 }
