@@ -6,10 +6,10 @@
 "time": "2026-12-03 08:51"
 },
 "CYIENT": {
-"chg": 5.79,
-"close": 1296.8,
+"chg": 5.29,
+"close": 1290.6,
 "name": "Cyient Limited",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 },
 "DEEPAKNTR": {
 "chg": 2.79,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 09:51"
 },
 "HONASA": {
-"chg": 1.17,
-"close": 545.2,
+"chg": 1.34,
+"close": 546.1,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 },
 "INDHOTEL": {
 "chg": 0.33,
@@ -59,11 +59,17 @@
 "name": "Iti Limited",
 "time": "2026-12-03 09:49"
 },
+"KIMS": {
+"chg": 2.45,
+"close": 793.1,
+"name": "Krishna Institute of Medical Sciences Ltd",
+"time": "2026-12-03 10:11"
+},
 "MAXHEALTH": {
-"chg": 3.05,
-"close": 1080,
+"chg": 2.86,
+"close": 1078,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -90,10 +96,10 @@
 "time": "2026-12-03 09:51"
 },
 "NH": {
-"chg": 1.72,
-"close": 2015.6,
+"chg": 1.84,
+"close": 2018,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 },
 "PGEL": {
 "chg": 2.44,
@@ -114,10 +120,10 @@
 "time": "2026-12-03 09:56"
 },
 "RAINBOW": {
-"chg": 2.17,
-"close": 1299.8,
+"chg": 2.16,
+"close": 1299.7,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 },
 "SONACOMS": {
 "chg": 1.83,
@@ -126,10 +132,10 @@
 "time": "2026-12-03 10:06"
 },
 "UNOMINDA": {
-"chg": 3.4,
-"close": 1426.9,
+"chg": 3.23,
+"close": 1424.6,
 "name": "Uno Minda Ltd",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 },
 "VEDPOWER": {
 "chg": 1.1,
@@ -144,9 +150,9 @@
 "time": "2026-12-03 10:06"
 },
 "ZENSARTECH": {
-"chg": 2.83,
-"close": 547.35,
+"chg": 2.85,
+"close": 547.45,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-03 10:06"
+"time": "2026-12-03 10:11"
 }
 }
