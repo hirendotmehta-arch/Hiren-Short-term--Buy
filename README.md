@@ -11,7 +11,7 @@ during market hours using GitHub Actions, stores every result, and shows it in a
 - `config.json` – scan condition, alert streak, NSE holidays.
 
 ## App
-`https://hirendotmehta-arch.github.io/Hiren-Short-term--Buy/`
+`https://hirendotmehta-arch.github.io/Hiren-Short-term--Buy/docs/`
 
 ## Test manually
 Actions → **Scan every 15 min** → *Run workflow* → tick **force** → Run.
