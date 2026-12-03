@@ -59,16 +59,23 @@ def universe_prices(ck):
     return {r["nsecode"]: float(r["close"]) for r in rows if r.get("close") not in (None, "")}
 
 
-def charges(buy_val, sell_val, c):
+def charges(buy_val, sell_val, c, intraday=False):
+    """Approx NSE equity charges. Same-day exit = intraday (MIS) rates, else delivery (CNC)."""
     turnover = buy_val + sell_val
-    brokerage = min(c.get("brokerage_pct", 0) / 100 * buy_val, c.get("brokerage_max", 1e9)) + \
-        min(c.get("brokerage_pct", 0) / 100 * sell_val, c.get("brokerage_max", 1e9))
-    stt = c.get("stt_pct", 0.1) / 100 * turnover
+    bp = c.get("brokerage_pct", 0) / 100
+    bmax = c.get("brokerage_max", 1e9)
+    brokerage = min(bp * buy_val, bmax) + min(bp * sell_val, bmax)
     exch = c.get("exchange_pct", 0.00297) / 100 * turnover
     sebi = c.get("sebi_per_crore", 10) * turnover / 1e7
-    stamp = c.get("stamp_pct", 0.015) / 100 * buy_val
+    if intraday:
+        stt = c.get("intraday_stt_sell_pct", 0.025) / 100 * sell_val
+        stamp = c.get("intraday_stamp_pct", 0.003) / 100 * buy_val
+        dp = 0
+    else:
+        stt = c.get("stt_pct", 0.1) / 100 * turnover
+        stamp = c.get("stamp_pct", 0.015) / 100 * buy_val
+        dp = c.get("dp_per_sell", 15.93) if sell_val else 0
     gst = c.get("gst_pct", 18) / 100 * (brokerage + exch + sebi)
-    dp = c.get("dp_per_sell", 15.93) if sell_val else 0
     return brokerage + stt + exch + sebi + stamp + gst + dp
 
 
@@ -141,7 +148,7 @@ def report(trades, prices, pcfg, bt, now):
         if t["status"] == "CLOSED":
             xp = float(t["exit_price"])
             sell = xp * q
-            ch = charges(buy, sell, c)
+            ch = charges(buy, sell, c, intraday=t["entry_time"][:10] == t["exit_time"][:10])
             gross = sell - buy
             held = (order.get(t["exit_candle"], 0) - order.get(t["entry_candle"], 0)) \
                 if t["exit_candle"] in order and t["entry_candle"] in order else None

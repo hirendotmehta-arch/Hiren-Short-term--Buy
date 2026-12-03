@@ -8,7 +8,7 @@
     "start": "2026-12-03 09:15",
     "capital_per_trade": 50000,
     "charges": {
-      "_note": "Approx NSE delivery (CNC) charges - edit to match your broker",
+      "_note": "Approx NSE charges. Same-day exit uses intraday (MIS) rates, overnight uses delivery (CNC). Edit brokerage to match your ICICI plan.",
       "brokerage_pct": 0,
       "brokerage_max": 20,
       "stt_pct": 0.1,
@@ -16,7 +16,9 @@
       "sebi_per_crore": 10,
       "stamp_pct": 0.015,
       "gst_pct": 18,
-      "dp_per_sell": 15.93
+      "dp_per_sell": 15.93,
+      "intraday_stt_sell_pct": 0.025,
+      "intraday_stamp_pct": 0.003
     }
   }
 }
