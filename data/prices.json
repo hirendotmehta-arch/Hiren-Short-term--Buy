@@ -18,10 +18,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 1.45,
-"close": 1856.5,
+"chg": 1.46,
+"close": 1856.8,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "BEL": {
 "chg": 2.23,
@@ -51,7 +51,7 @@
 "chg": 7.03,
 "close": 1312,
 "name": "Cyient Limited",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "DEEPAKNTR": {
 "chg": 2.6,
@@ -84,10 +84,10 @@
 "time": "2026-12-03 11:36"
 },
 "FIRSTCRY": {
-"chg": 7.09,
-"close": 177,
+"chg": 6.33,
+"close": 175.75,
 "name": "Brainbees Solutions Ltd",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "FLUOROCHEM": {
 "chg": 1.8,
@@ -96,10 +96,10 @@
 "time": "2026-12-03 11:46"
 },
 "FORTIS": {
-"chg": 5.01,
-"close": 846.4,
+"chg": 5.05,
+"close": 846.7,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "FSL": {
 "chg": 4.68,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 11:21"
 },
 "GILLETTE": {
-"chg": 1.21,
-"close": 7402.5,
+"chg": 1.2,
+"close": 7402,
 "name": "Gillette India Limited",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -180,10 +180,10 @@
 "time": "2026-12-03 08:51"
 },
 "NETWEB": {
-"chg": 6.61,
-"close": 4476,
+"chg": 6.5,
+"close": 4471.6,
 "name": "Netweb Technologies India Ltd",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "NEULANDLAB": {
 "chg": 0.37,
@@ -192,16 +192,16 @@
 "time": "2026-12-03 09:51"
 },
 "NH": {
-"chg": 2.74,
-"close": 2035.8,
+"chg": 2.72,
+"close": 2035.4,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "NYKAA": {
-"chg": 0.93,
-"close": 363.75,
+"chg": 1.3,
+"close": 365.1,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "PGEL": {
 "chg": 2.44,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 10:01"
 },
 "PTCIL": {
-"chg": 3.48,
-"close": 27385,
+"chg": 3.84,
+"close": 27480,
 "name": "PTC Industries Ltd",
-"time": "2026-12-03 12:01"
+"time": "2026-12-03 12:06"
 },
 "PVRINOX": {
 "chg": 1.92,
