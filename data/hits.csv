@@ -2251,6 +2251,7 @@ candle,symbol,sector,cap
 2026-12-03 10:30,COHANCE,Healthcare,Midcap
 2026-12-03 10:30,CYIENT,I.T,Midcap
 2026-12-03 10:30,ENRIN,Industrials,Largecap
+2026-12-03 10:30,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 10:30,FSL,I.T,Midcap
 2026-12-03 10:30,KIMS,Healthcare,Largecap
 2026-12-03 10:30,MAXHEALTH,Healthcare,Largecap
@@ -2258,17 +2259,20 @@ candle,symbol,sector,cap
 2026-12-03 10:30,NH,Healthcare,Largecap
 2026-12-03 10:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:30,RAINBOW,Healthcare,Midcap
+2026-12-03 10:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:30,UNOMINDA,Auto,Largecap
 2026-12-03 10:30,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 10:45,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 10:45,CMPDI,Miscellaneous,Midcap
 2026-12-03 10:45,COHANCE,Healthcare,Midcap
+2026-12-03 10:45,CYIENT,I.T,Midcap
+2026-12-03 10:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 10:45,FSL,I.T,Midcap
 2026-12-03 10:45,KIMS,Healthcare,Largecap
 2026-12-03 10:45,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:45,MEESHO,Transportation,Largecap
 2026-12-03 10:45,NH,Healthcare,Largecap
-2026-12-03 10:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:45,RAINBOW,Healthcare,Midcap
+2026-12-03 10:45,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:45,UNOMINDA,Auto,Largecap
 2026-12-03 10:45,VEDPOWER,Power & Utilities,Midcap
