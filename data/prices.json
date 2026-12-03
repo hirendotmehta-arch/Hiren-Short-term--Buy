@@ -30,10 +30,10 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.39,
-"close": 480.05,
+"chg": 0.4,
+"close": 480.1,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 13:06"
+"time": "2026-12-03 13:11"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 11:21"
 },
 "GILLETTE": {
-"chg": 1.26,
-"close": 7406,
+"chg": 1.29,
+"close": 7408,
 "name": "Gillette India Limited",
-"time": "2026-12-03 12:56"
+"time": "2026-12-03 13:11"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 08:51"
 },
 "ITI": {
-"chg": 1.18,
-"close": 265.4,
+"chg": 0.86,
+"close": 264.55,
 "name": "Iti Limited",
-"time": "2026-12-03 09:49"
+"time": "2026-12-03 13:11"
 },
 "KAJARIACER": {
 "chg": 0.78,
@@ -168,10 +168,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.36,
-"close": 1494.1,
+"chg": 3.33,
+"close": 1493.6,
 "name": "Global Health Ltd",
-"time": "2026-12-03 13:06"
+"time": "2026-12-03 13:11"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.03,
-"close": 364.1,
+"chg": 1.05,
+"close": 364.2,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 12:46"
+"time": "2026-12-03 13:11"
 },
 "PGEL": {
 "chg": 2.44,
@@ -262,6 +262,12 @@
 "close": 958.3,
 "name": "Sona BLW Precision Forgings Ltd",
 "time": "2026-12-03 11:16"
+},
+"SRF": {
+"chg": 0.15,
+"close": 2615.9,
+"name": "Srf Limited",
+"time": "2026-12-03 13:11"
 },
 "TATACOMM": {
 "chg": 2.93,
