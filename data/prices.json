@@ -30,10 +30,10 @@
 "time": "2026-12-03 11:46"
 },
 "ASTERDM": {
-"chg": 3.83,
-"close": 768.8,
+"chg": 3.84,
+"close": 768.9,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:26"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 1.99,
-"close": 1866.5,
+"chg": 2.33,
+"close": 1872.6,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:26"
 },
 "BBOX": {
 "chg": 4.08,
@@ -60,16 +60,16 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.43,
-"close": 480.25,
+"chg": 0.38,
+"close": 480,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:26"
 },
 "BIOCON": {
-"chg": 3.27,
-"close": 377.2,
+"chg": 3.24,
+"close": 377.1,
 "name": "Biocon Limited",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:26"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -156,10 +156,10 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 2.1,
-"close": 2945,
+"chg": 2.16,
+"close": 2946.7,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:26"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.92,
-"close": 1502.2,
+"chg": 3.87,
+"close": 1501.4,
 "name": "Global Health Ltd",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:26"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 0.37,
-"close": 21600,
+"chg": 0.65,
+"close": 21660,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-03 09:51"
+"time": "2026-12-03 14:26"
 },
 "NH": {
 "chg": 2.79,
@@ -264,10 +264,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.98,
-"close": 367.55,
+"chg": 2.05,
+"close": 367.8,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:26"
 },
 "PGEL": {
 "chg": 2.44,
@@ -294,10 +294,10 @@
 "time": "2026-12-03 12:01"
 },
 "RAINBOW": {
-"chg": 2.8,
-"close": 1307.8,
+"chg": 4.72,
+"close": 1332.3,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 14:26"
 },
 "SANSERA": {
 "chg": 2.33,
