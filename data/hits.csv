@@ -2179,8 +2179,8 @@ candle,symbol,sector,cap
 2026-12-03 09:15,ACUTAAS,Healthcare,Largecap
 2026-12-03 09:15,BEL,Aerospace & Defence,Largecap
 2026-12-03 09:15,BLUESTARCO,Consumer Discretionary,Largecap
+2026-12-03 09:15,COHANCE,Healthcare,Midcap
 2026-12-03 09:15,CYIENT,I.T,Midcap
-2026-12-03 09:15,ENGINERSIN,Realty,Midcap
 2026-12-03 09:15,ENRIN,Industrials,Largecap
 2026-12-03 09:15,GLAXO,Healthcare,Largecap
 2026-12-03 09:15,ITI,Aerospace & Defence,Largecap
@@ -2188,6 +2188,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:15,MOTHERSON,Auto,Largecap
 2026-12-03 09:15,NH,Healthcare,Largecap
+2026-12-03 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-03 09:15,PRIVISCL,Chemicals,Midcap
 2026-12-03 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
@@ -2198,20 +2199,22 @@ candle,symbol,sector,cap
 2026-12-03 09:15,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:15,ZENSARTECH,I.T,Midcap
 2026-12-03 09:30,BEL,Aerospace & Defence,Largecap
+2026-12-03 09:30,COHANCE,Healthcare,Midcap
 2026-12-03 09:30,CYIENT,I.T,Midcap
-2026-12-03 09:30,ENGINERSIN,Realty,Midcap
 2026-12-03 09:30,ENRIN,Industrials,Largecap
 2026-12-03 09:30,GLAXO,Healthcare,Largecap
 2026-12-03 09:30,KIMS,Healthcare,Largecap
 2026-12-03 09:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:30,MOTHERSON,Auto,Largecap
 2026-12-03 09:30,NH,Healthcare,Largecap
+2026-12-03 09:30,PPLPHARMA,Healthcare,Largecap
 2026-12-03 09:30,PRIVISCL,Chemicals,Midcap
 2026-12-03 09:30,RAINBOW,Healthcare,Midcap
 2026-12-03 09:30,SONACOMS,Auto,Largecap
 2026-12-03 09:30,UNOMINDA,Auto,Largecap
 2026-12-03 09:30,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:45,BEL,Aerospace & Defence,Largecap
+2026-12-03 09:45,COHANCE,Healthcare,Midcap
 2026-12-03 09:45,CYIENT,I.T,Midcap
 2026-12-03 09:45,DEEPAKNTR,Chemicals,Largecap
 2026-12-03 09:45,DIVISLAB,Healthcare,Largecap
@@ -2219,16 +2222,16 @@ candle,symbol,sector,cap
 2026-12-03 09:45,KIMS,Healthcare,Largecap
 2026-12-03 09:45,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:45,NH,Healthcare,Largecap
+2026-12-03 09:45,PPLPHARMA,Healthcare,Largecap
 2026-12-03 09:45,RAINBOW,Healthcare,Midcap
 2026-12-03 09:45,SONACOMS,Auto,Largecap
 2026-12-03 09:45,UNOMINDA,Auto,Largecap
 2026-12-03 09:45,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:45,ZENSARTECH,I.T,Midcap
-2026-12-03 10:00,ABDL,FMCG,Largecap
 2026-12-03 10:00,BEL,Aerospace & Defence,Largecap
+2026-12-03 10:00,COHANCE,Healthcare,Midcap
 2026-12-03 10:00,CYIENT,I.T,Midcap
 2026-12-03 10:00,DEEPAKNTR,Chemicals,Largecap
-2026-12-03 10:00,ENGINERSIN,Realty,Midcap
 2026-12-03 10:00,ENRIN,Industrials,Largecap
 2026-12-03 10:00,HONASA,Services,Midcap
 2026-12-03 10:00,KIMS,Healthcare,Largecap
@@ -2236,16 +2239,15 @@ candle,symbol,sector,cap
 2026-12-03 10:00,NH,Healthcare,Largecap
 2026-12-03 10:00,RAINBOW,Healthcare,Midcap
 2026-12-03 10:00,UNOMINDA,Auto,Largecap
-2026-12-03 10:00,ZENTEC,Aerospace & Defence,Midcap
-2026-12-03 10:15,ABDL,FMCG,Largecap
 2026-12-03 10:15,BEL,Aerospace & Defence,Largecap
+2026-12-03 10:15,COHANCE,Healthcare,Midcap
 2026-12-03 10:15,CYIENT,I.T,Midcap
-2026-12-03 10:15,DEEPAKNTR,Chemicals,Largecap
 2026-12-03 10:15,HONASA,Services,Midcap
 2026-12-03 10:15,KIMS,Healthcare,Largecap
 2026-12-03 10:15,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:15,NH,Healthcare,Largecap
+2026-12-03 10:15,PPLPHARMA,Healthcare,Largecap
 2026-12-03 10:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:15,RAINBOW,Healthcare,Midcap
 2026-12-03 10:15,UNOMINDA,Auto,Largecap
-2026-12-03 10:15,ZENTEC,Aerospace & Defence,Midcap
+2026-12-03 10:15,ZENSARTECH,I.T,Midcap
