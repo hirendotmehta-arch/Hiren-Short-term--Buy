@@ -12,10 +12,10 @@
 "time": "2026-12-03 11:36"
 },
 "ABREL": {
-"chg": 0.8,
-"close": 1317.6,
+"chg": 1.12,
+"close": 1321.8,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "AEGISLOG": {
 "chg": 1.89,
@@ -24,22 +24,22 @@
 "time": "2026-12-03 13:56"
 },
 "ANURAS": {
-"chg": 0.88,
-"close": 1374.7,
+"chg": 1.02,
+"close": 1376.6,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "APOLLOHOSP": {
-"chg": 2.57,
-"close": 9342.5,
+"chg": 2.59,
+"close": 9343.5,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "ASTERDM": {
-"chg": 4.36,
-"close": 772.75,
+"chg": 4.51,
+"close": 773.85,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -48,10 +48,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 2.35,
-"close": 1873,
+"chg": 2.57,
+"close": 1877,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "BBOX": {
 "chg": 4.08,
@@ -66,16 +66,16 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.59,
-"close": 481,
+"chg": 0.63,
+"close": 481.2,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "BIOCON": {
-"chg": 3.53,
-"close": 378.15,
+"chg": 3.49,
+"close": 378,
 "name": "Biocon Limited",
-"time": "2026-12-03 15:11"
+"time": "2026-12-03 15:21"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 11:46"
 },
 "FORTIS": {
-"chg": 8.59,
-"close": 875.2,
+"chg": 8.55,
+"close": 874.95,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "FSL": {
 "chg": 5.67,
@@ -162,10 +162,10 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 2.9,
-"close": 2967.9,
+"chg": 3.71,
+"close": 2991.2,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "GPIL": {
 "chg": 4.68,
@@ -180,16 +180,16 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 1.58,
-"close": 229.7,
+"chg": 1.45,
+"close": 229.4,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "HONASA": {
-"chg": 1.66,
-"close": 547.85,
+"chg": 1.86,
+"close": 548.9,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-03 10:41"
+"time": "2026-12-03 15:21"
 },
 "IGIL": {
 "chg": 1.27,
@@ -227,17 +227,23 @@
 "name": "Krishna Institute of Medical Sciences Ltd",
 "time": "2026-12-03 11:11"
 },
+"MARICO": {
+"chg": 1.41,
+"close": 938,
+"name": "Marico Limited",
+"time": "2026-12-03 15:21"
+},
 "MAXHEALTH": {
-"chg": 3.89,
-"close": 1088.8,
+"chg": 5.53,
+"close": 1106,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 15:21"
 },
 "MEDANTA": {
-"chg": 4.81,
-"close": 1515,
+"chg": 4.32,
+"close": 1508,
 "name": "Global Health Ltd",
-"time": "2026-12-03 15:16"
+"time": "2026-12-03 15:21"
 },
 "MEESHO": {
 "chg": 6.01,
