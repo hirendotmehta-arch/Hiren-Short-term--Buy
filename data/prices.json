@@ -24,16 +24,16 @@
 "time": "2026-12-03 14:06"
 },
 "APOLLOHOSP": {
-"chg": 2.31,
-"close": 9318,
+"chg": 2.16,
+"close": 9305,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-03 14:41"
+"time": "2026-12-03 14:51"
 },
 "ASTERDM": {
-"chg": 4.08,
-"close": 770.65,
+"chg": 4.17,
+"close": 771.3,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 2.44,
-"close": 1874.7,
+"chg": 2.5,
+"close": 1875.7,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "BBOX": {
 "chg": 4.08,
@@ -66,10 +66,10 @@
 "time": "2026-12-03 14:46"
 },
 "BIOCON": {
-"chg": 3.97,
-"close": 379.75,
+"chg": 3.78,
+"close": 379.05,
 "name": "Biocon Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -102,10 +102,10 @@
 "time": "2026-12-03 10:36"
 },
 "DRREDDY": {
-"chg": 2.53,
-"close": 1400.4,
+"chg": 2.54,
+"close": 1400.5,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "ENGINERSIN": {
 "chg": 2.43,
@@ -138,10 +138,10 @@
 "time": "2026-12-03 11:46"
 },
 "FORTIS": {
-"chg": 7.83,
-"close": 869.1,
+"chg": 7.66,
+"close": 867.75,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "FSL": {
 "chg": 5.67,
@@ -159,7 +159,7 @@
 "chg": 2.27,
 "close": 2949.9,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -174,10 +174,10 @@
 "time": "2026-12-03 10:41"
 },
 "IGIL": {
-"chg": 1.24,
-"close": 499.85,
+"chg": 1.27,
+"close": 500,
 "name": "International Gemmological Institute (India) Ltd",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "INDHOTEL": {
 "chg": 0.33,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.94,
-"close": 1502.4,
+"chg": 3.89,
+"close": 1501.7,
 "name": "Global Health Ltd",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 0.84,
-"close": 21700,
+"chg": 0.86,
+"close": 21705,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-03 14:46"
+"time": "2026-12-03 14:51"
 },
 "NH": {
 "chg": 2.79,
