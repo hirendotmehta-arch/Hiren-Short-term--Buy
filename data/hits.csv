@@ -2192,6 +2192,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
 2026-12-03 09:15,TARIL,Industrials,Midcap
 2026-12-03 09:15,UNOMINDA,Auto,Largecap
+2026-12-03 09:15,VAML,Metals & Mining,Largecap
 2026-12-03 09:15,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:15,ZENSARTECH,I.T,Midcap
 2026-12-03 09:30,BEL,Aerospace & Defence,Largecap
@@ -2265,6 +2266,7 @@ candle,symbol,sector,cap
 2026-12-03 10:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:30,UNOMINDA,Auto,Largecap
 2026-12-03 10:30,URBANCO,I.T,Largecap
+2026-12-03 10:30,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 10:45,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 10:45,CMPDI,Miscellaneous,Midcap
 2026-12-03 10:45,COHANCE,Healthcare,Midcap
@@ -2282,6 +2284,7 @@ candle,symbol,sector,cap
 2026-12-03 10:45,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:45,UNOMINDA,Auto,Largecap
 2026-12-03 10:45,URBANCO,I.T,Largecap
+2026-12-03 10:45,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 11:00,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 11:00,CMPDI,Miscellaneous,Midcap
 2026-12-03 11:00,COHANCE,Healthcare,Midcap
@@ -2299,6 +2302,7 @@ candle,symbol,sector,cap
 2026-12-03 11:00,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:00,UNOMINDA,Auto,Largecap
 2026-12-03 11:00,URBANCO,I.T,Largecap
+2026-12-03 11:00,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 11:00,ZENSARTECH,I.T,Midcap
 2026-12-03 11:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 11:15,CMPDI,Miscellaneous,Midcap
@@ -2316,6 +2320,7 @@ candle,symbol,sector,cap
 2026-12-03 11:15,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:15,UNOMINDA,Auto,Largecap
 2026-12-03 11:15,URBANCO,I.T,Largecap
+2026-12-03 11:15,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 11:30,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 11:30,AUROPHARMA,Healthcare,Largecap
 2026-12-03 11:30,CMPDI,Miscellaneous,Midcap
@@ -2375,6 +2380,7 @@ candle,symbol,sector,cap
 2026-12-03 12:45,MEDANTA,Healthcare,Largecap
 2026-12-03 12:45,TATACOMM,Telecom-Service,Largecap
 2026-12-03 13:00,BERGEPAINT,Building Materials,Largecap
+2026-12-03 13:00,ENGINERSIN,Realty,Midcap
 2026-12-03 13:00,GILLETTE,FMCG,Largecap
 2026-12-03 13:00,MEDANTA,Healthcare,Largecap
 2026-12-03 13:00,NYKAA,I.T,Largecap
@@ -2386,8 +2392,9 @@ candle,symbol,sector,cap
 2026-12-03 13:15,SRF,Chemicals,Largecap
 2026-12-03 13:30,AEGISLOG,Services,Largecap
 2026-12-03 13:30,BERGEPAINT,Building Materials,Largecap
-2026-12-03 13:30,GILLETTE,FMCG,Largecap
 2026-12-03 13:30,GLAXO,Healthcare,Largecap
+2026-12-03 13:30,ITI,Aerospace & Defence,Largecap
+2026-12-03 13:30,KAJARIACER,Building Materials,Midcap
 2026-12-03 13:30,MEDANTA,Healthcare,Largecap
 2026-12-03 13:30,NYKAA,I.T,Largecap
 2026-12-03 13:30,SRF,Chemicals,Largecap
