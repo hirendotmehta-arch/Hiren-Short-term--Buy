@@ -2186,6 +2186,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,ITI,Aerospace & Defence,Largecap
 2026-12-03 09:15,KIMS,Healthcare,Largecap
 2026-12-03 09:15,MAXHEALTH,Healthcare,Largecap
+2026-12-03 09:15,MOTHERSON,Auto,Largecap
 2026-12-03 09:15,NETWEB,I.T,Largecap
 2026-12-03 09:15,NH,Healthcare,Largecap
 2026-12-03 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
@@ -2202,6 +2203,7 @@ candle,symbol,sector,cap
 2026-12-03 09:30,GLAXO,Healthcare,Largecap
 2026-12-03 09:30,KIMS,Healthcare,Largecap
 2026-12-03 09:30,MAXHEALTH,Healthcare,Largecap
+2026-12-03 09:30,MOTHERSON,Auto,Largecap
 2026-12-03 09:30,NETWEB,I.T,Largecap
 2026-12-03 09:30,NH,Healthcare,Largecap
 2026-12-03 09:30,RAINBOW,Healthcare,Midcap
@@ -2401,9 +2403,10 @@ candle,symbol,sector,cap
 2026-12-03 13:30,MEDANTA,Healthcare,Largecap
 2026-12-03 13:30,NYKAA,I.T,Largecap
 2026-12-03 13:30,SRF,Chemicals,Largecap
-2026-12-03 13:45,AEGISLOG,Services,Largecap
 2026-12-03 13:45,ASTERDM,Healthcare,Largecap
+2026-12-03 13:45,BBOX,I.T,Midcap
 2026-12-03 13:45,BERGEPAINT,Building Materials,Largecap
+2026-12-03 13:45,GILLETTE,FMCG,Largecap
 2026-12-03 13:45,GLAXO,Healthcare,Largecap
 2026-12-03 13:45,ITI,Aerospace & Defence,Largecap
 2026-12-03 13:45,MEDANTA,Healthcare,Largecap
