@@ -6,16 +6,22 @@
 "time": "2026-12-03 11:36"
 },
 "APOLLOHOSP": {
-"chg": 1.65,
-"close": 9258.5,
+"chg": 1.55,
+"close": 9249,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "ATHERENERG": {
-"chg": 1.55,
-"close": 1980.2,
+"chg": 1.57,
+"close": 1980.6,
 "name": "Ather Energy Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
+},
+"AUROPHARMA": {
+"chg": 1.27,
+"close": 1853.2,
+"name": "Aurobindo Pharma Limited",
+"time": "2026-12-03 11:41"
 },
 "BEL": {
 "chg": 2.23,
@@ -30,22 +36,22 @@
 "time": "2026-12-03 08:51"
 },
 "CMPDI": {
-"chg": 8.71,
-"close": 214.38,
+"chg": 7.88,
+"close": 212.75,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "COHANCE": {
-"chg": 8.29,
-"close": 526.45,
+"chg": 7.99,
+"close": 525,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "CYIENT": {
-"chg": 6.62,
-"close": 1306.9,
+"chg": 7.2,
+"close": 1314,
 "name": "Cyient Limited",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "DEEPAKNTR": {
 "chg": 2.6,
@@ -78,16 +84,16 @@
 "time": "2026-12-03 11:36"
 },
 "FLUOROCHEM": {
-"chg": 1.76,
-"close": 4957.9,
+"chg": 1.7,
+"close": 4955.2,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "FORTIS": {
-"chg": 5.61,
-"close": 851.25,
+"chg": 5.14,
+"close": 847.4,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "FSL": {
 "chg": 4.68,
@@ -132,10 +138,10 @@
 "time": "2026-12-03 11:11"
 },
 "MAXHEALTH": {
-"chg": 4.02,
-"close": 1090.1,
+"chg": 3.82,
+"close": 1088,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -162,10 +168,10 @@
 "time": "2026-12-03 08:51"
 },
 "NETWEB": {
-"chg": 6.54,
-"close": 4473,
+"chg": 6.28,
+"close": 4462,
 "name": "Netweb Technologies India Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "NEULANDLAB": {
 "chg": 0.37,
@@ -174,10 +180,16 @@
 "time": "2026-12-03 09:51"
 },
 "NH": {
-"chg": 2.87,
-"close": 2038.5,
+"chg": 2.81,
+"close": 2037.3,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
+},
+"NYKAA": {
+"chg": 0.72,
+"close": 363,
+"name": "FSN E-Commerce Ventures Ltd",
+"time": "2026-12-03 11:41"
 },
 "PGEL": {
 "chg": 2.44,
@@ -198,16 +210,16 @@
 "time": "2026-12-03 10:56"
 },
 "PVRINOX": {
-"chg": 1.93,
-"close": 1702.1,
+"chg": 1.94,
+"close": 1702.3,
 "name": "PVR Inox Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "RAINBOW": {
-"chg": 3.1,
-"close": 1311.6,
+"chg": 2.97,
+"close": 1310,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -222,22 +234,22 @@
 "time": "2026-12-03 11:16"
 },
 "TATACOMM": {
-"chg": 1.86,
-"close": 1753.5,
+"chg": 2.19,
+"close": 1759.2,
 "name": "Tata Communications Limited",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "UNOMINDA": {
-"chg": 4.7,
-"close": 1444.9,
+"chg": 4.61,
+"close": 1443.6,
 "name": "Uno Minda Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "URBANCO": {
-"chg": 7.37,
-"close": 198.7,
+"chg": 6.99,
+"close": 198,
 "name": "Urban Company Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-03 11:41"
 },
 "VEDPOWER": {
 "chg": 3,
