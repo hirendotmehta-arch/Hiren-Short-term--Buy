@@ -86,7 +86,7 @@
 <div class="note">
   A stock appears only when ALL scan conditions pass (Nifty 500).<br>
   <b>Streak</b> = candles in a row up to the latest candle · <b>Total</b> = candles in the scan (same as Chartink's number) · <b>Longest</b> = longest bar.<br>
-  Scans run automatically every 15 min, 9:15–3:30 on weekdays. App refreshes every 2 min.
+  Data = Chartink backtest (last 160 candles, refreshed every 5 min on weekdays 9:15–3:30) + stored history. Price shown for stocks in the live scan. App refreshes every 2 min.
 </div>
 
 <script>
@@ -142,7 +142,7 @@ function render() {
   document.getElementById('title').textContent = RAW.scanName || 'Buy Shortterm Scanner';
   const lr = RAW.lastRun;
   document.getElementById('sub').innerHTML = lr
-    ? 'Last scan ' + esc(lr.run_time) + ' · candle ' + fmtC(lr.candle) + ' · ' +
+    ? 'Updated ' + esc(lr.run_time.slice(5,16)) + ' · latest candle ' + (lr.candle ? fmtC(lr.candle) : '-') + ' · ' +
       (lr.status === 'OK' ? lr.count + ' stocks' : '<span class="err">' + esc(lr.message) + '</span>')
     : 'No scans yet – first scan at next market open (9:15).';
 
@@ -154,7 +154,7 @@ function render() {
   const v = document.getElementById('view');
   if (!n) { v.innerHTML = '<div class="empty">No data yet.<br>Results appear here automatically once the market opens and the first scan runs.</div>'; return; }
 
-  let list = (TAB === 'now' ? active : d.stocks).filter(s => !q || s.s.includes(q) || s.name.toUpperCase().includes(q));
+  let list = (TAB === 'now' ? active : d.stocks).filter(s => !q || s.s.includes(q) || (s.name + ' ' + s.sector).toUpperCase().includes(q));
   if (TAB === 'tl') { v.innerHTML = timeline(d, list); const b = document.getElementById('tlbox'); b.scrollLeft = b.scrollWidth; return; }
   if (TAB === 'now') list.sort((a,b) => b.cur - a.cur || b.total - a.total);
   else list.sort((a,b) => b.total - a.total || b.longest - a.longest);
@@ -164,8 +164,8 @@ function render() {
   v.innerHTML = '<div class="list">' + list.map((s, i) => {
     const val = TAB === 'now' ? s.cur : s.total;
     const spark = s.on.slice(n - lastN).map(x => '<i' + (x ? ' class="on"' : '') + '></i>').join('');
-    return '<div class="row"><div class="top"><div><div class="sym"><a href="https://www.tradingview.com/chart/?symbol=NSE:' + encodeURIComponent(s.s) + '" target="_blank">' + (i+1) + '. ' + esc(s.s) + '</a></div><div class="nm">' + esc(s.name) + '</div></div>' +
-      '<div class="chg ' + (s.chg >= 0 ? 'up' : 'dn') + '">₹' + s.close + '<br>' + (s.chg >= 0 ? '+' : '') + s.chg + '%</div></div>' +
+    return '<div class="row"><div class="top"><div><div class="sym"><a href="https://www.tradingview.com/chart/?symbol=NSE:' + encodeURIComponent(s.s) + '" target="_blank">' + (i+1) + '. ' + esc(s.s) + '</a></div><div class="nm">' + esc(s.sector) + ' · ' + esc(s.cap) + '</div></div>' +
+      (s.close != null ? '<div class="chg ' + (s.chg >= 0 ? 'up' : 'dn') + '">₹' + s.close + '<br>' + (s.chg >= 0 ? '+' : '') + s.chg + '%</div>' : '') + '</div>' +
       '<div class="meter"><i style="width:' + (100 * val / maxv) + '%"></i></div>' +
       '<div class="tags"><span class="tag">Streak ' + s.cur + '</span><span>Total ' + s.total + '</span><span>Longest ' + s.longest + '</span>' +
       (s.active ? '<span class="live">● live</span>' : '') + '</div>' +

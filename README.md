@@ -6,7 +6,7 @@ during market hours using GitHub Actions, stores every result, and shows it in a
 ## How it works
 - `.github/workflows/scan.yml` – runs every 5 min on weekdays; the script scans only 9:15–15:30 IST.
   The last run inside each 15-min candle is kept (closest to candle close).
-- `scanner/scan.py` – calls Chartink, saves to `data/hits.csv` + `data/log.csv`, builds `docs/data.json`.
+- `scanner/scan.py` – pulls Chartink backtest (last 160 candles) + live prices, stores history in `data/`, builds `docs/data.json`.
 - `docs/` – the app (Strong now · All · Timeline). Install from Chrome → *Install app*.
 - `config.json` – scan condition, alert streak, NSE holidays.
 
