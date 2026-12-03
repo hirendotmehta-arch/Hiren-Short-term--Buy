@@ -24,16 +24,16 @@
 "time": "2026-12-03 14:06"
 },
 "APOLLOHOSP": {
-"chg": 1.62,
-"close": 9256,
+"chg": 2.26,
+"close": 9314,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 14:36"
 },
 "ASTERDM": {
-"chg": 3.95,
-"close": 769.7,
+"chg": 4.07,
+"close": 770.6,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:36"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 2.17,
-"close": 1869.8,
+"chg": 2.38,
+"close": 1873.5,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:36"
 },
 "BBOX": {
 "chg": 4.08,
@@ -60,16 +60,16 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.37,
-"close": 479.95,
+"chg": 0.38,
+"close": 480,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:36"
 },
 "BIOCON": {
-"chg": 3.57,
-"close": 378.3,
+"chg": 3.89,
+"close": 379.45,
 "name": "Biocon Limited",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:36"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -102,10 +102,10 @@
 "time": "2026-12-03 10:36"
 },
 "DRREDDY": {
-"chg": 2.36,
-"close": 1398,
+"chg": 2.38,
+"close": 1398.3,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:36"
 },
 "ENGINERSIN": {
 "chg": 2.43,
@@ -138,10 +138,10 @@
 "time": "2026-12-03 11:46"
 },
 "FORTIS": {
-"chg": 5.56,
-"close": 850.8,
+"chg": 7.21,
+"close": 864.1,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 12:31"
+"time": "2026-12-03 14:36"
 },
 "FSL": {
 "chg": 5.67,
@@ -156,10 +156,10 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 2.17,
-"close": 2946.8,
+"chg": 2.27,
+"close": 2949.7,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:36"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.87,
-"close": 1501.4,
+"chg": 3.98,
+"close": 1503,
 "name": "Global Health Ltd",
-"time": "2026-12-03 14:26"
+"time": "2026-12-03 14:36"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -294,10 +294,10 @@
 "time": "2026-12-03 12:01"
 },
 "RAINBOW": {
-"chg": 4.84,
-"close": 1333.8,
+"chg": 4.76,
+"close": 1332.8,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 14:31"
+"time": "2026-12-03 14:36"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -312,10 +312,10 @@
 "time": "2026-12-03 14:21"
 },
 "SRF": {
-"chg": 0.99,
-"close": 2637.9,
+"chg": 1.03,
+"close": 2638.9,
 "name": "Srf Limited",
-"time": "2026-12-03 14:21"
+"time": "2026-12-03 14:36"
 },
 "TATACOMM": {
 "chg": 2.75,
