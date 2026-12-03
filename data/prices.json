@@ -21,7 +21,7 @@
 "chg": 1.33,
 "close": 1854.3,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "BEL": {
 "chg": 2.23,
@@ -42,16 +42,16 @@
 "time": "2026-12-03 11:46"
 },
 "COHANCE": {
-"chg": 8.36,
-"close": 526.8,
+"chg": 8.05,
+"close": 525.3,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "CYIENT": {
-"chg": 7.06,
-"close": 1312.3,
+"chg": 7.1,
+"close": 1312.8,
 "name": "Cyient Limited",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "DEEPAKNTR": {
 "chg": 2.6,
@@ -83,6 +83,12 @@
 "name": "Eternal Ltd",
 "time": "2026-12-03 11:36"
 },
+"FIRSTCRY": {
+"chg": 5.48,
+"close": 174.33,
+"name": "Brainbees Solutions Ltd",
+"time": "2026-12-03 11:56"
+},
 "FLUOROCHEM": {
 "chg": 1.8,
 "close": 4959.8,
@@ -100,6 +106,12 @@
 "close": 285.15,
 "name": "Firstsource Solutions Limited",
 "time": "2026-12-03 11:21"
+},
+"GILLETTE": {
+"chg": 1.18,
+"close": 7400,
+"name": "Gillette India Limited",
+"time": "2026-12-03 11:56"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -168,10 +180,10 @@
 "time": "2026-12-03 08:51"
 },
 "NETWEB": {
-"chg": 6.28,
-"close": 4462,
+"chg": 6.7,
+"close": 4480,
 "name": "Netweb Technologies India Ltd",
-"time": "2026-12-03 11:41"
+"time": "2026-12-03 11:56"
 },
 "NEULANDLAB": {
 "chg": 0.37,
@@ -183,13 +195,13 @@
 "chg": 2.75,
 "close": 2036,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "NYKAA": {
-"chg": 0.72,
-"close": 363,
+"chg": 0.99,
+"close": 363.95,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "PGEL": {
 "chg": 2.44,
@@ -204,16 +216,16 @@
 "time": "2026-12-03 10:01"
 },
 "PTCIL": {
-"chg": 2.19,
-"close": 27045,
+"chg": 3.14,
+"close": 27295,
 "name": "PTC Industries Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "PVRINOX": {
-"chg": 2.02,
-"close": 1703.6,
+"chg": 1.92,
+"close": 1702,
 "name": "PVR Inox Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "RAINBOW": {
 "chg": 2.8,
@@ -234,10 +246,10 @@
 "time": "2026-12-03 11:16"
 },
 "TATACOMM": {
-"chg": 2.39,
-"close": 1762.7,
+"chg": 2.35,
+"close": 1762,
 "name": "Tata Communications Limited",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "UNOMINDA": {
 "chg": 4.67,
@@ -246,10 +258,10 @@
 "time": "2026-12-03 11:46"
 },
 "URBANCO": {
-"chg": 7.59,
-"close": 199.11,
+"chg": 7.27,
+"close": 198.52,
 "name": "Urban Company Ltd",
-"time": "2026-12-03 11:46"
+"time": "2026-12-03 11:56"
 },
 "VEDPOWER": {
 "chg": 2.88,
