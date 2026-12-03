@@ -6,16 +6,16 @@
 "time": "2026-12-03 11:36"
 },
 "AEGISLOG": {
-"chg": 1.35,
-"close": 1363,
+"chg": 1.89,
+"close": 1370.2,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-03 13:46"
+"time": "2026-12-03 13:56"
 },
 "ANURAS": {
-"chg": 0.82,
-"close": 1373.9,
+"chg": 1.09,
+"close": 1377.6,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-03 13:51"
+"time": "2026-12-03 13:56"
 },
 "APOLLOHOSP": {
 "chg": 1.62,
@@ -35,6 +35,12 @@
 "name": "Aurobindo Pharma Limited",
 "time": "2026-12-03 12:16"
 },
+"BBOX": {
+"chg": 4.1,
+"close": 957.85,
+"name": "Black Box Ltd",
+"time": "2026-12-03 13:56"
+},
 "BEL": {
 "chg": 2.23,
 "close": 426.8,
@@ -42,10 +48,10 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.46,
-"close": 480.4,
+"chg": 0.44,
+"close": 480.3,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 13:51"
+"time": "2026-12-03 13:56"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -126,10 +132,10 @@
 "time": "2026-12-03 13:51"
 },
 "GLAXO": {
-"chg": 2.21,
-"close": 2948,
+"chg": 2.24,
+"close": 2949,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 13:51"
+"time": "2026-12-03 13:56"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -180,10 +186,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.92,
-"close": 1502.2,
+"chg": 3.8,
+"close": 1500.5,
 "name": "Global Health Ltd",
-"time": "2026-12-03 13:51"
+"time": "2026-12-03 13:56"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -228,10 +234,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 2.05,
-"close": 367.8,
+"chg": 1.91,
+"close": 367.3,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 13:51"
+"time": "2026-12-03 13:56"
 },
 "PGEL": {
 "chg": 2.44,
@@ -270,16 +276,16 @@
 "time": "2026-12-03 10:36"
 },
 "SONACOMS": {
-"chg": 2.44,
-"close": 962.1,
+"chg": 2.91,
+"close": 966.5,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-03 13:26"
+"time": "2026-12-03 13:56"
 },
 "SRF": {
-"chg": 1.14,
-"close": 2641.8,
+"chg": 1.16,
+"close": 2642.4,
 "name": "Srf Limited",
-"time": "2026-12-03 13:51"
+"time": "2026-12-03 13:56"
 },
 "TATACOMM": {
 "chg": 2.75,

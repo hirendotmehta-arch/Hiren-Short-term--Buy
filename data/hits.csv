@@ -2379,18 +2379,21 @@ candle,symbol,sector,cap
 2026-12-03 12:45,IGIL,Miscellaneous,Largecap
 2026-12-03 12:45,MEDANTA,Healthcare,Largecap
 2026-12-03 12:45,TATACOMM,Telecom-Service,Largecap
+2026-12-03 13:00,ASTERDM,Healthcare,Largecap
 2026-12-03 13:00,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:00,ENGINERSIN,Realty,Midcap
 2026-12-03 13:00,GILLETTE,FMCG,Largecap
 2026-12-03 13:00,MEDANTA,Healthcare,Largecap
 2026-12-03 13:00,NYKAA,I.T,Largecap
 2026-12-03 13:00,SRF,Chemicals,Largecap
+2026-12-03 13:15,ASTERDM,Healthcare,Largecap
 2026-12-03 13:15,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:15,GILLETTE,FMCG,Largecap
 2026-12-03 13:15,MEDANTA,Healthcare,Largecap
 2026-12-03 13:15,NYKAA,I.T,Largecap
 2026-12-03 13:15,SRF,Chemicals,Largecap
 2026-12-03 13:30,AEGISLOG,Services,Largecap
+2026-12-03 13:30,ASTERDM,Healthcare,Largecap
 2026-12-03 13:30,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:30,GLAXO,Healthcare,Largecap
 2026-12-03 13:30,ITI,Aerospace & Defence,Largecap
@@ -2398,3 +2401,12 @@ candle,symbol,sector,cap
 2026-12-03 13:30,MEDANTA,Healthcare,Largecap
 2026-12-03 13:30,NYKAA,I.T,Largecap
 2026-12-03 13:30,SRF,Chemicals,Largecap
+2026-12-03 13:45,AEGISLOG,Services,Largecap
+2026-12-03 13:45,ASTERDM,Healthcare,Largecap
+2026-12-03 13:45,BERGEPAINT,Building Materials,Largecap
+2026-12-03 13:45,GLAXO,Healthcare,Largecap
+2026-12-03 13:45,ITI,Aerospace & Defence,Largecap
+2026-12-03 13:45,MEDANTA,Healthcare,Largecap
+2026-12-03 13:45,NYKAA,I.T,Largecap
+2026-12-03 13:45,SONACOMS,Auto,Largecap
+2026-12-03 13:45,SRF,Chemicals,Largecap
