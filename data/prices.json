@@ -12,10 +12,10 @@
 "time": "2026-12-03 11:36"
 },
 "ABREL": {
-"chg": 1.11,
-"close": 1321.7,
+"chg": 1.06,
+"close": 1321,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "AEGISLOG": {
 "chg": 2.25,
@@ -33,7 +33,7 @@
 "chg": 2.59,
 "close": 9343.5,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "ASTERDM": {
 "chg": 4.59,
@@ -51,7 +51,7 @@
 "chg": 2.57,
 "close": 1877,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "BBOX": {
 "chg": 4.08,
@@ -66,16 +66,22 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.6,
-"close": 481.05,
+"chg": 0.62,
+"close": 481.15,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "BIOCON": {
 "chg": 3.49,
 "close": 378,
 "name": "Biocon Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
+},
+"BLS": {
+"chg": 3.22,
+"close": 231.08,
+"name": "Bls International Services Limited",
+"time": "2026-12-03 15:31"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -147,7 +153,7 @@
 "chg": 8.55,
 "close": 874.95,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "FSL": {
 "chg": 5.67,
@@ -162,10 +168,10 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 3.83,
-"close": 2994.8,
+"chg": 3.94,
+"close": 2997.8,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "GPIL": {
 "chg": 4.68,
@@ -183,13 +189,13 @@
 "chg": 1.41,
 "close": 229.3,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "HONASA": {
-"chg": 2.02,
-"close": 549.8,
+"chg": 2.26,
+"close": 551.1,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "IGIL": {
 "chg": 1.27,
@@ -231,19 +237,19 @@
 "chg": 1.41,
 "close": 938,
 "name": "Marico Limited",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "MAXHEALTH": {
 "chg": 5.53,
 "close": 1106,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "MEDANTA": {
-"chg": 4.38,
-"close": 1508.8,
+"chg": 4.87,
+"close": 1515.9,
 "name": "Global Health Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -318,10 +324,10 @@
 "time": "2026-12-03 12:01"
 },
 "RAINBOW": {
-"chg": 4.83,
-"close": 1333.7,
+"chg": 6.12,
+"close": 1350,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-03 15:31"
 },
 "SANSERA": {
 "chg": 2.33,
