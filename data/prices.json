@@ -30,10 +30,10 @@
 "time": "2026-12-03 11:46"
 },
 "ASTERDM": {
-"chg": 3.6,
-"close": 767.1,
+"chg": 3.81,
+"close": 768.65,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:11"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 1.46,
-"close": 1856.8,
+"chg": 1.89,
+"close": 1864.5,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 12:16"
+"time": "2026-12-03 14:11"
 },
 "BBOX": {
 "chg": 4.08,
@@ -63,7 +63,7 @@
 "chg": 0.45,
 "close": 480.35,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:11"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 14:01"
 },
 "GLAXO": {
-"chg": 2.22,
-"close": 2948.3,
+"chg": 2.1,
+"close": 2945,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:11"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -178,6 +178,12 @@
 "close": 265.45,
 "name": "Iti Limited",
 "time": "2026-12-03 14:06"
+},
+"JKTYRE": {
+"chg": 2.3,
+"close": 373.8,
+"name": "Jk Tyre & Industries Limited",
+"time": "2026-12-03 14:11"
 },
 "KAJARIACER": {
 "chg": 1.21,
@@ -246,10 +252,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 2.03,
-"close": 367.7,
+"chg": 2.15,
+"close": 368.15,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:11"
 },
 "PGEL": {
 "chg": 2.44,
@@ -288,16 +294,16 @@
 "time": "2026-12-03 10:36"
 },
 "SONACOMS": {
-"chg": 2.97,
-"close": 967.05,
+"chg": 3.04,
+"close": 967.7,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:11"
 },
 "SRF": {
-"chg": 1.1,
-"close": 2640.8,
+"chg": 1.05,
+"close": 2639.4,
 "name": "Srf Limited",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:11"
 },
 "TATACOMM": {
 "chg": 2.75,

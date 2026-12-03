@@ -472,7 +472,6 @@ candle,symbol,sector,cap
 2026-11-25 15:15,ENDURANCE,Auto,Largecap
 2026-11-25 15:15,J&KBANK,Bank,Midcap
 2026-11-26 09:15,ABBOTINDIA,Healthcare,Largecap
-2026-11-26 09:15,ABDL,FMCG,Largecap
 2026-11-26 09:15,ABSLAMC,Financials,Largecap
 2026-11-26 09:15,ACE,Industrials,Midcap
 2026-11-26 09:15,ACUTAAS,Healthcare,Largecap
@@ -611,6 +610,7 @@ candle,symbol,sector,cap
 2026-11-26 10:00,VMM,Consumer Discretionary,Largecap
 2026-11-26 10:00,WIPRO,I.T,Largecap
 2026-11-26 10:00,ZENSARTECH,I.T,Midcap
+2026-11-26 10:15,ABDL,FMCG,Largecap
 2026-11-26 10:15,ABREL,Realty,Midcap
 2026-11-26 10:15,ABSLAMC,Financials,Largecap
 2026-11-26 10:15,ACE,Industrials,Midcap
@@ -2385,12 +2385,15 @@ candle,symbol,sector,cap
 2026-12-03 13:00,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:00,ENGINERSIN,Realty,Midcap
 2026-12-03 13:00,GILLETTE,FMCG,Largecap
+2026-12-03 13:00,JKTYRE,Auto,Midcap
 2026-12-03 13:00,MEDANTA,Healthcare,Largecap
 2026-12-03 13:00,NYKAA,I.T,Largecap
 2026-12-03 13:00,SRF,Chemicals,Largecap
+2026-12-03 13:00,TATACOMM,Telecom-Service,Largecap
 2026-12-03 13:15,ASTERDM,Healthcare,Largecap
 2026-12-03 13:15,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:15,GILLETTE,FMCG,Largecap
+2026-12-03 13:15,JKTYRE,Auto,Midcap
 2026-12-03 13:15,MEDANTA,Healthcare,Largecap
 2026-12-03 13:15,NYKAA,I.T,Largecap
 2026-12-03 13:15,SRF,Chemicals,Largecap
@@ -2399,16 +2402,25 @@ candle,symbol,sector,cap
 2026-12-03 13:30,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:30,GLAXO,Healthcare,Largecap
 2026-12-03 13:30,ITI,Aerospace & Defence,Largecap
+2026-12-03 13:30,JKTYRE,Auto,Midcap
 2026-12-03 13:30,KAJARIACER,Building Materials,Midcap
 2026-12-03 13:30,MEDANTA,Healthcare,Largecap
 2026-12-03 13:30,NYKAA,I.T,Largecap
 2026-12-03 13:30,SRF,Chemicals,Largecap
-2026-12-03 13:45,ANURAS,Chemicals,Midcap
 2026-12-03 13:45,ASTERDM,Healthcare,Largecap
 2026-12-03 13:45,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:45,GLAXO,Healthcare,Largecap
 2026-12-03 13:45,ITI,Aerospace & Defence,Largecap
+2026-12-03 13:45,JKTYRE,Auto,Midcap
 2026-12-03 13:45,MEDANTA,Healthcare,Largecap
 2026-12-03 13:45,NYKAA,I.T,Largecap
 2026-12-03 13:45,SONACOMS,Auto,Largecap
 2026-12-03 13:45,SRF,Chemicals,Largecap
+2026-12-03 14:00,ASTERDM,Healthcare,Largecap
+2026-12-03 14:00,AUROPHARMA,Healthcare,Largecap
+2026-12-03 14:00,BERGEPAINT,Building Materials,Largecap
+2026-12-03 14:00,GLAXO,Healthcare,Largecap
+2026-12-03 14:00,JKTYRE,Auto,Midcap
+2026-12-03 14:00,NYKAA,I.T,Largecap
+2026-12-03 14:00,SONACOMS,Auto,Largecap
+2026-12-03 14:00,SRF,Chemicals,Largecap
