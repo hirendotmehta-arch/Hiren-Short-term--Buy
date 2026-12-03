@@ -163,7 +163,10 @@ def main():
         if not force:
             print("Market closed – nothing to do.")
             return
-        candle = f"{now:%Y-%m-%d %H:%M}"  # manual test outside market hours
+        rows = fetch_chartink()  # manual test outside market hours: check only, do not save
+        print(f"TEST OK – {len(rows)} stocks pass all conditions now: " +
+              ", ".join(r.get("nsecode", "") for r in rows))
+        return
 
     run_time = now.strftime("%Y-%m-%d %H:%M:%S")
     log = read_csv(LOG)
