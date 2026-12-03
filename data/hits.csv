@@ -2437,6 +2437,7 @@ candle,symbol,sector,cap
 2026-12-03 14:15,AUROPHARMA,Healthcare,Largecap
 2026-12-03 14:15,BERGEPAINT,Building Materials,Largecap
 2026-12-03 14:15,BIOCON,Healthcare,Largecap
+2026-12-03 14:15,DRREDDY,Healthcare,Largecap
 2026-12-03 14:15,FORTIS,Healthcare,Largecap
 2026-12-03 14:15,GLAXO,Healthcare,Largecap
 2026-12-03 14:15,GPIL,Metals & Mining,Midcap
@@ -2444,11 +2445,11 @@ candle,symbol,sector,cap
 2026-12-03 14:15,MEDANTA,Healthcare,Largecap
 2026-12-03 14:15,NEULANDLAB,Healthcare,Largecap
 2026-12-03 14:15,RAINBOW,Healthcare,Midcap
-2026-12-03 14:15,ZENTEC,Aerospace & Defence,Midcap
 2026-12-03 14:30,ASTERDM,Healthcare,Largecap
 2026-12-03 14:30,AUROPHARMA,Healthcare,Largecap
 2026-12-03 14:30,BERGEPAINT,Building Materials,Largecap
 2026-12-03 14:30,BIOCON,Healthcare,Largecap
+2026-12-03 14:30,DRREDDY,Healthcare,Largecap
 2026-12-03 14:30,FORTIS,Healthcare,Largecap
 2026-12-03 14:30,GLAXO,Healthcare,Largecap
 2026-12-03 14:30,GPIL,Metals & Mining,Midcap
@@ -2456,7 +2457,6 @@ candle,symbol,sector,cap
 2026-12-03 14:30,ITI,Aerospace & Defence,Largecap
 2026-12-03 14:30,MEDANTA,Healthcare,Largecap
 2026-12-03 14:30,NEULANDLAB,Healthcare,Largecap
-2026-12-03 14:30,ZENTEC,Aerospace & Defence,Midcap
 2026-12-03 14:45,ABBOTINDIA,Healthcare,Largecap
 2026-12-03 14:45,ASTERDM,Healthcare,Largecap
 2026-12-03 14:45,AUROPHARMA,Healthcare,Largecap
@@ -2465,18 +2465,18 @@ candle,symbol,sector,cap
 2026-12-03 14:45,FORTIS,Healthcare,Largecap
 2026-12-03 14:45,GLAXO,Healthcare,Largecap
 2026-12-03 14:45,GPIL,Metals & Mining,Midcap
+2026-12-03 14:45,GROWW,Financials,Largecap
 2026-12-03 14:45,MEDANTA,Healthcare,Largecap
 2026-12-03 14:45,NEULANDLAB,Healthcare,Largecap
-2026-12-03 14:45,ZENTEC,Aerospace & Defence,Midcap
 2026-12-03 15:00,ABBOTINDIA,Healthcare,Largecap
 2026-12-03 15:00,ABREL,Realty,Midcap
+2026-12-03 15:00,ANURAS,Chemicals,Midcap
 2026-12-03 15:00,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 15:00,ASTERDM,Healthcare,Largecap
 2026-12-03 15:00,AUROPHARMA,Healthcare,Largecap
 2026-12-03 15:00,BERGEPAINT,Building Materials,Largecap
-2026-12-03 15:00,BIOCON,Healthcare,Largecap
 2026-12-03 15:00,FORTIS,Healthcare,Largecap
 2026-12-03 15:00,GLAXO,Healthcare,Largecap
-2026-12-03 15:00,GPIL,Metals & Mining,Midcap
+2026-12-03 15:00,GROWW,Financials,Largecap
 2026-12-03 15:00,MEDANTA,Healthcare,Largecap
-2026-12-03 15:00,ZENTEC,Aerospace & Defence,Midcap
+2026-12-03 15:00,NEULANDLAB,Healthcare,Largecap
