@@ -234,6 +234,11 @@ def main():
     write_csv(LOG, log[-2000:], LOG_FIELDS)
 
     data = build_json()
+    try:
+        import paper
+        paper.process(ck, bt, now, CONFIG)
+    except Exception as e:  # paper trading must never break the scan logger
+        print("PAPER ERROR:", e)
     print(f"Synced {len(bt)} candles ({bt[0][0] if bt else '-'} -> {last_lbl}); "
           f"last candle {len(last_stocks)} stocks: " + ", ".join(s for s, _, _ in last_stocks))
     if is_open:

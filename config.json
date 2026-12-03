@@ -3,5 +3,20 @@
   "scan_url": "https://chartink.com/screener/new-2026-10-12-4",
   "scan_clause": "( {57960} (  [0] 75 minute rsi ( 14 ) >  60 and  [0] 15 minute rsi ( 14 ) >  60 and  daily cci ( 50 ) >  0 and  [0] 75 minute cci ( 50 ) >  0 and  [0] 15 minute cci ( 50 ) >  0 and  [0] 75 minute stochrsi ( 14 ) >=  80 and  [0] 15 minute stochrsi ( 14 ) >=  80 and  [0] 75 minute adx di positive ( 14 ) >  [0] 75 minute adx di negative ( 14 ) and  [0] 15 minute adx di positive ( 14 ) >  [0] 15 minute adx di negative ( 14 ) and  [0] 75 minute williams %r ( 14 ) >  -80 and  [0] 15 minute williams %r ( 14 ) >  -80 and  [0] 75 minute macd line ( 26 , 12 , 9 ) >  [0] 75 minute macd signal ( 26 , 12 , 9 ) and  [0] 15 minute macd line ( 26 , 12 , 9 ) >  [0] 15 minute macd signal ( 26 , 12 , 9 ) and  [0] 75 minute close >  [0] 75 minute upper bollinger band ( 20 , 0.8 ) and  [0] 15 minute close >  [0] 15 minute upper bollinger band ( 20 , 0.8 ) and  daily close >=  1 day ago close ) )",
   "alert_streak": 4,
-  "holidays": []
+  "holidays": [],
+  "paper": {
+    "start": "2026-12-03 09:15",
+    "capital_per_trade": 50000,
+    "charges": {
+      "_note": "Approx NSE delivery (CNC) charges - edit to match your broker",
+      "brokerage_pct": 0,
+      "brokerage_max": 20,
+      "stt_pct": 0.1,
+      "exchange_pct": 0.00297,
+      "sebi_per_crore": 10,
+      "stamp_pct": 0.015,
+      "gst_pct": 18,
+      "dp_per_sell": 15.93
+    }
+  }
 }

@@ -59,6 +59,20 @@
   .gb { position:absolute; top:4px; height:18px; background:var(--green); border-radius:7px; }
   .note { font-size:11px; color:var(--mute); padding:4px 14px 24px; line-height:1.5; }
   .err { color:#fca5a5; }
+  .sub2 { display:flex; gap:6px; overflow-x:auto; margin-bottom:10px; }
+  .sub2 button { border:1px solid var(--line); background:#fff; border-radius:16px; padding:6px 12px; font-size:12px; font-weight:600; color:var(--mute); white-space:nowrap; }
+  .sub2 button.on { background:#0b1220; color:#fff; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
+  .grid .stat b { font-size:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px; margin-bottom:10px; }
+  .ct { font-weight:700; font-size:13px; margin-bottom:6px; }
+  .eq { width:100%; height:auto; }
+  .tw { overflow-x:auto; }
+  .pt { width:100%; border-collapse:collapse; font-size:12px; background:#fff; }
+  .pt th { text-align:left; color:var(--mute); font-weight:600; padding:6px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  .pt td { padding:6px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  .pt small { color:var(--mute); }
+  .note a { color:#4f46e5; }
 </style>
 </head>
 <body>
@@ -69,9 +83,10 @@
 
 <div class="bar">
   <div class="tabs">
-    <button id="t-now" class="on" onclick="setTab('now')">Strong now</button>
+    <button id="t-now" class="on" onclick="setTab('now')">Now</button>
     <button id="t-all" onclick="setTab('all')">All</button>
     <button id="t-tl" onclick="setTab('tl')">Timeline</button>
+    <button id="t-pp" onclick="setTab('pp')">Paper</button>
   </div>
   <select id="days" onchange="render()">
     <option value="1">1 day</option><option value="3">3 days</option>
@@ -90,7 +105,7 @@
 </div>
 
 <script>
-let RAW = null, TAB = 'now';
+let RAW = null, PAPER = null, TAB = 'now';
 const CW = 14;
 const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmtC = c => c.slice(8,10) + '-' + M[+c.slice(5,7) - 1] + ' ' + c.slice(11);
@@ -101,6 +116,7 @@ async function load(manual) {
     const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     RAW = await r.json();
+    try { const p = await fetch('paper.json?t=' + Date.now(), { cache: 'no-store' }); if (p.ok) PAPER = await p.json(); } catch (e) {}
     render();
   } catch (e) {
     document.getElementById('sub').innerHTML = '<span class="err">Could not load data (' + esc(e.message) + ')</span>';
@@ -132,7 +148,7 @@ function view() {
 
 function setTab(t) {
   TAB = t;
-  ['now','all','tl'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
+  ['now','all','tl','pp'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
   render();
 }
 const stat = (b, s) => '<div class="stat"><b>' + b + '</b><span>' + s + '</span></div>';
@@ -146,6 +162,7 @@ function render() {
       (lr.status === 'OK' ? lr.count + ' stocks' : '<span class="err">' + esc(lr.message) + '</span>')
     : 'No scans yet – first scan at next market open (9:15).';
 
+  if (TAB === 'pp') { document.getElementById('stats').innerHTML = ''; document.getElementById('view').innerHTML = paperView(); return; }
   const d = view(), n = d.candles.length;
   const q = document.getElementById('q').value.trim().toUpperCase();
   const active = d.stocks.filter(s => s.active);
@@ -189,6 +206,73 @@ function timeline(d, list) {
     s.runs.map(r => '<div class="gb" style="left:' + (r[0]*CW + 1) + 'px;width:' + (r[1]*CW - 2) + 'px" title="' +
       fmtC(d.candles[r[0]]) + ' · ' + r[1] + ' candles"></div>').join('') + '</div></div>').join('');
   return '<div class="tl" id="tlbox">' + head + rows + '</div>';
+}
+
+const rs = v => (v < 0 ? '-₹' : '₹') + Math.abs(Math.round(v)).toLocaleString('en-IN');
+const pc = v => '<span class="' + (v >= 0 ? 'up' : 'dn') + '">' + (v >= 0 ? '+' : '') + v + '%</span>';
+const money = v => '<span class="' + (v >= 0 ? 'up' : 'dn') + '">' + (v >= 0 ? '+' : '') + rs(v) + '</span>';
+let PSEC = 'sum';
+function psec(x) { PSEC = x; render(); }
+function tbl(head, rows) {
+  return '<div class="tw"><table class="pt"><tr>' + head.map(h => '<th>' + h + '</th>').join('') + '</tr>' +
+    rows.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</table></div>';
+}
+function grp(list) {
+  if (!list.length) return '<div class="empty">No closed trades yet.</div>';
+  return tbl(['', 'Trades', 'Win %', 'Net P&L', 'Avg %'], list.map(g => [esc(g.key), g.trades, g.winRate + '%', money(g.net), pc(g.avgPct)]));
+}
+function curveSvg(c) {
+  if (c.length < 2) return '<div class="empty">Equity curve appears after 2+ closed trades.</div>';
+  const W = 340, H = 140, ys = c.map(p => p[1]), lo = Math.min(0, ...ys), hi = Math.max(0, ...ys), sp = (hi - lo) || 1;
+  const X = i => 30 + i * (W - 40) / (c.length - 1), Y = v => 10 + (hi - v) * (H - 30) / sp;
+  const pts = c.map((p, i) => X(i).toFixed(1) + ',' + Y(p[1]).toFixed(1)).join(' ');
+  const last = ys[ys.length - 1];
+  return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="eq"><line x1="30" x2="' + (W - 10) + '" y1="' + Y(0) + '" y2="' + Y(0) + '" stroke="#cbd5e1" stroke-dasharray="3 3"/>' +
+    '<polyline fill="none" stroke="' + (last >= 0 ? '#16a34a' : '#dc2626') + '" stroke-width="2" points="' + pts + '"/>' +
+    '<text x="2" y="' + (Y(hi) + 4) + '" font-size="9" fill="#64748b">' + rs(hi) + '</text><text x="2" y="' + (Y(lo) + 4) + '" font-size="9" fill="#64748b">' + rs(lo) + '</text>' +
+    '<text x="30" y="' + (H - 2) + '" font-size="9" fill="#64748b">' + c[0][0].slice(5) + '</text><text x="' + (W - 10) + '" y="' + (H - 2) + '" font-size="9" fill="#64748b" text-anchor="end">' + c[c.length - 1][0].slice(5) + '</text></svg>';
+}
+function paperView() {
+  if (!PAPER) return '<div class="empty">Paper trading starts today at 9:15.<br>First trades appear after the 9:15 candle closes (~9:30).</div>';
+  const S = PAPER.summary;
+  const secs = [['sum','Summary'],['open','Open'],['closed','Trades'],['daily','Daily'],['ana','Analysis']];
+  let h = '<div class="sub2">' + secs.map(([k, t]) => '<button class="' + (PSEC === k ? 'on' : '') + '" onclick="psec(\'' + k + '\')">' + t + '</button>').join('') + '</div>';
+  if (PSEC === 'sum') {
+    const card = (v, l) => '<div class="stat"><b>' + v + '</b><span>' + l + '</span></div>';
+    h += '<div class="grid">' +
+      card(money(S.netTotal), 'Total P&L (net + open)') + card(money(S.netRealized), 'Realized net') +
+      card(money(S.unrealized), 'Unrealized (open)') + card(rs(S.charges), 'Charges paid') +
+      card(S.totalTrades, 'Total trades') + card(S.openPositions, 'Open positions') +
+      card(S.winRate + '%', 'Win rate (' + S.wins + 'W / ' + S.losses + 'L)') + card(S.profitFactor ?? '-', 'Profit factor') +
+      card(money(S.avgWin), 'Avg win') + card(money(S.avgLoss), 'Avg loss') +
+      card(money(S.expectancy), 'Expectancy / trade') + card(pc(S.avgReturnPct), 'Avg return / trade') +
+      card(S.avgHoldCandles, 'Avg hold (candles)') + card(rs(S.maxDrawdown), 'Max drawdown') +
+      card(rs(S.maxCapital), 'Max capital used') + card(S.maxPositions, 'Max positions at once') +
+      card(pc(S.returnOnMaxCapital), 'Return on max capital') + card(esc(S.bestTrade), 'Best trade') +
+      card(esc(S.worstTrade), 'Worst trade') + card(rs(S.capitalPerTrade), 'Per trade') + '</div>';
+    h += '<div class="card"><div class="ct">Equity curve (realized net)</div>' + curveSvg(PAPER.curve) + '</div>';
+    h += '<div class="note">Since ' + esc(S.start) + ' · updated ' + esc(S.updated) + '. Buy ₹' + S.capitalPerTrade.toLocaleString('en-IN') +
+      ' when a stock enters the scan (on candle close), sell when it leaves. Fill = price at that moment. Charges ≈ NSE delivery costs.</div>';
+  } else if (PSEC === 'open') {
+    h += PAPER.open.length ? tbl(['Stock', 'Entry', 'LTP', 'Qty', 'P&L', '%', 'Candles'], PAPER.open.map(t =>
+      ['<b>' + esc(t.symbol) + '</b><br><small>' + fmtC(t.entry_candle) + '</small>', t.entry_price, t.ltp, t.qty, money(t.gross), pc(t.pct), t.candles ?? '-'])) : '<div class="empty">No open positions.</div>';
+  } else if (PSEC === 'closed') {
+    h += PAPER.closed.length ? tbl(['Stock', 'Buy → Sell', 'Qty', 'Net', '%', 'Held'], PAPER.closed.map(t =>
+      ['<b>' + esc(t.symbol) + '</b><br><small>' + fmtC(t.entry_candle) + ' → ' + fmtC(t.exit_candle) + '</small>', t.entry_price + ' → ' + t.exit_price, t.qty, money(t.net), pc(t.pct), t.candles ?? '-'])) : '<div class="empty">No closed trades yet.</div>';
+    h += '<div class="note"><a href="https://github.com/hirendotmehta-arch/Hiren-Short-term--Buy/blob/main/data/trades.csv" target="_blank">Full trade log (CSV) on GitHub</a></div>';
+  } else if (PSEC === 'daily') {
+    h += PAPER.daily.length ? tbl(['Date', 'Buys', 'Sells', 'Wins', 'Net P&L', 'Cumulative'], PAPER.daily.slice().reverse().map(d =>
+      [d.date.slice(5), d.entries, d.closed, d.wins, money(d.net), money(d.cum)])) : '<div class="empty">No days yet.</div>';
+  } else {
+    h += '<div class="card"><div class="ct">By holding time — do longer streaks pay?</div>' + grp(PAPER.byHold) + '</div>';
+    h += '<div class="card"><div class="ct">By entry time of day</div>' + grp(PAPER.byTime) + '</div>';
+    h += '<div class="card"><div class="ct">By sector</div>' + grp(PAPER.bySector) + '</div>';
+    h += '<div class="card"><div class="ct">By market cap</div>' + grp(PAPER.byCap) + '</div>';
+    const bs = PAPER.bySymbol;
+    h += '<div class="card"><div class="ct">Top 10 stocks</div>' + grp(bs.slice(0, 10)) + '</div>';
+    h += '<div class="card"><div class="ct">Bottom 10 stocks</div>' + grp(bs.slice(-10).reverse()) + '</div>';
+  }
+  return '<div class="list">' + h + '</div>';
 }
 
 load();
