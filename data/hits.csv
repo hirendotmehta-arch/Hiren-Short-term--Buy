@@ -2187,6 +2187,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,KIMS,Healthcare,Largecap
 2026-12-03 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:15,MOTHERSON,Auto,Largecap
+2026-12-03 09:15,NETWEB,I.T,Largecap
 2026-12-03 09:15,NH,Healthcare,Largecap
 2026-12-03 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
@@ -2203,6 +2204,7 @@ candle,symbol,sector,cap
 2026-12-03 09:30,KIMS,Healthcare,Largecap
 2026-12-03 09:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:30,MOTHERSON,Auto,Largecap
+2026-12-03 09:30,NETWEB,I.T,Largecap
 2026-12-03 09:30,NH,Healthcare,Largecap
 2026-12-03 09:30,RAINBOW,Healthcare,Midcap
 2026-12-03 09:30,SONACOMS,Auto,Largecap
@@ -2216,6 +2218,7 @@ candle,symbol,sector,cap
 2026-12-03 09:45,HONASA,Services,Midcap
 2026-12-03 09:45,KIMS,Healthcare,Largecap
 2026-12-03 09:45,MAXHEALTH,Healthcare,Largecap
+2026-12-03 09:45,NETWEB,I.T,Largecap
 2026-12-03 09:45,NH,Healthcare,Largecap
 2026-12-03 09:45,RAINBOW,Healthcare,Midcap
 2026-12-03 09:45,SONACOMS,Auto,Largecap
@@ -2231,6 +2234,7 @@ candle,symbol,sector,cap
 2026-12-03 10:00,HONASA,Services,Midcap
 2026-12-03 10:00,KIMS,Healthcare,Largecap
 2026-12-03 10:00,MAXHEALTH,Healthcare,Largecap
+2026-12-03 10:00,NETWEB,I.T,Largecap
 2026-12-03 10:00,NH,Healthcare,Largecap
 2026-12-03 10:00,RAINBOW,Healthcare,Midcap
 2026-12-03 10:00,UNOMINDA,Auto,Largecap
@@ -2242,22 +2246,23 @@ candle,symbol,sector,cap
 2026-12-03 10:15,HONASA,Services,Midcap
 2026-12-03 10:15,KIMS,Healthcare,Largecap
 2026-12-03 10:15,MAXHEALTH,Healthcare,Largecap
+2026-12-03 10:15,NETWEB,I.T,Largecap
 2026-12-03 10:15,NH,Healthcare,Largecap
 2026-12-03 10:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:15,RAINBOW,Healthcare,Midcap
 2026-12-03 10:15,UNOMINDA,Auto,Largecap
 2026-12-03 10:15,ZENSARTECH,I.T,Midcap
-2026-12-03 10:30,ABDL,FMCG,Largecap
 2026-12-03 10:30,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 10:30,COHANCE,Healthcare,Midcap
 2026-12-03 10:30,CYIENT,I.T,Midcap
+2026-12-03 10:30,ENRIN,Industrials,Largecap
 2026-12-03 10:30,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 10:30,FSL,I.T,Midcap
 2026-12-03 10:30,KIMS,Healthcare,Largecap
 2026-12-03 10:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:30,MEESHO,Transportation,Largecap
+2026-12-03 10:30,NETWEB,I.T,Largecap
 2026-12-03 10:30,NH,Healthcare,Largecap
 2026-12-03 10:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:30,RAINBOW,Healthcare,Midcap
 2026-12-03 10:30,UNOMINDA,Auto,Largecap
-2026-12-03 10:30,ZENSARTECH,I.T,Midcap
