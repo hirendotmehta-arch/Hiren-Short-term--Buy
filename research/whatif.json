@@ -1,0 +1,544 @@
+{
+ "period": [
+  "2026-11-23 13:00",
+  "2026-12-03 15:15"
+ ],
+ "variants": [
+  {
+   "name": "enter after 1 candle(s), exit after 1 out",
+   "trades": 697,
+   "win": 49.8,
+   "gross": 139668,
+   "charges": 19114,
+   "net": 120554,
+   "pf": 2.73,
+   "per_trade": 173,
+   "avg_hold": 3.5,
+   "intraday_pct": 90
+  },
+  {
+   "name": "enter after 1 candle(s), exit after 2 out",
+   "trades": 585,
+   "win": 54.9,
+   "gross": 147953,
+   "charges": 18495,
+   "net": 129458,
+   "pf": 2.88,
+   "per_trade": 221,
+   "avg_hold": 5.4,
+   "intraday_pct": 86
+  },
+  {
+   "name": "enter after 1 candle(s), exit after 3 out",
+   "trades": 541,
+   "win": 56.9,
+   "gross": 144853,
+   "charges": 18834,
+   "net": 126019,
+   "pf": 2.79,
+   "per_trade": 233,
+   "avg_hold": 6.9,
+   "intraday_pct": 83
+  },
+  {
+   "name": "enter after 2 candle(s), exit after 1 out",
+   "trades": 475,
+   "win": 55.2,
+   "gross": 103313,
+   "charges": 12638,
+   "net": 90675,
+   "pf": 3.06,
+   "per_trade": 191,
+   "avg_hold": 3.7,
+   "intraday_pct": 91
+  },
+  {
+   "name": "enter after 2 candle(s), exit after 2 out",
+   "trades": 430,
+   "win": 56.3,
+   "gross": 109877,
+   "charges": 12529,
+   "net": 97348,
+   "pf": 3.11,
+   "per_trade": 226,
+   "avg_hold": 5.4,
+   "intraday_pct": 89
+  },
+  {
+   "name": "enter after 2 candle(s), exit after 3 out",
+   "trades": 409,
+   "win": 55.5,
+   "gross": 107445,
+   "charges": 13146,
+   "net": 94299,
+   "pf": 2.91,
+   "per_trade": 231,
+   "avg_hold": 6.9,
+   "intraday_pct": 86
+  },
+  {
+   "name": "enter after 3 candle(s), exit after 1 out",
+   "trades": 360,
+   "win": 52.8,
+   "gross": 55342,
+   "charges": 9432,
+   "net": 45910,
+   "pf": 2.13,
+   "per_trade": 128,
+   "avg_hold": 3.6,
+   "intraday_pct": 91
+  },
+  {
+   "name": "enter after 3 candle(s), exit after 2 out",
+   "trades": 344,
+   "win": 52.3,
+   "gross": 60875,
+   "charges": 9485,
+   "net": 51390,
+   "pf": 2.16,
+   "per_trade": 149,
+   "avg_hold": 5.2,
+   "intraday_pct": 90
+  },
+  {
+   "name": "enter after 3 candle(s), exit after 3 out",
+   "trades": 334,
+   "win": 52.7,
+   "gross": 57439,
+   "charges": 10394,
+   "net": 47045,
+   "pf": 1.97,
+   "per_trade": 141,
+   "avg_hold": 6.5,
+   "intraday_pct": 87
+  },
+  {
+   "name": "enter after 4 candle(s), exit after 1 out",
+   "trades": 272,
+   "win": 49.3,
+   "gross": 34274,
+   "charges": 7080,
+   "net": 27194,
+   "pf": 1.82,
+   "per_trade": 100,
+   "avg_hold": 3.5,
+   "intraday_pct": 92
+  },
+  {
+   "name": "enter after 4 candle(s), exit after 2 out",
+   "trades": 263,
+   "win": 52.9,
+   "gross": 39760,
+   "charges": 7147,
+   "net": 32613,
+   "pf": 1.85,
+   "per_trade": 124,
+   "avg_hold": 5.0,
+   "intraday_pct": 90
+  },
+  {
+   "name": "enter after 4 candle(s), exit after 3 out",
+   "trades": 255,
+   "win": 52.5,
+   "gross": 33489,
+   "charges": 8090,
+   "net": 25400,
+   "pf": 1.58,
+   "per_trade": 100,
+   "avg_hold": 6.4,
+   "intraday_pct": 86
+  },
+  {
+   "name": "confirm2/out2, no entry after 14:30",
+   "trades": 410,
+   "win": 56.1,
+   "gross": 99938,
+   "charges": 10092,
+   "net": 89846,
+   "pf": 3.08,
+   "per_trade": 219,
+   "avg_hold": 5.5,
+   "intraday_pct": 93
+  },
+  {
+   "name": "confirm2/out2, no entry after 13:00",
+   "trades": 344,
+   "win": 55.5,
+   "gross": 84831,
+   "charges": 6026,
+   "net": 78805,
+   "pf": 3.14,
+   "per_trade": 229,
+   "avg_hold": 5.7,
+   "intraday_pct": 100
+  },
+  {
+   "name": "confirm2/out2, intraday only (exit by 15:15)",
+   "trades": 425,
+   "win": 56.9,
+   "gross": 104701,
+   "charges": 7295,
+   "net": 97405,
+   "pf": 3.34,
+   "per_trade": 229,
+   "avg_hold": 5.2,
+   "intraday_pct": 100
+  },
+  {
+   "name": "confirm3/out2, intraday only",
+   "trades": 336,
+   "win": 53.9,
+   "gross": 61548,
+   "charges": 5781,
+   "net": 55767,
+   "pf": 2.43,
+   "per_trade": 166,
+   "avg_hold": 5.0,
+   "intraday_pct": 100
+  },
+  {
+   "name": "confirm2/out2, price >= 200",
+   "trades": 398,
+   "win": 56.0,
+   "gross": 100103,
+   "charges": 11413,
+   "net": 88690,
+   "pf": 3.11,
+   "per_trade": 223,
+   "avg_hold": 5.5,
+   "intraday_pct": 89
+  }
+ ],
+ "today_check": {
+  "name": "current rules, 03-Dec only",
+  "trades": 79,
+  "win": 51.9,
+  "gross": 13525,
+  "charges": 1331,
+  "net": 12194,
+  "pf": 2.42,
+  "per_trade": 154,
+  "avg_hold": 3.7,
+  "intraday_pct": 100
+ },
+ "best": {
+  "name": "enter after 1 candle(s), exit after 2 out",
+  "trades": 585,
+  "win": 54.9,
+  "gross": 147953,
+  "charges": 18495,
+  "net": 129458,
+  "pf": 2.88,
+  "per_trade": 221,
+  "avg_hold": 5.4,
+  "intraday_pct": 86
+ },
+ "current_sector": [
+  [
+   "Healthcare",
+   127,
+   14834
+  ],
+  [
+   "Realty",
+   33,
+   12571
+  ],
+  [
+   "I.T",
+   69,
+   12326
+  ],
+  [
+   "Power & Utilities",
+   17,
+   12279
+  ],
+  [
+   "Auto",
+   47,
+   10504
+  ],
+  [
+   "Aerospace & Defence",
+   32,
+   10311
+  ],
+  [
+   "FMCG",
+   43,
+   9408
+  ],
+  [
+   "Industrials",
+   56,
+   7934
+  ],
+  [
+   "Bank",
+   14,
+   5847
+  ],
+  [
+   "Miscellaneous",
+   9,
+   4474
+  ],
+  [
+   "Financials",
+   69,
+   4184
+  ],
+  [
+   "Consumer Discretionary",
+   30,
+   3170
+  ],
+  [
+   "Building Materials",
+   26,
+   2623
+  ],
+  [
+   "Metals & Mining",
+   16,
+   2489
+  ],
+  [
+   "Services",
+   14,
+   2063
+  ],
+  [
+   "Chemicals",
+   40,
+   1953
+  ],
+  [
+   "Castings, Forgings & Fasteners",
+   18,
+   1726
+  ],
+  [
+   "Readymade Garments/Apparels",
+   1,
+   956
+  ],
+  [
+   "Energy",
+   7,
+   677
+  ],
+  [
+   "Telecom-Service",
+   1,
+   590
+  ],
+  [
+   "Textiles",
+   8,
+   431
+  ],
+  [
+   "Transportation",
+   20,
+   -794
+  ]
+ ],
+ "current_day": [
+  [
+   "2026-11-23",
+   15,
+   -256
+  ],
+  [
+   "2026-11-25",
+   97,
+   24703
+  ],
+  [
+   "2026-11-26",
+   120,
+   19151
+  ],
+  [
+   "2026-11-27",
+   72,
+   17324
+  ],
+  [
+   "2026-11-30",
+   156,
+   11701
+  ],
+  [
+   "2026-12-01",
+   107,
+   33109
+  ],
+  [
+   "2026-12-02",
+   46,
+   2688
+  ],
+  [
+   "2026-12-03",
+   84,
+   12134
+  ]
+ ],
+ "c2o2_sector": [
+  [
+   "Healthcare",
+   74,
+   15381
+  ],
+  [
+   "Realty",
+   25,
+   10442
+  ],
+  [
+   "Aerospace & Defence",
+   18,
+   9931
+  ],
+  [
+   "Auto",
+   28,
+   8765
+  ],
+  [
+   "I.T",
+   43,
+   7961
+  ],
+  [
+   "Power & Utilities",
+   12,
+   7924
+  ],
+  [
+   "Industrials",
+   32,
+   7182
+  ],
+  [
+   "FMCG",
+   31,
+   4625
+  ],
+  [
+   "Chemicals",
+   25,
+   4515
+  ],
+  [
+   "Consumer Discretionary",
+   19,
+   3336
+  ],
+  [
+   "Financials",
+   41,
+   3111
+  ],
+  [
+   "Bank",
+   10,
+   2884
+  ],
+  [
+   "Building Materials",
+   13,
+   2777
+  ],
+  [
+   "Miscellaneous",
+   7,
+   2725
+  ],
+  [
+   "Metals & Mining",
+   10,
+   2304
+  ],
+  [
+   "Textiles",
+   6,
+   1500
+  ],
+  [
+   "Readymade Garments/Apparels",
+   1,
+   792
+  ],
+  [
+   "Services",
+   8,
+   710
+  ],
+  [
+   "Energy",
+   4,
+   546
+  ],
+  [
+   "Castings, Forgings & Fasteners",
+   11,
+   518
+  ],
+  [
+   "Telecom-Service",
+   1,
+   -28
+  ],
+  [
+   "Transportation",
+   11,
+   -553
+  ]
+ ],
+ "c2o2_day": [
+  [
+   "2026-11-23",
+   6,
+   -166
+  ],
+  [
+   "2026-11-25",
+   66,
+   19751
+  ],
+  [
+   "2026-11-26",
+   77,
+   16248
+  ],
+  [
+   "2026-11-27",
+   46,
+   11855
+  ],
+  [
+   "2026-11-30",
+   87,
+   12204
+  ],
+  [
+   "2026-12-01",
+   68,
+   30521
+  ],
+  [
+   "2026-12-02",
+   26,
+   1232
+  ],
+  [
+   "2026-12-03",
+   54,
+   5703
+  ]
+ ]
+}
