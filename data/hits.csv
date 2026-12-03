@@ -2324,6 +2324,7 @@ candle,symbol,sector,cap
 2026-12-03 11:15,UNOMINDA,Auto,Largecap
 2026-12-03 11:15,URBANCO,I.T,Largecap
 2026-12-03 11:30,APOLLOHOSP,Healthcare,Largecap
+2026-12-03 11:30,AUROPHARMA,Healthcare,Largecap
 2026-12-03 11:30,CMPDI,Miscellaneous,Midcap
 2026-12-03 11:30,COHANCE,Healthcare,Midcap
 2026-12-03 11:30,CYIENT,I.T,Midcap
@@ -2340,6 +2341,7 @@ candle,symbol,sector,cap
 2026-12-03 11:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:30,UNOMINDA,Auto,Largecap
 2026-12-03 11:30,URBANCO,I.T,Largecap
+2026-12-03 11:45,BERGEPAINT,Building Materials,Largecap
 2026-12-03 11:45,CYIENT,I.T,Midcap
 2026-12-03 11:45,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-03 11:45,FORTIS,Healthcare,Largecap
@@ -2350,6 +2352,7 @@ candle,symbol,sector,cap
 2026-12-03 11:45,NYKAA,I.T,Largecap
 2026-12-03 11:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 11:45,TATACOMM,Telecom-Service,Largecap
+2026-12-03 12:00,BERGEPAINT,Building Materials,Largecap
 2026-12-03 12:00,COHANCE,Healthcare,Midcap
 2026-12-03 12:00,CYIENT,I.T,Midcap
 2026-12-03 12:00,ENGINERSIN,Realty,Midcap
@@ -2360,6 +2363,7 @@ candle,symbol,sector,cap
 2026-12-03 12:00,NH,Healthcare,Largecap
 2026-12-03 12:00,NYKAA,I.T,Largecap
 2026-12-03 12:00,TATACOMM,Telecom-Service,Largecap
+2026-12-03 12:15,BERGEPAINT,Building Materials,Largecap
 2026-12-03 12:15,COHANCE,Healthcare,Midcap
 2026-12-03 12:15,CYIENT,I.T,Midcap
 2026-12-03 12:15,FLUOROCHEM,Chemicals,Largecap
@@ -2370,6 +2374,10 @@ candle,symbol,sector,cap
 2026-12-03 12:15,NH,Healthcare,Largecap
 2026-12-03 12:15,NYKAA,I.T,Largecap
 2026-12-03 12:15,TATACOMM,Telecom-Service,Largecap
+2026-12-03 12:30,BERGEPAINT,Building Materials,Largecap
 2026-12-03 12:30,KAJARIACER,Building Materials,Midcap
 2026-12-03 12:30,NYKAA,I.T,Largecap
 2026-12-03 12:30,TATACOMM,Telecom-Service,Largecap
+2026-12-03 12:45,BERGEPAINT,Building Materials,Largecap
+2026-12-03 12:45,GILLETTE,FMCG,Largecap
+2026-12-03 12:45,MEDANTA,Healthcare,Largecap

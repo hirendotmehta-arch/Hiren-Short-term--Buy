@@ -30,10 +30,10 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 1.27,
-"close": 478.2,
+"chg": 0.39,
+"close": 480.05,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 08:51"
+"time": "2026-12-03 12:56"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -109,9 +109,9 @@
 },
 "GILLETTE": {
 "chg": 1.26,
-"close": 7406.5,
+"close": 7406,
 "name": "Gillette India Limited",
-"time": "2026-12-03 12:46"
+"time": "2026-12-03 12:56"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -160,6 +160,12 @@
 "close": 1088.8,
 "name": "Max Healthcare Institute Ltd",
 "time": "2026-12-03 11:46"
+},
+"MEDANTA": {
+"chg": 3.48,
+"close": 1495.8,
+"name": "Global Health Ltd",
+"time": "2026-12-03 12:56"
 },
 "MEESHO": {
 "chg": 6.01,
