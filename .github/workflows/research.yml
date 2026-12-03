@@ -1,0 +1,16 @@
+name: research
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install yfinance pandas
+      - run: python research/whatif.py
+      - run: |
+          git config user.name scan-bot; git config user.email scan-bot@users.noreply.github.com
+          git add research/whatif.json && git commit -m "research results" && git pull --rebase -X ours && git push || true
