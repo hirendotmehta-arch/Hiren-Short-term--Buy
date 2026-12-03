@@ -2348,7 +2348,6 @@ candle,symbol,sector,cap
 2026-12-03 11:45,CYIENT,I.T,Midcap
 2026-12-03 11:45,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-03 11:45,FORTIS,Healthcare,Largecap
-2026-12-03 11:45,FSL,I.T,Midcap
 2026-12-03 11:45,GILLETTE,FMCG,Largecap
 2026-12-03 11:45,NETWEB,I.T,Largecap
 2026-12-03 11:45,NH,Healthcare,Largecap
@@ -2365,10 +2364,11 @@ candle,symbol,sector,cap
 2026-12-03 12:00,NH,Healthcare,Largecap
 2026-12-03 12:00,NYKAA,I.T,Largecap
 2026-12-03 12:00,TATACOMM,Telecom-Service,Largecap
+2026-12-03 12:15,COHANCE,Healthcare,Midcap
 2026-12-03 12:15,CYIENT,I.T,Midcap
 2026-12-03 12:15,FORTIS,Healthcare,Largecap
 2026-12-03 12:15,GILLETTE,FMCG,Largecap
 2026-12-03 12:15,KAJARIACER,Building Materials,Midcap
+2026-12-03 12:15,NETWEB,I.T,Largecap
 2026-12-03 12:15,NH,Healthcare,Largecap
-2026-12-03 12:15,NYKAA,I.T,Largecap
 2026-12-03 12:15,TATACOMM,Telecom-Service,Largecap

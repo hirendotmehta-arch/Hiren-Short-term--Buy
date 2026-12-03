@@ -42,16 +42,16 @@
 "time": "2026-12-03 11:46"
 },
 "COHANCE": {
-"chg": 8.3,
-"close": 526.5,
+"chg": 8.81,
+"close": 529,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-03 12:16"
+"time": "2026-12-03 12:31"
 },
 "CYIENT": {
-"chg": 7.86,
-"close": 1322.2,
+"chg": 8.11,
+"close": 1325.2,
 "name": "Cyient Limited",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "DEEPAKNTR": {
 "chg": 2.6,
@@ -96,10 +96,10 @@
 "time": "2026-12-03 11:46"
 },
 "FORTIS": {
-"chg": 5.47,
-"close": 850.05,
+"chg": 5.56,
+"close": 850.8,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "FSL": {
 "chg": 4.68,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 11:21"
 },
 "GILLETTE": {
-"chg": 1.2,
-"close": 7401.5,
+"chg": 1.24,
+"close": 7405,
 "name": "Gillette India Limited",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "GLAXO": {
 "chg": 2.14,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 09:49"
 },
 "KAJARIACER": {
-"chg": 0.48,
-"close": 1243.6,
+"chg": 0.47,
+"close": 1243.5,
 "name": "Kajaria Ceramics Limited",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "KIMS": {
 "chg": 3.53,
@@ -186,10 +186,10 @@
 "time": "2026-12-03 08:51"
 },
 "NETWEB": {
-"chg": 6.59,
-"close": 4475.3,
+"chg": 6.7,
+"close": 4479.9,
 "name": "Netweb Technologies India Ltd",
-"time": "2026-12-03 12:16"
+"time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
 "chg": 0.37,
@@ -199,15 +199,15 @@
 },
 "NH": {
 "chg": 2.79,
-"close": 2036.9,
+"close": 2036.8,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.17,
-"close": 364.6,
+"chg": 1.03,
+"close": 364.1,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "PGEL": {
 "chg": 2.44,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 11:16"
 },
 "TATACOMM": {
-"chg": 2.28,
-"close": 1760.7,
+"chg": 2.67,
+"close": 1767.5,
 "name": "Tata Communications Limited",
-"time": "2026-12-03 12:26"
+"time": "2026-12-03 12:31"
 },
 "TRIDENT": {
 "chg": 1.04,
