@@ -232,11 +232,24 @@ function curveSvg(c) {
     '<text x="2" y="' + (Y(hi) + 4) + '" font-size="9" fill="#64748b">' + rs(hi) + '</text><text x="2" y="' + (Y(lo) + 4) + '" font-size="9" fill="#64748b">' + rs(lo) + '</text>' +
     '<text x="30" y="' + (H - 2) + '" font-size="9" fill="#64748b">' + c[0][0].slice(5) + '</text><text x="' + (W - 10) + '" y="' + (H - 2) + '" font-size="9" fill="#64748b" text-anchor="end">' + c[c.length - 1][0].slice(5) + '</text></svg>';
 }
+let PSTRAT = 'cmp';
+function pstrat(x) { PSTRAT = x; render(); }
 function paperView() {
-  if (!PAPER) return '<div class="empty">Paper trading starts today at 9:15.<br>First trades appear after the 9:15 candle closes (~9:30).</div>';
-  const S = PAPER.summary;
+  if (!PAPER || !PAPER.strategies) return '<div class="empty">Paper trading report appears after the first candle closes (~9:30).</div>';
+  const SS = PAPER.strategies;
+  let h = '<div class="sub2">' + [['cmp', 'Compare']].concat(SS.map(x => [x.id, 'Strategy ' + x.id])).map(([k, t]) =>
+    '<button class="' + (PSTRAT === k ? 'on' : '') + '" onclick="pstrat(\'' + k + '\')">' + t + '</button>').join('') + '</div>';
+  if (PSTRAT === 'cmp') {
+    h += '<div class="card"><div class="ct">Which rule works best?</div>' + tbl(['', 'Trades', 'Win %', 'Total P&L', 'Charges', 'PF', 'Avg hold', 'Max DD'],
+      SS.map(x => { const S = x.summary; return ['<b>' + x.id + '</b>', S.totalTrades, S.winRate + '%', money(S.netTotal), rs(S.charges), S.profitFactor ?? '-', S.avgHoldCandles, rs(S.maxDrawdown)]; })) + '</div>';
+    h += SS.map(x => '<div class="note"><b>' + esc(x.name) + '</b> · since ' + esc(x.summary.start) + '</div>').join('');
+    h += '<div class="note">Total P&L = realized net + open positions. PF = profit factor (gross wins ÷ gross losses; above 1 = profitable). Judge after 2–3 weeks, not one day.</div>';
+    return '<div class="list">' + h + '</div>';
+  }
+  const P = SS.find(x => x.id === PSTRAT) || SS[0], S = P.summary;
+  h += '<div class="note" style="padding:0 0 8px"><b>' + esc(P.name) + '</b></div>';
   const secs = [['sum','Summary'],['open','Open'],['closed','Trades'],['daily','Daily'],['ana','Analysis']];
-  let h = '<div class="sub2">' + secs.map(([k, t]) => '<button class="' + (PSEC === k ? 'on' : '') + '" onclick="psec(\'' + k + '\')">' + t + '</button>').join('') + '</div>';
+  h += '<div class="sub2">' + secs.map(([k, t]) => '<button class="' + (PSEC === k ? 'on' : '') + '" onclick="psec(\'' + k + '\')">' + t + '</button>').join('') + '</div>';
   if (PSEC === 'sum') {
     const card = (v, l) => '<div class="stat"><b>' + v + '</b><span>' + l + '</span></div>';
     h += '<div class="grid">' +
@@ -250,27 +263,25 @@ function paperView() {
       card(rs(S.maxCapital), 'Max capital used') + card(S.maxPositions, 'Max positions at once') +
       card(pc(S.returnOnMaxCapital), 'Return on max capital') + card(esc(S.bestTrade), 'Best trade') +
       card(esc(S.worstTrade), 'Worst trade') + card(rs(S.capitalPerTrade), 'Per trade') + '</div>';
-    h += '<div class="card"><div class="ct">Equity curve (realized net)</div>' + curveSvg(PAPER.curve) + '</div>';
-    h += '<div class="note">Since ' + esc(S.start) + ' · updated ' + esc(S.updated) + '. Buy ₹' + S.capitalPerTrade.toLocaleString('en-IN') +
-      ' when a stock enters the scan (on candle close), sell when it leaves. Fill = price at that moment. Charges ≈ NSE delivery costs.</div>';
+    h += '<div class="card"><div class="ct">Equity curve (realized net)</div>' + curveSvg(P.curve) + '</div>';
+    h += '<div class="note">Since ' + esc(S.start) + ' · updated ' + esc(S.updated) + '. Decisions at each candle close; fill = price at that moment. Charges ≈ NSE intraday rates for same-day exits, delivery rates for overnight.</div>';
   } else if (PSEC === 'open') {
-    h += PAPER.open.length ? tbl(['Stock', 'Entry', 'LTP', 'Qty', 'P&L', '%', 'Candles'], PAPER.open.map(t =>
+    h += P.open.length ? tbl(['Stock', 'Entry', 'LTP', 'Qty', 'P&L', '%', 'Candles'], P.open.map(t =>
       ['<b>' + esc(t.symbol) + '</b><br><small>' + fmtC(t.entry_candle) + '</small>', t.entry_price, t.ltp, t.qty, money(t.gross), pc(t.pct), t.candles ?? '-'])) : '<div class="empty">No open positions.</div>';
   } else if (PSEC === 'closed') {
-    h += PAPER.closed.length ? tbl(['Stock', 'Buy → Sell', 'Qty', 'Net', '%', 'Held'], PAPER.closed.map(t =>
+    h += P.closed.length ? tbl(['Stock', 'Buy → Sell', 'Qty', 'Net', '%', 'Held'], P.closed.map(t =>
       ['<b>' + esc(t.symbol) + '</b><br><small>' + fmtC(t.entry_candle) + ' → ' + fmtC(t.exit_candle) + '</small>', t.entry_price + ' → ' + t.exit_price, t.qty, money(t.net), pc(t.pct), t.candles ?? '-'])) : '<div class="empty">No closed trades yet.</div>';
-    h += '<div class="note"><a href="https://github.com/hirendotmehta-arch/Hiren-Short-term--Buy/blob/main/data/trades.csv" target="_blank">Full trade log (CSV) on GitHub</a></div>';
+    h += '<div class="note"><a href="https://github.com/hirendotmehta-arch/Hiren-Short-term--Buy/blob/main/data/paper/trades_' + P.id + '.csv" target="_blank">Full trade log (CSV) on GitHub</a></div>';
   } else if (PSEC === 'daily') {
-    h += PAPER.daily.length ? tbl(['Date', 'Buys', 'Sells', 'Wins', 'Net P&L', 'Cumulative'], PAPER.daily.slice().reverse().map(d =>
+    h += P.daily.length ? tbl(['Date', 'Buys', 'Sells', 'Wins', 'Net P&L', 'Cumulative'], P.daily.slice().reverse().map(d =>
       [d.date.slice(5), d.entries, d.closed, d.wins, money(d.net), money(d.cum)])) : '<div class="empty">No days yet.</div>';
   } else {
-    h += '<div class="card"><div class="ct">By holding time — do longer streaks pay?</div>' + grp(PAPER.byHold) + '</div>';
-    h += '<div class="card"><div class="ct">By entry time of day</div>' + grp(PAPER.byTime) + '</div>';
-    h += '<div class="card"><div class="ct">By sector</div>' + grp(PAPER.bySector) + '</div>';
-    h += '<div class="card"><div class="ct">By market cap</div>' + grp(PAPER.byCap) + '</div>';
-    const bs = PAPER.bySymbol;
-    h += '<div class="card"><div class="ct">Top 10 stocks</div>' + grp(bs.slice(0, 10)) + '</div>';
-    h += '<div class="card"><div class="ct">Bottom 10 stocks</div>' + grp(bs.slice(-10).reverse()) + '</div>';
+    h += '<div class="card"><div class="ct">By holding time</div>' + grp(P.byHold) + '</div>';
+    h += '<div class="card"><div class="ct">By entry time of day</div>' + grp(P.byTime) + '</div>';
+    h += '<div class="card"><div class="ct">By sector</div>' + grp(P.bySector) + '</div>';
+    h += '<div class="card"><div class="ct">By market cap</div>' + grp(P.byCap) + '</div>';
+    h += '<div class="card"><div class="ct">Top 10 stocks</div>' + grp(P.bySymbol.slice(0, 10)) + '</div>';
+    h += '<div class="card"><div class="ct">Bottom 10 stocks</div>' + grp(P.bySymbol.slice(-10).reverse()) + '</div>';
   }
   return '<div class="list">' + h + '</div>';
 }

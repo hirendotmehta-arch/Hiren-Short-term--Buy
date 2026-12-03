@@ -1,12 +1,13 @@
 """
 Paper trading for the Hiren Buy Shortterm scan.
 
-Rules (evaluated once per COMPLETED 15-min candle, so no in-candle flicker):
-  * ENTRY: stock passes ALL scan conditions in the completed candle and is not held
-           -> buy floor(capital_per_trade / price) shares at the current price
-  * EXIT : held stock is NOT in the completed candle's scan result
-           -> sell all shares at the current price
-Positions are carried overnight while the stock stays in the scan.
+Several strategies run side by side on the same live signals (config.json -> paper.strategies).
+Rules are evaluated once per COMPLETED 15-min candle, so there is no in-candle flicker:
+  * confirm     : enter after the stock passed the scan this many candles in a row
+  * out_after   : exit after the stock was out of the scan this many candles in a row
+  * last_entry  : (optional) no new entries on signal candles after this time
+  * square_off  : (optional) exit everything when this candle completes (intraday only)
+Buy = floor(capital_per_trade / price) shares.
 Fill price = Chartink LTP at the moment the candle is processed (~next candle open).
 Charges = approximate NSE delivery (CNC) costs, editable in config.json -> paper.charges.
 """
@@ -18,26 +19,43 @@ from collections import defaultdict
 from datetime import datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRADES = os.path.join(ROOT, "data", "trades.csv")
-STATE = os.path.join(ROOT, "data", "paper_state.json")
+PDIR = os.path.join(ROOT, "data", "paper")
+STATE = os.path.join(PDIR, "state.json")
+SIGNALS = os.path.join(PDIR, "signals_live.csv")   # scan result exactly as seen live, per candle
 OUT = os.path.join(ROOT, "docs", "paper.json")
 FIELDS = ["id", "symbol", "sector", "cap", "entry_candle", "entry_time", "entry_price", "qty",
           "exit_candle", "exit_time", "exit_price", "status"]
 UNIVERSE_CLAUSE = "( {57960} ( latest close > 0 ) )"
 
 
-def _read():
-    if not os.path.exists(TRADES):
+def _tfile(sid):
+    return os.path.join(PDIR, f"trades_{sid}.csv")
+
+
+def _read(sid):
+    path = _tfile(sid)
+    if not os.path.exists(path):
         return []
-    with open(TRADES, newline="", encoding="utf-8") as f:
+    with open(path, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
-def _write(rows):
-    with open(TRADES, "w", newline="", encoding="utf-8") as f:
+def _write(sid, rows):
+    os.makedirs(PDIR, exist_ok=True)
+    with open(_tfile(sid), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
+
+
+def _migrate():
+    """One-time move of the original single-strategy files to strategy A."""
+    old_t, old_s = os.path.join(ROOT, "data", "trades.csv"), os.path.join(ROOT, "data", "paper_state.json")
+    os.makedirs(PDIR, exist_ok=True)
+    if os.path.exists(old_t) and not os.path.exists(_tfile("A")):
+        os.replace(old_t, _tfile("A"))
+    if os.path.exists(old_s) and not os.path.exists(STATE):
+        os.replace(old_s, STATE)
 
 
 def _state():
@@ -46,6 +64,22 @@ def _state():
             return json.load(f)
     except Exception:
         return {"last_candle": ""}
+
+
+def _live_signals():
+    if not os.path.exists(SIGNALS):
+        return {}
+    with open(SIGNALS, newline="", encoding="utf-8") as f:
+        return {r["candle"]: set(filter(None, r["symbols"].split(" "))) for r in csv.DictReader(f)}
+
+
+def _save_signal(lbl, syms, processed_at):
+    new = not os.path.exists(SIGNALS)
+    with open(SIGNALS, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["candle", "processed_at", "count", "symbols"])
+        w.writerow([lbl, processed_at, len(syms), " ".join(sorted(syms))])
 
 
 def universe_prices(ck):
@@ -80,51 +114,97 @@ def charges(buy_val, sell_val, c, intraday=False):
 
 
 def process(ck, bt, now, cfg):
-    """bt = backtest list [(candle_label, [(sym, cap, sector)])]. Returns prices used."""
+    """bt = backtest list [(candle_label, [(sym, cap, sector)])] oldest first."""
+    _migrate()
     pcfg = cfg.get("paper", {})
-    start = pcfg.get("start", "2000-01-01 00:00")
+    strategies = pcfg.get("strategies") or [{"id": "A", "name": "Current", "confirm": 1, "out_after": 1}]
     capital = float(pcfg.get("capital_per_trade", 50000))
     st = _state()
     now_s = now.strftime("%Y-%m-%d %H:%M")
+    now_full = now.strftime("%Y-%m-%d %H:%M:%S")
 
-    def done(lbl):  # candle completed?
+    def done(lbl):
         end = datetime.strptime(lbl, "%Y-%m-%d %H:%M") + timedelta(minutes=15)
         return end.strftime("%Y-%m-%d %H:%M") <= now_s
 
-    todo = [(l, s) for l, s in bt if l >= start and l > st["last_candle"] and done(l)]
+    start_all = min(x.get("start", pcfg.get("start", "2000")) for x in strategies)
+    todo = [(l, s_) for l, s_ in bt if l >= start_all and l > st["last_candle"] and done(l)]
     prices = universe_prices(ck)
-    trades = _read()
-    if todo:
-        for lbl, stocks in todo:
-            in_scan = {s: (cap, sec) for s, cap, sec in stocks}
+    live = _live_signals()
+    order = [l for l, _ in bt]
+    info = {}
+    for l, stocks in bt:
+        for sym, cap, sec in stocks:
+            info[sym] = (cap, sec)
+
+    btmap = {l: {x[0] for x in stocks} for l, stocks in bt}
+
+    def members(lbl):  # live snapshot if we recorded one, else Chartink backtest
+        return live[lbl] if lbl in live else btmap.get(lbl, set())
+
+    def run_len(sym, i, inside):
+        n = 0
+        while i >= 0 and ((sym in members(order[i])) == inside):
+            n, i = n + 1, i - 1
+        return n
+
+    books = {x["id"]: _read(x["id"]) for x in strategies}
+    for lbl, stocks in todo:
+        in_scan = {sym for sym, _, _ in stocks}
+        _save_signal(lbl, in_scan, now_full)
+        live[lbl] = in_scan
+        i = order.index(lbl)
+        for strat in strategies:
+            if lbl < strat.get("start", pcfg.get("start", "2000")):
+                continue
+            trades = books[strat["id"]]
             held = {t["symbol"]: t for t in trades if t["status"] == "OPEN"}
-            for sym, t in held.items():          # exits
-                if sym not in in_scan:
+            sq = strat.get("square_off")
+            square = bool(sq) and lbl[11:] >= sq
+            for sym, t in held.items():                       # exits
+                if square or run_len(sym, i, False) >= int(strat.get("out_after", 1)):
                     p = prices.get(sym)
                     if p is None:
-                        print("PAPER: no price for exit", sym, "- retry next candle")
+                        print(f"PAPER {strat['id']}: no price for exit {sym}")
                         continue
-                    t.update(exit_candle=lbl, exit_time=now.strftime("%Y-%m-%d %H:%M:%S"),
-                             exit_price=f"{p:.2f}", status="CLOSED")
-            for sym, (cap, sec) in in_scan.items():   # entries
+                    t.update(exit_candle=lbl, exit_time=now_full, exit_price=f"{p:.2f}", status="CLOSED")
+            if square or (strat.get("last_entry") and lbl[11:] > strat["last_entry"]):
+                continue
+            for sym in in_scan:                               # entries
                 if sym in held and held[sym]["status"] == "OPEN":
+                    continue
+                if run_len(sym, i, True) < int(strat.get("confirm", 1)):
                     continue
                 p = prices.get(sym)
                 if not p:
-                    print("PAPER: no price for entry", sym)
+                    print(f"PAPER {strat['id']}: no price for entry {sym}")
                     continue
-                qty = max(1, math.floor(capital / p))
+                cap, sec = info.get(sym, ("", ""))
                 trades.append({"id": len(trades) + 1, "symbol": sym, "sector": sec, "cap": cap,
-                               "entry_candle": lbl, "entry_time": now.strftime("%Y-%m-%d %H:%M:%S"),
-                               "entry_price": f"{p:.2f}", "qty": qty, "exit_candle": "",
-                               "exit_time": "", "exit_price": "", "status": "OPEN"})
-            st["last_candle"] = lbl
-        _write(trades)
+                               "entry_candle": lbl, "entry_time": now_full, "entry_price": f"{p:.2f}",
+                               "qty": max(1, math.floor(capital / p)), "exit_candle": "", "exit_time": "",
+                               "exit_price": "", "status": "OPEN"})
+        st["last_candle"] = lbl
+    if todo:
+        for strat in strategies:
+            _write(strat["id"], books[strat["id"]])
         with open(STATE, "w") as f:
             json.dump(st, f)
-        print(f"PAPER: processed {len(todo)} candle(s) up to {st['last_candle']}; "
-              f"open={sum(t['status'] == 'OPEN' for t in trades)} total trades={len(trades)}")
-    report(trades, prices, pcfg, bt, now)
+        print(f"PAPER: processed {len(todo)} candle(s) up to {st['last_candle']}: " +
+              ", ".join(f"{x['id']} open={sum(t['status'] == 'OPEN' for t in books[x['id']])}" for x in strategies))
+    write_reports(strategies, books, prices, pcfg, bt, now)
+
+
+def write_reports(strategies, books, prices, pcfg, bt, now):
+    out = {"updated": now.strftime("%Y-%m-%d %H:%M"), "strategies": []}
+    for strat in strategies:
+        cfg = dict(pcfg, start=strat.get("start", pcfg.get("start")))
+        r = report(books[strat["id"]], prices, cfg, bt, now)
+        r.update(id=strat["id"], name=strat.get("name", strat["id"]), rules={
+            k: strat.get(k) for k in ("confirm", "out_after", "last_entry", "square_off")})
+        out["strategies"].append(r)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(out, f, separators=(",", ":"))
 
 
 def _bucket(n):
@@ -250,5 +330,4 @@ def report(trades, prices, pcfg, bt, now):
         "byCap": group(lambda t: t["cap"] or "-"),
         "bySymbol": group(lambda t: t["symbol"]),
     }
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(data, f, separators=(",", ":"))
+    return data
