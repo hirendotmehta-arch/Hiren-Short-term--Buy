@@ -43,6 +43,11 @@ def current_candle(now):
     return f"{now:%Y-%m-%d} {start // 60:02d}:{start % 60:02d}"
 
 
+def normalize_clause(clause):
+    """Chartink's display text has 'rsi ( 14 )'; its engine needs 'rsi( 14 )'."""
+    return re.sub(r"([A-Za-z%])\s+\(", r"\1(", clause)
+
+
 def fetch_chartink():
     s = requests.Session()
     s.headers["User-Agent"] = UA
@@ -53,7 +58,7 @@ def fetch_chartink():
         raise RuntimeError(f"No CSRF token (HTTP {home.status_code})")
     r = s.post(
         "https://chartink.com/screener/process",
-        data={"scan_clause": CONFIG["scan_clause"]},
+        data={"scan_clause": normalize_clause(CONFIG["scan_clause"])},
         headers={"X-CSRF-TOKEN": token, "X-Requested-With": "XMLHttpRequest",
                  "Referer": "https://chartink.com/screener/"},
         timeout=30,
