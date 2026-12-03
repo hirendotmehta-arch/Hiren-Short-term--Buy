@@ -2269,7 +2269,6 @@ candle,symbol,sector,cap
 2026-12-03 10:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:30,UNOMINDA,Auto,Largecap
 2026-12-03 10:30,URBANCO,I.T,Largecap
-2026-12-03 10:30,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 10:45,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 10:45,CMPDI,Miscellaneous,Midcap
 2026-12-03 10:45,COHANCE,Healthcare,Midcap
@@ -2288,7 +2287,6 @@ candle,symbol,sector,cap
 2026-12-03 10:45,TATACOMM,Telecom-Service,Largecap
 2026-12-03 10:45,UNOMINDA,Auto,Largecap
 2026-12-03 10:45,URBANCO,I.T,Largecap
-2026-12-03 10:45,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 11:00,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 11:00,CMPDI,Miscellaneous,Midcap
 2026-12-03 11:00,COHANCE,Healthcare,Midcap
@@ -2307,7 +2305,6 @@ candle,symbol,sector,cap
 2026-12-03 11:00,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:00,UNOMINDA,Auto,Largecap
 2026-12-03 11:00,URBANCO,I.T,Largecap
-2026-12-03 11:00,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 11:00,ZENSARTECH,I.T,Midcap
 2026-12-03 11:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 11:15,CMPDI,Miscellaneous,Midcap
@@ -2326,7 +2323,6 @@ candle,symbol,sector,cap
 2026-12-03 11:15,TATACOMM,Telecom-Service,Largecap
 2026-12-03 11:15,UNOMINDA,Auto,Largecap
 2026-12-03 11:15,URBANCO,I.T,Largecap
-2026-12-03 11:15,VEDPOWER,Power & Utilities,Midcap
 2026-12-03 11:30,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 11:30,AUROPHARMA,Healthcare,Largecap
 2026-12-03 11:30,CMPDI,Miscellaneous,Midcap
@@ -2348,6 +2344,7 @@ candle,symbol,sector,cap
 2026-12-03 11:45,CYIENT,I.T,Midcap
 2026-12-03 11:45,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-03 11:45,FORTIS,Healthcare,Largecap
+2026-12-03 11:45,FSL,I.T,Midcap
 2026-12-03 11:45,GILLETTE,FMCG,Largecap
 2026-12-03 11:45,NETWEB,I.T,Largecap
 2026-12-03 11:45,NH,Healthcare,Largecap
@@ -2366,9 +2363,11 @@ candle,symbol,sector,cap
 2026-12-03 12:00,TATACOMM,Telecom-Service,Largecap
 2026-12-03 12:15,COHANCE,Healthcare,Midcap
 2026-12-03 12:15,CYIENT,I.T,Midcap
+2026-12-03 12:15,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 12:15,FORTIS,Healthcare,Largecap
 2026-12-03 12:15,GILLETTE,FMCG,Largecap
 2026-12-03 12:15,KAJARIACER,Building Materials,Midcap
 2026-12-03 12:15,NETWEB,I.T,Largecap
 2026-12-03 12:15,NH,Healthcare,Largecap
+2026-12-03 12:15,NYKAA,I.T,Largecap
 2026-12-03 12:15,TATACOMM,Telecom-Service,Largecap
