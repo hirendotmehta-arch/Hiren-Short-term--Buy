@@ -1,9 +1,9 @@
 {
 "ABBOTINDIA": {
-"chg": 2.8,
-"close": 28125,
+"chg": 2.78,
+"close": 28120,
 "name": "Abbott India Limited",
-"time": "2026-12-03 14:06"
+"time": "2026-12-03 14:21"
 },
 "ABDL": {
 "chg": 1.2,
@@ -30,10 +30,10 @@
 "time": "2026-12-03 11:46"
 },
 "ASTERDM": {
-"chg": 3.8,
-"close": 768.55,
+"chg": 3.83,
+"close": 768.8,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -42,10 +42,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 2,
-"close": 1866.6,
+"chg": 1.99,
+"close": 1866.5,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "BBOX": {
 "chg": 4.08,
@@ -60,16 +60,16 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.41,
-"close": 480.15,
+"chg": 0.43,
+"close": 480.25,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "BIOCON": {
-"chg": 3.26,
-"close": 377.15,
+"chg": 3.27,
+"close": 377.2,
 "name": "Biocon Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -156,10 +156,10 @@
 "time": "2026-12-03 14:16"
 },
 "GLAXO": {
-"chg": 2.19,
-"close": 2947.6,
+"chg": 2.1,
+"close": 2945,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -192,10 +192,10 @@
 "time": "2026-12-03 14:06"
 },
 "JKTYRE": {
-"chg": 2.3,
-"close": 373.8,
+"chg": 3.04,
+"close": 376.5,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "KAJARIACER": {
 "chg": 1.21,
@@ -264,10 +264,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 2.05,
-"close": 367.8,
+"chg": 1.98,
+"close": 367.55,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "PGEL": {
 "chg": 2.44,
@@ -306,16 +306,16 @@
 "time": "2026-12-03 10:36"
 },
 "SONACOMS": {
-"chg": 3.02,
-"close": 967.55,
+"chg": 3,
+"close": 967.3,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "SRF": {
-"chg": 1.15,
-"close": 2642,
+"chg": 0.99,
+"close": 2637.9,
 "name": "Srf Limited",
-"time": "2026-12-03 14:16"
+"time": "2026-12-03 14:21"
 },
 "TATACOMM": {
 "chg": 2.75,
