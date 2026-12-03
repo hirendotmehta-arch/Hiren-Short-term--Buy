@@ -2252,7 +2252,6 @@ candle,symbol,sector,cap
 2026-12-03 10:30,CYIENT,I.T,Midcap
 2026-12-03 10:30,ENRIN,Industrials,Largecap
 2026-12-03 10:30,FLUOROCHEM,Chemicals,Largecap
-2026-12-03 10:30,FSL,I.T,Midcap
 2026-12-03 10:30,KIMS,Healthcare,Largecap
 2026-12-03 10:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:30,MEESHO,Transportation,Largecap
@@ -2266,8 +2265,9 @@ candle,symbol,sector,cap
 2026-12-03 10:45,CMPDI,Miscellaneous,Midcap
 2026-12-03 10:45,COHANCE,Healthcare,Midcap
 2026-12-03 10:45,CYIENT,I.T,Midcap
+2026-12-03 10:45,ENRIN,Industrials,Largecap
 2026-12-03 10:45,FLUOROCHEM,Chemicals,Largecap
-2026-12-03 10:45,FSL,I.T,Midcap
+2026-12-03 10:45,FORTIS,Healthcare,Largecap
 2026-12-03 10:45,KIMS,Healthcare,Largecap
 2026-12-03 10:45,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:45,MEESHO,Transportation,Largecap
