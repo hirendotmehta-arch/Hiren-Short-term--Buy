@@ -5,11 +5,41 @@
 "name": "Berger Paints (i) Limited",
 "time": "2026-12-03 08:51"
 },
+"CYIENT": {
+"chg": 4.53,
+"close": 1281.3,
+"name": "Cyient Limited",
+"time": "2026-12-03 09:49"
+},
+"ENRIN": {
+"chg": 3.98,
+"close": 3452,
+"name": "Siemens Energy India Ltd",
+"time": "2026-12-03 09:49"
+},
+"GLAXO": {
+"chg": 2.16,
+"close": 2946.6,
+"name": "Glaxosmithkline Pharmaceuticals Limited",
+"time": "2026-12-03 09:49"
+},
 "INDHOTEL": {
 "chg": 0.33,
 "close": 921,
 "name": "The Indian Hotels Company Limited",
 "time": "2026-12-03 08:51"
+},
+"ITI": {
+"chg": 1.18,
+"close": 265.4,
+"name": "Iti Limited",
+"time": "2026-12-03 09:49"
+},
+"MAXHEALTH": {
+"chg": 2.81,
+"close": 1077.5,
+"name": "Max Healthcare Institute Ltd",
+"time": "2026-12-03 09:49"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -17,10 +47,52 @@
 "name": "Minda Corporation Limited",
 "time": "2026-12-03 08:51"
 },
+"MOTHERSON": {
+"chg": 1.64,
+"close": 170.25,
+"name": "Samvardhana Motherson International Ltd",
+"time": "2026-12-03 09:49"
+},
 "NAVINFLUOR": {
 "chg": 2.84,
 "close": 10910,
 "name": "Navin Fluorine International Limited",
 "time": "2026-12-03 08:51"
+},
+"NEULANDLAB": {
+"chg": 0.46,
+"close": 21620,
+"name": "Neuland Laboratories Limited",
+"time": "2026-12-03 09:49"
+},
+"RAINBOW": {
+"chg": 1.67,
+"close": 1293.4,
+"name": "Rainbow Childrens Medicare Ltd",
+"time": "2026-12-03 09:49"
+},
+"SONACOMS": {
+"chg": 1.69,
+"close": 955,
+"name": "Sona BLW Precision Forgings Ltd",
+"time": "2026-12-03 09:49"
+},
+"UNOMINDA": {
+"chg": 3.46,
+"close": 1427.8,
+"name": "Uno Minda Ltd",
+"time": "2026-12-03 09:49"
+},
+"VEDPOWER": {
+"chg": 1.07,
+"close": 35.04,
+"name": "Vedanta Power Ltd",
+"time": "2026-12-03 09:49"
+},
+"VOLTAS": {
+"chg": 3.55,
+"close": 1229.5,
+"name": "Voltas Limited",
+"time": "2026-12-03 09:49"
 }
 }
