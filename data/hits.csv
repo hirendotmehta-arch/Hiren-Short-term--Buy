@@ -2192,7 +2192,6 @@ candle,symbol,sector,cap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
 2026-12-03 09:15,TARIL,Industrials,Midcap
 2026-12-03 09:15,UNOMINDA,Auto,Largecap
-2026-12-03 09:15,VAML,Metals & Mining,Largecap
 2026-12-03 09:15,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:15,ZENSARTECH,I.T,Midcap
 2026-12-03 09:30,BEL,Aerospace & Defence,Largecap
@@ -2444,3 +2443,16 @@ candle,symbol,sector,cap
 2026-12-03 14:15,NYKAA,I.T,Largecap
 2026-12-03 14:15,RAINBOW,Healthcare,Midcap
 2026-12-03 14:15,SRF,Chemicals,Largecap
+2026-12-03 14:30,APOLLOHOSP,Healthcare,Largecap
+2026-12-03 14:30,ASTERDM,Healthcare,Largecap
+2026-12-03 14:30,AUROPHARMA,Healthcare,Largecap
+2026-12-03 14:30,BERGEPAINT,Building Materials,Largecap
+2026-12-03 14:30,BIOCON,Healthcare,Largecap
+2026-12-03 14:30,DRREDDY,Healthcare,Largecap
+2026-12-03 14:30,FORTIS,Healthcare,Largecap
+2026-12-03 14:30,GLAXO,Healthcare,Largecap
+2026-12-03 14:30,IGIL,Miscellaneous,Largecap
+2026-12-03 14:30,MAXHEALTH,Healthcare,Largecap
+2026-12-03 14:30,MEDANTA,Healthcare,Largecap
+2026-12-03 14:30,NEULANDLAB,Healthcare,Largecap
+2026-12-03 14:30,RAINBOW,Healthcare,Midcap
