@@ -6,10 +6,10 @@
 "time": "2026-12-03 11:36"
 },
 "AEGISLOG": {
-"chg": 1.12,
-"close": 1359.8,
+"chg": 1.35,
+"close": 1363,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-03 13:41"
+"time": "2026-12-03 13:46"
 },
 "APOLLOHOSP": {
 "chg": 1.62,
@@ -36,10 +36,10 @@
 "time": "2026-12-03 10:46"
 },
 "BERGEPAINT": {
-"chg": 0.42,
-"close": 480.2,
+"chg": 0.41,
+"close": 480.15,
 "name": "Berger Paints (i) Limited",
-"time": "2026-12-03 13:41"
+"time": "2026-12-03 13:46"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -114,16 +114,16 @@
 "time": "2026-12-03 13:26"
 },
 "GILLETTE": {
-"chg": 1.29,
-"close": 7408.5,
+"chg": 1.37,
+"close": 7414.5,
 "name": "Gillette India Limited",
-"time": "2026-12-03 13:31"
+"time": "2026-12-03 13:46"
 },
 "GLAXO": {
-"chg": 2.14,
-"close": 2946,
+"chg": 2.21,
+"close": 2947.9,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-03 13:41"
+"time": "2026-12-03 13:46"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -174,10 +174,10 @@
 "time": "2026-12-03 11:46"
 },
 "MEDANTA": {
-"chg": 3.59,
-"close": 1497.4,
+"chg": 3.72,
+"close": 1499.3,
 "name": "Global Health Ltd",
-"time": "2026-12-03 13:41"
+"time": "2026-12-03 13:46"
 },
 "MEESHO": {
 "chg": 6.01,
@@ -222,10 +222,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.58,
-"close": 366.1,
+"chg": 1.82,
+"close": 366.95,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-03 13:41"
+"time": "2026-12-03 13:46"
 },
 "PGEL": {
 "chg": 2.44,
@@ -270,10 +270,10 @@
 "time": "2026-12-03 13:26"
 },
 "SRF": {
-"chg": 0.97,
-"close": 2637.4,
+"chg": 1.08,
+"close": 2640.2,
 "name": "Srf Limited",
-"time": "2026-12-03 13:41"
+"time": "2026-12-03 13:46"
 },
 "TATACOMM": {
 "chg": 2.75,

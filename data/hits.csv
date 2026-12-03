@@ -2186,12 +2186,12 @@ candle,symbol,sector,cap
 2026-12-03 09:15,ITI,Aerospace & Defence,Largecap
 2026-12-03 09:15,KIMS,Healthcare,Largecap
 2026-12-03 09:15,MAXHEALTH,Healthcare,Largecap
+2026-12-03 09:15,NETWEB,I.T,Largecap
 2026-12-03 09:15,NH,Healthcare,Largecap
 2026-12-03 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 09:15,RAINBOW,Healthcare,Midcap
 2026-12-03 09:15,TARIL,Industrials,Midcap
 2026-12-03 09:15,UNOMINDA,Auto,Largecap
-2026-12-03 09:15,VAML,Metals & Mining,Largecap
 2026-12-03 09:15,VOLTAS,Consumer Discretionary,Largecap
 2026-12-03 09:15,ZENSARTECH,I.T,Midcap
 2026-12-03 09:30,BEL,Aerospace & Defence,Largecap
@@ -2201,6 +2201,7 @@ candle,symbol,sector,cap
 2026-12-03 09:30,GLAXO,Healthcare,Largecap
 2026-12-03 09:30,KIMS,Healthcare,Largecap
 2026-12-03 09:30,MAXHEALTH,Healthcare,Largecap
+2026-12-03 09:30,NETWEB,I.T,Largecap
 2026-12-03 09:30,NH,Healthcare,Largecap
 2026-12-03 09:30,RAINBOW,Healthcare,Midcap
 2026-12-03 09:30,SONACOMS,Auto,Largecap
@@ -2214,6 +2215,7 @@ candle,symbol,sector,cap
 2026-12-03 09:45,HONASA,Services,Midcap
 2026-12-03 09:45,KIMS,Healthcare,Largecap
 2026-12-03 09:45,MAXHEALTH,Healthcare,Largecap
+2026-12-03 09:45,NETWEB,I.T,Largecap
 2026-12-03 09:45,NH,Healthcare,Largecap
 2026-12-03 09:45,RAINBOW,Healthcare,Midcap
 2026-12-03 09:45,SONACOMS,Auto,Largecap
@@ -2229,6 +2231,7 @@ candle,symbol,sector,cap
 2026-12-03 10:00,HONASA,Services,Midcap
 2026-12-03 10:00,KIMS,Healthcare,Largecap
 2026-12-03 10:00,MAXHEALTH,Healthcare,Largecap
+2026-12-03 10:00,NETWEB,I.T,Largecap
 2026-12-03 10:00,NH,Healthcare,Largecap
 2026-12-03 10:00,RAINBOW,Healthcare,Midcap
 2026-12-03 10:00,UNOMINDA,Auto,Largecap
@@ -2240,6 +2243,7 @@ candle,symbol,sector,cap
 2026-12-03 10:15,HONASA,Services,Midcap
 2026-12-03 10:15,KIMS,Healthcare,Largecap
 2026-12-03 10:15,MAXHEALTH,Healthcare,Largecap
+2026-12-03 10:15,NETWEB,I.T,Largecap
 2026-12-03 10:15,NH,Healthcare,Largecap
 2026-12-03 10:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:15,RAINBOW,Healthcare,Midcap
@@ -2254,6 +2258,7 @@ candle,symbol,sector,cap
 2026-12-03 10:30,KIMS,Healthcare,Largecap
 2026-12-03 10:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:30,MEESHO,Transportation,Largecap
+2026-12-03 10:30,NETWEB,I.T,Largecap
 2026-12-03 10:30,NH,Healthcare,Largecap
 2026-12-03 10:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-03 10:30,RAINBOW,Healthcare,Midcap
@@ -2271,6 +2276,7 @@ candle,symbol,sector,cap
 2026-12-03 10:45,KIMS,Healthcare,Largecap
 2026-12-03 10:45,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:45,MEESHO,Transportation,Largecap
+2026-12-03 10:45,NETWEB,I.T,Largecap
 2026-12-03 10:45,NH,Healthcare,Largecap
 2026-12-03 10:45,RAINBOW,Healthcare,Midcap
 2026-12-03 10:45,TATACOMM,Telecom-Service,Largecap
@@ -2287,6 +2293,7 @@ candle,symbol,sector,cap
 2026-12-03 11:00,FSL,I.T,Midcap
 2026-12-03 11:00,MAXHEALTH,Healthcare,Largecap
 2026-12-03 11:00,MEESHO,Transportation,Largecap
+2026-12-03 11:00,NETWEB,I.T,Largecap
 2026-12-03 11:00,NH,Healthcare,Largecap
 2026-12-03 11:00,RAINBOW,Healthcare,Midcap
 2026-12-03 11:00,TATACOMM,Telecom-Service,Largecap
@@ -2302,6 +2309,7 @@ candle,symbol,sector,cap
 2026-12-03 11:15,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 11:15,FORTIS,Healthcare,Largecap
 2026-12-03 11:15,MAXHEALTH,Healthcare,Largecap
+2026-12-03 11:15,NETWEB,I.T,Largecap
 2026-12-03 11:15,NH,Healthcare,Largecap
 2026-12-03 11:15,NYKAA,I.T,Largecap
 2026-12-03 11:15,RAINBOW,Healthcare,Midcap
@@ -2318,6 +2326,7 @@ candle,symbol,sector,cap
 2026-12-03 11:30,FORTIS,Healthcare,Largecap
 2026-12-03 11:30,GILLETTE,FMCG,Largecap
 2026-12-03 11:30,MAXHEALTH,Healthcare,Largecap
+2026-12-03 11:30,NETWEB,I.T,Largecap
 2026-12-03 11:30,NH,Healthcare,Largecap
 2026-12-03 11:30,NYKAA,I.T,Largecap
 2026-12-03 11:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
@@ -2330,6 +2339,7 @@ candle,symbol,sector,cap
 2026-12-03 11:45,FORTIS,Healthcare,Largecap
 2026-12-03 11:45,FSL,I.T,Midcap
 2026-12-03 11:45,GILLETTE,FMCG,Largecap
+2026-12-03 11:45,NETWEB,I.T,Largecap
 2026-12-03 11:45,NH,Healthcare,Largecap
 2026-12-03 11:45,NYKAA,I.T,Largecap
 2026-12-03 11:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
@@ -2341,6 +2351,7 @@ candle,symbol,sector,cap
 2026-12-03 12:00,FORTIS,Healthcare,Largecap
 2026-12-03 12:00,GILLETTE,FMCG,Largecap
 2026-12-03 12:00,KAJARIACER,Building Materials,Midcap
+2026-12-03 12:00,NETWEB,I.T,Largecap
 2026-12-03 12:00,NH,Healthcare,Largecap
 2026-12-03 12:00,NYKAA,I.T,Largecap
 2026-12-03 12:00,TATACOMM,Telecom-Service,Largecap
@@ -2351,6 +2362,7 @@ candle,symbol,sector,cap
 2026-12-03 12:15,FORTIS,Healthcare,Largecap
 2026-12-03 12:15,GILLETTE,FMCG,Largecap
 2026-12-03 12:15,KAJARIACER,Building Materials,Midcap
+2026-12-03 12:15,NETWEB,I.T,Largecap
 2026-12-03 12:15,NH,Healthcare,Largecap
 2026-12-03 12:15,NYKAA,I.T,Largecap
 2026-12-03 12:15,TATACOMM,Telecom-Service,Largecap
@@ -2367,19 +2379,15 @@ candle,symbol,sector,cap
 2026-12-03 13:00,MEDANTA,Healthcare,Largecap
 2026-12-03 13:00,NYKAA,I.T,Largecap
 2026-12-03 13:00,SRF,Chemicals,Largecap
-2026-12-03 13:00,TATACOMM,Telecom-Service,Largecap
 2026-12-03 13:15,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:15,GILLETTE,FMCG,Largecap
-2026-12-03 13:15,IGIL,Miscellaneous,Largecap
 2026-12-03 13:15,MEDANTA,Healthcare,Largecap
 2026-12-03 13:15,NYKAA,I.T,Largecap
 2026-12-03 13:15,SRF,Chemicals,Largecap
 2026-12-03 13:30,AEGISLOG,Services,Largecap
-2026-12-03 13:30,ANURAS,Chemicals,Midcap
 2026-12-03 13:30,BERGEPAINT,Building Materials,Largecap
+2026-12-03 13:30,GILLETTE,FMCG,Largecap
 2026-12-03 13:30,GLAXO,Healthcare,Largecap
-2026-12-03 13:30,IGIL,Miscellaneous,Largecap
-2026-12-03 13:30,KAJARIACER,Building Materials,Midcap
 2026-12-03 13:30,MEDANTA,Healthcare,Largecap
 2026-12-03 13:30,NYKAA,I.T,Largecap
 2026-12-03 13:30,SRF,Chemicals,Largecap
