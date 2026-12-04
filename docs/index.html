@@ -91,6 +91,7 @@
     <button id="t-all" onclick="setTab('all')">All</button>
     <button id="t-tl" onclick="setTab('tl')">Timeline</button>
     <button id="t-mo" onclick="setTab('mo')">Momentum</button>
+    <button id="t-sc" onclick="setTab('sc')">Score</button>
     <button id="t-pp" onclick="setTab('pp')">Paper</button>
   </div>
   <select id="days" onchange="render()">
@@ -153,7 +154,7 @@ function view() {
 
 function setTab(t) {
   TAB = t;
-  ['now','all','tl','mo','pp'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
+  ['now','all','tl','mo','sc','pp'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
   render();
 }
 const stat = (b, s) => '<div class="stat"><b>' + b + '</b><span>' + s + '</span></div>';
@@ -178,6 +179,7 @@ function render() {
 
   let list = (TAB === 'now' ? active : d.stocks).filter(s => !q || s.s.includes(q) || (s.name + ' ' + s.sector).toUpperCase().includes(q));
   if (TAB === 'tl') { v.innerHTML = timeline(d, list); const b = document.getElementById('tlbox'); b.scrollLeft = b.scrollWidth; return; }
+  if (TAB === 'sc') { v.innerHTML = scoreView(q); return; }
   if (TAB === 'mo') { v.innerHTML = momentum(d, list); ['mobox1', 'mobox2'].forEach(id => { const b = document.getElementById(id); if (b) b.scrollLeft = b.scrollWidth; }); return; }
   if (TAB === 'now') list.sort((a,b) => b.cur - a.cur || b.total - a.total);
   else list.sort((a,b) => b.total - a.total || b.longest - a.longest);
@@ -208,6 +210,52 @@ function windowed(d, list, from, to) {
     out.push({ ...s, runs, total, cur, live: s.active && to === d.candles.length });
   }
   return { candles, stocks: out };
+}
+
+// Momentum score (0-100), always computed on the last 5 trading days (ignores the day filter)
+function scoreData() {
+  const allC = RAW.candles || [];
+  if (!allC.length) return { day: '', rows: [] };
+  const dates = [...new Set(allC.map(c => c.slice(0, 10)))];
+  const last5 = new Set(dates.slice(-5)), day = dates[dates.length - 1];
+  const n = allC.length, rows = [];
+  for (const s of RAW.stocks || []) {
+    const on = new Array(n).fill(false);
+    for (const [st, len] of s.runs) for (let i = st; i < st + len && i < n; i++) on[i] = true;
+    const daysOn = new Set(), todayOn = [];
+    allC.forEach((c, i) => { if (on[i] && last5.has(c.slice(0, 10))) daysOn.add(c.slice(0, 10)); if (c.slice(0, 10) === day) todayOn.push(on[i]); });
+    const today = todayOn.filter(Boolean).length;
+    if (!today) continue;
+    let streak = 0; for (let k = n - 1; k >= 0 && on[k]; k--) streak++;
+    const chg = (s.chg != null && s.priceTime && s.priceTime.slice(0, 10) === day) ? +s.chg : null;
+    const pS = Math.min(streak / 12, 1) * 40, pT = Math.min(today / 25, 1) * 25, pD = Math.min(daysOn.size / 5, 1) * 20;
+    const pC = chg == null ? 0 : Math.max(-1, Math.min(chg / 5, 1)) * 15;
+    rows.push({ ...s, streak, today, days: daysOn.size, chgToday: chg, todayOn,
+      score: Math.round(pS + pT + pD + pC), parts: [pS, pT, pD, pC].map(x => Math.round(x)) });
+  }
+  rows.sort((a, b) => b.score - a.score || b.streak - a.streak);
+  return { day, rows };
+}
+
+function scoreView(q) {
+  const { day, rows } = scoreData();
+  const list = rows.filter(s => !q || s.s.includes(q) || (s.name + ' ' + s.sector).toUpperCase().includes(q));
+  if (!list.length) return '<div class="empty">No stock in the scan today yet.</div>';
+  let h = '<div class="sect">Top momentum · ' + fmtC(day + ' 00:00').slice(0, 6) + '<small>' + list.length + ' stocks</small></div><div class="list">';
+  h += list.map((s, i) => {
+    const col = s.score >= 70 ? '#16a34a' : s.score >= 45 ? '#65a30d' : s.score >= 25 ? '#ca8a04' : '#94a3b8';
+    const spark = s.todayOn.map(x => '<i' + (x ? ' class="on"' : '') + '></i>').join('');
+    return '<div class="row"><div class="top"><div><div class="sym"><a href="https://www.tradingview.com/chart/?symbol=NSE:' + encodeURIComponent(s.s) + '" target="_blank">' + (i + 1) + '. ' + esc(s.s) + '</a></div><div class="nm">' + esc(s.sector) + ' · ' + esc(s.cap) + '</div></div>' +
+      '<div style="text-align:right"><div style="font-size:22px;font-weight:800;color:' + col + '">' + s.score + '</div><div class="nm">score</div></div></div>' +
+      '<div class="meter"><i style="width:' + s.score + '%;background:' + col + '"></i></div>' +
+      '<div class="tags">' + (s.active ? '<span class="live">● live</span>' : '<span>not in scan now</span>') +
+      '<span class="tag">Streak ' + s.streak + ' (+' + s.parts[0] + ')</span><span>Today ' + s.today + ' (+' + s.parts[1] + ')</span>' +
+      '<span>Days ' + s.days + '/5 (+' + s.parts[2] + ')</span>' +
+      '<span>' + (s.chgToday == null ? '% chg – (0)' : pc(s.chgToday) + ' (' + (s.parts[3] >= 0 ? '+' : '') + s.parts[3] + ')') + '</span></div>' +
+      '<div class="spark" title="today\'s candles">' + spark + '</div></div>';
+  }).join('');
+  h += '</div><div class="note">Score out of 100 = current streak (max 40, full at 12 candles in a row) + candles in scan today (max 25) + days present in the last 5 trading days (max 20) + today\'s % change (max ±15, full at ±5%). % change is known only for stocks in the live scan; otherwise it counts 0. Bars below = today\'s 25 candles.</div>';
+  return h;
 }
 
 function momentum(d, list) {
