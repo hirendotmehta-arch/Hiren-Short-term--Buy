@@ -21,7 +21,7 @@
 "chg": 2,
 "close": 1399.8,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 11:36"
+"time": "2026-12-04 11:51"
 },
 "ANURAS": {
 "chg": 0.36,
@@ -72,16 +72,16 @@
 "time": "2026-12-04 11:46"
 },
 "BANKBARODA": {
-"chg": 2.38,
-"close": 283.45,
+"chg": 2.47,
+"close": 283.7,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 11:46"
+"time": "2026-12-04 11:51"
 },
 "BANKINDIA": {
-"chg": 4.55,
-"close": 168.3,
+"chg": 4.27,
+"close": 167.85,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 11:46"
+"time": "2026-12-04 11:51"
 },
 "BBOX": {
 "chg": 4.08,
@@ -306,10 +306,10 @@
 "time": "2026-12-03 08:51"
 },
 "INOXINDIA": {
-"chg": 5.52,
-"close": 2364.2,
+"chg": 5.06,
+"close": 2354,
 "name": "Inox India Ltd",
-"time": "2026-12-04 11:46"
+"time": "2026-12-04 11:51"
 },
 "ITI": {
 "chg": 1.98,
