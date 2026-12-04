@@ -2498,7 +2498,6 @@ candle,symbol,sector,cap
 2026-12-04 09:15,GROWW,Financials,Largecap
 2026-12-04 09:15,KOTAKBANK,Bank,Largecap
 2026-12-04 09:15,PETRONET,Energy,Largecap
-2026-12-04 09:15,RAINBOW,Healthcare,Midcap
 2026-12-04 09:15,VIJAYA,Healthcare,Midcap
 2026-12-04 09:30,AEGISLOG,Services,Largecap
 2026-12-04 09:30,AUROPHARMA,Healthcare,Largecap
@@ -2512,7 +2511,6 @@ candle,symbol,sector,cap
 2026-12-04 09:30,KOTAKBANK,Bank,Largecap
 2026-12-04 09:30,MANKIND,Healthcare,Largecap
 2026-12-04 09:30,PETRONET,Energy,Largecap
-2026-12-04 09:30,RAINBOW,Healthcare,Midcap
 2026-12-04 09:30,VIJAYA,Healthcare,Midcap
 2026-12-04 09:45,AUROPHARMA,Healthcare,Largecap
 2026-12-04 09:45,AXISBANK,Bank,Largecap
@@ -2523,9 +2521,7 @@ candle,symbol,sector,cap
 2026-12-04 09:45,GROWW,Financials,Largecap
 2026-12-04 09:45,HONASA,Services,Midcap
 2026-12-04 09:45,KOTAKBANK,Bank,Largecap
-2026-12-04 09:45,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-04 09:45,PETRONET,Energy,Largecap
-2026-12-04 09:45,RAINBOW,Healthcare,Midcap
 2026-12-04 10:00,AEGISLOG,Services,Largecap
 2026-12-04 10:00,AUROPHARMA,Healthcare,Largecap
 2026-12-04 10:00,AXISBANK,Bank,Largecap
@@ -2537,9 +2533,8 @@ candle,symbol,sector,cap
 2026-12-04 10:00,GILLETTE,FMCG,Largecap
 2026-12-04 10:00,GROWW,Financials,Largecap
 2026-12-04 10:00,KOTAKBANK,Bank,Largecap
-2026-12-04 10:00,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-04 10:00,PETRONET,Energy,Largecap
-2026-12-04 10:00,RBLBANK,Bank,Largecap
+2026-12-04 10:00,SANSERA,Auto,Largecap
 2026-12-04 10:15,AEGISLOG,Services,Largecap
 2026-12-04 10:15,AUROPHARMA,Healthcare,Largecap
 2026-12-04 10:15,AXISBANK,Bank,Largecap
@@ -2549,5 +2544,4 @@ candle,symbol,sector,cap
 2026-12-04 10:15,GILLETTE,FMCG,Largecap
 2026-12-04 10:15,GROWW,Financials,Largecap
 2026-12-04 10:15,KOTAKBANK,Bank,Largecap
-2026-12-04 10:15,MAZDOCK,Aerospace & Defence,Largecap
-2026-12-04 10:15,RBLBANK,Bank,Largecap
+2026-12-04 10:15,SANSERA,Auto,Largecap
