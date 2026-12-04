@@ -60,10 +60,10 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.55,
-"close": 1457.5,
+"chg": 3.6,
+"close": 1458.1,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 12:26"
+"time": "2026-12-04 12:31"
 },
 "BALRAMCHIN": {
 "chg": 7.02,
@@ -72,16 +72,16 @@
 "time": "2026-12-04 11:46"
 },
 "BANKBARODA": {
-"chg": 2.33,
-"close": 283.3,
+"chg": 2.56,
+"close": 283.95,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 11:56"
+"time": "2026-12-04 12:31"
 },
 "BANKINDIA": {
-"chg": 4.21,
-"close": 167.75,
+"chg": 4.42,
+"close": 168.09,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 12:16"
+"time": "2026-12-04 12:31"
 },
 "BBOX": {
 "chg": 4.08,
@@ -264,10 +264,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 2.33,
-"close": 234.91,
+"chg": 2.43,
+"close": 235.15,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 12:26"
+"time": "2026-12-04 12:31"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -498,10 +498,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 2.76,
-"close": 400.75,
+"chg": 3.13,
+"close": 402.2,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 12:26"
+"time": "2026-12-04 12:31"
 },
 "SANSERA": {
 "chg": 2.33,
