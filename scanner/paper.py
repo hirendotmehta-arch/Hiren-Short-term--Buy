@@ -7,6 +7,8 @@ Rules are evaluated once per COMPLETED 15-min candle, so there is no in-candle f
   * out_after   : exit after the stock was out of the scan this many candles in a row
   * last_entry  : (optional) no new entries on signal candles after this time
   * square_off  : (optional) exit everything when this candle completes (intraday only)
+  * mode live1  : decide on every 1-minute screener check instead of candle closes
+  * entry_from / entry_until : (live strategies) only open new positions between these times
 Buy = floor(capital_per_trade / price) shares.
 Free Chartink data is 5 min delayed, so:
   * a candle is judged only once it is complete in the delayed data (close + 6 min)
@@ -237,7 +239,8 @@ def process(ck, bt, now, cfg, live_syms=None, candles=True, fill_all=False):
             for sym, t in held.items():
                 if t["status"] == "OPEN" and cnt["out"].get(sym, 0) >= int(strat.get("out_after", 1)):
                     t.update(exit_candle=lbl_now, signal_time=now_full, status="PENDING_SELL")
-            if m >= 15 * 60 + 30:
+            hm = now.strftime("%H:%M")
+            if m >= 15 * 60 + 30 or hm < strat.get("entry_from", "09:15") or hm > strat.get("entry_until", "15:30"):
                 continue
             for sym in live_syms:
                 if sym in held:

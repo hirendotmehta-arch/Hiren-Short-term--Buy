@@ -35,6 +35,16 @@
         "confirm": 2,
         "out_after": 2,
         "start": "2026-12-04 09:15"
+      },
+      {
+        "id": "N",
+        "name": "N · 1-min checks: buy after 5 checks in a row, sell after 5 out; new buys only 10:30–15:00",
+        "mode": "live1",
+        "confirm": 5,
+        "out_after": 5,
+        "entry_from": "10:30",
+        "entry_until": "15:00",
+        "start": "2026-12-07 09:15"
       }
     ],
     "data_delay_min": 5,
