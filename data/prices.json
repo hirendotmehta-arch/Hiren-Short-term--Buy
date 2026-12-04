@@ -60,28 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.46,
-"close": 1456.2,
+"chg": 3.67,
+"close": 1459.1,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 11:11"
+"time": "2026-12-04 11:16"
 },
 "BALRAMCHIN": {
-"chg": 7.22,
-"close": 723,
+"chg": 7.1,
+"close": 722.2,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 11:11"
+"time": "2026-12-04 11:16"
 },
 "BANKBARODA": {
-"chg": 2.2,
-"close": 282.95,
+"chg": 2.58,
+"close": 284,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 11:11"
+"time": "2026-12-04 11:16"
 },
 "BANKINDIA": {
-"chg": 3.9,
-"close": 167.26,
+"chg": 4.18,
+"close": 167.71,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 11:11"
+"time": "2026-12-04 11:16"
 },
 "BBOX": {
 "chg": 4.08,
@@ -276,10 +276,10 @@
 "time": "2026-12-04 10:06"
 },
 "ICICIBANK": {
-"chg": 1.21,
-"close": 1662.8,
+"chg": 1.33,
+"close": 1664.9,
 "name": "Icici Bank Limited",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:16"
 },
 "IEX": {
 "chg": 2.87,
@@ -300,10 +300,10 @@
 "time": "2026-12-03 08:51"
 },
 "INOXINDIA": {
-"chg": 4.76,
-"close": 2347.2,
+"chg": 4.84,
+"close": 2349,
 "name": "Inox India Ltd",
-"time": "2026-12-04 11:11"
+"time": "2026-12-04 11:16"
 },
 "ITI": {
 "chg": 1.98,
@@ -336,10 +336,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.82,
-"close": 531.95,
+"chg": 2.96,
+"close": 532.65,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 11:11"
+"time": "2026-12-04 11:16"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -480,10 +480,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 2.56,
-"close": 400,
+"chg": 2.4,
+"close": 399.35,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:16"
 },
 "SANSERA": {
 "chg": 2.33,
