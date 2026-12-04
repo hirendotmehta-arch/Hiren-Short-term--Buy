@@ -24,10 +24,10 @@
 "time": "2026-12-04 11:51"
 },
 "ANURAS": {
-"chg": 0.6,
-"close": 1383.3,
+"chg": 0.89,
+"close": 1387.3,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "APOLLOHOSP": {
 "chg": 0.04,
@@ -42,10 +42,10 @@
 "time": "2026-12-04 09:36"
 },
 "ASTERDM": {
-"chg": 0.22,
-"close": 774.65,
+"chg": 0.23,
+"close": 774.7,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -75,7 +75,7 @@
 "chg": 4.14,
 "close": 288.3,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "BANKINDIA": {
 "chg": 4.42,
@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.47,
-"close": 1470.9,
+"chg": 0.5,
+"close": 1471.3,
 "name": "Cipla Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -234,10 +234,16 @@
 "time": "2026-12-04 09:41"
 },
 "FSL": {
-"chg": 1.81,
-"close": 292.85,
+"chg": 1.79,
+"close": 292.8,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
+},
+"GAIL": {
+"chg": 0.67,
+"close": 191.23,
+"name": "Gail (india) Limited",
+"time": "2026-12-04 14:56"
 },
 "GILLETTE": {
 "chg": 2.2,
@@ -252,10 +258,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.49,
-"close": 3005,
+"chg": 2.53,
+"close": 3006.1,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -264,10 +270,10 @@
 "time": "2026-12-04 11:26"
 },
 "GPIL": {
-"chg": 0.37,
-"close": 216.3,
+"chg": 0.62,
+"close": 216.83,
 "name": "Godawari Power And Ispat Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -330,10 +336,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.8,
-"close": 377.9,
+"chg": 0.79,
+"close": 377.85,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -348,10 +354,10 @@
 "time": "2026-12-03 15:26"
 },
 "KFINTECH": {
-"chg": 2.3,
-"close": 977.9,
+"chg": 2.47,
+"close": 979.6,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "KIMS": {
 "chg": 3.53,
@@ -468,10 +474,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 2.23,
-"close": 341.2,
+"chg": 2.34,
+"close": 341.55,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "PGEL": {
 "chg": 2.44,
@@ -486,10 +492,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 0.12,
-"close": 1206.4,
+"chg": 0.21,
+"close": 1207.5,
 "name": "PB Fintech Ltd",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -552,10 +558,10 @@
 "time": "2026-12-03 14:36"
 },
 "TATACHEM": {
-"chg": 6.72,
-"close": 700.75,
+"chg": 7.34,
+"close": 704.85,
 "name": "Tata Chemicals Limited",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "TATACOMM": {
 "chg": 2.75,
@@ -588,10 +594,10 @@
 "time": "2026-12-03 11:46"
 },
 "VIJAYA": {
-"chg": 1.92,
-"close": 1629.1,
+"chg": 1.91,
+"close": 1629,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-04 14:51"
+"time": "2026-12-04 14:56"
 },
 "VOLTAS": {
 "chg": 3.9,
