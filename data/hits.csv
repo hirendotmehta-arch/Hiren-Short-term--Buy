@@ -737,7 +737,7 @@ candle,symbol,sector,cap
 2026-11-26 11:30,POWERINDIA,Industrials,Largecap
 2026-11-26 11:30,PRESTIGE,Realty,Largecap
 2026-11-26 11:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2026-11-26 11:45,BRIGADE,Realty,Largecap
+2026-11-26 11:45,BRIGADE,Realty,Midcap
 2026-11-26 11:45,BRITANNIA,FMCG,Largecap
 2026-11-26 11:45,CUPID,FMCG,Largecap
 2026-11-26 11:45,ENDURANCE,Auto,Largecap
@@ -775,7 +775,7 @@ candle,symbol,sector,cap
 2026-11-26 12:15,ABREL,Realty,Midcap
 2026-11-26 12:15,ANANDRATHI,Financials,Largecap
 2026-11-26 12:15,BAJAJHLDNG,Financials,Largecap
-2026-11-26 12:15,BRIGADE,Realty,Largecap
+2026-11-26 12:15,BRIGADE,Realty,Midcap
 2026-11-26 12:15,BSE,Financials,Largecap
 2026-11-26 12:15,CAMS,Financials,Midcap
 2026-11-26 12:15,CUPID,FMCG,Largecap
@@ -794,7 +794,7 @@ candle,symbol,sector,cap
 2026-11-26 12:30,ABREL,Realty,Midcap
 2026-11-26 12:30,ANANDRATHI,Financials,Largecap
 2026-11-26 12:30,BAJAJHLDNG,Financials,Largecap
-2026-11-26 12:30,BRIGADE,Realty,Largecap
+2026-11-26 12:30,BRIGADE,Realty,Midcap
 2026-11-26 12:30,ENDURANCE,Auto,Largecap
 2026-11-26 12:30,GLAXO,Healthcare,Largecap
 2026-11-26 12:30,MARICO,FMCG,Largecap
@@ -806,7 +806,7 @@ candle,symbol,sector,cap
 2026-11-26 12:45,ABBOTINDIA,Healthcare,Largecap
 2026-11-26 12:45,ANANDRATHI,Financials,Largecap
 2026-11-26 12:45,BAJAJHLDNG,Financials,Largecap
-2026-11-26 12:45,BRIGADE,Realty,Largecap
+2026-11-26 12:45,BRIGADE,Realty,Midcap
 2026-11-26 12:45,CAMS,Financials,Midcap
 2026-11-26 12:45,DOMS,Miscellaneous,Midcap
 2026-11-26 12:45,GLAXO,Healthcare,Largecap
@@ -821,7 +821,7 @@ candle,symbol,sector,cap
 2026-11-26 13:00,ABBOTINDIA,Healthcare,Largecap
 2026-11-26 13:00,ANANDRATHI,Financials,Largecap
 2026-11-26 13:00,BAJAJHLDNG,Financials,Largecap
-2026-11-26 13:00,BRIGADE,Realty,Largecap
+2026-11-26 13:00,BRIGADE,Realty,Midcap
 2026-11-26 13:00,DOMS,Miscellaneous,Midcap
 2026-11-26 13:00,HEGAM,Power & Utilities,Midcap
 2026-11-26 13:00,KAJARIACER,Building Materials,Midcap
@@ -832,7 +832,7 @@ candle,symbol,sector,cap
 2026-11-26 13:15,ABBOTINDIA,Healthcare,Largecap
 2026-11-26 13:15,ANANDRATHI,Financials,Largecap
 2026-11-26 13:15,BAJAJHLDNG,Financials,Largecap
-2026-11-26 13:15,BRIGADE,Realty,Largecap
+2026-11-26 13:15,BRIGADE,Realty,Midcap
 2026-11-26 13:15,DOMS,Miscellaneous,Midcap
 2026-11-26 13:15,GLAXO,Healthcare,Largecap
 2026-11-26 13:15,HEGAM,Power & Utilities,Midcap
@@ -864,7 +864,7 @@ candle,symbol,sector,cap
 2026-11-26 13:45,SOBHA,Realty,Midcap
 2026-11-26 14:00,ABDL,FMCG,Largecap
 2026-11-26 14:00,BAJAJHLDNG,Financials,Largecap
-2026-11-26 14:00,BRIGADE,Realty,Largecap
+2026-11-26 14:00,BRIGADE,Realty,Midcap
 2026-11-26 14:00,DOMS,Miscellaneous,Midcap
 2026-11-26 14:00,GODREJPROP,Realty,Largecap
 2026-11-26 14:00,HCLTECH,I.T,Largecap
@@ -873,7 +873,7 @@ candle,symbol,sector,cap
 2026-11-26 14:00,SOBHA,Realty,Midcap
 2026-11-26 14:15,ANGELONE,Financials,Largecap
 2026-11-26 14:15,BAJAJHLDNG,Financials,Largecap
-2026-11-26 14:15,BRIGADE,Realty,Largecap
+2026-11-26 14:15,BRIGADE,Realty,Midcap
 2026-11-26 14:15,GODREJPROP,Realty,Largecap
 2026-11-26 14:15,HCLTECH,I.T,Largecap
 2026-11-26 14:15,LODHA,Realty,Largecap
@@ -887,7 +887,7 @@ candle,symbol,sector,cap
 2026-11-26 14:30,ABDL,FMCG,Largecap
 2026-11-26 14:30,ANGELONE,Financials,Largecap
 2026-11-26 14:30,BAJAJHLDNG,Financials,Largecap
-2026-11-26 14:30,BRIGADE,Realty,Largecap
+2026-11-26 14:30,BRIGADE,Realty,Midcap
 2026-11-26 14:30,GLAND,Healthcare,Largecap
 2026-11-26 14:30,GODREJPROP,Realty,Largecap
 2026-11-26 14:30,HCLTECH,I.T,Largecap
@@ -1800,7 +1800,7 @@ candle,symbol,sector,cap
 2026-12-01 10:00,MTARTECH,Aerospace & Defence,Largecap
 2026-12-01 10:00,NHPC,Power & Utilities,Largecap
 2026-12-01 10:00,NUVAMA,Financials,Largecap
-2026-12-01 10:00,PINELABS,I.T,Midcap
+2026-12-01 10:00,PINELABS,I.T,Largecap
 2026-12-01 10:00,POWERINDIA,Industrials,Largecap
 2026-12-01 10:00,PWL,Services,Largecap
 2026-12-01 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -1999,7 +1999,7 @@ candle,symbol,sector,cap
 2026-12-01 13:00,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:00,KOTAKBANK,Bank,Largecap
 2026-12-01 13:00,LUPIN,Healthcare,Largecap
-2026-12-01 13:00,PINELABS,I.T,Midcap
+2026-12-01 13:00,PINELABS,I.T,Largecap
 2026-12-01 13:00,POWERINDIA,Industrials,Largecap
 2026-12-01 13:15,BBOX,I.T,Midcap
 2026-12-01 13:15,BHARATCOAL,Metals & Mining,Midcap
@@ -2007,26 +2007,26 @@ candle,symbol,sector,cap
 2026-12-01 13:15,FRACTAL,I.T,Midcap
 2026-12-01 13:15,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:15,KOTAKBANK,Bank,Largecap
-2026-12-01 13:15,PINELABS,I.T,Midcap
+2026-12-01 13:15,PINELABS,I.T,Largecap
 2026-12-01 13:15,POWERINDIA,Industrials,Largecap
 2026-12-01 13:30,BHARATCOAL,Metals & Mining,Midcap
 2026-12-01 13:30,BHEL,Industrials,Largecap
 2026-12-01 13:30,GAIL,Energy,Largecap
 2026-12-01 13:30,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:30,KOTAKBANK,Bank,Largecap
-2026-12-01 13:30,PINELABS,I.T,Midcap
+2026-12-01 13:30,PINELABS,I.T,Largecap
 2026-12-01 13:30,ZENTEC,Aerospace & Defence,Midcap
 2026-12-01 13:45,BHEL,Industrials,Largecap
 2026-12-01 13:45,FRACTAL,I.T,Midcap
 2026-12-01 13:45,GAIL,Energy,Largecap
 2026-12-01 13:45,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:45,KOTAKBANK,Bank,Largecap
-2026-12-01 13:45,PINELABS,I.T,Midcap
+2026-12-01 13:45,PINELABS,I.T,Largecap
 2026-12-01 13:45,ZENTEC,Aerospace & Defence,Midcap
 2026-12-01 14:00,FRACTAL,I.T,Midcap
 2026-12-01 14:00,GAIL,Energy,Largecap
 2026-12-01 14:00,KOTAKBANK,Bank,Largecap
-2026-12-01 14:00,PINELABS,I.T,Midcap
+2026-12-01 14:00,PINELABS,I.T,Largecap
 2026-12-01 14:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-01 14:15,BHEL,Industrials,Largecap
 2026-12-01 14:15,BIOCON,Healthcare,Largecap
@@ -2183,6 +2183,7 @@ candle,symbol,sector,cap
 2026-12-03 09:15,CYIENT,I.T,Midcap
 2026-12-03 09:15,ENRIN,Industrials,Largecap
 2026-12-03 09:15,GLAXO,Healthcare,Largecap
+2026-12-03 09:15,ITI,Aerospace & Defence,Largecap
 2026-12-03 09:15,KIMS,Healthcare,Largecap
 2026-12-03 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-03 09:15,NETWEB,I.T,Largecap
@@ -2254,7 +2255,7 @@ candle,symbol,sector,cap
 2026-12-03 10:30,CYIENT,I.T,Midcap
 2026-12-03 10:30,ENRIN,Industrials,Largecap
 2026-12-03 10:30,FLUOROCHEM,Chemicals,Largecap
-2026-12-03 10:30,FSL,I.T,Midcap
+2026-12-03 10:30,FSL,I.T,Largecap
 2026-12-03 10:30,KIMS,Healthcare,Largecap
 2026-12-03 10:30,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:30,MEESHO,Transportation,Largecap
@@ -2273,7 +2274,7 @@ candle,symbol,sector,cap
 2026-12-03 10:45,ENRIN,Industrials,Largecap
 2026-12-03 10:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 10:45,FORTIS,Healthcare,Largecap
-2026-12-03 10:45,FSL,I.T,Midcap
+2026-12-03 10:45,FSL,I.T,Largecap
 2026-12-03 10:45,KIMS,Healthcare,Largecap
 2026-12-03 10:45,MAXHEALTH,Healthcare,Largecap
 2026-12-03 10:45,MEESHO,Transportation,Largecap
@@ -2292,7 +2293,7 @@ candle,symbol,sector,cap
 2026-12-03 11:00,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-03 11:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-03 11:00,FORTIS,Healthcare,Largecap
-2026-12-03 11:00,FSL,I.T,Midcap
+2026-12-03 11:00,FSL,I.T,Largecap
 2026-12-03 11:00,MAXHEALTH,Healthcare,Largecap
 2026-12-03 11:00,MEESHO,Transportation,Largecap
 2026-12-03 11:00,NETWEB,I.T,Largecap
@@ -2341,7 +2342,7 @@ candle,symbol,sector,cap
 2026-12-03 11:45,CYIENT,I.T,Midcap
 2026-12-03 11:45,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-03 11:45,FORTIS,Healthcare,Largecap
-2026-12-03 11:45,FSL,I.T,Midcap
+2026-12-03 11:45,FSL,I.T,Largecap
 2026-12-03 11:45,GILLETTE,FMCG,Largecap
 2026-12-03 11:45,NETWEB,I.T,Largecap
 2026-12-03 11:45,NH,Healthcare,Largecap
@@ -2404,6 +2405,7 @@ candle,symbol,sector,cap
 2026-12-03 13:30,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:30,BIOCON,Healthcare,Largecap
 2026-12-03 13:30,GLAXO,Healthcare,Largecap
+2026-12-03 13:30,ITI,Aerospace & Defence,Largecap
 2026-12-03 13:30,JKTYRE,Auto,Midcap
 2026-12-03 13:30,KAJARIACER,Building Materials,Midcap
 2026-12-03 13:30,MEDANTA,Healthcare,Largecap
@@ -2414,6 +2416,7 @@ candle,symbol,sector,cap
 2026-12-03 13:45,BERGEPAINT,Building Materials,Largecap
 2026-12-03 13:45,BIOCON,Healthcare,Largecap
 2026-12-03 13:45,GLAXO,Healthcare,Largecap
+2026-12-03 13:45,ITI,Aerospace & Defence,Largecap
 2026-12-03 13:45,JKTYRE,Auto,Midcap
 2026-12-03 13:45,MEDANTA,Healthcare,Largecap
 2026-12-03 13:45,NYKAA,I.T,Largecap
@@ -2432,7 +2435,6 @@ candle,symbol,sector,cap
 2026-12-03 14:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 14:15,ASTERDM,Healthcare,Largecap
 2026-12-03 14:15,AUROPHARMA,Healthcare,Largecap
-2026-12-03 14:15,BERGEPAINT,Building Materials,Largecap
 2026-12-03 14:15,BIOCON,Healthcare,Largecap
 2026-12-03 14:15,DRREDDY,Healthcare,Largecap
 2026-12-03 14:15,FORTIS,Healthcare,Largecap
@@ -2440,12 +2442,10 @@ candle,symbol,sector,cap
 2026-12-03 14:15,GPIL,Metals & Mining,Midcap
 2026-12-03 14:15,IGIL,Miscellaneous,Largecap
 2026-12-03 14:15,MARICO,FMCG,Largecap
-2026-12-03 14:15,MEDANTA,Healthcare,Largecap
 2026-12-03 14:15,NEULANDLAB,Healthcare,Largecap
 2026-12-03 14:15,RAINBOW,Healthcare,Midcap
 2026-12-03 14:30,ASTERDM,Healthcare,Largecap
 2026-12-03 14:30,AUROPHARMA,Healthcare,Largecap
-2026-12-03 14:30,BERGEPAINT,Building Materials,Largecap
 2026-12-03 14:30,BIOCON,Healthcare,Largecap
 2026-12-03 14:30,DRREDDY,Healthcare,Largecap
 2026-12-03 14:30,FORTIS,Healthcare,Largecap
@@ -2453,26 +2453,23 @@ candle,symbol,sector,cap
 2026-12-03 14:30,GPIL,Metals & Mining,Midcap
 2026-12-03 14:30,IGIL,Miscellaneous,Largecap
 2026-12-03 14:30,MARICO,FMCG,Largecap
-2026-12-03 14:30,MEDANTA,Healthcare,Largecap
 2026-12-03 14:30,NEULANDLAB,Healthcare,Largecap
 2026-12-03 14:45,ABBOTINDIA,Healthcare,Largecap
 2026-12-03 14:45,ASTERDM,Healthcare,Largecap
 2026-12-03 14:45,AUROPHARMA,Healthcare,Largecap
-2026-12-03 14:45,BERGEPAINT,Building Materials,Largecap
 2026-12-03 14:45,BIOCON,Healthcare,Largecap
 2026-12-03 14:45,FORTIS,Healthcare,Largecap
 2026-12-03 14:45,GLAXO,Healthcare,Largecap
 2026-12-03 14:45,GPIL,Metals & Mining,Midcap
 2026-12-03 14:45,GROWW,Financials,Largecap
 2026-12-03 14:45,MARICO,FMCG,Largecap
-2026-12-03 14:45,MEDANTA,Healthcare,Largecap
 2026-12-03 14:45,NEULANDLAB,Healthcare,Largecap
 2026-12-03 15:00,ABBOTINDIA,Healthcare,Largecap
 2026-12-03 15:00,ABREL,Realty,Midcap
+2026-12-03 15:00,ANURAS,Chemicals,Midcap
 2026-12-03 15:00,APOLLOHOSP,Healthcare,Largecap
 2026-12-03 15:00,ASTERDM,Healthcare,Largecap
 2026-12-03 15:00,AUROPHARMA,Healthcare,Largecap
-2026-12-03 15:00,BERGEPAINT,Building Materials,Largecap
 2026-12-03 15:00,BIOCON,Healthcare,Largecap
 2026-12-03 15:00,BLS,I.T,Midcap
 2026-12-03 15:00,FORTIS,Healthcare,Largecap
@@ -2481,12 +2478,11 @@ candle,symbol,sector,cap
 2026-12-03 15:00,GROWW,Financials,Largecap
 2026-12-03 15:00,MARICO,FMCG,Largecap
 2026-12-03 15:00,MAXHEALTH,Healthcare,Largecap
-2026-12-03 15:00,MEDANTA,Healthcare,Largecap
 2026-12-03 15:15,ABREL,Realty,Midcap
-2026-12-03 15:15,BERGEPAINT,Building Materials,Largecap
+2026-12-03 15:15,ANURAS,Chemicals,Midcap
 2026-12-03 15:15,BLS,I.T,Midcap
 2026-12-03 15:15,GLAXO,Healthcare,Largecap
+2026-12-03 15:15,GPIL,Metals & Mining,Midcap
 2026-12-03 15:15,GROWW,Financials,Largecap
-2026-12-03 15:15,HONASA,Services,Midcap
-2026-12-03 15:15,MEDANTA,Healthcare,Largecap
+2026-12-03 15:15,IGIL,Miscellaneous,Largecap
 2026-12-03 15:15,RAINBOW,Healthcare,Midcap
