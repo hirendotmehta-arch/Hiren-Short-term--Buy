@@ -1,4 +1,4 @@
 id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_candle,exit_time,exit_price,status
-1,RAINBOW,Healthcare,Midcap,2026-12-04 09:36:05,2026-12-04 09:15,,,,,,,PENDING_BUY
-2,GROWW,Financials,Largecap,2026-12-04 09:36:05,2026-12-04 09:15,,,,,,,PENDING_BUY
-3,BLS,I.T,Midcap,2026-12-04 09:36:05,2026-12-04 09:15,,,,,,,PENDING_BUY
+1,RAINBOW,Healthcare,Midcap,2026-12-04 09:36:05,2026-12-04 09:15,2026-12-04 09:41:05,1347.50,37,,,,OPEN
+2,GROWW,Financials,Largecap,2026-12-04 09:36:05,2026-12-04 09:15,2026-12-04 09:41:05,231.29,216,,,,OPEN
+3,BLS,I.T,Midcap,2026-12-04 09:36:05,2026-12-04 09:15,2026-12-04 09:41:05,243.68,205,,,,OPEN

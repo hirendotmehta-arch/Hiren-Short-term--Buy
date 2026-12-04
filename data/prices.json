@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "AEGISLOG": {
-"chg": 0.9,
-"close": 1384.7,
+"chg": 2.59,
+"close": 1407.9,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "ANURAS": {
 "chg": 0.36,
@@ -54,10 +54,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 0.62,
-"close": 1890,
+"chg": 0.87,
+"close": 1894.8,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "BBOX": {
 "chg": 4.08,
@@ -84,16 +84,16 @@
 "time": "2026-12-04 09:21"
 },
 "BLS": {
-"chg": 3.12,
-"close": 236.18,
+"chg": 5.75,
+"close": 242.2,
 "name": "Bls International Services Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "CIPLA": {
-"chg": 0.2,
-"close": 1467,
+"chg": 0.33,
+"close": 1468.9,
 "name": "Cipla Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 12:31"
 },
 "CRAFTSMAN": {
-"chg": 1.03,
-"close": 12495,
+"chg": 1.12,
+"close": 12506,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -126,10 +126,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 0.73,
-"close": 12774,
+"chg": 0.99,
+"close": 12807,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "DRREDDY": {
 "chg": 2.47,
@@ -162,16 +162,16 @@
 "time": "2026-12-03 12:16"
 },
 "FLUOROCHEM": {
-"chg": 1.12,
-"close": 5037.6,
+"chg": 1.61,
+"close": 5062.2,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "FORTIS": {
-"chg": 0.74,
-"close": 879.25,
+"chg": 0.99,
+"close": 881.35,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "FSL": {
 "chg": 5.67,
@@ -180,10 +180,10 @@
 "time": "2026-12-03 13:26"
 },
 "GILLETTE": {
-"chg": 0.97,
-"close": 7473,
+"chg": 0.93,
+"close": 7470,
 "name": "Gillette India Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -204,16 +204,16 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.73,
-"close": 231.25,
+"chg": 0.84,
+"close": 231.5,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "HINDUNILVR": {
-"chg": 2.03,
-"close": 2211.5,
+"chg": 1.89,
+"close": 2208.3,
 "name": "Hindustan Unilever Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "HONASA": {
 "chg": 2.26,
@@ -222,10 +222,10 @@
 "time": "2026-12-03 15:31"
 },
 "IEX": {
-"chg": 3.61,
-"close": 112.64,
+"chg": 2.9,
+"close": 111.87,
 "name": "Indian Energy Exchange Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "IGIL": {
 "chg": 0.37,
@@ -324,10 +324,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 1.04,
-"close": 21945,
+"chg": 1.43,
+"close": 22030,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "NH": {
 "chg": 2.79,
@@ -342,16 +342,16 @@
 "time": "2026-12-03 14:31"
 },
 "PATANJALI": {
-"chg": 2.69,
-"close": 408.8,
+"chg": 2.4,
+"close": 407.65,
 "name": "Patanjali Foods Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 0.13,
-"close": 334.2,
+"chg": 0.33,
+"close": 334.85,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "PGEL": {
 "chg": 2.44,
@@ -384,10 +384,10 @@
 "time": "2026-12-04 09:36"
 },
 "RAINBOW": {
-"chg": 0.45,
-"close": 1347.9,
+"chg": 0.38,
+"close": 1347,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -438,10 +438,10 @@
 "time": "2026-12-03 11:46"
 },
 "VIJAYA": {
-"chg": 1.33,
-"close": 1619.7,
+"chg": 1.28,
+"close": 1618.9,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-04 09:36"
+"time": "2026-12-04 09:41"
 },
 "VOLTAS": {
 "chg": 3.9,
