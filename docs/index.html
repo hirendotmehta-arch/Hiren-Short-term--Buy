@@ -17,7 +17,11 @@
   h1 { font-size:18px; margin:0; }
   .sub { color:#cbd5e1; font-size:12px; margin-top:4px; }
   .bar { display:flex; gap:8px; padding:10px 14px; align-items:center; flex-wrap:wrap; }
-  .tabs { display:flex; background:#eef2ff; border-radius:10px; padding:3px; }
+  .tabs { display:flex; background:#eef2ff; border-radius:10px; padding:3px; max-width:100%; overflow-x:auto; }
+  .tabs button { white-space:nowrap; }
+  .sect { margin:4px 14px 6px; font-weight:700; font-size:14px; display:flex; justify-content:space-between; align-items:baseline; }
+  .sect small { color:var(--mute); font-weight:500; font-size:11px; }
+  .dot { color:#16a34a; font-size:10px; margin-right:3px; }
   .tabs button { border:0; background:transparent; padding:7px 11px; border-radius:8px; font-weight:600; color:var(--mute); font-size:13px; }
   .tabs button.on { background:#fff; color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.1); }
   select, .btn { border:1px solid var(--line); background:#fff; border-radius:8px; padding:7px 10px; font-size:13px; color:var(--ink); }
@@ -86,6 +90,7 @@
     <button id="t-now" class="on" onclick="setTab('now')">Now</button>
     <button id="t-all" onclick="setTab('all')">All</button>
     <button id="t-tl" onclick="setTab('tl')">Timeline</button>
+    <button id="t-mo" onclick="setTab('mo')">Momentum</button>
     <button id="t-pp" onclick="setTab('pp')">Paper</button>
   </div>
   <select id="days" onchange="render()">
@@ -148,7 +153,7 @@ function view() {
 
 function setTab(t) {
   TAB = t;
-  ['now','all','tl','pp'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
+  ['now','all','tl','mo','pp'].forEach(x => document.getElementById('t-' + x).classList.toggle('on', x === t));
   render();
 }
 const stat = (b, s) => '<div class="stat"><b>' + b + '</b><span>' + s + '</span></div>';
@@ -173,6 +178,7 @@ function render() {
 
   let list = (TAB === 'now' ? active : d.stocks).filter(s => !q || s.s.includes(q) || (s.name + ' ' + s.sector).toUpperCase().includes(q));
   if (TAB === 'tl') { v.innerHTML = timeline(d, list); const b = document.getElementById('tlbox'); b.scrollLeft = b.scrollWidth; return; }
+  if (TAB === 'mo') { v.innerHTML = momentum(d, list); ['mobox1', 'mobox2'].forEach(id => { const b = document.getElementById(id); if (b) b.scrollLeft = b.scrollWidth; }); return; }
   if (TAB === 'now') list.sort((a,b) => b.cur - a.cur || b.total - a.total);
   else list.sort((a,b) => b.total - a.total || b.longest - a.longest);
   if (!list.length) { v.innerHTML = '<div class="empty">' + (TAB === 'now' ? 'No stock passes all conditions in the latest candle.' : 'No match.') + '</div>'; return; }
@@ -190,7 +196,41 @@ function render() {
   }).join('') + '</div>';
 }
 
-function timeline(d, list) {
+// Cut the data to candles [from, to) and recompute each stock's bars/count inside that window
+function windowed(d, list, from, to) {
+  const candles = d.candles.slice(from, to), n = candles.length, out = [];
+  for (const s of list) {
+    const on = s.on.slice(from, to);
+    const runs = []; let total = 0, i = 0;
+    while (i < n) { if (on[i]) { let j = i; while (j < n && on[j]) j++; runs.push([i, j - i]); total += j - i; i = j; } else i++; }
+    if (!total) continue;
+    let cur = 0; for (let k = n - 1; k >= 0 && on[k]; k--) cur++;
+    out.push({ ...s, runs, total, cur, live: s.active && to === d.candles.length });
+  }
+  return { candles, stocks: out };
+}
+
+function momentum(d, list) {
+  const n = d.candles.length, last = d.candles[n - 1].slice(0, 10);
+  const first = d.candles.findIndex(c => c.slice(0, 10) === last);
+  const today = windowed(d, list, first, n);
+  // live buy signal first, then most candles today, then longest current streak
+  today.stocks.sort((a, b) => (b.live - a.live) || (b.total - a.total) || (b.cur - a.cur));
+  const prev = windowed(d, list, 0, first);
+  prev.stocks.sort((a, b) => (b.total - a.total) || (b.lastI - a.lastI));
+  const liveN = today.stocks.filter(s => s.live).length;
+  let h = '<div class="sect">Today · ' + fmtC(last + ' 00:00').slice(0, 6) + '<small>' + liveN + ' live buy · ' + today.stocks.length + ' stocks</small></div>';
+  h += today.stocks.length ? timeline(today, today.stocks, 'mobox1') : '<div class="empty">No stock in the scan today yet.</div>';
+  h += '<div class="note" style="padding-top:0"><span class="dot">●</span>= in the latest candle (current buy signal), shown first. Number = candles in the scan today.</div>';
+  if (prev.candles.length) {
+    h += '<div class="sect">Previous days<small>' + fmtC(prev.candles[0]).slice(0, 6) + ' – ' + fmtC(prev.candles[prev.candles.length - 1]).slice(0, 6) + ' · ' + prev.stocks.length + ' stocks</small></div>';
+    h += timeline(prev, prev.stocks, 'mobox2');
+    h += '<div class="note" style="padding-top:0">Number = candles in the scan on these days (change with the day filter above).</div>';
+  }
+  return h;
+}
+
+function timeline(d, list, boxId) {
   const n = d.candles.length, W = n * CW;
   const isNewDay = i => i === 0 || d.candles[i].slice(0,10) !== d.candles[i-1].slice(0,10);
   let head = '<div class="tlrow tlhead"><div class="tlname">Stock</div><div class="tltrack" style="width:' + W + 'px">';
@@ -201,11 +241,11 @@ function timeline(d, list) {
   head += '</div></div>';
   const dayLines = d.candles.map((c,i) => isNewDay(i) ? '<div class="day" style="left:' + (i*CW) + 'px"></div>' : '').join('');
   const rows = list.map(s =>
-    '<div class="tlrow"><div class="tlname"><span>' + esc(s.s) + '</span><span class="tag">' + s.total + '</span></div>' +
+    '<div class="tlrow"><div class="tlname"><span>' + (s.live ? '<span class="dot">●</span>' : '') + esc(s.s) + '</span><span class="tag">' + s.total + '</span></div>' +
     '<div class="tltrack" style="width:' + W + 'px">' + dayLines +
     s.runs.map(r => '<div class="gb" style="left:' + (r[0]*CW + 1) + 'px;width:' + (r[1]*CW - 2) + 'px" title="' +
       fmtC(d.candles[r[0]]) + ' · ' + r[1] + ' candles"></div>').join('') + '</div></div>').join('');
-  return '<div class="tl" id="tlbox">' + head + rows + '</div>';
+  return '<div class="tl" id="' + (boxId || 'tlbox') + '"' + (boxId ? ' style="max-height:46vh"' : '') + '>' + head + rows + '</div>';
 }
 
 const rs = v => (v < 0 ? '-₹' : '₹') + Math.abs(Math.round(v)).toLocaleString('en-IN');
