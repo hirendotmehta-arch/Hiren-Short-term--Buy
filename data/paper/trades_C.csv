@@ -38,3 +38,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 37,BANKBARODA,Bank,Largecap,2026-12-04 15:06:05,2026-12-04 14:45,2026-12-04 15:11:05,289.80,172,,,,OPEN
 38,ASTERDM,Healthcare,Largecap,2026-12-04 15:06:05,2026-12-04 14:45,2026-12-04 15:11:05,772.90,64,,,,OPEN
 39,ANURAS,Chemicals,Midcap,2026-12-04 15:06:05,2026-12-04 14:45,2026-12-04 15:11:05,1388.50,36,,,,OPEN
+40,GAIL,Energy,Largecap,2026-12-04 15:21:05,2026-12-04 15:00,,,,,,,PENDING_BUY

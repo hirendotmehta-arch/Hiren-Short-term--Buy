@@ -2623,7 +2623,6 @@ candle,symbol,sector,cap
 2026-12-04 14:15,FSL,I.T,Largecap
 2026-12-04 14:15,JKTYRE,Auto,Midcap
 2026-12-04 14:15,KFINTECH,Financials,Midcap
-2026-12-04 14:15,MEESHO,Transportation,Largecap
 2026-12-04 14:15,PETRONET,Energy,Largecap
 2026-12-04 14:15,POLICYBZR,I.T,Largecap
 2026-12-04 14:15,TATACHEM,Chemicals,Midcap
@@ -2636,7 +2635,6 @@ candle,symbol,sector,cap
 2026-12-04 14:30,GPIL,Metals & Mining,Midcap
 2026-12-04 14:30,JKTYRE,Auto,Midcap
 2026-12-04 14:30,KFINTECH,Financials,Midcap
-2026-12-04 14:30,MEESHO,Transportation,Largecap
 2026-12-04 14:30,PETRONET,Energy,Largecap
 2026-12-04 14:30,POLICYBZR,I.T,Largecap
 2026-12-04 14:30,TATACHEM,Chemicals,Midcap
@@ -2649,7 +2647,6 @@ candle,symbol,sector,cap
 2026-12-04 14:45,GPIL,Metals & Mining,Midcap
 2026-12-04 14:45,JKTYRE,Auto,Midcap
 2026-12-04 14:45,KFINTECH,Financials,Midcap
-2026-12-04 14:45,MEESHO,Transportation,Largecap
 2026-12-04 14:45,PETRONET,Energy,Largecap
 2026-12-04 14:45,POLICYBZR,I.T,Largecap
 2026-12-04 14:45,TATACHEM,Chemicals,Midcap
@@ -2663,10 +2660,8 @@ candle,symbol,sector,cap
 2026-12-04 15:00,GPIL,Metals & Mining,Midcap
 2026-12-04 15:00,JKTYRE,Auto,Midcap
 2026-12-04 15:00,KFINTECH,Financials,Midcap
-2026-12-04 15:00,MEESHO,Transportation,Largecap
 2026-12-04 15:00,PETRONET,Energy,Largecap
 2026-12-04 15:00,POLICYBZR,I.T,Largecap
 2026-12-04 15:00,TATACHEM,Chemicals,Midcap
-2026-12-04 15:00,TATACOMM,Telecom-Service,Largecap
 2026-12-04 15:00,VIJAYA,Healthcare,Midcap
 2026-12-04 15:00,ZENSARTECH,I.T,Midcap
