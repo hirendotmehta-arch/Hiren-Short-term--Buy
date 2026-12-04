@@ -24,10 +24,10 @@
 "time": "2026-12-04 11:51"
 },
 "ANURAS": {
-"chg": 0.52,
-"close": 1382.2,
+"chg": 0.51,
+"close": 1382.1,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-04 14:21"
+"time": "2026-12-04 14:31"
 },
 "APOLLOHOSP": {
 "chg": 0.04,
@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.52,
-"close": 1471.6,
+"chg": 0.57,
+"close": 1472.3,
 "name": "Cipla Limited",
-"time": "2026-12-04 14:26"
+"time": "2026-12-04 14:31"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -234,10 +234,10 @@
 "time": "2026-12-04 09:41"
 },
 "FSL": {
-"chg": 1.06,
-"close": 290.7,
+"chg": 1.58,
+"close": 292.2,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-04 14:26"
+"time": "2026-12-04 14:31"
 },
 "GILLETTE": {
 "chg": 2.2,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.56,
-"close": 3007.1,
+"chg": 2.22,
+"close": 2997,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-04 14:26"
+"time": "2026-12-04 14:31"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -330,10 +330,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.29,
-"close": 376,
+"chg": 0.65,
+"close": 377.35,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 14:21"
+"time": "2026-12-04 14:31"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -348,10 +348,10 @@
 "time": "2026-12-03 15:26"
 },
 "KFINTECH": {
-"chg": 2.45,
-"close": 979.35,
+"chg": 2.24,
+"close": 977.4,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-04 14:01"
+"time": "2026-12-04 14:31"
 },
 "KIMS": {
 "chg": 3.53,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 1.74,
-"close": 339.55,
+"chg": 1.8,
+"close": 339.75,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 14:26"
+"time": "2026-12-04 14:31"
 },
 "PGEL": {
 "chg": 2.44,
@@ -484,6 +484,12 @@
 "close": 1184.9,
 "name": "Pnb Housing Finance Limited",
 "time": "2026-12-04 11:36"
+},
+"POLICYBZR": {
+"chg": 0.29,
+"close": 1208.5,
+"name": "PB Fintech Ltd",
+"time": "2026-12-04 14:31"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -546,10 +552,10 @@
 "time": "2026-12-03 14:36"
 },
 "TATACHEM": {
-"chg": 6.18,
-"close": 697.2,
+"chg": 6.97,
+"close": 702.45,
 "name": "Tata Chemicals Limited",
-"time": "2026-12-04 14:26"
+"time": "2026-12-04 14:31"
 },
 "TATACOMM": {
 "chg": 2.75,
