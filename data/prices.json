@@ -42,10 +42,10 @@
 "time": "2026-12-04 09:36"
 },
 "ASTERDM": {
-"chg": 4.59,
-"close": 774.45,
+"chg": 0,
+"close": 772.95,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-03 15:26"
+"time": "2026-12-04 14:16"
 },
 "ATHERENERG": {
 "chg": 1.54,
@@ -117,7 +117,7 @@
 "chg": 1.09,
 "close": 4122.9,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-04 14:06"
+"time": "2026-12-04 14:16"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.44,
-"close": 1470.5,
+"chg": 0.36,
+"close": 1469.2,
 "name": "Cipla Limited",
-"time": "2026-12-04 14:11"
+"time": "2026-12-04 14:16"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -147,7 +147,7 @@
 "chg": 2.66,
 "close": 2120,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-04 14:06"
+"time": "2026-12-04 14:16"
 },
 "COHANCE": {
 "chg": 8.81,
@@ -330,10 +330,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.24,
-"close": 375.8,
+"chg": 0.41,
+"close": 376.45,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 14:11"
+"time": "2026-12-04 14:16"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -396,10 +396,10 @@
 "time": "2026-12-04 10:31"
 },
 "MCX": {
-"chg": 1.14,
-"close": 4116.3,
+"chg": 1.05,
+"close": 4112.9,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2026-12-04 13:21"
+"time": "2026-12-04 14:16"
 },
 "MEDANTA": {
 "chg": 4.87,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 1.77,
-"close": 339.65,
+"chg": 1.78,
+"close": 339.7,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 14:11"
+"time": "2026-12-04 14:16"
 },
 "PGEL": {
 "chg": 2.44,
