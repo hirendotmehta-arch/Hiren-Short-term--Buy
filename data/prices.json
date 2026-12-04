@@ -60,28 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.59,
-"close": 1458,
+"chg": 3.66,
+"close": 1459,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 10:56"
+"time": "2026-12-04 11:01"
 },
 "BALRAMCHIN": {
-"chg": 6.31,
-"close": 716.85,
+"chg": 8.82,
+"close": 733.8,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 10:56"
+"time": "2026-12-04 11:01"
 },
 "BANKBARODA": {
-"chg": 2.19,
-"close": 282.9,
+"chg": 2.22,
+"close": 283,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 10:56"
+"time": "2026-12-04 11:01"
 },
 "BANKINDIA": {
-"chg": 4.03,
-"close": 167.46,
+"chg": 4.05,
+"close": 167.5,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 10:56"
+"time": "2026-12-04 11:01"
 },
 "BBOX": {
 "chg": 4.08,
@@ -150,10 +150,10 @@
 "time": "2026-12-03 12:31"
 },
 "CRAFTSMAN": {
-"chg": 0.95,
-"close": 12485,
+"chg": 0.98,
+"close": 12489,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 10:56"
+"time": "2026-12-04 11:01"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -275,6 +275,12 @@
 "name": "Honasa Consumer Ltd",
 "time": "2026-12-04 10:06"
 },
+"ICICIBANK": {
+"chg": 1.24,
+"close": 1663.3,
+"name": "Icici Bank Limited",
+"time": "2026-12-04 11:01"
+},
 "IEX": {
 "chg": 2.87,
 "close": 111.84,
@@ -324,10 +330,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.78,
-"close": 531.75,
+"chg": 2.93,
+"close": 532.5,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 10:56"
+"time": "2026-12-04 11:01"
 },
 "LICHSGFIN": {
 "chg": 3.91,
