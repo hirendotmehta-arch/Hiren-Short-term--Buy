@@ -114,10 +114,10 @@
 "time": "2026-12-04 09:51"
 },
 "BSE": {
-"chg": 0.87,
-"close": 4114.2,
+"chg": 1.09,
+"close": 4123,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-04 13:16"
+"time": "2026-12-04 13:21"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 11:46"
 },
 "COFORGE": {
-"chg": 2.28,
-"close": 2112,
+"chg": 2.57,
+"close": 2118,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-04 13:16"
+"time": "2026-12-04 13:21"
 },
 "COHANCE": {
 "chg": 8.81,
@@ -270,10 +270,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 4.3,
-"close": 239.44,
+"chg": 4.9,
+"close": 240.81,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 13:16"
+"time": "2026-12-04 13:21"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -382,6 +382,12 @@
 "close": 1960,
 "name": "Mazagon Dock Shipbuilders Ltd",
 "time": "2026-12-04 10:31"
+},
+"MCX": {
+"chg": 1.14,
+"close": 4116.3,
+"name": "Multi Commodity Exchange Of India Limited",
+"time": "2026-12-04 13:21"
 },
 "MEDANTA": {
 "chg": 4.87,
@@ -504,10 +510,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 4.91,
-"close": 409.15,
+"chg": 4.9,
+"close": 409.1,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 13:16"
+"time": "2026-12-04 13:21"
 },
 "SANSERA": {
 "chg": 2.33,
