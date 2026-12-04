@@ -60,28 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.37,
-"close": 1455,
+"chg": 3.59,
+"close": 1458,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 10:51"
+"time": "2026-12-04 10:56"
 },
 "BALRAMCHIN": {
-"chg": 6.33,
-"close": 717,
+"chg": 6.31,
+"close": 716.85,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 10:51"
+"time": "2026-12-04 10:56"
 },
 "BANKBARODA": {
-"chg": 1.93,
-"close": 282.2,
+"chg": 2.19,
+"close": 282.9,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 10:51"
+"time": "2026-12-04 10:56"
 },
 "BANKINDIA": {
-"chg": 3.77,
-"close": 167.05,
+"chg": 4.03,
+"close": 167.46,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 10:51"
+"time": "2026-12-04 10:56"
 },
 "BBOX": {
 "chg": 4.08,
@@ -153,7 +153,7 @@
 "chg": 0.95,
 "close": 12485,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 10:51"
+"time": "2026-12-04 10:56"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -324,10 +324,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.86,
-"close": 532.15,
+"chg": 2.78,
+"close": 531.75,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 10:51"
+"time": "2026-12-04 10:56"
 },
 "LICHSGFIN": {
 "chg": 3.91,
