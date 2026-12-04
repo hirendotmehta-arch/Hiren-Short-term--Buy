@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.33,
-"close": 1468.8,
+"chg": 0.32,
+"close": 1468.7,
 "name": "Cipla Limited",
-"time": "2026-12-04 13:51"
+"time": "2026-12-04 14:01"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -251,6 +251,12 @@
 "name": "Glaxosmithkline Pharmaceuticals Limited",
 "time": "2026-12-03 15:31"
 },
+"GLENMARK": {
+"chg": 2.22,
+"close": 2997,
+"name": "Glenmark Pharmaceuticals Limited",
+"time": "2026-12-04 14:01"
+},
 "GODREJCP": {
 "chg": 2.32,
 "close": 944.95,
@@ -324,10 +330,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.43,
-"close": 376.5,
+"chg": 0.35,
+"close": 376.2,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 13:56"
+"time": "2026-12-04 14:01"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -342,10 +348,10 @@
 "time": "2026-12-03 15:26"
 },
 "KFINTECH": {
-"chg": 2.28,
-"close": 977.7,
+"chg": 2.45,
+"close": 979.35,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-04 13:56"
+"time": "2026-12-04 14:01"
 },
 "KIMS": {
 "chg": 3.53,
@@ -462,10 +468,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 1.29,
-"close": 338.05,
+"chg": 1.54,
+"close": 338.9,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 13:51"
+"time": "2026-12-04 14:01"
 },
 "PGEL": {
 "chg": 2.44,
