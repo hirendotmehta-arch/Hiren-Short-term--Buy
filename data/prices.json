@@ -60,10 +60,10 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.42,
-"close": 1455.6,
+"chg": 3.39,
+"close": 1455.2,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 12:06"
+"time": "2026-12-04 12:11"
 },
 "BALRAMCHIN": {
 "chg": 7.02,
@@ -78,10 +78,10 @@
 "time": "2026-12-04 11:56"
 },
 "BANKINDIA": {
-"chg": 4.29,
-"close": 167.89,
+"chg": 4.44,
+"close": 168.12,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 12:06"
+"time": "2026-12-04 12:11"
 },
 "BBOX": {
 "chg": 4.08,
@@ -498,10 +498,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 2.65,
-"close": 400.35,
+"chg": 2.42,
+"close": 399.45,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 11:46"
+"time": "2026-12-04 12:11"
 },
 "SANSERA": {
 "chg": 2.33,
