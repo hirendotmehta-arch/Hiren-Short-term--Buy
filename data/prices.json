@@ -324,10 +324,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.29,
-"close": 376,
+"chg": 0.43,
+"close": 376.5,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 13:51"
+"time": "2026-12-04 13:56"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -340,6 +340,12 @@
 "close": 1255.4,
 "name": "Kajaria Ceramics Limited",
 "time": "2026-12-03 15:26"
+},
+"KFINTECH": {
+"chg": 2.28,
+"close": 977.7,
+"name": "KFin Technologies Ltd",
+"time": "2026-12-04 13:56"
 },
 "KIMS": {
 "chg": 3.53,
