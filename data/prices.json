@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "AEGISLOG": {
-"chg": 1.92,
-"close": 1398.8,
+"chg": 1.94,
+"close": 1399,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:21"
 },
 "ANURAS": {
 "chg": 0.36,
@@ -60,28 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.67,
-"close": 1459.1,
+"chg": 3.62,
+"close": 1458.5,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "BALRAMCHIN": {
-"chg": 7.1,
-"close": 722.2,
+"chg": 7.39,
+"close": 724.15,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "BANKBARODA": {
-"chg": 2.58,
-"close": 284,
+"chg": 2.69,
+"close": 284.3,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "BANKINDIA": {
-"chg": 4.18,
-"close": 167.71,
+"chg": 4.21,
+"close": 167.75,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "BBOX": {
 "chg": 4.08,
@@ -258,10 +258,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.96,
-"close": 231.78,
+"chg": 1.15,
+"close": 232.2,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 11:21"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -276,10 +276,10 @@
 "time": "2026-12-04 10:06"
 },
 "ICICIBANK": {
-"chg": 1.33,
-"close": 1664.9,
+"chg": 1.22,
+"close": 1663,
 "name": "Icici Bank Limited",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "IEX": {
 "chg": 2.87,
@@ -300,10 +300,10 @@
 "time": "2026-12-03 08:51"
 },
 "INOXINDIA": {
-"chg": 4.84,
-"close": 2349,
+"chg": 5.04,
+"close": 2353.5,
 "name": "Inox India Ltd",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "ITI": {
 "chg": 1.98,
@@ -336,10 +336,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.96,
-"close": 532.65,
+"chg": 2.87,
+"close": 532.2,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -480,10 +480,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 2.4,
-"close": 399.35,
+"chg": 2.55,
+"close": 399.95,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 11:16"
+"time": "2026-12-04 11:21"
 },
 "SANSERA": {
 "chg": 2.33,
