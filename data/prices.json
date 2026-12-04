@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.41,
-"close": 1470,
+"chg": 0.44,
+"close": 1470.5,
 "name": "Cipla Limited",
-"time": "2026-12-04 14:06"
+"time": "2026-12-04 14:11"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.22,
-"close": 2997,
+"chg": 2.25,
+"close": 2997.9,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-04 14:01"
+"time": "2026-12-04 14:11"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -330,10 +330,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.33,
-"close": 376.15,
+"chg": 0.24,
+"close": 375.8,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 14:06"
+"time": "2026-12-04 14:11"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 1.74,
-"close": 339.55,
+"chg": 1.77,
+"close": 339.65,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 14:06"
+"time": "2026-12-04 14:11"
 },
 "PGEL": {
 "chg": 2.44,
