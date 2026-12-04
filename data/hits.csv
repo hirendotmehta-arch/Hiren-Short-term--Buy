@@ -2491,7 +2491,6 @@ candle,symbol,sector,cap
 2026-12-04 09:15,AUROPHARMA,Healthcare,Largecap
 2026-12-04 09:15,BLS,I.T,Midcap
 2026-12-04 09:15,CLEANMAX,Power & Utilities,Midcap
-2026-12-04 09:15,COFORGE,I.T,Largecap
 2026-12-04 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-04 09:15,DIVISLAB,Healthcare,Largecap
 2026-12-04 09:15,FLUOROCHEM,Chemicals,Largecap
@@ -2506,7 +2505,6 @@ candle,symbol,sector,cap
 2026-12-04 09:30,AUROPHARMA,Healthcare,Largecap
 2026-12-04 09:30,BLS,I.T,Midcap
 2026-12-04 09:30,CLEANMAX,Power & Utilities,Midcap
-2026-12-04 09:30,COFORGE,I.T,Largecap
 2026-12-04 09:30,CRAFTSMAN,Auto,Largecap
 2026-12-04 09:30,DIVISLAB,Healthcare,Largecap
 2026-12-04 09:30,FLUOROCHEM,Chemicals,Largecap
@@ -2521,12 +2519,12 @@ candle,symbol,sector,cap
 2026-12-04 09:45,AUROPHARMA,Healthcare,Largecap
 2026-12-04 09:45,BLS,I.T,Midcap
 2026-12-04 09:45,CLEANMAX,Power & Utilities,Midcap
-2026-12-04 09:45,COFORGE,I.T,Largecap
 2026-12-04 09:45,CRAFTSMAN,Auto,Largecap
 2026-12-04 09:45,DIVISLAB,Healthcare,Largecap
 2026-12-04 09:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-04 09:45,GILLETTE,FMCG,Largecap
 2026-12-04 09:45,GROWW,Financials,Largecap
-2026-12-04 09:45,MANKIND,Healthcare,Largecap
+2026-12-04 09:45,HONASA,Services,Midcap
+2026-12-04 09:45,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-04 09:45,PETRONET,Energy,Largecap
 2026-12-04 09:45,RAINBOW,Healthcare,Midcap

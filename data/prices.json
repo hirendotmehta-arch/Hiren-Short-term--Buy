@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "AEGISLOG": {
-"chg": 1.57,
-"close": 1393.9,
+"chg": 1.5,
+"close": 1393,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "ANURAS": {
 "chg": 0.36,
@@ -54,10 +54,16 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 0.56,
-"close": 1889,
+"chg": 0.83,
+"close": 1894,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
+},
+"AXISBANK": {
+"chg": 1.1,
+"close": 1423,
+"name": "Axis Bank Limited",
+"time": "2026-12-04 10:01"
 },
 "BBOX": {
 "chg": 4.08,
@@ -96,10 +102,10 @@
 "time": "2026-12-04 09:51"
 },
 "CLEANMAX": {
-"chg": 1.11,
-"close": 1316.5,
+"chg": 1.23,
+"close": 1318.1,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -120,10 +126,10 @@
 "time": "2026-12-03 12:31"
 },
 "CRAFTSMAN": {
-"chg": 0.84,
-"close": 12472,
+"chg": 0.99,
+"close": 12490,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -138,10 +144,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 1.5,
-"close": 12871,
+"chg": 1.33,
+"close": 12850,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "DRREDDY": {
 "chg": 2.47,
@@ -174,10 +180,10 @@
 "time": "2026-12-03 12:16"
 },
 "FLUOROCHEM": {
-"chg": 2.02,
-"close": 5082.3,
+"chg": 2.53,
+"close": 5107.9,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "FORTIS": {
 "chg": 0.99,
@@ -192,10 +198,10 @@
 "time": "2026-12-03 13:26"
 },
 "GILLETTE": {
-"chg": 2.05,
-"close": 7553,
+"chg": 2.22,
+"close": 7565.5,
 "name": "Gillette India Limited",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -216,10 +222,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.92,
-"close": 231.68,
+"chg": 0.84,
+"close": 231.5,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -299,6 +305,12 @@
 "name": "Max Healthcare Institute Ltd",
 "time": "2026-12-03 15:31"
 },
+"MAZDOCK": {
+"chg": 0.7,
+"close": 1959.6,
+"name": "Mazagon Dock Shipbuilders Ltd",
+"time": "2026-12-04 10:01"
+},
 "MEDANTA": {
 "chg": 4.87,
 "close": 1515.9,
@@ -366,10 +378,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 0.48,
-"close": 335.35,
+"chg": 0.51,
+"close": 335.45,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 09:56"
+"time": "2026-12-04 10:01"
 },
 "PGEL": {
 "chg": 2.44,
@@ -402,10 +414,10 @@
 "time": "2026-12-04 09:36"
 },
 "RAINBOW": {
-"chg": 0.45,
-"close": 1347.9,
+"chg": 0.38,
+"close": 1347,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-04 09:51"
+"time": "2026-12-04 10:01"
 },
 "SANSERA": {
 "chg": 2.33,
