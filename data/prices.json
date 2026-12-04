@@ -113,6 +113,12 @@
 "name": "Bls International Services Limited",
 "time": "2026-12-04 09:51"
 },
+"BSE": {
+"chg": 0.93,
+"close": 4116.7,
+"name": "BSE (Bombay stock exchange) Ltd",
+"time": "2026-12-04 13:06"
+},
 "CANHLIFE": {
 "chg": 5.57,
 "close": 137.99,
@@ -138,10 +144,10 @@
 "time": "2026-12-03 11:46"
 },
 "COFORGE": {
-"chg": 2.15,
-"close": 2109.3,
+"chg": 2.32,
+"close": 2113,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-04 10:26"
+"time": "2026-12-04 13:06"
 },
 "COHANCE": {
 "chg": 8.81,
@@ -264,10 +270,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 3.95,
-"close": 238.63,
+"chg": 3.96,
+"close": 238.67,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 13:01"
+"time": "2026-12-04 13:06"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -498,10 +504,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 4.41,
-"close": 407.2,
+"chg": 4.17,
+"close": 406.25,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 13:01"
+"time": "2026-12-04 13:06"
 },
 "SANSERA": {
 "chg": 2.33,
