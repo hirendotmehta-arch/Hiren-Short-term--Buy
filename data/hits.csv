@@ -2637,6 +2637,7 @@ candle,symbol,sector,cap
 2026-12-04 14:30,KFINTECH,Financials,Midcap
 2026-12-04 14:30,PETRONET,Energy,Largecap
 2026-12-04 14:30,POLICYBZR,I.T,Largecap
+2026-12-04 14:30,STARHEALTH,Financials,Largecap
 2026-12-04 14:30,TATACHEM,Chemicals,Midcap
 2026-12-04 14:30,VIJAYA,Healthcare,Midcap
 2026-12-04 14:45,ANURAS,Chemicals,Midcap
@@ -2649,6 +2650,7 @@ candle,symbol,sector,cap
 2026-12-04 14:45,KFINTECH,Financials,Midcap
 2026-12-04 14:45,PETRONET,Energy,Largecap
 2026-12-04 14:45,POLICYBZR,I.T,Largecap
+2026-12-04 14:45,STARHEALTH,Financials,Largecap
 2026-12-04 14:45,TATACHEM,Chemicals,Midcap
 2026-12-04 14:45,VIJAYA,Healthcare,Midcap
 2026-12-04 15:00,ANURAS,Chemicals,Midcap
@@ -2662,6 +2664,13 @@ candle,symbol,sector,cap
 2026-12-04 15:00,KFINTECH,Financials,Midcap
 2026-12-04 15:00,PETRONET,Energy,Largecap
 2026-12-04 15:00,POLICYBZR,I.T,Largecap
+2026-12-04 15:00,STARHEALTH,Financials,Largecap
 2026-12-04 15:00,TATACHEM,Chemicals,Midcap
 2026-12-04 15:00,VIJAYA,Healthcare,Midcap
 2026-12-04 15:00,ZENSARTECH,I.T,Midcap
+2026-12-04 15:15,ANURAS,Chemicals,Midcap
+2026-12-04 15:15,GPIL,Metals & Mining,Midcap
+2026-12-04 15:15,JKTYRE,Auto,Midcap
+2026-12-04 15:15,STARHEALTH,Financials,Largecap
+2026-12-04 15:15,TATACHEM,Chemicals,Midcap
+2026-12-04 15:15,ZENSARTECH,I.T,Midcap
