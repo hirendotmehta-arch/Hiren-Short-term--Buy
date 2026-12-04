@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.44,
-"close": 1470.4,
+"chg": 0.52,
+"close": 1471.6,
 "name": "Cipla Limited",
-"time": "2026-12-04 14:21"
+"time": "2026-12-04 14:26"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -234,10 +234,10 @@
 "time": "2026-12-04 09:41"
 },
 "FSL": {
-"chg": 5.67,
-"close": 287.85,
+"chg": 1.06,
+"close": 290.7,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-03 13:26"
+"time": "2026-12-04 14:26"
 },
 "GILLETTE": {
 "chg": 2.2,
@@ -252,10 +252,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.41,
-"close": 3002.6,
+"chg": 2.56,
+"close": 3007.1,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-04 14:21"
+"time": "2026-12-04 14:26"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 1.84,
-"close": 339.9,
+"chg": 1.74,
+"close": 339.55,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 14:21"
+"time": "2026-12-04 14:26"
 },
 "PGEL": {
 "chg": 2.44,
@@ -544,6 +544,12 @@
 "close": 2638.9,
 "name": "Srf Limited",
 "time": "2026-12-03 14:36"
+},
+"TATACHEM": {
+"chg": 6.18,
+"close": 697.2,
+"name": "Tata Chemicals Limited",
+"time": "2026-12-04 14:26"
 },
 "TATACOMM": {
 "chg": 2.75,
