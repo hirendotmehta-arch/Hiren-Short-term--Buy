@@ -54,16 +54,22 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 0.68,
-"close": 1891.1,
+"chg": 0.76,
+"close": 1892.6,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-04 10:06"
+"time": "2026-12-04 10:16"
 },
 "AXISBANK": {
-"chg": 1.1,
-"close": 1423,
+"chg": 1.95,
+"close": 1435,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 10:01"
+"time": "2026-12-04 10:16"
+},
+"BALRAMCHIN": {
+"chg": 6.6,
+"close": 718.8,
+"name": "Balrampur Chini Mills Limited",
+"time": "2026-12-04 10:16"
 },
 "BBOX": {
 "chg": 4.08,
@@ -84,10 +90,10 @@
 "time": "2026-12-03 15:31"
 },
 "BIOCON": {
-"chg": 0.58,
-"close": 381,
+"chg": 0.37,
+"close": 380.2,
 "name": "Biocon Limited",
-"time": "2026-12-04 09:21"
+"time": "2026-12-04 10:16"
 },
 "BLS": {
 "chg": 4.96,
@@ -132,10 +138,10 @@
 "time": "2026-12-03 12:31"
 },
 "CRAFTSMAN": {
-"chg": 0.91,
-"close": 12481,
+"chg": 1.06,
+"close": 12499,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 10:06"
+"time": "2026-12-04 10:16"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -150,10 +156,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 1.39,
-"close": 12857,
+"chg": 1.69,
+"close": 12895,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-04 10:11"
+"time": "2026-12-04 10:16"
 },
 "DRREDDY": {
 "chg": 2.47,
@@ -186,10 +192,10 @@
 "time": "2026-12-03 12:16"
 },
 "FLUOROCHEM": {
-"chg": 2.16,
-"close": 5089.4,
+"chg": 2.75,
+"close": 5119,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-04 10:11"
+"time": "2026-12-04 10:16"
 },
 "FORTIS": {
 "chg": 0.99,
@@ -204,10 +210,10 @@
 "time": "2026-12-03 13:26"
 },
 "GILLETTE": {
-"chg": 2.26,
-"close": 7568,
+"chg": 2.11,
+"close": 7557,
 "name": "Gillette India Limited",
-"time": "2026-12-04 10:06"
+"time": "2026-12-04 10:16"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -228,10 +234,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.78,
-"close": 231.37,
+"chg": 0.81,
+"close": 231.43,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 10:06"
+"time": "2026-12-04 10:16"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -292,6 +298,12 @@
 "close": 801.5,
 "name": "Krishna Institute of Medical Sciences Ltd",
 "time": "2026-12-03 11:11"
+},
+"KOTAKBANK": {
+"chg": 1.63,
+"close": 525.8,
+"name": "Kotak Mahindra Bank Limited",
+"time": "2026-12-04 10:16"
 },
 "MANKIND": {
 "chg": 1.37,
@@ -384,10 +396,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 0.49,
-"close": 335.4,
+"chg": 0.55,
+"close": 335.6,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 10:06"
+"time": "2026-12-04 10:16"
 },
 "PGEL": {
 "chg": 2.44,
