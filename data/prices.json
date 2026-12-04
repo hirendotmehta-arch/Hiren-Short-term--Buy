@@ -114,10 +114,10 @@
 "time": "2026-12-04 09:51"
 },
 "BSE": {
-"chg": 0.89,
-"close": 4115,
+"chg": 1.09,
+"close": 4122.9,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-04 13:31"
+"time": "2026-12-04 14:06"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -126,10 +126,10 @@
 "time": "2026-12-04 10:06"
 },
 "CIPLA": {
-"chg": 0.32,
-"close": 1468.7,
+"chg": 0.41,
+"close": 1470,
 "name": "Cipla Limited",
-"time": "2026-12-04 14:01"
+"time": "2026-12-04 14:06"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 11:46"
 },
 "COFORGE": {
-"chg": 2.7,
-"close": 2120.8,
+"chg": 2.66,
+"close": 2120,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-04 13:51"
+"time": "2026-12-04 14:06"
 },
 "COHANCE": {
 "chg": 8.81,
@@ -330,10 +330,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.35,
-"close": 376.2,
+"chg": 0.33,
+"close": 376.15,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-04 14:01"
+"time": "2026-12-04 14:06"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 1.54,
-"close": 338.9,
+"chg": 1.74,
+"close": 339.55,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 14:01"
+"time": "2026-12-04 14:06"
 },
 "PGEL": {
 "chg": 2.44,
