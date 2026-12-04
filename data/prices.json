@@ -6,10 +6,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 1.2,
-"close": 892,
+"chg": 0.63,
+"close": 903.75,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-03 11:36"
+"time": "2026-12-04 09:26"
 },
 "ABREL": {
 "chg": 0.13,
@@ -48,10 +48,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 0.14,
-"close": 1881.1,
+"chg": 0.64,
+"close": 1890.4,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-04 09:21"
+"time": "2026-12-04 09:26"
 },
 "BBOX": {
 "chg": 4.08,
@@ -78,10 +78,10 @@
 "time": "2026-12-04 09:21"
 },
 "BLS": {
-"chg": 1.49,
-"close": 232.45,
+"chg": 1.18,
+"close": 231.74,
 "name": "Bls International Services Limited",
-"time": "2026-12-04 09:21"
+"time": "2026-12-04 09:26"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 0.22,
-"close": 12477,
+"chg": 0.36,
+"close": 12727,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-03 10:36"
+"time": "2026-12-04 09:26"
 },
 "DRREDDY": {
 "chg": 2.47,
@@ -186,16 +186,22 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.19,
-"close": 230,
+"chg": 0.74,
+"close": 231.26,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 09:21"
+"time": "2026-12-04 09:26"
 },
 "HONASA": {
 "chg": 2.26,
 "close": 551.1,
 "name": "Honasa Consumer Ltd",
 "time": "2026-12-03 15:31"
+},
+"IEX": {
+"chg": 3.94,
+"close": 113,
+"name": "Indian Energy Exchange Ltd",
+"time": "2026-12-04 09:26"
 },
 "IGIL": {
 "chg": 0.37,
@@ -324,10 +330,10 @@
 "time": "2026-12-03 12:01"
 },
 "RAINBOW": {
-"chg": 0.83,
-"close": 1353,
+"chg": 0.07,
+"close": 1342.8,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-04 09:21"
+"time": "2026-12-04 09:26"
 },
 "SANSERA": {
 "chg": 2.33,
