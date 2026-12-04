@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "AEGISLOG": {
-"chg": 1.95,
-"close": 1399.1,
+"chg": 1.96,
+"close": 1399.3,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "ANURAS": {
 "chg": 0.36,
@@ -60,28 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.47,
-"close": 1456.3,
+"chg": 3.43,
+"close": 1455.8,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "BALRAMCHIN": {
-"chg": 7.07,
-"close": 722,
+"chg": 6.91,
+"close": 720.9,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "BANKBARODA": {
-"chg": 2.58,
-"close": 284,
+"chg": 2.62,
+"close": 284.1,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "BANKINDIA": {
-"chg": 4.23,
-"close": 167.79,
+"chg": 4.16,
+"close": 167.68,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "BBOX": {
 "chg": 4.08,
@@ -264,10 +264,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 1.3,
-"close": 232.56,
+"chg": 1.95,
+"close": 234.05,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -283,9 +283,9 @@
 },
 "ICICIBANK": {
 "chg": 1.28,
-"close": 1664,
+"close": 1664.1,
 "name": "Icici Bank Limited",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "IEX": {
 "chg": 2.87,
@@ -342,10 +342,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.98,
-"close": 532.75,
+"chg": 3.33,
+"close": 534.6,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -455,11 +455,23 @@
 "name": "Pg Electroplast Limited",
 "time": "2026-12-03 09:51"
 },
+"PNBHOUSING": {
+"chg": 4.73,
+"close": 1184.5,
+"name": "Pnb Housing Finance Limited",
+"time": "2026-12-04 11:31"
+},
 "PPLPHARMA": {
 "chg": 2.99,
 "close": 254.85,
 "name": "Piramal Pharma Ltd",
 "time": "2026-12-03 10:01"
+},
+"PRIVISCL": {
+"chg": 1.74,
+"close": 3769.8,
+"name": "Privi Speciality Chemicals Ltd",
+"time": "2026-12-04 11:31"
 },
 "PTCIL": {
 "chg": 3.74,
@@ -486,10 +498,10 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 2.87,
-"close": 401.2,
+"chg": 2.94,
+"close": 401.45,
 "name": "Rbl Bank Limited",
-"time": "2026-12-04 11:26"
+"time": "2026-12-04 11:31"
 },
 "SANSERA": {
 "chg": 2.33,
