@@ -2498,6 +2498,7 @@ candle,symbol,sector,cap
 2026-12-04 09:15,GILLETTE,FMCG,Largecap
 2026-12-04 09:15,GROWW,Financials,Largecap
 2026-12-04 09:15,KOTAKBANK,Bank,Largecap
+2026-12-04 09:15,NATCOPHARM,Healthcare,Midcap
 2026-12-04 09:15,PETRONET,Energy,Largecap
 2026-12-04 09:15,RAINBOW,Healthcare,Midcap
 2026-12-04 09:15,VIJAYA,Healthcare,Midcap
@@ -2541,3 +2542,16 @@ candle,symbol,sector,cap
 2026-12-04 10:00,KOTAKBANK,Bank,Largecap
 2026-12-04 10:00,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-04 10:00,PETRONET,Energy,Largecap
+2026-12-04 10:15,AEGISLOG,Services,Largecap
+2026-12-04 10:15,AXISBANK,Bank,Largecap
+2026-12-04 10:15,BALRAMCHIN,FMCG,Midcap
+2026-12-04 10:15,COFORGE,I.T,Largecap
+2026-12-04 10:15,CRAFTSMAN,Auto,Largecap
+2026-12-04 10:15,DIVISLAB,Healthcare,Largecap
+2026-12-04 10:15,ELGIEQUIP,Industrials,Midcap
+2026-12-04 10:15,GILLETTE,FMCG,Largecap
+2026-12-04 10:15,GROWW,Financials,Largecap
+2026-12-04 10:15,KOTAKBANK,Bank,Largecap
+2026-12-04 10:15,MAZDOCK,Aerospace & Defence,Largecap
+2026-12-04 10:15,NATCOPHARM,Healthcare,Midcap
+2026-12-04 10:15,PETRONET,Energy,Largecap

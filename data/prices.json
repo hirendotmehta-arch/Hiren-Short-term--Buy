@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "AEGISLOG": {
-"chg": 1.87,
-"close": 1398,
+"chg": 1.97,
+"close": 1399.4,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "ANURAS": {
 "chg": 0.36,
@@ -60,16 +60,16 @@
 "time": "2026-12-04 10:21"
 },
 "AXISBANK": {
-"chg": 2.87,
-"close": 1447.9,
+"chg": 2.89,
+"close": 1448.2,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "BALRAMCHIN": {
-"chg": 7.36,
-"close": 723.95,
+"chg": 7.91,
+"close": 727.65,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "BBOX": {
 "chg": 4.08,
@@ -126,10 +126,10 @@
 "time": "2026-12-03 11:46"
 },
 "COFORGE": {
-"chg": 2.42,
-"close": 2115,
+"chg": 2.15,
+"close": 2109.3,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "COHANCE": {
 "chg": 8.81,
@@ -138,10 +138,10 @@
 "time": "2026-12-03 12:31"
 },
 "CRAFTSMAN": {
-"chg": 0.96,
-"close": 12487,
+"chg": 0.95,
+"close": 12485,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -156,10 +156,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 1.72,
-"close": 12899,
+"chg": 1.64,
+"close": 12889,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "DRREDDY": {
 "chg": 2.47,
@@ -168,10 +168,10 @@
 "time": "2026-12-03 14:56"
 },
 "ELGIEQUIP": {
-"chg": 0.93,
-"close": 569.25,
+"chg": 1.11,
+"close": 570.25,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "ENGINERSIN": {
 "chg": 2.43,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 13:26"
 },
 "GILLETTE": {
-"chg": 2.13,
-"close": 7558.5,
+"chg": 2.2,
+"close": 7564,
 "name": "Gillette India Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -240,10 +240,10 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.75,
-"close": 231.3,
+"chg": 0.95,
+"close": 231.75,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -306,10 +306,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.08,
-"close": 528.1,
+"chg": 2.24,
+"close": 528.95,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -336,10 +336,10 @@
 "time": "2026-12-03 15:31"
 },
 "MAZDOCK": {
-"chg": 0.72,
-"close": 1960,
+"chg": 0.97,
+"close": 1964.8,
 "name": "Mazagon Dock Shipbuilders Ltd",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "MEDANTA": {
 "chg": 4.87,
@@ -408,10 +408,10 @@
 "time": "2026-12-04 09:41"
 },
 "PETRONET": {
-"chg": 0.78,
-"close": 336.35,
+"chg": 0.79,
+"close": 336.4,
 "name": "Petronet Lng Limited",
-"time": "2026-12-04 10:21"
+"time": "2026-12-04 10:26"
 },
 "PGEL": {
 "chg": 2.44,
