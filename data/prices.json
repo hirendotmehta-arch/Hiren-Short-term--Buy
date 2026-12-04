@@ -60,22 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 2.81,
-"close": 1447,
+"chg": 3.3,
+"close": 1453.9,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
 },
 "BALRAMCHIN": {
-"chg": 7.34,
-"close": 723.8,
+"chg": 6.97,
+"close": 721.3,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
+},
+"BANKBARODA": {
+"chg": 1.72,
+"close": 281.6,
+"name": "Bank Of Baroda Ltd",
+"time": "2026-12-04 10:46"
 },
 "BANKINDIA": {
-"chg": 3.35,
-"close": 166.37,
+"chg": 3.73,
+"close": 166.98,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
 },
 "BBOX": {
 "chg": 4.08,
@@ -144,10 +150,10 @@
 "time": "2026-12-03 12:31"
 },
 "CRAFTSMAN": {
-"chg": 0.99,
-"close": 12490,
+"chg": 1.06,
+"close": 12499,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
 },
 "CYIENT": {
 "chg": 8.06,
@@ -156,10 +162,10 @@
 "time": "2026-12-03 12:36"
 },
 "DATAPATTNS": {
-"chg": 0.93,
-"close": 4466.2,
+"chg": 0.66,
+"close": 4454,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
 },
 "DEEPAKNTR": {
 "chg": 2.6,
@@ -180,10 +186,10 @@
 "time": "2026-12-03 14:56"
 },
 "ELGIEQUIP": {
-"chg": 0.86,
-"close": 568.85,
+"chg": 1.02,
+"close": 569.75,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
 },
 "ENGINERSIN": {
 "chg": 2.43,
@@ -318,10 +324,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.44,
-"close": 529.95,
+"chg": 2.83,
+"close": 532,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 10:41"
+"time": "2026-12-04 10:46"
 },
 "LICHSGFIN": {
 "chg": 3.91,
