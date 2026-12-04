@@ -6,10 +6,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 0.63,
-"close": 903.75,
+"chg": 1.62,
+"close": 912.65,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-04 09:26"
+"time": "2026-12-04 09:31"
 },
 "ABREL": {
 "chg": 0.13,
@@ -48,10 +48,10 @@
 "time": "2026-12-03 11:46"
 },
 "AUROPHARMA": {
-"chg": 0.64,
-"close": 1890.4,
+"chg": 0.51,
+"close": 1888,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-04 09:26"
+"time": "2026-12-04 09:31"
 },
 "BBOX": {
 "chg": 4.08,
@@ -78,10 +78,10 @@
 "time": "2026-12-04 09:21"
 },
 "BLS": {
-"chg": 1.18,
-"close": 231.74,
+"chg": 1.22,
+"close": 231.84,
 "name": "Bls International Services Limited",
-"time": "2026-12-04 09:26"
+"time": "2026-12-04 09:31"
 },
 "CMPDI": {
 "chg": 9.01,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 10:21"
 },
 "DIVISLAB": {
-"chg": 0.36,
-"close": 12727,
+"chg": 0.43,
+"close": 12736,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-04 09:26"
+"time": "2026-12-04 09:31"
 },
 "DRREDDY": {
 "chg": 2.47,
@@ -174,10 +174,10 @@
 "time": "2026-12-03 15:31"
 },
 "GPIL": {
-"chg": 0.14,
-"close": 215.8,
+"chg": 0.88,
+"close": 217.39,
 "name": "Godawari Power And Ispat Limited",
-"time": "2026-12-04 09:21"
+"time": "2026-12-04 09:31"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -186,10 +186,16 @@
 "time": "2026-12-03 09:51"
 },
 "GROWW": {
-"chg": 0.74,
-"close": 231.26,
+"chg": 0.47,
+"close": 230.64,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-04 09:26"
+"time": "2026-12-04 09:31"
+},
+"HINDUNILVR": {
+"chg": 1.46,
+"close": 2199,
+"name": "Hindustan Unilever Limited",
+"time": "2026-12-04 09:31"
 },
 "HONASA": {
 "chg": 2.26,
@@ -198,10 +204,10 @@
 "time": "2026-12-03 15:31"
 },
 "IEX": {
-"chg": 3.94,
-"close": 113,
+"chg": 4.33,
+"close": 113.43,
 "name": "Indian Energy Exchange Ltd",
-"time": "2026-12-04 09:26"
+"time": "2026-12-04 09:31"
 },
 "IGIL": {
 "chg": 0.37,
@@ -304,6 +310,18 @@
 "close": 367.7,
 "name": "FSN E-Commerce Ventures Ltd",
 "time": "2026-12-03 14:31"
+},
+"PATANJALI": {
+"chg": 2.64,
+"close": 408.6,
+"name": "Patanjali Foods Ltd",
+"time": "2026-12-04 09:31"
+},
+"PETRONET": {
+"chg": 0.24,
+"close": 334.55,
+"name": "Petronet Lng Limited",
+"time": "2026-12-04 09:31"
 },
 "PGEL": {
 "chg": 2.44,
