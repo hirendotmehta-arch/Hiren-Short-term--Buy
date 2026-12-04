@@ -60,28 +60,28 @@
 "time": "2026-12-04 10:36"
 },
 "AXISBANK": {
-"chg": 3.67,
-"close": 1459.1,
+"chg": 3.46,
+"close": 1456.2,
 "name": "Axis Bank Limited",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:11"
 },
 "BALRAMCHIN": {
-"chg": 7.38,
-"close": 724.05,
+"chg": 7.22,
+"close": 723,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:11"
 },
 "BANKBARODA": {
-"chg": 2.33,
-"close": 283.3,
+"chg": 2.2,
+"close": 282.95,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:11"
 },
 "BANKINDIA": {
-"chg": 4.17,
-"close": 167.7,
+"chg": 3.9,
+"close": 167.26,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:11"
 },
 "BBOX": {
 "chg": 4.08,
@@ -216,10 +216,10 @@
 "time": "2026-12-03 12:16"
 },
 "FLUOROCHEM": {
-"chg": 2.75,
-"close": 5119,
+"chg": 3.09,
+"close": 5136,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-04 10:16"
+"time": "2026-12-04 11:11"
 },
 "FORTIS": {
 "chg": 0.99,
@@ -300,10 +300,10 @@
 "time": "2026-12-03 08:51"
 },
 "INOXINDIA": {
-"chg": 4.84,
-"close": 2349,
+"chg": 4.76,
+"close": 2347.2,
 "name": "Inox India Ltd",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:11"
 },
 "ITI": {
 "chg": 1.98,
@@ -336,10 +336,10 @@
 "time": "2026-12-03 11:11"
 },
 "KOTAKBANK": {
-"chg": 2.93,
-"close": 532.5,
+"chg": 2.82,
+"close": 531.95,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 11:06"
+"time": "2026-12-04 11:11"
 },
 "LICHSGFIN": {
 "chg": 3.91,
