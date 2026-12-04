@@ -28,3 +28,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 27,JKTYRE,Auto,Midcap,2026-12-04 14:06:05,2026-12-04 13:45,2026-12-04 14:11:05,375.80,133,,,,OPEN
 28,COFORGE,I.T,Largecap,2026-12-04 14:06:05,2026-12-04 13:45,2026-12-04 14:11:05,2118.00,23,,,,OPEN
 29,PETRONET,Energy,Largecap,2026-12-04 14:06:05,2026-12-04 13:45,2026-12-04 14:11:05,339.65,147,,,,OPEN
+30,VIJAYA,Healthcare,Midcap,2026-12-04 14:36:05,2026-12-04 14:15,,,,,,,PENDING_BUY
