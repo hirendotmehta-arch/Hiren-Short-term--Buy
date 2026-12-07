@@ -24,16 +24,16 @@
 "time": "2026-12-04 11:51"
 },
 "ANTHEM": {
-"chg": 2.01,
-"close": 1063.3,
+"chg": 2.44,
+"close": 1067.8,
 "name": "Anthem Biosciences Ltd",
-"time": "2026-12-07 09:31"
+"time": "2026-12-07 09:41"
 },
 "ANURAS": {
-"chg": 0.09,
-"close": 1387.8,
+"chg": 0.26,
+"close": 1390.1,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "APOLLOHOSP": {
 "chg": 0.04,
@@ -84,10 +84,10 @@
 "time": "2026-12-07 09:21"
 },
 "BANKINDIA": {
-"chg": 4.42,
-"close": 168.09,
+"chg": 1.96,
+"close": 171.9,
 "name": "Bank Of India Ltd",
-"time": "2026-12-04 12:31"
+"time": "2026-12-07 09:41"
 },
 "BBOX": {
 "chg": 4.08,
@@ -108,10 +108,10 @@
 "time": "2026-12-03 15:31"
 },
 "BIOCON": {
-"chg": 0.37,
-"close": 380.2,
+"chg": 0.93,
+"close": 380.5,
 "name": "Biocon Limited",
-"time": "2026-12-04 10:16"
+"time": "2026-12-07 09:41"
 },
 "BLS": {
 "chg": 4.96,
@@ -150,10 +150,10 @@
 "time": "2026-12-03 11:46"
 },
 "COFORGE": {
-"chg": 3.3,
-"close": 2192,
+"chg": 2.93,
+"close": 2184.1,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "COHANCE": {
 "chg": 8.81,
@@ -168,10 +168,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 0.53,
-"close": 1339.2,
+"chg": 0.28,
+"close": 1335.8,
 "name": "Cyient Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -192,10 +192,10 @@
 "time": "2026-12-04 10:36"
 },
 "DRREDDY": {
-"chg": 2.26,
-"close": 1414.9,
+"chg": 2.16,
+"close": 1413.5,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "ELGIEQUIP": {
 "chg": 1.2,
@@ -228,10 +228,10 @@
 "time": "2026-12-03 12:16"
 },
 "FLUOROCHEM": {
-"chg": 2.77,
-"close": 5323.8,
+"chg": 3.82,
+"close": 5378,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "FORTIS": {
 "chg": 0.99,
@@ -246,16 +246,22 @@
 "time": "2026-12-07 09:36"
 },
 "GAIL": {
-"chg": 1.12,
-"close": 194.43,
+"chg": 0.97,
+"close": 194.15,
 "name": "Gail (india) Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "GALLANTT": {
-"chg": 1.01,
-"close": 547.85,
+"chg": 0.83,
+"close": 546.85,
 "name": "Gallant Ispat Ltd",
-"time": "2026-12-07 09:31"
+"time": "2026-12-07 09:41"
+},
+"GESHIP": {
+"chg": 1.5,
+"close": 1709,
+"name": "The Great Eastern Shipping Company Limited",
+"time": "2026-12-07 09:41"
 },
 "GILLETTE": {
 "chg": 2.2,
@@ -300,10 +306,10 @@
 "time": "2026-12-04 13:31"
 },
 "HCLTECH": {
-"chg": 2.38,
-"close": 1473,
+"chg": 2.21,
+"close": 1470.6,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -342,10 +348,10 @@
 "time": "2026-12-03 08:51"
 },
 "INFY": {
-"chg": 3.1,
-"close": 1207.6,
+"chg": 2.75,
+"close": 1203.5,
 "name": "Infosys Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "INOXINDIA": {
 "chg": 5.06,
@@ -396,22 +402,22 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 4.22,
-"close": 533,
+"chg": 4.97,
+"close": 536.8,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "KPRMILL": {
-"chg": 1.79,
-"close": 1232.7,
+"chg": 2.77,
+"close": 1244.6,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "LAURUSLABS": {
-"chg": 1.7,
-"close": 2636.1,
+"chg": 1.66,
+"close": 2635,
 "name": "Laurus Labs Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -420,10 +426,10 @@
 "time": "2026-12-04 10:21"
 },
 "LTM": {
-"chg": 4.8,
-"close": 4465.2,
+"chg": 5.1,
+"close": 4478.1,
 "name": "LTIMindtree Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "MANKIND": {
 "chg": 1.37,
@@ -462,10 +468,10 @@
 "time": "2026-12-03 15:31"
 },
 "MEESHO": {
-"chg": 0.95,
-"close": 271.25,
+"chg": 0.76,
+"close": 270.75,
 "name": "Meesho Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -492,10 +498,10 @@
 "time": "2026-12-07 09:36"
 },
 "NAUKRI": {
-"chg": 1.6,
-"close": 1226.7,
+"chg": 1.29,
+"close": 1223,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "NAVINFLUOR": {
 "chg": 2.84,
@@ -534,10 +540,10 @@
 "time": "2026-12-04 09:41"
 },
 "PERSISTENT": {
-"chg": 1.87,
-"close": 6275,
+"chg": 1.88,
+"close": 6276,
 "name": "Persistent Systems Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "PETRONET": {
 "chg": 3.37,
@@ -564,10 +570,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 0.9,
-"close": 1217.8,
+"chg": 0.5,
+"close": 1212.9,
 "name": "PB Fintech Ltd",
-"time": "2026-12-07 09:26"
+"time": "2026-12-07 09:41"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -606,16 +612,22 @@
 "time": "2026-12-04 10:06"
 },
 "RBLBANK": {
-"chg": 2.26,
-"close": 418.15,
+"chg": 3.33,
+"close": 422.5,
 "name": "Rbl Bank Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "SAGILITY": {
 "chg": 2.2,
 "close": 46.09,
 "name": "Sagility India Ltd",
 "time": "2026-12-07 09:36"
+},
+"SAILIFE": {
+"chg": 2.74,
+"close": 1915.9,
+"name": "Sai Life Sciences Ltd",
+"time": "2026-12-07 09:41"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -636,10 +648,10 @@
 "time": "2026-12-03 14:36"
 },
 "STARHEALTH": {
-"chg": 1.87,
-"close": 600,
+"chg": 2.21,
+"close": 602,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "TATACHEM": {
 "chg": 7.99,
@@ -654,16 +666,16 @@
 "time": "2026-12-04 15:16"
 },
 "TATAELXSI": {
-"chg": 3.88,
-"close": 3957.8,
+"chg": 4.51,
+"close": 3981.9,
 "name": "Tata Elxsi Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "TATATECH": {
-"chg": 1.19,
-"close": 717.9,
+"chg": 1.25,
+"close": 718.3,
 "name": "Tata Technologies Ltd",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "TCS": {
 "chg": 2.62,
@@ -696,10 +708,10 @@
 "time": "2026-12-03 11:56"
 },
 "VBL": {
-"chg": 0.91,
-"close": 436.85,
+"chg": 0.83,
+"close": 436.5,
 "name": "Varun Beverages Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 09:41"
 },
 "VEDPOWER": {
 "chg": 4.43,
