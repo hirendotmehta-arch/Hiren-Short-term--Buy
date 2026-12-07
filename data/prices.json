@@ -96,10 +96,10 @@
 "time": "2026-12-04 10:36"
 },
 "AVANTIFEED": {
-"chg": 3.79,
-"close": 720.35,
+"chg": 3.78,
+"close": 720.3,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -147,7 +147,7 @@
 "chg": 2.11,
 "close": 1842,
 "name": "Bharat Forge Limited",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "BIOCON": {
 "chg": 1.31,
@@ -339,7 +339,7 @@
 "chg": 1.68,
 "close": 297.15,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "GAIL": {
 "chg": 2.52,
@@ -492,16 +492,16 @@
 "time": "2026-12-07 15:16"
 },
 "JKTYRE": {
-"chg": 0.21,
-"close": 379.55,
+"chg": 0.16,
+"close": 379.35,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "JSWSTEEL": {
 "chg": 3.32,
 "close": 1346.9,
 "name": "Jsw Steel Limited",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -510,10 +510,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 6.41,
-"close": 1191,
+"chg": 5.74,
+"close": 1183.5,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -606,10 +606,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 3.1,
-"close": 1509.5,
+"chg": 2.94,
+"close": 1507.2,
 "name": "Global Health Ltd",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "MEESHO": {
 "chg": 2.31,
@@ -780,10 +780,10 @@
 "time": "2026-12-07 09:51"
 },
 "RKFORGE": {
-"chg": 2.81,
-"close": 825,
+"chg": 2.22,
+"close": 820.25,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -912,10 +912,10 @@
 "time": "2026-12-03 11:56"
 },
 "VAML": {
-"chg": 2.33,
-"close": 412.95,
+"chg": 2.3,
+"close": 412.85,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "VBL": {
 "chg": 0.97,
@@ -930,10 +930,10 @@
 "time": "2026-12-07 09:36"
 },
 "VIJAYA": {
-"chg": 0.37,
-"close": 1638.5,
+"chg": 0.13,
+"close": 1634.7,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 },
 "VOLTAS": {
 "chg": 3.9,
@@ -975,6 +975,6 @@
 "chg": 1.43,
 "close": 1205,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-07 15:46"
+"time": "2026-12-07 18:02"
 }
 }
