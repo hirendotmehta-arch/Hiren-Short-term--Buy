@@ -3054,6 +3054,7 @@ candle,symbol,sector,cap
 2026-12-07 14:15,BBOX,I.T,Midcap
 2026-12-07 14:15,CYIENT,I.T,Midcap
 2026-12-07 14:15,DOMS,Miscellaneous,Midcap
+2026-12-07 14:15,JKTYRE,Auto,Midcap
 2026-12-07 14:15,MEDANTA,Healthcare,Largecap
 2026-12-07 14:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:15,VAML,Metals & Mining,Largecap
@@ -3062,8 +3063,19 @@ candle,symbol,sector,cap
 2026-12-07 14:30,CYIENT,I.T,Midcap
 2026-12-07 14:30,DOMS,Miscellaneous,Midcap
 2026-12-07 14:30,IOC,Energy,Largecap
+2026-12-07 14:30,JKTYRE,Auto,Midcap
 2026-12-07 14:30,JYOTICNC,Industrials,Largecap
 2026-12-07 14:30,MEDANTA,Healthcare,Largecap
 2026-12-07 14:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:30,VAML,Metals & Mining,Largecap
 2026-12-07 14:30,ZYDUSLIFE,Healthcare,Largecap
+2026-12-07 14:45,CYIENT,I.T,Midcap
+2026-12-07 14:45,DOMS,Miscellaneous,Midcap
+2026-12-07 14:45,FSL,I.T,Largecap
+2026-12-07 14:45,HINDZINC,Metals & Mining,Largecap
+2026-12-07 14:45,IOC,Energy,Largecap
+2026-12-07 14:45,JKTYRE,Auto,Midcap
+2026-12-07 14:45,MEDANTA,Healthcare,Largecap
+2026-12-07 14:45,NAVINFLUOR,Chemicals,Largecap
+2026-12-07 14:45,VAML,Metals & Mining,Largecap
+2026-12-07 14:45,ZYDUSLIFE,Healthcare,Largecap

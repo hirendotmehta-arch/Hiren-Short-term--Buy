@@ -222,10 +222,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 3.92,
-"close": 1384.3,
+"chg": 3.98,
+"close": 1385.1,
 "name": "Cyient Limited",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -252,10 +252,10 @@
 "time": "2026-12-07 13:56"
 },
 "DOMS": {
-"chg": 4.73,
-"close": 2364.9,
+"chg": 4.77,
+"close": 2365.7,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 },
 "DRREDDY": {
 "chg": 3.92,
@@ -324,10 +324,10 @@
 "time": "2026-12-07 13:01"
 },
 "FSL": {
-"chg": 2.28,
-"close": 298.9,
+"chg": 1.45,
+"close": 296.5,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-07 09:36"
+"time": "2026-12-07 14:56"
 },
 "GAIL": {
 "chg": 2.52,
@@ -414,10 +414,10 @@
 "time": "2026-12-04 09:41"
 },
 "HINDZINC": {
-"chg": 2.47,
-"close": 551.4,
+"chg": 2.56,
+"close": 551.85,
 "name": "Hindustan Zinc Limited",
-"time": "2026-12-07 14:26"
+"time": "2026-12-07 14:56"
 },
 "HONASA": {
 "chg": 1.82,
@@ -468,10 +468,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 0.41,
-"close": 144.9,
+"chg": 0.42,
+"close": 144.92,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 },
 "ITI": {
 "chg": 1.32,
@@ -480,10 +480,10 @@
 "time": "2026-12-07 13:01"
 },
 "JKTYRE": {
-"chg": 0.11,
-"close": 379.15,
+"chg": 0.13,
+"close": 379.25,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:56"
 },
 "JSWSTEEL": {
 "chg": 2.43,
@@ -594,10 +594,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 2.83,
-"close": 1505.5,
+"chg": 2.99,
+"close": 1507.9,
 "name": "Global Health Ltd",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 },
 "MEESHO": {
 "chg": 2.31,
@@ -642,10 +642,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.79,
-"close": 10998,
+"chg": 2.86,
+"close": 11005,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -894,10 +894,10 @@
 "time": "2026-12-03 11:56"
 },
 "VAML": {
-"chg": 1.97,
-"close": 411.5,
+"chg": 2.08,
+"close": 411.95,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 },
 "VBL": {
 "chg": 0.97,
@@ -954,9 +954,9 @@
 "time": "2026-12-03 10:21"
 },
 "ZYDUSLIFE": {
-"chg": 1.88,
-"close": 1210.3,
+"chg": 1.78,
+"close": 1209.1,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-07 14:51"
+"time": "2026-12-07 14:56"
 }
 }
