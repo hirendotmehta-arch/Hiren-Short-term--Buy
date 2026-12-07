@@ -2699,7 +2699,6 @@ candle,symbol,sector,cap
 2026-12-07 09:15,KPITTECH,I.T,Midcap
 2026-12-07 09:15,LAURUSLABS,Healthcare,Largecap
 2026-12-07 09:15,LTM,I.T,Largecap
-2026-12-07 09:15,MEESHO,Transportation,Largecap
 2026-12-07 09:15,NAUKRI,I.T,Largecap
 2026-12-07 09:15,PERSISTENT,I.T,Largecap
 2026-12-07 09:15,RBLBANK,Bank,Largecap
@@ -2734,7 +2733,6 @@ candle,symbol,sector,cap
 2026-12-07 09:30,KPITTECH,I.T,Midcap
 2026-12-07 09:30,LAURUSLABS,Healthcare,Largecap
 2026-12-07 09:30,LTM,I.T,Largecap
-2026-12-07 09:30,MEESHO,Transportation,Largecap
 2026-12-07 09:30,NAUKRI,I.T,Largecap
 2026-12-07 09:30,PERSISTENT,I.T,Largecap
 2026-12-07 09:30,PRIVISCL,Chemicals,Midcap
@@ -3066,9 +3064,9 @@ candle,symbol,sector,cap
 2026-12-07 14:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:15,VAML,Metals & Mining,Largecap
 2026-12-07 14:15,ZYDUSLIFE,Healthcare,Largecap
-2026-12-07 14:30,ACUTAAS,Healthcare,Largecap
 2026-12-07 14:30,CYIENT,I.T,Midcap
 2026-12-07 14:30,DOMS,Miscellaneous,Midcap
+2026-12-07 14:30,IOC,Energy,Largecap
 2026-12-07 14:30,JKTYRE,Auto,Midcap
 2026-12-07 14:30,JYOTICNC,Industrials,Largecap
 2026-12-07 14:30,MEDANTA,Healthcare,Largecap
@@ -3078,13 +3076,13 @@ candle,symbol,sector,cap
 2026-12-07 14:45,CYIENT,I.T,Midcap
 2026-12-07 14:45,FSL,I.T,Largecap
 2026-12-07 14:45,HINDZINC,Metals & Mining,Largecap
+2026-12-07 14:45,IOC,Energy,Largecap
 2026-12-07 14:45,JKTYRE,Auto,Midcap
 2026-12-07 14:45,JYOTICNC,Industrials,Largecap
 2026-12-07 14:45,MEDANTA,Healthcare,Largecap
 2026-12-07 14:45,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:45,VAML,Metals & Mining,Largecap
 2026-12-07 14:45,ZYDUSLIFE,Healthcare,Largecap
-2026-12-07 15:00,ASAHIINDIA,Building Materials,Largecap
 2026-12-07 15:00,CYIENT,I.T,Midcap
 2026-12-07 15:00,FRACTAL,I.T,Midcap
 2026-12-07 15:00,FSL,I.T,Largecap
@@ -3095,14 +3093,9 @@ candle,symbol,sector,cap
 2026-12-07 15:00,MEDANTA,Healthcare,Largecap
 2026-12-07 15:00,VAML,Metals & Mining,Largecap
 2026-12-07 15:00,ZYDUSLIFE,Healthcare,Largecap
-2026-12-07 15:15,ASAHIINDIA,Building Materials,Largecap
-2026-12-07 15:15,AVANTIFEED,FMCG,Midcap
-2026-12-07 15:15,CYIENT,I.T,Midcap
-2026-12-07 15:15,FRACTAL,I.T,Midcap
 2026-12-07 15:15,FSL,I.T,Largecap
 2026-12-07 15:15,HINDZINC,Metals & Mining,Largecap
 2026-12-07 15:15,JKTYRE,Auto,Midcap
 2026-12-07 15:15,JYOTICNC,Industrials,Largecap
 2026-12-07 15:15,MEDANTA,Healthcare,Largecap
 2026-12-07 15:15,VAML,Metals & Mining,Largecap
-2026-12-07 15:15,ZYDUSLIFE,Healthcare,Largecap
