@@ -2993,7 +2993,6 @@ candle,symbol,sector,cap
 2026-12-07 13:00,GESHIP,Transportation,Smallcap
 2026-12-07 13:00,HCLTECH,I.T,Largecap
 2026-12-07 13:00,IOC,Energy,Largecap
-2026-12-07 13:00,JKTYRE,Auto,Midcap
 2026-12-07 13:00,LAURUSLABS,Healthcare,Largecap
 2026-12-07 13:00,LTTS,I.T,Largecap
 2026-12-07 13:00,MPHASIS,I.T,Largecap
@@ -3009,13 +3008,11 @@ candle,symbol,sector,cap
 2026-12-07 13:15,CYIENT,I.T,Midcap
 2026-12-07 13:15,DIXON,Consumer Discretionary,Largecap
 2026-12-07 13:15,DOMS,Miscellaneous,Midcap
-2026-12-07 13:15,GESHIP,Transportation,Smallcap
 2026-12-07 13:15,HCLTECH,I.T,Largecap
 2026-12-07 13:15,HINDZINC,Metals & Mining,Largecap
 2026-12-07 13:15,IOC,Energy,Largecap
-2026-12-07 13:15,JKTYRE,Auto,Midcap
 2026-12-07 13:15,LAURUSLABS,Healthcare,Largecap
-2026-12-07 13:15,MPHASIS,I.T,Largecap
+2026-12-07 13:15,LTTS,I.T,Largecap
 2026-12-07 13:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 13:15,PERSISTENT,I.T,Largecap
 2026-12-07 13:15,PNB,Bank,Largecap
