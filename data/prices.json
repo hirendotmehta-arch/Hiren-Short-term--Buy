@@ -30,10 +30,10 @@
 "time": "2026-12-07 11:06"
 },
 "ANTHEM": {
-"chg": 4.54,
-"close": 1089.7,
+"chg": 4.9,
+"close": 1093.5,
 "name": "Anthem Biosciences Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "ANURAS": {
 "chg": 0.57,
@@ -90,10 +90,10 @@
 "time": "2026-12-07 09:21"
 },
 "BANKINDIA": {
-"chg": 2.94,
-"close": 173.54,
+"chg": 3.27,
+"close": 174.11,
 "name": "Bank Of India Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "BBOX": {
 "chg": 4.08,
@@ -126,10 +126,10 @@
 "time": "2026-12-04 09:51"
 },
 "BOSCHLTD": {
-"chg": 4.57,
-"close": 56465,
+"chg": 4.68,
+"close": 56520,
 "name": "Bosch Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "BSE": {
 "chg": 1.09,
@@ -216,10 +216,10 @@
 "time": "2026-12-04 10:36"
 },
 "DOMS": {
-"chg": 2.25,
-"close": 2308.8,
+"chg": 2.3,
+"close": 2310,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -228,10 +228,10 @@
 "time": "2026-12-07 10:46"
 },
 "EICHERMOT": {
-"chg": 1.31,
-"close": 8206.5,
+"chg": 1.28,
+"close": 8203.5,
 "name": "Eicher Motors Limited",
-"time": "2026-12-07 10:56"
+"time": "2026-12-07 11:21"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -282,10 +282,10 @@
 "time": "2026-12-04 09:41"
 },
 "FRACTAL": {
-"chg": 2.3,
-"close": 841.5,
+"chg": 2.28,
+"close": 841.3,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "FSL": {
 "chg": 2.28,
@@ -294,10 +294,10 @@
 "time": "2026-12-07 09:36"
 },
 "GAIL": {
-"chg": 0.97,
-"close": 194.15,
+"chg": 2.39,
+"close": 196.88,
 "name": "Gail (india) Limited",
-"time": "2026-12-07 09:41"
+"time": "2026-12-07 11:21"
 },
 "GALLANTT": {
 "chg": 2.07,
@@ -306,10 +306,10 @@
 "time": "2026-12-07 11:16"
 },
 "GESHIP": {
-"chg": 2.27,
-"close": 1721.9,
+"chg": 2.06,
+"close": 1718.3,
 "name": "The Great Eastern Shipping Company Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "GILLETTE": {
 "chg": 1.58,
@@ -480,10 +480,10 @@
 "time": "2026-12-07 09:56"
 },
 "LAURUSLABS": {
-"chg": 3.56,
-"close": 2684.4,
+"chg": 3.63,
+"close": 2686,
 "name": "Laurus Labs Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -498,10 +498,10 @@
 "time": "2026-12-07 10:16"
 },
 "MANKIND": {
-"chg": 0.74,
-"close": 2770.3,
+"chg": 0.76,
+"close": 2770.8,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "MARICO": {
 "chg": 1.2,
@@ -558,10 +558,10 @@
 "time": "2026-12-04 09:36"
 },
 "NATCOPHARM": {
-"chg": 0.96,
-"close": 818.3,
+"chg": 0.89,
+"close": 817.75,
 "name": "Natco Pharma Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "NAUKRI": {
 "chg": 1.75,
@@ -654,10 +654,10 @@
 "time": "2026-12-03 10:01"
 },
 "PRIVISCL": {
-"chg": 2.12,
-"close": 3815.9,
+"chg": 2.2,
+"close": 3818.8,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "PTCIL": {
 "chg": 3.74,
@@ -666,10 +666,10 @@
 "time": "2026-12-03 12:16"
 },
 "PVRINOX": {
-"chg": 1.87,
-"close": 1712.4,
+"chg": 2.03,
+"close": 1715.2,
 "name": "PVR Inox Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "PWL": {
 "chg": 0.95,
@@ -696,10 +696,10 @@
 "time": "2026-12-07 11:06"
 },
 "SAILIFE": {
-"chg": 4.53,
-"close": 1949.2,
+"chg": 4.8,
+"close": 1954.4,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -720,10 +720,10 @@
 "time": "2026-12-03 14:36"
 },
 "STARHEALTH": {
-"chg": 2.72,
-"close": 605,
+"chg": 2.89,
+"close": 606,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -732,10 +732,10 @@
 "time": "2026-12-07 10:51"
 },
 "SYNGENE": {
-"chg": 4.53,
-"close": 468,
+"chg": 4.24,
+"close": 466.7,
 "name": "Syngene International Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "TATACHEM": {
 "chg": 7.99,
@@ -762,10 +762,10 @@
 "time": "2026-12-07 09:41"
 },
 "TCS": {
-"chg": 3.46,
-"close": 2634.1,
+"chg": 3.44,
+"close": 2633.6,
 "name": "Tata Consultancy Services Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "TENNIND": {
 "chg": 1.95,
@@ -780,10 +780,10 @@
 "time": "2026-12-03 12:16"
 },
 "UBL": {
-"chg": 1.22,
-"close": 1287.7,
+"chg": 1.12,
+"close": 1286.4,
 "name": "United Breweries Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:21"
 },
 "UNITDSPR": {
 "chg": 0.84,

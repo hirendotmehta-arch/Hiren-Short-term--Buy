@@ -2820,7 +2820,6 @@ candle,symbol,sector,cap
 2026-12-07 10:15,ANURAS,Chemicals,Midcap
 2026-12-07 10:15,BANKINDIA,Bank,Largecap
 2026-12-07 10:15,BOSCHLTD,Auto,Largecap
-2026-12-07 10:15,CCL,FMCG,Midcap
 2026-12-07 10:15,COHANCE,Healthcare,Midcap
 2026-12-07 10:15,DRREDDY,Healthcare,Largecap
 2026-12-07 10:15,FRACTAL,I.T,Midcap
@@ -2847,11 +2846,10 @@ candle,symbol,sector,cap
 2026-12-07 10:30,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 10:30,LAURUSLABS,Healthcare,Largecap
 2026-12-07 10:30,MANKIND,Healthcare,Largecap
-2026-12-07 10:30,POLYMED,Healthcare,Midcap
 2026-12-07 10:30,PRIVISCL,Chemicals,Midcap
+2026-12-07 10:30,PVRINOX,Media,Midcap
 2026-12-07 10:30,SAGILITY,I.T,Largecap
 2026-12-07 10:30,SAILIFE,Healthcare,Largecap
-2026-12-07 10:30,SONACOMS,Auto,Largecap
 2026-12-07 10:30,STARHEALTH,Financials,Largecap
 2026-12-07 10:30,SYNGENE,Healthcare,Midcap
 2026-12-07 10:30,TCS,I.T,Largecap
@@ -2866,29 +2864,29 @@ candle,symbol,sector,cap
 2026-12-07 10:45,GESHIP,Transportation,Smallcap
 2026-12-07 10:45,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 10:45,LAURUSLABS,Healthcare,Largecap
-2026-12-07 10:45,POLYMED,Healthcare,Midcap
 2026-12-07 10:45,PRIVISCL,Chemicals,Midcap
+2026-12-07 10:45,PVRINOX,Media,Midcap
 2026-12-07 10:45,SAGILITY,I.T,Largecap
 2026-12-07 10:45,SAILIFE,Healthcare,Largecap
-2026-12-07 10:45,SONACOMS,Auto,Largecap
 2026-12-07 10:45,STARHEALTH,Financials,Largecap
 2026-12-07 10:45,SYNGENE,Healthcare,Midcap
 2026-12-07 10:45,TCS,I.T,Largecap
 2026-12-07 10:45,UBL,FMCG,Largecap
 2026-12-07 11:00,ANTHEM,Healthcare,Largecap
+2026-12-07 11:00,BANKINDIA,Bank,Largecap
 2026-12-07 11:00,BOSCHLTD,Auto,Largecap
 2026-12-07 11:00,DOMS,Miscellaneous,Midcap
 2026-12-07 11:00,FRACTAL,I.T,Midcap
-2026-12-07 11:00,GALLANTT,Metals & Mining,Midcap
+2026-12-07 11:00,GAIL,Energy,Largecap
 2026-12-07 11:00,GESHIP,Transportation,Smallcap
 2026-12-07 11:00,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 11:00,LAURUSLABS,Healthcare,Largecap
 2026-12-07 11:00,MANKIND,Healthcare,Largecap
 2026-12-07 11:00,NATCOPHARM,Healthcare,Midcap
-2026-12-07 11:00,POLYMED,Healthcare,Midcap
+2026-12-07 11:00,PERSISTENT,I.T,Largecap
 2026-12-07 11:00,PRIVISCL,Chemicals,Midcap
+2026-12-07 11:00,PVRINOX,Media,Midcap
 2026-12-07 11:00,SAILIFE,Healthcare,Largecap
-2026-12-07 11:00,SONACOMS,Auto,Largecap
 2026-12-07 11:00,STARHEALTH,Financials,Largecap
 2026-12-07 11:00,SYNGENE,Healthcare,Midcap
 2026-12-07 11:00,TCS,I.T,Largecap
