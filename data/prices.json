@@ -30,10 +30,10 @@
 "time": "2026-12-07 11:06"
 },
 "ANTHEM": {
-"chg": 5.96,
-"close": 1104.5,
+"chg": 5.39,
+"close": 1098.6,
 "name": "Anthem Biosciences Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "ANURAS": {
 "chg": 0.57,
@@ -90,10 +90,10 @@
 "time": "2026-12-07 09:21"
 },
 "BANKINDIA": {
-"chg": 3.23,
-"close": 174.04,
+"chg": 3.22,
+"close": 174.02,
 "name": "Bank Of India Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "BBOX": {
 "chg": 4.08,
@@ -282,10 +282,10 @@
 "time": "2026-12-04 09:41"
 },
 "FRACTAL": {
-"chg": 2.49,
-"close": 843,
+"chg": 2.33,
+"close": 841.75,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "FSL": {
 "chg": 2.28,
@@ -294,10 +294,10 @@
 "time": "2026-12-07 09:36"
 },
 "GAIL": {
-"chg": 2.37,
-"close": 196.84,
+"chg": 2.38,
+"close": 196.86,
 "name": "Gail (india) Limited",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "GALLANTT": {
 "chg": 2.07,
@@ -306,10 +306,10 @@
 "time": "2026-12-07 11:16"
 },
 "GESHIP": {
-"chg": 2.1,
-"close": 1719,
+"chg": 2.09,
+"close": 1718.9,
 "name": "The Great Eastern Shipping Company Limited",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "GILLETTE": {
 "chg": 1.58,
@@ -360,10 +360,16 @@
 "time": "2026-12-04 13:31"
 },
 "HCLTECH": {
-"chg": 4.02,
-"close": 1496.6,
+"chg": 3.9,
+"close": 1494.9,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
+},
+"HEROMOTOCO": {
+"chg": 3.2,
+"close": 5586,
+"name": "Hero Motocorp Limited",
+"time": "2026-12-07 11:46"
 },
 "HINDUNILVR": {
 "chg": 1.89,
@@ -432,10 +438,10 @@
 "time": "2026-12-07 09:21"
 },
 "JSWSTEEL": {
-"chg": 2.55,
-"close": 1336.9,
+"chg": 2.39,
+"close": 1334.8,
 "name": "Jsw Steel Limited",
-"time": "2026-12-07 11:16"
+"time": "2026-12-07 11:46"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -468,10 +474,10 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 5.73,
-"close": 540.7,
+"chg": 7.4,
+"close": 549.25,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-07 10:31"
+"time": "2026-12-07 11:46"
 },
 "KPRMILL": {
 "chg": 2.04,
@@ -642,10 +648,10 @@
 "time": "2026-12-07 09:51"
 },
 "POLYMED": {
-"chg": 3.03,
-"close": 1619,
+"chg": 3.32,
+"close": 1623.5,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -654,10 +660,10 @@
 "time": "2026-12-03 10:01"
 },
 "PRIVISCL": {
-"chg": 2.11,
-"close": 3815.3,
+"chg": 2.1,
+"close": 3815,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "PTCIL": {
 "chg": 3.74,
@@ -666,10 +672,10 @@
 "time": "2026-12-03 12:16"
 },
 "PVRINOX": {
-"chg": 2.13,
-"close": 1716.8,
+"chg": 2.03,
+"close": 1715.1,
 "name": "PVR Inox Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "PWL": {
 "chg": 0.95,
@@ -696,10 +702,10 @@
 "time": "2026-12-07 11:06"
 },
 "SAILIFE": {
-"chg": 4.98,
-"close": 1957.6,
+"chg": 5.2,
+"close": 1961.7,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -720,10 +726,10 @@
 "time": "2026-12-03 14:36"
 },
 "STARHEALTH": {
-"chg": 3.29,
-"close": 608.35,
+"chg": 3.06,
+"close": 607,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -762,10 +768,10 @@
 "time": "2026-12-07 09:41"
 },
 "TCS": {
-"chg": 4.07,
-"close": 2649.5,
+"chg": 4.05,
+"close": 2649,
 "name": "Tata Consultancy Services Limited",
-"time": "2026-12-07 11:41"
+"time": "2026-12-07 11:46"
 },
 "TENNIND": {
 "chg": 1.95,

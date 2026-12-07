@@ -2842,6 +2842,8 @@ candle,symbol,sector,cap
 2026-12-07 10:30,FRACTAL,I.T,Midcap
 2026-12-07 10:30,GALLANTT,Metals & Mining,Midcap
 2026-12-07 10:30,GESHIP,Transportation,Smallcap
+2026-12-07 10:30,HEROMOTOCO,Auto,Largecap
+2026-12-07 10:30,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 10:30,LAURUSLABS,Healthcare,Largecap
 2026-12-07 10:30,POLYMED,Healthcare,Midcap
 2026-12-07 10:30,PRIVISCL,Chemicals,Midcap
@@ -2861,6 +2863,8 @@ candle,symbol,sector,cap
 2026-12-07 10:45,FRACTAL,I.T,Midcap
 2026-12-07 10:45,GALLANTT,Metals & Mining,Midcap
 2026-12-07 10:45,GESHIP,Transportation,Smallcap
+2026-12-07 10:45,HEROMOTOCO,Auto,Largecap
+2026-12-07 10:45,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 10:45,LAURUSLABS,Healthcare,Largecap
 2026-12-07 10:45,POLYMED,Healthcare,Midcap
 2026-12-07 10:45,PRIVISCL,Chemicals,Midcap
@@ -2879,6 +2883,8 @@ candle,symbol,sector,cap
 2026-12-07 11:00,FRACTAL,I.T,Midcap
 2026-12-07 11:00,GAIL,Energy,Largecap
 2026-12-07 11:00,GESHIP,Transportation,Smallcap
+2026-12-07 11:00,HEROMOTOCO,Auto,Largecap
+2026-12-07 11:00,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 11:00,LAURUSLABS,Healthcare,Largecap
 2026-12-07 11:00,PERSISTENT,I.T,Largecap
 2026-12-07 11:00,POLYMED,Healthcare,Midcap
@@ -2895,6 +2901,8 @@ candle,symbol,sector,cap
 2026-12-07 11:15,FRACTAL,I.T,Midcap
 2026-12-07 11:15,GAIL,Energy,Largecap
 2026-12-07 11:15,GESHIP,Transportation,Smallcap
+2026-12-07 11:15,HEROMOTOCO,Auto,Largecap
+2026-12-07 11:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 11:15,LAURUSLABS,Healthcare,Largecap
 2026-12-07 11:15,POLYMED,Healthcare,Midcap
 2026-12-07 11:15,PRIVISCL,Chemicals,Midcap
@@ -2905,17 +2913,16 @@ candle,symbol,sector,cap
 2026-12-07 11:15,TCS,I.T,Largecap
 2026-12-07 11:30,ANTHEM,Healthcare,Largecap
 2026-12-07 11:30,BANKINDIA,Bank,Largecap
-2026-12-07 11:30,BOSCHLTD,Auto,Largecap
 2026-12-07 11:30,FRACTAL,I.T,Midcap
 2026-12-07 11:30,GAIL,Energy,Largecap
 2026-12-07 11:30,GESHIP,Transportation,Smallcap
 2026-12-07 11:30,HCLTECH,I.T,Largecap
-2026-12-07 11:30,LAURUSLABS,Healthcare,Largecap
-2026-12-07 11:30,PERSISTENT,I.T,Largecap
+2026-12-07 11:30,HEROMOTOCO,Auto,Largecap
+2026-12-07 11:30,JSWSTEEL,Metals & Mining,Largecap
+2026-12-07 11:30,KPITTECH,I.T,Midcap
 2026-12-07 11:30,POLYMED,Healthcare,Midcap
 2026-12-07 11:30,PRIVISCL,Chemicals,Midcap
 2026-12-07 11:30,PVRINOX,Media,Midcap
 2026-12-07 11:30,SAILIFE,Healthcare,Largecap
 2026-12-07 11:30,STARHEALTH,Financials,Largecap
-2026-12-07 11:30,SYNGENE,Healthcare,Midcap
 2026-12-07 11:30,TCS,I.T,Largecap
