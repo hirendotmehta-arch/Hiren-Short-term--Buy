@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "ACUTAAS": {
-"chg": 3.12,
-"close": 4310.2,
+"chg": 3.42,
+"close": 4323,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "AEGISLOG": {
 "chg": 2,
@@ -108,10 +108,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 9.61,
-"close": 997.4,
+"chg": 11.94,
+"close": 1018.6,
 "name": "Black Box Ltd",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "BEL": {
 "chg": 2.23,
@@ -210,10 +210,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 2.61,
-"close": 1366.9,
+"chg": 2.66,
+"close": 1367.5,
 "name": "Cyient Limited",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -240,10 +240,10 @@
 "time": "2026-12-07 12:06"
 },
 "DOMS": {
-"chg": 3.31,
-"close": 2332.9,
+"chg": 3.32,
+"close": 2333,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -318,10 +318,10 @@
 "time": "2026-12-07 09:36"
 },
 "GAIL": {
-"chg": 2.38,
-"close": 196.86,
+"chg": 2.6,
+"close": 197.28,
 "name": "Gail (india) Limited",
-"time": "2026-12-07 11:46"
+"time": "2026-12-07 12:51"
 },
 "GALLANTT": {
 "chg": 2.07,
@@ -330,10 +330,10 @@
 "time": "2026-12-07 11:16"
 },
 "GESHIP": {
-"chg": 2.26,
-"close": 1721.7,
+"chg": 2.32,
+"close": 1722.8,
 "name": "The Great Eastern Shipping Company Limited",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "GILLETTE": {
 "chg": 1.58,
@@ -387,7 +387,7 @@
 "chg": 4.7,
 "close": 1506.4,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "HEROMOTOCO": {
 "chg": 3.04,
@@ -474,10 +474,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 3.46,
-"close": 1158,
+"chg": 3.44,
+"close": 1157.8,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -532,6 +532,12 @@
 "close": 4501.5,
 "name": "LTIMindtree Ltd",
 "time": "2026-12-07 10:16"
+},
+"LTTS": {
+"chg": 2.46,
+"close": 4442.9,
+"name": "L&t Technology Services Limited",
+"time": "2026-12-07 12:51"
 },
 "MANKIND": {
 "chg": 0.76,
@@ -594,10 +600,10 @@
 "time": "2026-12-04 09:36"
 },
 "MPHASIS": {
-"chg": 4.58,
-"close": 2476.5,
+"chg": 4.98,
+"close": 2485.9,
 "name": "Mphasis Limited",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:51"
 },
 "NATCOPHARM": {
 "chg": 0.8,
@@ -672,10 +678,10 @@
 "time": "2026-12-07 09:36"
 },
 "PNB": {
-"chg": 1.53,
-"close": 151.38,
+"chg": 1.56,
+"close": 151.43,
 "name": "Punjab National Bank Ltd",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "PNBHOUSING": {
 "chg": 4.77,
@@ -690,10 +696,10 @@
 "time": "2026-12-07 09:51"
 },
 "POLYMED": {
-"chg": 4.24,
-"close": 1638.1,
+"chg": 4.21,
+"close": 1637.5,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 12:46"
+"time": "2026-12-07 12:51"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -738,10 +744,10 @@
 "time": "2026-12-07 09:51"
 },
 "SAGILITY": {
-"chg": 2.77,
-"close": 46.35,
+"chg": 3.92,
+"close": 46.87,
 "name": "Sagility India Ltd",
-"time": "2026-12-07 11:06"
+"time": "2026-12-07 12:51"
 },
 "SAILIFE": {
 "chg": 5.9,
@@ -780,10 +786,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 6.13,
-"close": 254.4,
+"chg": 6.32,
+"close": 254.85,
 "name": "Swan Corp Ltd",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:51"
 },
 "SYNGENE": {
 "chg": 4.98,
