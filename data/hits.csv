@@ -2694,7 +2694,6 @@ candle,symbol,sector,cap
 2026-12-07 09:15,FSL,I.T,Largecap
 2026-12-07 09:15,GAIL,Energy,Largecap
 2026-12-07 09:15,GALLANTT,Metals & Mining,Midcap
-2026-12-07 09:15,GPIL,Metals & Mining,Midcap
 2026-12-07 09:15,HCLTECH,I.T,Largecap
 2026-12-07 09:15,INFY,I.T,Largecap
 2026-12-07 09:15,JUBLINGREA,Chemicals,Midcap
@@ -2768,7 +2767,6 @@ candle,symbol,sector,cap
 2026-12-07 09:45,GALLANTT,Metals & Mining,Midcap
 2026-12-07 09:45,GESHIP,Transportation,Smallcap
 2026-12-07 09:45,GILLETTE,FMCG,Largecap
-2026-12-07 09:45,GPIL,Metals & Mining,Midcap
 2026-12-07 09:45,HCLTECH,I.T,Largecap
 2026-12-07 09:45,INFY,I.T,Largecap
 2026-12-07 09:45,KPITTECH,I.T,Midcap
@@ -2799,7 +2797,6 @@ candle,symbol,sector,cap
 2026-12-07 10:00,FRACTAL,I.T,Midcap
 2026-12-07 10:00,GALLANTT,Metals & Mining,Midcap
 2026-12-07 10:00,GESHIP,Transportation,Smallcap
-2026-12-07 10:00,GPIL,Metals & Mining,Midcap
 2026-12-07 10:00,HCLTECH,I.T,Largecap
 2026-12-07 10:00,INFY,I.T,Largecap
 2026-12-07 10:00,KPITTECH,I.T,Midcap
@@ -2841,7 +2838,7 @@ candle,symbol,sector,cap
 2026-12-07 10:30,BOSCHLTD,Auto,Largecap
 2026-12-07 10:30,COHANCE,Healthcare,Midcap
 2026-12-07 10:30,DOMS,Miscellaneous,Midcap
-2026-12-07 10:30,DRREDDY,Healthcare,Largecap
+2026-12-07 10:30,EICHERMOT,Auto,Largecap
 2026-12-07 10:30,FRACTAL,I.T,Midcap
 2026-12-07 10:30,GALLANTT,Metals & Mining,Midcap
 2026-12-07 10:30,GESHIP,Transportation,Smallcap
