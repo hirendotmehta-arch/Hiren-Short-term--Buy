@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "ACUTAAS": {
-"chg": 3.54,
-"close": 4328,
+"chg": 3.73,
+"close": 4335.6,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "AEGISLOG": {
 "chg": 2,
@@ -108,10 +108,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 14.85,
-"close": 1045.1,
+"chg": 14.66,
+"close": 1043.35,
 "name": "Black Box Ltd",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "BEL": {
 "chg": 2.23,
@@ -210,10 +210,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 3.45,
-"close": 1378,
+"chg": 3.46,
+"close": 1378.2,
 "name": "Cyient Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -234,16 +234,16 @@
 "time": "2026-12-04 10:36"
 },
 "DIXON": {
-"chg": 4.62,
-"close": 13376,
+"chg": 4.61,
+"close": 13374,
 "name": "Dixon Technologies Ltd",
-"time": "2026-12-07 13:16"
+"time": "2026-12-07 13:26"
 },
 "DOMS": {
-"chg": 3.93,
-"close": 2346.9,
+"chg": 4.09,
+"close": 2350.5,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -401,6 +401,12 @@
 "name": "Hindustan Unilever Limited",
 "time": "2026-12-04 09:41"
 },
+"HINDZINC": {
+"chg": 2.07,
+"close": 549.25,
+"name": "Hindustan Zinc Limited",
+"time": "2026-12-07 13:26"
+},
 "HONASA": {
 "chg": 1.82,
 "close": 557.95,
@@ -444,10 +450,10 @@
 "time": "2026-12-04 11:51"
 },
 "IOC": {
-"chg": 0.33,
-"close": 144.78,
+"chg": 0.31,
+"close": 144.76,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "ITI": {
 "chg": 1.32,
@@ -516,10 +522,10 @@
 "time": "2026-12-07 09:56"
 },
 "LAURUSLABS": {
-"chg": 5.96,
-"close": 2746.5,
+"chg": 6.18,
+"close": 2752.2,
 "name": "Laurus Labs Limited",
-"time": "2026-12-07 13:16"
+"time": "2026-12-07 13:26"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -534,10 +540,10 @@
 "time": "2026-12-07 10:16"
 },
 "LTTS": {
-"chg": 3.37,
-"close": 4482.3,
+"chg": 3.36,
+"close": 4482,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "MANKIND": {
 "chg": 0.76,
@@ -600,10 +606,10 @@
 "time": "2026-12-04 09:36"
 },
 "MPHASIS": {
-"chg": 5.37,
-"close": 2495.1,
+"chg": 5.45,
+"close": 2497.1,
 "name": "Mphasis Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "NATCOPHARM": {
 "chg": 0.8,
@@ -618,10 +624,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.11,
-"close": 10925,
+"chg": 2.1,
+"close": 10924,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -654,10 +660,10 @@
 "time": "2026-12-04 09:41"
 },
 "PERSISTENT": {
-"chg": 3.86,
-"close": 6397.5,
+"chg": 3.91,
+"close": 6401,
 "name": "Persistent Systems Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "PETRONET": {
 "chg": 3.37,
@@ -699,7 +705,7 @@
 "chg": 4.19,
 "close": 1637.2,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -750,10 +756,10 @@
 "time": "2026-12-07 12:51"
 },
 "SAILIFE": {
-"chg": 6.08,
-"close": 1978.2,
+"chg": 6.1,
+"close": 1978.5,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -786,10 +792,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 6.05,
-"close": 254.22,
+"chg": 6.64,
+"close": 255.63,
 "name": "Swan Corp Ltd",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "SYNGENE": {
 "chg": 4.98,
@@ -798,10 +804,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 2.77,
-"close": 1652.9,
+"chg": 4.01,
+"close": 1672.8,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-07 13:21"
+"time": "2026-12-07 13:26"
 },
 "TATACHEM": {
 "chg": 7.99,
