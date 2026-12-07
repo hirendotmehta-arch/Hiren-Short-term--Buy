@@ -2843,7 +2843,6 @@ candle,symbol,sector,cap
 2026-12-07 10:30,LAURUSLABS,Healthcare,Largecap
 2026-12-07 10:30,POLYMED,Healthcare,Midcap
 2026-12-07 10:30,PRIVISCL,Chemicals,Midcap
-2026-12-07 10:30,PVRINOX,Media,Midcap
 2026-12-07 10:30,SAGILITY,I.T,Largecap
 2026-12-07 10:30,SAILIFE,Healthcare,Largecap
 2026-12-07 10:30,STARHEALTH,Financials,Largecap
@@ -2862,7 +2861,6 @@ candle,symbol,sector,cap
 2026-12-07 10:45,LAURUSLABS,Healthcare,Largecap
 2026-12-07 10:45,POLYMED,Healthcare,Midcap
 2026-12-07 10:45,PRIVISCL,Chemicals,Midcap
-2026-12-07 10:45,PVRINOX,Media,Midcap
 2026-12-07 10:45,SAGILITY,I.T,Largecap
 2026-12-07 10:45,SAILIFE,Healthcare,Largecap
 2026-12-07 10:45,STARHEALTH,Financials,Largecap
@@ -2881,7 +2879,6 @@ candle,symbol,sector,cap
 2026-12-07 11:00,PERSISTENT,I.T,Largecap
 2026-12-07 11:00,POLYMED,Healthcare,Midcap
 2026-12-07 11:00,PRIVISCL,Chemicals,Midcap
-2026-12-07 11:00,PVRINOX,Media,Midcap
 2026-12-07 11:00,SAILIFE,Healthcare,Largecap
 2026-12-07 11:00,STARHEALTH,Financials,Largecap
 2026-12-07 11:00,SYNGENE,Healthcare,Midcap
@@ -2897,7 +2894,6 @@ candle,symbol,sector,cap
 2026-12-07 11:15,LAURUSLABS,Healthcare,Largecap
 2026-12-07 11:15,POLYMED,Healthcare,Midcap
 2026-12-07 11:15,PRIVISCL,Chemicals,Midcap
-2026-12-07 11:15,PVRINOX,Media,Midcap
 2026-12-07 11:15,SAILIFE,Healthcare,Largecap
 2026-12-07 11:15,STARHEALTH,Financials,Largecap
 2026-12-07 11:15,SYNGENE,Healthcare,Midcap
@@ -2911,7 +2907,6 @@ candle,symbol,sector,cap
 2026-12-07 11:30,KPITTECH,I.T,Midcap
 2026-12-07 11:30,POLYMED,Healthcare,Midcap
 2026-12-07 11:30,PRIVISCL,Chemicals,Midcap
-2026-12-07 11:30,PVRINOX,Media,Midcap
 2026-12-07 11:30,SAILIFE,Healthcare,Largecap
 2026-12-07 11:30,STARHEALTH,Financials,Largecap
 2026-12-07 11:30,TCS,I.T,Largecap
@@ -2990,9 +2985,9 @@ candle,symbol,sector,cap
 2026-12-07 13:00,CYIENT,I.T,Midcap
 2026-12-07 13:00,DIXON,Consumer Discretionary,Largecap
 2026-12-07 13:00,DOMS,Miscellaneous,Midcap
-2026-12-07 13:00,GESHIP,Transportation,Smallcap
 2026-12-07 13:00,HCLTECH,I.T,Largecap
 2026-12-07 13:00,IOC,Energy,Largecap
+2026-12-07 13:00,JKTYRE,Auto,Midcap
 2026-12-07 13:00,LAURUSLABS,Healthcare,Largecap
 2026-12-07 13:00,LTTS,I.T,Largecap
 2026-12-07 13:00,MPHASIS,I.T,Largecap
@@ -3011,6 +3006,7 @@ candle,symbol,sector,cap
 2026-12-07 13:15,HCLTECH,I.T,Largecap
 2026-12-07 13:15,HINDZINC,Metals & Mining,Largecap
 2026-12-07 13:15,IOC,Energy,Largecap
+2026-12-07 13:15,JKTYRE,Auto,Midcap
 2026-12-07 13:15,LAURUSLABS,Healthcare,Largecap
 2026-12-07 13:15,LTTS,I.T,Largecap
 2026-12-07 13:15,NAVINFLUOR,Chemicals,Largecap
@@ -3021,3 +3017,24 @@ candle,symbol,sector,cap
 2026-12-07 13:15,SAILIFE,Healthcare,Largecap
 2026-12-07 13:15,SWANCORP,Textiles,Midcap
 2026-12-07 13:15,SYRMA,Consumer Discretionary,Largecap
+2026-12-07 13:30,ACUTAAS,Healthcare,Largecap
+2026-12-07 13:30,BBOX,I.T,Midcap
+2026-12-07 13:30,CANBK,Bank,Largecap
+2026-12-07 13:30,COHANCE,Healthcare,Midcap
+2026-12-07 13:30,CYIENT,I.T,Midcap
+2026-12-07 13:30,DIXON,Consumer Discretionary,Largecap
+2026-12-07 13:30,DOMS,Miscellaneous,Midcap
+2026-12-07 13:30,HCLTECH,I.T,Largecap
+2026-12-07 13:30,HINDZINC,Metals & Mining,Largecap
+2026-12-07 13:30,IOC,Energy,Largecap
+2026-12-07 13:30,JKTYRE,Auto,Midcap
+2026-12-07 13:30,LAURUSLABS,Healthcare,Largecap
+2026-12-07 13:30,LTTS,I.T,Largecap
+2026-12-07 13:30,NAVINFLUOR,Chemicals,Largecap
+2026-12-07 13:30,PERSISTENT,I.T,Largecap
+2026-12-07 13:30,PNB,Bank,Largecap
+2026-12-07 13:30,POLYMED,Healthcare,Midcap
+2026-12-07 13:30,SAGILITY,I.T,Largecap
+2026-12-07 13:30,SAILIFE,Healthcare,Largecap
+2026-12-07 13:30,SWANCORP,Textiles,Midcap
+2026-12-07 13:30,SYRMA,Consumer Discretionary,Largecap
