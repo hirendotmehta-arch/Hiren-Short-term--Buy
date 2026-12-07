@@ -24,10 +24,10 @@
 "time": "2026-12-04 11:51"
 },
 "ANURAS": {
-"chg": 0.83,
-"close": 1386.5,
+"chg": 0.76,
+"close": 1397,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "APOLLOHOSP": {
 "chg": 0.04,
@@ -72,10 +72,10 @@
 "time": "2026-12-04 11:46"
 },
 "BANKBARODA": {
-"chg": 4.39,
-"close": 289,
+"chg": 0.35,
+"close": 290,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "BANKINDIA": {
 "chg": 4.42,
@@ -162,10 +162,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 0.89,
-"close": 1332.1,
+"chg": 0.5,
+"close": 1338.8,
 "name": "Cyient Limited",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -240,10 +240,10 @@
 "time": "2026-12-04 15:21"
 },
 "GAIL": {
-"chg": 1.22,
-"close": 192.28,
+"chg": 2.32,
+"close": 196.75,
 "name": "Gail (india) Limited",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "GILLETTE": {
 "chg": 2.2,
@@ -258,10 +258,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.85,
-"close": 3015.6,
+"chg": 0.31,
+"close": 3025,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -336,10 +336,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 1.03,
-"close": 378.75,
+"chg": 0.07,
+"close": 379,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "JUBLINGREA": {
 "chg": 0.58,
@@ -354,10 +354,10 @@
 "time": "2026-12-03 15:26"
 },
 "KFINTECH": {
-"chg": 2.73,
-"close": 982,
+"chg": 0.31,
+"close": 985,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "KIMS": {
 "chg": 3.53,
@@ -450,10 +450,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 0.6,
-"close": 21850,
+"chg": 1.19,
+"close": 22110,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "NH": {
 "chg": 2.79,
@@ -600,10 +600,10 @@
 "time": "2026-12-03 11:46"
 },
 "VIJAYA": {
-"chg": 2.13,
-"close": 1632.5,
+"chg": 0.72,
+"close": 1644.2,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "VOLTAS": {
 "chg": 3.9,
@@ -612,10 +612,10 @@
 "time": "2026-12-03 10:06"
 },
 "ZENSARTECH": {
-"chg": 1.28,
-"close": 558.45,
+"chg": 0.91,
+"close": 563.55,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-07 09:16"
+"time": "2026-12-07 09:21"
 },
 "ZENTEC": {
 "chg": 1.64,
