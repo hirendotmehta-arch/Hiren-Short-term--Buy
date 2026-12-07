@@ -108,10 +108,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 14.73,
-"close": 1044,
+"chg": 14.65,
+"close": 1043.25,
 "name": "Black Box Ltd",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "BEL": {
 "chg": 2.23,
@@ -240,10 +240,10 @@
 "time": "2026-12-07 13:56"
 },
 "DOMS": {
-"chg": 4.29,
-"close": 2355,
+"chg": 4.2,
+"close": 2353,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -387,7 +387,7 @@
 "chg": 5.19,
 "close": 1513.5,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "HEROMOTOCO": {
 "chg": 3.04,
@@ -402,10 +402,10 @@
 "time": "2026-12-04 09:41"
 },
 "HINDZINC": {
-"chg": 2.43,
-"close": 551.2,
+"chg": 2.47,
+"close": 551.4,
 "name": "Hindustan Zinc Limited",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "HONASA": {
 "chg": 1.82,
@@ -630,10 +630,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.45,
-"close": 10961,
+"chg": 2.46,
+"close": 10962,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -642,10 +642,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 1.19,
-"close": 22110,
+"chg": 3.23,
+"close": 22555,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-07 09:21"
+"time": "2026-12-07 14:01"
 },
 "NH": {
 "chg": 2.79,
@@ -708,10 +708,10 @@
 "time": "2026-12-07 09:51"
 },
 "POLYMED": {
-"chg": 4.87,
-"close": 1647.9,
+"chg": 4.88,
+"close": 1648.1,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 7.11,
-"close": 256.75,
+"chg": 7.29,
+"close": 257.19,
 "name": "Swan Corp Ltd",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "SYNGENE": {
 "chg": 4.98,
@@ -810,10 +810,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.09,
-"close": 1674,
+"chg": 4.21,
+"close": 1676,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:01"
 },
 "TATACHEM": {
 "chg": 7.99,
@@ -880,6 +880,12 @@
 "close": 198.52,
 "name": "Urban Company Ltd",
 "time": "2026-12-03 11:56"
+},
+"VAML": {
+"chg": 1.5,
+"close": 409.6,
+"name": "Vedanta Aluminium Metal Ltd",
+"time": "2026-12-07 14:01"
 },
 "VBL": {
 "chg": 0.97,
