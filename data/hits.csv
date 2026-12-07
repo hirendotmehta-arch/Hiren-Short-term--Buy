@@ -2694,13 +2694,12 @@ candle,symbol,sector,cap
 2026-12-07 09:15,GAIL,Energy,Largecap
 2026-12-07 09:15,GALLANTT,Metals & Mining,Midcap
 2026-12-07 09:15,GPIL,Metals & Mining,Midcap
-2026-12-07 09:15,GRANULES,Healthcare,Largecap
 2026-12-07 09:15,HCLTECH,I.T,Largecap
 2026-12-07 09:15,INFY,I.T,Largecap
+2026-12-07 09:15,JUBLINGREA,Chemicals,Midcap
 2026-12-07 09:15,KPITTECH,I.T,Midcap
 2026-12-07 09:15,LAURUSLABS,Healthcare,Largecap
 2026-12-07 09:15,LTM,I.T,Largecap
-2026-12-07 09:15,MARICO,FMCG,Largecap
 2026-12-07 09:15,MEESHO,Transportation,Largecap
 2026-12-07 09:15,NAUKRI,I.T,Largecap
 2026-12-07 09:15,PERSISTENT,I.T,Largecap
@@ -2730,13 +2729,12 @@ candle,symbol,sector,cap
 2026-12-07 09:30,FLUOROCHEM,Chemicals,Largecap
 2026-12-07 09:30,FRACTAL,I.T,Midcap
 2026-12-07 09:30,GALLANTT,Metals & Mining,Midcap
-2026-12-07 09:30,GRANULES,Healthcare,Largecap
 2026-12-07 09:30,HCLTECH,I.T,Largecap
 2026-12-07 09:30,INFY,I.T,Largecap
+2026-12-07 09:30,JUBLINGREA,Chemicals,Midcap
 2026-12-07 09:30,KPITTECH,I.T,Midcap
 2026-12-07 09:30,LAURUSLABS,Healthcare,Largecap
 2026-12-07 09:30,LTM,I.T,Largecap
-2026-12-07 09:30,MARICO,FMCG,Largecap
 2026-12-07 09:30,MEESHO,Transportation,Largecap
 2026-12-07 09:30,NAUKRI,I.T,Largecap
 2026-12-07 09:30,PERSISTENT,I.T,Largecap
@@ -2765,14 +2763,12 @@ candle,symbol,sector,cap
 2026-12-07 09:45,GALLANTT,Metals & Mining,Midcap
 2026-12-07 09:45,GILLETTE,FMCG,Largecap
 2026-12-07 09:45,GPIL,Metals & Mining,Midcap
-2026-12-07 09:45,GRANULES,Healthcare,Largecap
 2026-12-07 09:45,HCLTECH,I.T,Largecap
 2026-12-07 09:45,INFY,I.T,Largecap
 2026-12-07 09:45,KPITTECH,I.T,Midcap
 2026-12-07 09:45,LAURUSLABS,Healthcare,Largecap
 2026-12-07 09:45,LTM,I.T,Largecap
 2026-12-07 09:45,MANKIND,Healthcare,Largecap
-2026-12-07 09:45,MARICO,FMCG,Largecap
 2026-12-07 09:45,NAUKRI,I.T,Largecap
 2026-12-07 09:45,PERSISTENT,I.T,Largecap
 2026-12-07 09:45,PRIVISCL,Chemicals,Midcap
@@ -2796,7 +2792,6 @@ candle,symbol,sector,cap
 2026-12-07 10:00,FRACTAL,I.T,Midcap
 2026-12-07 10:00,GALLANTT,Metals & Mining,Midcap
 2026-12-07 10:00,GPIL,Metals & Mining,Midcap
-2026-12-07 10:00,GRANULES,Healthcare,Largecap
 2026-12-07 10:00,HCLTECH,I.T,Largecap
 2026-12-07 10:00,INFY,I.T,Largecap
 2026-12-07 10:00,KPITTECH,I.T,Midcap
@@ -2813,3 +2808,21 @@ candle,symbol,sector,cap
 2026-12-07 10:00,TCS,I.T,Largecap
 2026-12-07 10:00,VBL,FMCG,Largecap
 2026-12-07 10:00,ZENSARTECH,I.T,Midcap
+2026-12-07 10:15,ANTHEM,Healthcare,Largecap
+2026-12-07 10:15,BANKINDIA,Bank,Largecap
+2026-12-07 10:15,CIPLA,Healthcare,Largecap
+2026-12-07 10:15,COHANCE,Healthcare,Midcap
+2026-12-07 10:15,CYIENT,I.T,Midcap
+2026-12-07 10:15,DRREDDY,Healthcare,Largecap
+2026-12-07 10:15,FRACTAL,I.T,Midcap
+2026-12-07 10:15,GALLANTT,Metals & Mining,Midcap
+2026-12-07 10:15,GPIL,Metals & Mining,Midcap
+2026-12-07 10:15,MANKIND,Healthcare,Largecap
+2026-12-07 10:15,PRIVISCL,Chemicals,Midcap
+2026-12-07 10:15,SAILIFE,Healthcare,Largecap
+2026-12-07 10:15,SONACOMS,Auto,Largecap
+2026-12-07 10:15,STARHEALTH,Financials,Largecap
+2026-12-07 10:15,SUNTV,Media,Largecap
+2026-12-07 10:15,SYNGENE,Healthcare,Midcap
+2026-12-07 10:15,TATAELXSI,I.T,Largecap
+2026-12-07 10:15,TCS,I.T,Largecap
