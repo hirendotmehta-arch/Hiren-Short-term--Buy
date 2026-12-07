@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "ACUTAAS": {
-"chg": 4.06,
-"close": 4349.8,
+"chg": 4.02,
+"close": 4347.8,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "AEGISLOG": {
 "chg": 2,
@@ -222,10 +222,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 4.05,
-"close": 1386.1,
+"chg": 3.92,
+"close": 1384.3,
 "name": "Cyient Limited",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -252,10 +252,10 @@
 "time": "2026-12-07 13:56"
 },
 "DOMS": {
-"chg": 4.6,
-"close": 2362,
+"chg": 4.73,
+"close": 2364.9,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "DRREDDY": {
 "chg": 3.92,
@@ -468,10 +468,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 0.44,
-"close": 144.95,
+"chg": 0.41,
+"close": 144.9,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:51"
 },
 "ITI": {
 "chg": 1.32,
@@ -498,10 +498,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 4.27,
-"close": 1167.1,
+"chg": 4.25,
+"close": 1166.9,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -594,10 +594,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 2.79,
-"close": 1505,
+"chg": 2.83,
+"close": 1505.5,
 "name": "Global Health Ltd",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "MEESHO": {
 "chg": 2.31,
@@ -642,10 +642,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.69,
-"close": 10987,
+"chg": 2.79,
+"close": 10998,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -897,7 +897,7 @@
 "chg": 1.97,
 "close": 411.5,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 },
 "VBL": {
 "chg": 0.97,
@@ -954,9 +954,9 @@
 "time": "2026-12-03 10:21"
 },
 "ZYDUSLIFE": {
-"chg": 1.8,
-"close": 1209.4,
+"chg": 1.88,
+"close": 1210.3,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 14:51"
 }
 }
