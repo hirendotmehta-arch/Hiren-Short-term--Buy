@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "ACUTAAS": {
-"chg": 4.02,
-"close": 4348.1,
+"chg": 4.03,
+"close": 4348.4,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-07 14:31"
+"time": "2026-12-07 14:41"
 },
 "AEGISLOG": {
 "chg": 2,
@@ -90,10 +90,10 @@
 "time": "2026-12-04 10:36"
 },
 "AVANTIFEED": {
-"chg": 4.59,
-"close": 725.9,
+"chg": 4.28,
+"close": 723.75,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:41"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -120,10 +120,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 15.31,
-"close": 1049.3,
+"chg": 15.5,
+"close": 1051,
 "name": "Black Box Ltd",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:41"
 },
 "BEL": {
 "chg": 2.23,
@@ -222,10 +222,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 4.01,
-"close": 1385.5,
+"chg": 4.14,
+"close": 1387.2,
 "name": "Cyient Limited",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:41"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -255,7 +255,7 @@
 "chg": 4.4,
 "close": 2357.5,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:41"
 },
 "DRREDDY": {
 "chg": 3.92,
@@ -642,10 +642,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.71,
-"close": 10989,
+"chg": 2.68,
+"close": 10986,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:41"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -894,10 +894,10 @@
 "time": "2026-12-03 11:56"
 },
 "VAML": {
-"chg": 1.64,
-"close": 410.15,
+"chg": 1.77,
+"close": 410.7,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 14:36"
+"time": "2026-12-07 14:41"
 },
 "VBL": {
 "chg": 0.97,
