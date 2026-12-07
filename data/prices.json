@@ -18,16 +18,22 @@
 "time": "2026-12-04 09:21"
 },
 "ACUTAAS": {
-"chg": 3.92,
-"close": 4343.9,
+"chg": 4.02,
+"close": 4347.9,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "AEGISLOG": {
 "chg": 2,
 "close": 1399.8,
 "name": "Aegis Logistics Ltd",
 "time": "2026-12-04 11:51"
+},
+"AFFLE": {
+"chg": 1.92,
+"close": 1646.1,
+"name": "Affle India Ltd",
+"time": "2026-12-07 14:21"
 },
 "AIIL": {
 "chg": 1.97,
@@ -108,10 +114,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 14.65,
-"close": 1043.25,
+"chg": 14.89,
+"close": 1045.45,
 "name": "Black Box Ltd",
-"time": "2026-12-07 14:01"
+"time": "2026-12-07 14:21"
 },
 "BEL": {
 "chg": 2.23,
@@ -192,10 +198,10 @@
 "time": "2026-12-07 10:21"
 },
 "COHANCE": {
-"chg": 6.77,
-"close": 550.5,
+"chg": 7.21,
+"close": 552.8,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-07 13:56"
+"time": "2026-12-07 14:21"
 },
 "COROMANDEL": {
 "chg": 2.02,
@@ -210,10 +216,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 3.74,
-"close": 1381.9,
+"chg": 3.67,
+"close": 1381,
 "name": "Cyient Limited",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -240,16 +246,16 @@
 "time": "2026-12-07 13:56"
 },
 "DOMS": {
-"chg": 4.38,
-"close": 2357.1,
+"chg": 4.41,
+"close": 2357.7,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "DRREDDY": {
-"chg": 3.97,
-"close": 1438.5,
+"chg": 3.92,
+"close": 1437.9,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "EICHERMOT": {
 "chg": 1.28,
@@ -402,10 +408,10 @@
 "time": "2026-12-04 09:41"
 },
 "HINDZINC": {
-"chg": 2.43,
-"close": 551.15,
+"chg": 2.45,
+"close": 551.3,
 "name": "Hindustan Zinc Limited",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "HONASA": {
 "chg": 1.82,
@@ -456,10 +462,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 0.31,
-"close": 144.76,
+"chg": 0.66,
+"close": 145.26,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 14:21"
 },
 "ITI": {
 "chg": 1.32,
@@ -630,10 +636,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.52,
-"close": 10969,
+"chg": 2.8,
+"close": 10999,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -642,10 +648,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 3.43,
-"close": 22600,
+"chg": 3.36,
+"close": 22585,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "NH": {
 "chg": 2.79,
@@ -714,10 +720,10 @@
 "time": "2026-12-07 14:01"
 },
 "PPLPHARMA": {
-"chg": 2.99,
-"close": 254.85,
+"chg": 2.67,
+"close": 255.66,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-03 10:01"
+"time": "2026-12-07 14:21"
 },
 "PRIVISCL": {
 "chg": 3.86,
@@ -885,7 +891,7 @@
 "chg": 1.7,
 "close": 410.4,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:21"
 },
 "VBL": {
 "chg": 0.97,
