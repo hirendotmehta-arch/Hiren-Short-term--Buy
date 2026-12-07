@@ -96,10 +96,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 9.18,
-"close": 993.45,
+"chg": 9.52,
+"close": 996.55,
 "name": "Black Box Ltd",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "BEL": {
 "chg": 2.23,
@@ -180,10 +180,10 @@
 "time": "2026-12-07 10:21"
 },
 "COHANCE": {
-"chg": 5.58,
-"close": 544.35,
+"chg": 5.85,
+"close": 545.75,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "COROMANDEL": {
 "chg": 2.02,
@@ -228,10 +228,10 @@
 "time": "2026-12-07 12:06"
 },
 "DOMS": {
-"chg": 3.41,
-"close": 2335,
+"chg": 3.23,
+"close": 2331,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -294,10 +294,10 @@
 "time": "2026-12-04 09:41"
 },
 "FRACTAL": {
-"chg": 2.87,
-"close": 846.15,
+"chg": 2.78,
+"close": 845.45,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "FSL": {
 "chg": 2.28,
@@ -372,10 +372,10 @@
 "time": "2026-12-04 13:31"
 },
 "HCLTECH": {
-"chg": 4.71,
-"close": 1506.6,
+"chg": 4.63,
+"close": 1505.4,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "HEROMOTOCO": {
 "chg": 3.04,
@@ -444,10 +444,10 @@
 "time": "2026-12-03 14:46"
 },
 "JKTYRE": {
-"chg": 0.07,
-"close": 379,
+"chg": 0.01,
+"close": 378.8,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 09:21"
+"time": "2026-12-07 12:41"
 },
 "JSWSTEEL": {
 "chg": 2.43,
@@ -460,6 +460,12 @@
 "close": 608.5,
 "name": "Jubilant Ingrevia Ltd",
 "time": "2026-12-07 09:56"
+},
+"JYOTICNC": {
+"chg": 3.57,
+"close": 1159.3,
+"name": "Jyoti CNC Automation Ltd",
+"time": "2026-12-07 12:41"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -666,10 +672,10 @@
 "time": "2026-12-07 09:51"
 },
 "POLYMED": {
-"chg": 4.17,
-"close": 1637,
+"chg": 4.21,
+"close": 1637.5,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -720,10 +726,10 @@
 "time": "2026-12-07 11:06"
 },
 "SAILIFE": {
-"chg": 5.83,
-"close": 1973.5,
+"chg": 5.98,
+"close": 1976.4,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:41"
 },
 "SANSERA": {
 "chg": 2.33,
