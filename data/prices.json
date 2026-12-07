@@ -99,7 +99,7 @@
 "chg": 3.79,
 "close": 720.35,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 1.72,
-"close": 1835,
+"chg": 2.11,
+"close": 1842,
 "name": "Bharat Forge Limited",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "BIOCON": {
 "chg": 1.31,
@@ -339,7 +339,7 @@
 "chg": 1.68,
 "close": 297.15,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "GAIL": {
 "chg": 2.52,
@@ -495,13 +495,13 @@
 "chg": 0.21,
 "close": 379.55,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "JSWSTEEL": {
-"chg": 2.89,
-"close": 1341.3,
+"chg": 3.32,
+"close": 1346.9,
 "name": "Jsw Steel Limited",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -513,7 +513,7 @@
 "chg": 6.41,
 "close": 1191,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -609,7 +609,7 @@
 "chg": 3.1,
 "close": 1509.5,
 "name": "Global Health Ltd",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "MEESHO": {
 "chg": 2.31,
@@ -783,7 +783,7 @@
 "chg": 2.81,
 "close": 825,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -915,7 +915,7 @@
 "chg": 2.33,
 "close": 412.95,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "VBL": {
 "chg": 0.97,
@@ -933,7 +933,7 @@
 "chg": 0.37,
 "close": 1638.5,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 },
 "VOLTAS": {
 "chg": 3.9,
@@ -972,9 +972,9 @@
 "time": "2026-12-03 10:21"
 },
 "ZYDUSLIFE": {
-"chg": 1.78,
-"close": 1209.2,
+"chg": 1.43,
+"close": 1205,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-07 15:41"
+"time": "2026-12-07 15:46"
 }
 }
