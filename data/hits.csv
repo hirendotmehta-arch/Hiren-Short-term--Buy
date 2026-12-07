@@ -2845,6 +2845,7 @@ candle,symbol,sector,cap
 2026-12-07 10:30,GALLANTT,Metals & Mining,Midcap
 2026-12-07 10:30,GESHIP,Transportation,Smallcap
 2026-12-07 10:30,LAURUSLABS,Healthcare,Largecap
+2026-12-07 10:30,MANKIND,Healthcare,Largecap
 2026-12-07 10:30,POLYMED,Healthcare,Midcap
 2026-12-07 10:30,PRIVISCL,Chemicals,Midcap
 2026-12-07 10:30,PVRINOX,Media,Midcap
@@ -2882,6 +2883,7 @@ candle,symbol,sector,cap
 2026-12-07 11:00,GAIL,Energy,Largecap
 2026-12-07 11:00,GESHIP,Transportation,Smallcap
 2026-12-07 11:00,LAURUSLABS,Healthcare,Largecap
+2026-12-07 11:00,MANKIND,Healthcare,Largecap
 2026-12-07 11:00,PERSISTENT,I.T,Largecap
 2026-12-07 11:00,POLYMED,Healthcare,Midcap
 2026-12-07 11:00,PRIVISCL,Chemicals,Midcap
@@ -2894,12 +2896,10 @@ candle,symbol,sector,cap
 2026-12-07 11:15,ANTHEM,Healthcare,Largecap
 2026-12-07 11:15,BANKINDIA,Bank,Largecap
 2026-12-07 11:15,BOSCHLTD,Auto,Largecap
-2026-12-07 11:15,DOMS,Miscellaneous,Midcap
 2026-12-07 11:15,FRACTAL,I.T,Midcap
 2026-12-07 11:15,GAIL,Energy,Largecap
 2026-12-07 11:15,GESHIP,Transportation,Smallcap
 2026-12-07 11:15,LAURUSLABS,Healthcare,Largecap
-2026-12-07 11:15,PERSISTENT,I.T,Largecap
 2026-12-07 11:15,POLYMED,Healthcare,Midcap
 2026-12-07 11:15,PRIVISCL,Chemicals,Midcap
 2026-12-07 11:15,PVRINOX,Media,Midcap
@@ -2907,4 +2907,3 @@ candle,symbol,sector,cap
 2026-12-07 11:15,STARHEALTH,Financials,Largecap
 2026-12-07 11:15,SYNGENE,Healthcare,Midcap
 2026-12-07 11:15,TCS,I.T,Largecap
-2026-12-07 11:15,UBL,FMCG,Largecap
