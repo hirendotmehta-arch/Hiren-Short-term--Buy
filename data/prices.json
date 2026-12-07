@@ -17,6 +17,12 @@
 "name": "Aditya Birla Real Estate Ltd",
 "time": "2026-12-04 09:21"
 },
+"ACUTAAS": {
+"chg": 3.12,
+"close": 4310.2,
+"name": "Acutaas Chemicals Ltd",
+"time": "2026-12-07 12:46"
+},
 "AEGISLOG": {
 "chg": 2,
 "close": 1399.8,
@@ -28,6 +34,12 @@
 "close": 568.1,
 "name": "Authum Investment & Infrastructure Ltd",
 "time": "2026-12-07 11:06"
+},
+"AMBER": {
+"chg": 1.9,
+"close": 6878,
+"name": "Amber Enterprises India Ltd",
+"time": "2026-12-07 12:46"
 },
 "ANTHEM": {
 "chg": 4.9,
@@ -96,10 +108,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 9.52,
-"close": 996.55,
+"chg": 9.61,
+"close": 997.4,
 "name": "Black Box Ltd",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "BEL": {
 "chg": 2.23,
@@ -180,10 +192,10 @@
 "time": "2026-12-07 10:21"
 },
 "COHANCE": {
-"chg": 5.85,
-"close": 545.75,
+"chg": 6.05,
+"close": 546.8,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "COROMANDEL": {
 "chg": 2.02,
@@ -198,10 +210,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 1.49,
-"close": 1352,
+"chg": 2.61,
+"close": 1366.9,
 "name": "Cyient Limited",
-"time": "2026-12-07 10:26"
+"time": "2026-12-07 12:46"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -228,10 +240,10 @@
 "time": "2026-12-07 12:06"
 },
 "DOMS": {
-"chg": 3.23,
-"close": 2331,
+"chg": 3.31,
+"close": 2332.9,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -318,10 +330,10 @@
 "time": "2026-12-07 11:16"
 },
 "GESHIP": {
-"chg": 2.2,
-"close": 1720.7,
+"chg": 2.26,
+"close": 1721.7,
 "name": "The Great Eastern Shipping Company Limited",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:46"
 },
 "GILLETTE": {
 "chg": 1.58,
@@ -372,10 +384,10 @@
 "time": "2026-12-04 13:31"
 },
 "HCLTECH": {
-"chg": 4.63,
-"close": 1505.4,
+"chg": 4.7,
+"close": 1506.4,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "HEROMOTOCO": {
 "chg": 3.04,
@@ -462,10 +474,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 3.57,
-"close": 1159.3,
+"chg": 3.46,
+"close": 1158,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -659,6 +671,12 @@
 "name": "Pine Labs Ltd",
 "time": "2026-12-07 09:36"
 },
+"PNB": {
+"chg": 1.53,
+"close": 151.38,
+"name": "Punjab National Bank Ltd",
+"time": "2026-12-07 12:46"
+},
 "PNBHOUSING": {
 "chg": 4.77,
 "close": 1184.9,
@@ -672,10 +690,10 @@
 "time": "2026-12-07 09:51"
 },
 "POLYMED": {
-"chg": 4.21,
-"close": 1637.5,
+"chg": 4.24,
+"close": 1638.1,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -726,10 +744,10 @@
 "time": "2026-12-07 11:06"
 },
 "SAILIFE": {
-"chg": 5.98,
-"close": 1976.4,
+"chg": 5.9,
+"close": 1974.9,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 12:41"
+"time": "2026-12-07 12:46"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -768,10 +786,10 @@
 "time": "2026-12-07 12:36"
 },
 "SYNGENE": {
-"chg": 4.41,
-"close": 467.45,
+"chg": 4.98,
+"close": 470,
 "name": "Syngene International Limited",
-"time": "2026-12-07 12:36"
+"time": "2026-12-07 12:46"
 },
 "TATACHEM": {
 "chg": 7.99,
