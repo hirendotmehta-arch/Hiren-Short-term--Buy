@@ -2990,6 +2990,7 @@ candle,symbol,sector,cap
 2026-12-07 13:00,LTTS,I.T,Largecap
 2026-12-07 13:00,MPHASIS,I.T,Largecap
 2026-12-07 13:00,NAVINFLUOR,Chemicals,Largecap
+2026-12-07 13:00,NEULANDLAB,Healthcare,Largecap
 2026-12-07 13:00,POLYMED,Healthcare,Midcap
 2026-12-07 13:00,SAILIFE,Healthcare,Largecap
 2026-12-07 13:00,SWANCORP,Textiles,Midcap
@@ -3006,9 +3007,9 @@ candle,symbol,sector,cap
 2026-12-07 13:15,LAURUSLABS,Healthcare,Largecap
 2026-12-07 13:15,LTTS,I.T,Largecap
 2026-12-07 13:15,NAVINFLUOR,Chemicals,Largecap
+2026-12-07 13:15,NEULANDLAB,Healthcare,Largecap
 2026-12-07 13:15,PERSISTENT,I.T,Largecap
 2026-12-07 13:15,POLYMED,Healthcare,Midcap
-2026-12-07 13:15,RUBICON,Healthcare,Largecap
 2026-12-07 13:15,SAGILITY,I.T,Largecap
 2026-12-07 13:15,SAILIFE,Healthcare,Largecap
 2026-12-07 13:15,SWANCORP,Textiles,Midcap
@@ -3023,8 +3024,8 @@ candle,symbol,sector,cap
 2026-12-07 13:30,HCLTECH,I.T,Largecap
 2026-12-07 13:30,HINDZINC,Metals & Mining,Largecap
 2026-12-07 13:30,NAVINFLUOR,Chemicals,Largecap
+2026-12-07 13:30,NEULANDLAB,Healthcare,Largecap
 2026-12-07 13:30,POLYMED,Healthcare,Midcap
-2026-12-07 13:30,RUBICON,Healthcare,Largecap
 2026-12-07 13:30,SAILIFE,Healthcare,Largecap
 2026-12-07 13:30,SWANCORP,Textiles,Midcap
 2026-12-07 13:30,SYRMA,Consumer Discretionary,Largecap
@@ -3033,6 +3034,13 @@ candle,symbol,sector,cap
 2026-12-07 13:45,DOMS,Miscellaneous,Midcap
 2026-12-07 13:45,HCLTECH,I.T,Largecap
 2026-12-07 13:45,NAVINFLUOR,Chemicals,Largecap
-2026-12-07 13:45,RUBICON,Healthcare,Largecap
+2026-12-07 13:45,NEULANDLAB,Healthcare,Largecap
 2026-12-07 13:45,SWANCORP,Textiles,Midcap
 2026-12-07 13:45,VAML,Metals & Mining,Largecap
+2026-12-07 14:00,CYIENT,I.T,Midcap
+2026-12-07 14:00,DOMS,Miscellaneous,Midcap
+2026-12-07 14:00,LAURUSLABS,Healthcare,Largecap
+2026-12-07 14:00,NAVINFLUOR,Chemicals,Largecap
+2026-12-07 14:00,NEULANDLAB,Healthcare,Largecap
+2026-12-07 14:00,SWANCORP,Textiles,Midcap
+2026-12-07 14:00,VAML,Metals & Mining,Largecap

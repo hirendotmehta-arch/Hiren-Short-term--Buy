@@ -210,10 +210,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 3.72,
-"close": 1381.7,
+"chg": 3.75,
+"close": 1382,
 "name": "Cyient Limited",
-"time": "2026-12-07 14:06"
+"time": "2026-12-07 14:11"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -240,10 +240,10 @@
 "time": "2026-12-07 13:56"
 },
 "DOMS": {
-"chg": 4.31,
-"close": 2355.5,
+"chg": 4.42,
+"close": 2358,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 14:06"
+"time": "2026-12-07 14:11"
 },
 "DRREDDY": {
 "chg": 3.76,
@@ -630,10 +630,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.56,
-"close": 10973,
+"chg": 2.58,
+"close": 10975,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 14:06"
+"time": "2026-12-07 14:11"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -642,10 +642,10 @@
 "time": "2026-12-03 12:31"
 },
 "NEULANDLAB": {
-"chg": 3.23,
-"close": 22555,
+"chg": 3.27,
+"close": 22565,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-07 14:01"
+"time": "2026-12-07 14:11"
 },
 "NH": {
 "chg": 2.79,
@@ -885,7 +885,7 @@
 "chg": 1.57,
 "close": 409.9,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 14:06"
+"time": "2026-12-07 14:11"
 },
 "VBL": {
 "chg": 0.97,
