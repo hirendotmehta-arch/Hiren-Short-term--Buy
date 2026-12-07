@@ -18,10 +18,10 @@
 "time": "2026-12-04 09:21"
 },
 "ACUTAAS": {
-"chg": 3.52,
-"close": 4327,
+"chg": 3.59,
+"close": 4330,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "AEGISLOG": {
 "chg": 2,
@@ -108,10 +108,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 15.16,
-"close": 1047.9,
+"chg": 14.57,
+"close": 1042.55,
 "name": "Black Box Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "BEL": {
 "chg": 2.23,
@@ -192,10 +192,10 @@
 "time": "2026-12-07 10:21"
 },
 "COHANCE": {
-"chg": 6.94,
-"close": 551.4,
+"chg": 6.9,
+"close": 551.2,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "COROMANDEL": {
 "chg": 2.02,
@@ -213,7 +213,7 @@
 "chg": 3.45,
 "close": 1378,
 "name": "Cyient Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -234,16 +234,16 @@
 "time": "2026-12-04 10:36"
 },
 "DIXON": {
-"chg": 5.08,
-"close": 13434,
+"chg": 4.94,
+"close": 13417,
 "name": "Dixon Technologies Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "DOMS": {
-"chg": 4.15,
-"close": 2351.9,
+"chg": 4.22,
+"close": 2353.5,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "DRREDDY": {
 "chg": 3.56,
@@ -384,10 +384,10 @@
 "time": "2026-12-04 13:31"
 },
 "HCLTECH": {
-"chg": 5.12,
-"close": 1512.5,
+"chg": 5.37,
+"close": 1516,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "HEROMOTOCO": {
 "chg": 3.04,
@@ -402,10 +402,10 @@
 "time": "2026-12-04 09:41"
 },
 "HINDZINC": {
-"chg": 2.21,
-"close": 550,
+"chg": 2.29,
+"close": 550.4,
 "name": "Hindustan Zinc Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "HONASA": {
 "chg": 1.82,
@@ -448,6 +448,12 @@
 "close": 2354,
 "name": "Inox India Ltd",
 "time": "2026-12-04 11:51"
+},
+"INTELLECT": {
+"chg": 12.92,
+"close": 599,
+"name": "Intellect Design Arena Limited",
+"time": "2026-12-07 13:46"
 },
 "IOC": {
 "chg": 0.31,
@@ -540,10 +546,10 @@
 "time": "2026-12-07 10:16"
 },
 "LTTS": {
-"chg": 3.38,
-"close": 4482.9,
+"chg": 3.37,
+"close": 4482.4,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "MANKIND": {
 "chg": 0.76,
@@ -624,10 +630,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.58,
-"close": 10975,
+"chg": 2.42,
+"close": 10958,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -660,10 +666,10 @@
 "time": "2026-12-04 09:41"
 },
 "PERSISTENT": {
-"chg": 3.9,
-"close": 6400,
+"chg": 3.89,
+"close": 6399.5,
 "name": "Persistent Systems Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "PETRONET": {
 "chg": 3.37,
@@ -684,10 +690,10 @@
 "time": "2026-12-07 09:36"
 },
 "PNB": {
-"chg": 1.74,
-"close": 151.7,
+"chg": 1.61,
+"close": 151.5,
 "name": "Punjab National Bank Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "PNBHOUSING": {
 "chg": 4.77,
@@ -702,10 +708,10 @@
 "time": "2026-12-07 09:51"
 },
 "POLYMED": {
-"chg": 4.56,
-"close": 1643,
+"chg": 4.81,
+"close": 1647,
 "name": "Poly Medicure Limited",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "PPLPHARMA": {
 "chg": 2.99,
@@ -750,16 +756,16 @@
 "time": "2026-12-07 09:51"
 },
 "SAGILITY": {
-"chg": 4.57,
-"close": 47.16,
+"chg": 4.48,
+"close": 47.12,
 "name": "Sagility India Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 6.07,
-"close": 1978,
+"chg": 6.13,
+"close": 1979.2,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "SANSERA": {
 "chg": 2.33,
@@ -792,10 +798,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 6.92,
-"close": 256.3,
+"chg": 7.76,
+"close": 258.3,
 "name": "Swan Corp Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "SYNGENE": {
 "chg": 4.98,
@@ -804,10 +810,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.43,
-"close": 1679.5,
+"chg": 4.38,
+"close": 1678.7,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-07 13:41"
+"time": "2026-12-07 13:46"
 },
 "TATACHEM": {
 "chg": 7.99,
