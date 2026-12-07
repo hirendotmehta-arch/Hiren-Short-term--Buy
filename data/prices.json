@@ -65,6 +65,12 @@
 "name": "Apollo Hospitals Enterprise Limited",
 "time": "2026-12-04 09:36"
 },
+"ASAHIINDIA": {
+"chg": 2.59,
+"close": 1195,
+"name": "Asahi India Glass Limited",
+"time": "2026-12-07 15:26"
+},
 "ASIANPAINT": {
 "chg": 1.01,
 "close": 2612.9,
@@ -91,9 +97,9 @@
 },
 "AVANTIFEED": {
 "chg": 4.06,
-"close": 722.25,
+"close": 722.2,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-07 14:46"
+"time": "2026-12-07 15:26"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -222,10 +228,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 4.06,
-"close": 1386.2,
+"chg": 4.03,
+"close": 1385.8,
 "name": "Cyient Limited",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -318,16 +324,16 @@
 "time": "2026-12-04 09:41"
 },
 "FRACTAL": {
-"chg": 4.1,
-"close": 856.25,
+"chg": 4.05,
+"close": 855.9,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "FSL": {
-"chg": 1.81,
-"close": 297.55,
+"chg": 1.69,
+"close": 297.2,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "GAIL": {
 "chg": 2.52,
@@ -414,10 +420,10 @@
 "time": "2026-12-04 09:41"
 },
 "HINDZINC": {
-"chg": 2.67,
-"close": 552.45,
+"chg": 2.7,
+"close": 552.65,
 "name": "Hindustan Zinc Limited",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "HONASA": {
 "chg": 1.82,
@@ -480,10 +486,10 @@
 "time": "2026-12-07 15:16"
 },
 "JKTYRE": {
-"chg": 0.2,
-"close": 379.5,
+"chg": 0.25,
+"close": 379.7,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "JSWSTEEL": {
 "chg": 2.43,
@@ -498,10 +504,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 5.49,
-"close": 1180.8,
+"chg": 6.33,
+"close": 1190.1,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -594,10 +600,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 3.01,
-"close": 1508.2,
+"chg": 3.16,
+"close": 1510.4,
 "name": "Global Health Ltd",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "MEESHO": {
 "chg": 2.31,
@@ -894,10 +900,10 @@
 "time": "2026-12-03 11:56"
 },
 "VAML": {
-"chg": 2.24,
-"close": 412.6,
+"chg": 2.3,
+"close": 412.85,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 },
 "VBL": {
 "chg": 0.97,
@@ -954,9 +960,9 @@
 "time": "2026-12-03 10:21"
 },
 "ZYDUSLIFE": {
-"chg": 2.01,
-"close": 1211.9,
+"chg": 1.85,
+"close": 1210,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-07 15:21"
+"time": "2026-12-07 15:26"
 }
 }
