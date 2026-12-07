@@ -3057,32 +3057,35 @@ candle,symbol,sector,cap
 2026-12-07 14:00,VAML,Metals & Mining,Largecap
 2026-12-07 14:15,AVANTIFEED,FMCG,Midcap
 2026-12-07 14:15,BBOX,I.T,Midcap
+2026-12-07 14:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-07 14:15,CYIENT,I.T,Midcap
 2026-12-07 14:15,DOMS,Miscellaneous,Midcap
 2026-12-07 14:15,JKTYRE,Auto,Midcap
 2026-12-07 14:15,MEDANTA,Healthcare,Largecap
 2026-12-07 14:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:15,VAML,Metals & Mining,Largecap
+2026-12-07 14:15,VIJAYA,Healthcare,Midcap
 2026-12-07 14:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-07 14:30,CYIENT,I.T,Midcap
 2026-12-07 14:30,DOMS,Miscellaneous,Midcap
-2026-12-07 14:30,IOC,Energy,Largecap
 2026-12-07 14:30,JKTYRE,Auto,Midcap
 2026-12-07 14:30,JYOTICNC,Industrials,Largecap
 2026-12-07 14:30,MEDANTA,Healthcare,Largecap
 2026-12-07 14:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:30,VAML,Metals & Mining,Largecap
+2026-12-07 14:30,VIJAYA,Healthcare,Midcap
 2026-12-07 14:30,ZYDUSLIFE,Healthcare,Largecap
 2026-12-07 14:45,CYIENT,I.T,Midcap
 2026-12-07 14:45,FSL,I.T,Largecap
 2026-12-07 14:45,HINDZINC,Metals & Mining,Largecap
-2026-12-07 14:45,IOC,Energy,Largecap
 2026-12-07 14:45,JKTYRE,Auto,Midcap
 2026-12-07 14:45,JYOTICNC,Industrials,Largecap
 2026-12-07 14:45,MEDANTA,Healthcare,Largecap
 2026-12-07 14:45,NAVINFLUOR,Chemicals,Largecap
 2026-12-07 14:45,VAML,Metals & Mining,Largecap
+2026-12-07 14:45,VIJAYA,Healthcare,Midcap
 2026-12-07 14:45,ZYDUSLIFE,Healthcare,Largecap
+2026-12-07 15:00,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-07 15:00,CYIENT,I.T,Midcap
 2026-12-07 15:00,FRACTAL,I.T,Midcap
 2026-12-07 15:00,FSL,I.T,Largecap
@@ -3091,11 +3094,18 @@ candle,symbol,sector,cap
 2026-12-07 15:00,JYOTICNC,Industrials,Largecap
 2026-12-07 15:00,LTTS,I.T,Largecap
 2026-12-07 15:00,MEDANTA,Healthcare,Largecap
+2026-12-07 15:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-07 15:00,VAML,Metals & Mining,Largecap
+2026-12-07 15:00,VIJAYA,Healthcare,Midcap
 2026-12-07 15:00,ZYDUSLIFE,Healthcare,Largecap
+2026-12-07 15:15,AVANTIFEED,FMCG,Midcap
+2026-12-07 15:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-07 15:15,FSL,I.T,Largecap
-2026-12-07 15:15,HINDZINC,Metals & Mining,Largecap
 2026-12-07 15:15,JKTYRE,Auto,Midcap
+2026-12-07 15:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-07 15:15,JYOTICNC,Industrials,Largecap
 2026-12-07 15:15,MEDANTA,Healthcare,Largecap
+2026-12-07 15:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-07 15:15,VAML,Metals & Mining,Largecap
+2026-12-07 15:15,VIJAYA,Healthcare,Midcap
+2026-12-07 15:15,ZYDUSLIFE,Healthcare,Largecap
