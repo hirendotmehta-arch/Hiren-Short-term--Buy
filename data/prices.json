@@ -99,7 +99,7 @@
 "chg": 3.79,
 "close": 720.35,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -144,10 +144,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 1.94,
-"close": 1839,
+"chg": 1.72,
+"close": 1835,
 "name": "Bharat Forge Limited",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "BIOCON": {
 "chg": 1.31,
@@ -339,7 +339,7 @@
 "chg": 1.68,
 "close": 297.15,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "GAIL": {
 "chg": 2.52,
@@ -492,16 +492,16 @@
 "time": "2026-12-07 15:16"
 },
 "JKTYRE": {
-"chg": 0.2,
-"close": 379.5,
+"chg": 0.21,
+"close": 379.55,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "JSWSTEEL": {
-"chg": 3.1,
-"close": 1344,
+"chg": 2.89,
+"close": 1341.3,
 "name": "Jsw Steel Limited",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -513,7 +513,7 @@
 "chg": 6.41,
 "close": 1191,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -609,7 +609,7 @@
 "chg": 3.1,
 "close": 1509.5,
 "name": "Global Health Ltd",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "MEESHO": {
 "chg": 2.31,
@@ -783,7 +783,7 @@
 "chg": 2.81,
 "close": 825,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -915,7 +915,7 @@
 "chg": 2.33,
 "close": 412.95,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "VBL": {
 "chg": 0.97,
@@ -933,7 +933,7 @@
 "chg": 0.37,
 "close": 1638.5,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 },
 "VOLTAS": {
 "chg": 3.9,
@@ -975,6 +975,6 @@
 "chg": 1.78,
 "close": 1209.2,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-07 15:36"
+"time": "2026-12-07 15:41"
 }
 }
