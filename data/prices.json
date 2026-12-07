@@ -89,6 +89,12 @@
 "name": "Aurobindo Pharma Limited",
 "time": "2026-12-04 10:36"
 },
+"AVANTIFEED": {
+"chg": 4.59,
+"close": 725.9,
+"name": "Avanti Feeds Limited",
+"time": "2026-12-07 14:36"
+},
 "AXISBANK": {
 "chg": 3.6,
 "close": 1458.1,
@@ -114,10 +120,10 @@
 "time": "2026-12-07 12:01"
 },
 "BBOX": {
-"chg": 15.36,
-"close": 1049.75,
+"chg": 15.31,
+"close": 1049.3,
 "name": "Black Box Ltd",
-"time": "2026-12-07 14:31"
+"time": "2026-12-07 14:36"
 },
 "BEL": {
 "chg": 2.23,
@@ -216,10 +222,10 @@
 "time": "2026-12-04 11:01"
 },
 "CYIENT": {
-"chg": 4.11,
-"close": 1386.9,
+"chg": 4.01,
+"close": 1385.5,
 "name": "Cyient Limited",
-"time": "2026-12-07 14:31"
+"time": "2026-12-07 14:36"
 },
 "DATAPATTNS": {
 "chg": 0.72,
@@ -246,10 +252,10 @@
 "time": "2026-12-07 13:56"
 },
 "DOMS": {
-"chg": 4.42,
-"close": 2357.9,
+"chg": 4.4,
+"close": 2357.5,
 "name": "Doms Industries Ltd",
-"time": "2026-12-07 14:31"
+"time": "2026-12-07 14:36"
 },
 "DRREDDY": {
 "chg": 3.92,
@@ -462,10 +468,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 0.56,
-"close": 145.12,
+"chg": 0.44,
+"close": 144.95,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-07 14:26"
+"time": "2026-12-07 14:36"
 },
 "ITI": {
 "chg": 1.32,
@@ -534,10 +540,10 @@
 "time": "2026-12-07 09:56"
 },
 "LAURUSLABS": {
-"chg": 6.36,
-"close": 2756.9,
+"chg": 6.45,
+"close": 2759.3,
 "name": "Laurus Labs Limited",
-"time": "2026-12-07 14:16"
+"time": "2026-12-07 14:36"
 },
 "LICHSGFIN": {
 "chg": 3.91,
@@ -636,10 +642,10 @@
 "time": "2026-12-07 10:16"
 },
 "NAVINFLUOR": {
-"chg": 2.68,
-"close": 10986,
+"chg": 2.71,
+"close": 10989,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-07 14:31"
+"time": "2026-12-07 14:36"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -891,7 +897,7 @@
 "chg": 1.64,
 "close": 410.15,
 "name": "Vedanta Aluminium Metal Ltd",
-"time": "2026-12-07 14:31"
+"time": "2026-12-07 14:36"
 },
 "VBL": {
 "chg": 0.97,
