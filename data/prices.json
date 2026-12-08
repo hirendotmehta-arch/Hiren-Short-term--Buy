@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 2.63,
-"close": 7014,
+"chg": 2.66,
+"close": 7015.5,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -306,10 +306,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 1.97,
-"close": 4308.9,
+"chg": 2.28,
+"close": 4322,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "CRAFTSMAN": {
 "chg": 1.84,
@@ -528,10 +528,10 @@
 "time": "2026-12-08 10:36"
 },
 "GRAVITA": {
-"chg": 3.92,
-"close": 1506,
+"chg": 3.99,
+"close": 1507,
 "name": "Gravita India Limited",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "GROWW": {
 "chg": 5.07,
@@ -702,10 +702,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 2.6,
-"close": 706.9,
+"chg": 2.79,
+"close": 708.2,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 10:41"
 },
 "LTM": {
-"chg": 2.05,
-"close": 4562,
+"chg": 2,
+"close": 4560,
 "name": "LTIMindtree Ltd",
-"time": "2026-12-08 12:16"
+"time": "2026-12-08 12:26"
 },
 "LTTS": {
 "chg": 4.23,
@@ -1044,10 +1044,10 @@
 "time": "2026-12-08 12:11"
 },
 "SANSERA": {
-"chg": 2.76,
-"close": 5274.5,
+"chg": 2.79,
+"close": 5275.8,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "SBIN": {
 "chg": 1.15,
@@ -1083,7 +1083,7 @@
 "chg": 4.19,
 "close": 630.05,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "SUNPHARMA": {
 "chg": 1.28,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-08 11:51"
 },
 "TITAN": {
-"chg": 3.1,
-"close": 4813,
+"chg": 3.09,
+"close": 4812.8,
 "name": "Titan Company Limited",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "TRIDENT": {
 "chg": 1.25,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-08 10:06"
 },
 "VOLTAS": {
-"chg": 1.99,
-"close": 1228.8,
+"chg": 1.82,
+"close": 1226.7,
 "name": "Voltas Limited",
-"time": "2026-12-08 12:16"
+"time": "2026-12-08 12:26"
 },
 "VTL": {
 "chg": 1.89,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-07 12:11"
 },
 "ZENSARTECH": {
-"chg": 2.16,
-"close": 582.3,
+"chg": 2.18,
+"close": 582.4,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-08 12:21"
+"time": "2026-12-08 12:26"
 },
 "ZENTEC": {
 "chg": 1.64,
