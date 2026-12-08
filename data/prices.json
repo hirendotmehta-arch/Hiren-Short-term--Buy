@@ -271,9 +271,9 @@
 },
 "CHOLAHLDNG": {
 "chg": 1.46,
-"close": 1422,
+"close": 1422.1,
 "name": "Cholamandalam Financial Holdings Ltd",
-"time": "2026-12-08 14:26"
+"time": "2026-12-08 14:31"
 },
 "CIPLA": {
 "chg": 1.89,
@@ -300,10 +300,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 1.64,
-"close": 558.35,
+"chg": 1.75,
+"close": 558.95,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-08 14:26"
+"time": "2026-12-08 14:31"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -312,10 +312,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 5.74,
-"close": 4468,
+"chg": 5.67,
+"close": 4465.1,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 14:26"
+"time": "2026-12-08 14:31"
 },
 "CRAFTSMAN": {
 "chg": 1.67,
@@ -762,10 +762,10 @@
 "time": "2026-12-08 09:56"
 },
 "LICI": {
-"chg": 0.65,
-"close": 411.55,
+"chg": 0.68,
+"close": 411.7,
 "name": "Life Insurance Corporation of India Ltd",
-"time": "2026-12-08 14:26"
+"time": "2026-12-08 14:31"
 },
 "LT": {
 "chg": 0.85,
@@ -900,10 +900,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 2.79,
-"close": 2036.8,
+"chg": 1.7,
+"close": 2064.4,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-03 12:31"
+"time": "2026-12-08 14:31"
 },
 "NHPC": {
 "chg": 0.19,
