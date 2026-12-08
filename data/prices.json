@@ -47,6 +47,12 @@
 "name": "Aegis Vopak Terminals Ltd",
 "time": "2026-12-08 09:46"
 },
+"AETHER": {
+"chg": 5.06,
+"close": 1974,
+"name": "Aether Industries Ltd",
+"time": "2026-12-08 11:51"
+},
 "AFCONS": {
 "chg": 6.88,
 "close": 232.8,
@@ -66,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 1.28,
-"close": 6921.5,
+"chg": 1.59,
+"close": 6942.5,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -282,10 +288,10 @@
 "time": "2026-12-03 11:46"
 },
 "COFORGE": {
-"chg": 1.03,
-"close": 2275.3,
+"chg": 1.17,
+"close": 2278.4,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "COHANCE": {
 "chg": 2.02,
@@ -402,16 +408,16 @@
 "time": "2026-12-03 11:36"
 },
 "ETERNAL": {
-"chg": 0.92,
-"close": 382.5,
+"chg": 1.13,
+"close": 383.3,
 "name": "Eternal Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "FACT": {
-"chg": 2.17,
-"close": 791.5,
+"chg": 2.3,
+"close": 792.5,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -516,10 +522,10 @@
 "time": "2026-12-08 10:36"
 },
 "GRAVITA": {
-"chg": 4.06,
-"close": 1508.1,
+"chg": 3.95,
+"close": 1506.4,
 "name": "Gravita India Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "GROWW": {
 "chg": 5.07,
@@ -528,10 +534,10 @@
 "time": "2026-12-04 13:31"
 },
 "HCLTECH": {
-"chg": 2.87,
-"close": 1555.4,
+"chg": 2.73,
+"close": 1553.3,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-08 11:36"
+"time": "2026-12-08 11:51"
 },
 "HDFCBANK": {
 "chg": 0.74,
@@ -541,15 +547,15 @@
 },
 "HEROMOTOCO": {
 "chg": 3.07,
-"close": 5581,
+"close": 5581.5,
 "name": "Hero Motocorp Limited",
-"time": "2026-12-08 11:41"
+"time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.39,
-"close": 929.5,
+"chg": 0.47,
+"close": 930.25,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "HINDPETRO": {
 "chg": 1.78,
@@ -576,10 +582,10 @@
 "time": "2026-12-04 10:06"
 },
 "HSCL": {
-"chg": 11.11,
-"close": 626.65,
+"chg": 12.07,
+"close": 632.1,
 "name": "Himadri Speciality Chemical Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "ICICIBANK": {
 "chg": 1.6,
@@ -612,16 +618,16 @@
 "time": "2026-12-08 09:51"
 },
 "INDIGO": {
-"chg": 1.72,
-"close": 5676,
+"chg": 1.7,
+"close": 5675,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "INFY": {
-"chg": 2.7,
-"close": 1254.9,
+"chg": 2.69,
+"close": 1254.8,
 "name": "Infosys Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "INOXINDIA": {
 "chg": 5.06,
@@ -652,6 +658,12 @@
 "close": 263.95,
 "name": "Iti Limited",
 "time": "2026-12-07 15:16"
+},
+"JINDALSTEL": {
+"chg": 2.24,
+"close": 1134.9,
+"name": "Jindal Steel Ltd",
+"time": "2026-12-08 11:51"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -684,10 +696,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 2.55,
-"close": 706.55,
+"chg": 2.69,
+"close": 707.5,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -750,10 +762,10 @@
 "time": "2026-12-08 10:41"
 },
 "LTM": {
-"chg": 2.02,
-"close": 4560.9,
+"chg": 2.16,
+"close": 4567,
 "name": "LTIMindtree Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "LTTS": {
 "chg": 4.23,
@@ -762,10 +774,10 @@
 "time": "2026-12-07 15:21"
 },
 "MAHABANK": {
-"chg": 3.77,
-"close": 102.63,
+"chg": 3.47,
+"close": 102.33,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -810,10 +822,10 @@
 "time": "2026-12-08 09:36"
 },
 "MEESHO": {
-"chg": 2.31,
-"close": 274.85,
+"chg": 2.4,
+"close": 275.1,
 "name": "Meesho Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -918,10 +930,10 @@
 "time": "2026-12-03 09:51"
 },
 "PIDILITIND": {
-"chg": 2.83,
-"close": 1596.8,
+"chg": 2.9,
+"close": 1598,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1026,10 +1038,10 @@
 "time": "2026-12-07 13:51"
 },
 "SANSERA": {
-"chg": 2.67,
-"close": 5269.7,
+"chg": 2.75,
+"close": 5274,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-08 11:46"
+"time": "2026-12-08 11:51"
 },
 "SBIN": {
 "chg": 1.15,
@@ -1062,10 +1074,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.39,
-"close": 619.15,
+"chg": 3.67,
+"close": 626.9,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-08 10:26"
+"time": "2026-12-08 11:51"
 },
 "SUNPHARMA": {
 "chg": 1.28,
@@ -1140,16 +1152,16 @@
 "time": "2026-12-08 11:36"
 },
 "TENNIND": {
-"chg": 3.92,
-"close": 467.7,
+"chg": 3.16,
+"close": 464.25,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-08 11:41"
+"time": "2026-12-08 11:51"
 },
 "TITAN": {
-"chg": 2.89,
-"close": 4803.1,
+"chg": 2.95,
+"close": 4806.2,
 "name": "Titan Company Limited",
-"time": "2026-12-08 11:41"
+"time": "2026-12-08 11:51"
 },
 "TRIDENT": {
 "chg": 1.25,
