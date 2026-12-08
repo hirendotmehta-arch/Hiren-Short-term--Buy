@@ -3117,7 +3117,6 @@ candle,symbol,sector,cap
 2026-12-08 09:15,BLUESTARCO,Consumer Discretionary,Largecap
 2026-12-08 09:15,BRIGADE,Realty,Midcap
 2026-12-08 09:15,CENTRALBK,Bank,Largecap
-2026-12-08 09:15,COROMANDEL,Chemicals,Largecap
 2026-12-08 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-08 09:15,CYIENT,I.T,Midcap
 2026-12-08 09:15,DATAPATTNS,Aerospace & Defence,Largecap
@@ -3166,7 +3165,6 @@ candle,symbol,sector,cap
 2026-12-08 09:30,BLUESTARCO,Consumer Discretionary,Largecap
 2026-12-08 09:30,CCL,FMCG,Midcap
 2026-12-08 09:30,CENTRALBK,Bank,Largecap
-2026-12-08 09:30,COROMANDEL,Chemicals,Largecap
 2026-12-08 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-08 09:30,DEEPAKNTR,Chemicals,Largecap
 2026-12-08 09:30,DELHIVERY,Transportation,Largecap
@@ -3207,7 +3205,6 @@ candle,symbol,sector,cap
 2026-12-08 09:45,DEEPAKNTR,Chemicals,Largecap
 2026-12-08 09:45,EICHERMOT,Auto,Largecap
 2026-12-08 09:45,ETERNAL,I.T,Largecap
-2026-12-08 09:45,GESHIP,Transportation,Smallcap
 2026-12-08 09:45,HINDALCO,Metals & Mining,Largecap
 2026-12-08 09:45,HINDPETRO,Energy,Largecap
 2026-12-08 09:45,HINDUNILVR,FMCG,Largecap
@@ -3468,11 +3465,9 @@ candle,symbol,sector,cap
 2026-12-08 11:30,WIPRO,I.T,Largecap
 2026-12-08 11:45,AETHER,Chemicals,Largecap
 2026-12-08 11:45,AMBER,Consumer Discretionary,Largecap
-2026-12-08 11:45,APARINDS,Industrials,Largecap
 2026-12-08 11:45,BIOCON,Healthcare,Largecap
 2026-12-08 11:45,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 11:45,DIXON,Consumer Discretionary,Largecap
-2026-12-08 11:45,GRAVITA,Metals & Mining,Midcap
 2026-12-08 11:45,HINDALCO,Metals & Mining,Largecap
 2026-12-08 11:45,HSCL,Chemicals,Largecap
 2026-12-08 11:45,KALYANKJIL,Consumer Discretionary,Largecap
@@ -3484,9 +3479,7 @@ candle,symbol,sector,cap
 2026-12-08 11:45,ZENSARTECH,I.T,Midcap
 2026-12-08 12:00,AETHER,Chemicals,Largecap
 2026-12-08 12:00,AMBER,Consumer Discretionary,Largecap
-2026-12-08 12:00,APARINDS,Industrials,Largecap
 2026-12-08 12:00,CPPLUS,Consumer Discretionary,Largecap
-2026-12-08 12:00,GRAVITA,Metals & Mining,Midcap
 2026-12-08 12:00,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 12:00,LTM,I.T,Largecap
 2026-12-08 12:00,SANSERA,Auto,Largecap
@@ -3496,10 +3489,8 @@ candle,symbol,sector,cap
 2026-12-08 12:00,ZENSARTECH,I.T,Midcap
 2026-12-08 12:15,AETHER,Chemicals,Largecap
 2026-12-08 12:15,AMBER,Consumer Discretionary,Largecap
-2026-12-08 12:15,APARINDS,Industrials,Largecap
 2026-12-08 12:15,BIOCON,Healthcare,Largecap
 2026-12-08 12:15,CPPLUS,Consumer Discretionary,Largecap
-2026-12-08 12:15,GRAVITA,Metals & Mining,Midcap
 2026-12-08 12:15,JINDALSTEL,Metals & Mining,Largecap
 2026-12-08 12:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 12:15,KPITTECH,I.T,Midcap
@@ -3511,16 +3502,17 @@ candle,symbol,sector,cap
 2026-12-08 12:15,WIPRO,I.T,Largecap
 2026-12-08 12:30,AETHER,Chemicals,Largecap
 2026-12-08 12:30,AMBER,Consumer Discretionary,Largecap
-2026-12-08 12:30,APARINDS,Industrials,Largecap
+2026-12-08 12:30,ASTERDM,Healthcare,Largecap
 2026-12-08 12:30,BIOCON,Healthcare,Largecap
 2026-12-08 12:30,CPPLUS,Consumer Discretionary,Largecap
-2026-12-08 12:30,GRAVITA,Metals & Mining,Midcap
 2026-12-08 12:30,JINDALSTEL,Metals & Mining,Largecap
 2026-12-08 12:30,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 12:30,KPITTECH,I.T,Midcap
 2026-12-08 12:30,LALPATHLAB,Healthcare,Largecap
+2026-12-08 12:30,LTM,I.T,Largecap
 2026-12-08 12:30,LTTS,I.T,Largecap
 2026-12-08 12:30,STARHEALTH,Financials,Largecap
 2026-12-08 12:30,TRIDENT,Textiles,Midcap
 2026-12-08 12:30,VOLTAS,Consumer Discretionary,Largecap
 2026-12-08 12:30,WIPRO,I.T,Largecap
+2026-12-08 12:30,ZENSARTECH,I.T,Midcap

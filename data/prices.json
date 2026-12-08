@@ -48,10 +48,10 @@
 "time": "2026-12-08 09:46"
 },
 "AETHER": {
-"chg": 5.21,
-"close": 1976.8,
+"chg": 5.37,
+"close": 1979.8,
 "name": "Aether Industries Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 2.69,
-"close": 7018,
+"chg": 2.83,
+"close": 7027.5,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -120,10 +120,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 1.09,
-"close": 775.35,
+"chg": 1.98,
+"close": 782.2,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-08 11:31"
+"time": "2026-12-08 12:51"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -207,7 +207,7 @@
 "chg": 1.53,
 "close": 385.9,
 "name": "Biocon Limited",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "BLS": {
 "chg": 4.96,
@@ -312,10 +312,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 2.79,
-"close": 4343.5,
+"chg": 3.34,
+"close": 4366.6,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "CRAFTSMAN": {
 "chg": 1.84,
@@ -672,10 +672,10 @@
 "time": "2026-12-07 15:16"
 },
 "JINDALSTEL": {
-"chg": 2.81,
-"close": 1141.2,
+"chg": 2.71,
+"close": 1140.1,
 "name": "Jindal Steel Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -708,10 +708,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.75,
-"close": 714.85,
+"chg": 3.27,
+"close": 711.5,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -732,10 +732,10 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 0.55,
-"close": 550.9,
+"chg": 0.29,
+"close": 549.5,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "KPRMILL": {
 "chg": 1.6,
@@ -744,10 +744,10 @@
 "time": "2026-12-08 09:46"
 },
 "LALPATHLAB": {
-"chg": 2.51,
-"close": 2056.9,
+"chg": 2.4,
+"close": 2054.7,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "LAURUSLABS": {
 "chg": 6.45,
@@ -780,10 +780,10 @@
 "time": "2026-12-08 12:41"
 },
 "LTTS": {
-"chg": 0.8,
-"close": 4539.9,
+"chg": 1.36,
+"close": 4565,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "MAHABANK": {
 "chg": 3.31,
@@ -816,10 +816,10 @@
 "time": "2026-12-03 15:31"
 },
 "MAZDOCK": {
-"chg": 3.11,
-"close": 2000.4,
+"chg": 1.27,
+"close": 1964.7,
 "name": "Mazagon Dock Shipbuilders Ltd",
-"time": "2026-12-08 09:31"
+"time": "2026-12-08 12:51"
 },
 "MCX": {
 "chg": 1.05,
@@ -864,10 +864,10 @@
 "time": "2026-12-07 13:31"
 },
 "NATCOPHARM": {
-"chg": 0.6,
-"close": 818.2,
+"chg": 0.5,
+"close": 817.45,
 "name": "Natco Pharma Limited",
-"time": "2026-12-08 12:41"
+"time": "2026-12-08 12:51"
 },
 "NAUKRI": {
 "chg": 1.75,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 4.56,
-"close": 632.3,
+"chg": 4.6,
+"close": 632.5,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "SUNPHARMA": {
 "chg": 1.28,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 12:31"
 },
 "TRIDENT": {
-"chg": 1.62,
-"close": 24.48,
+"chg": 1.49,
+"close": 24.45,
 "name": "Trident Limited",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "UBL": {
 "chg": 1.21,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-07 09:56"
 },
 "WIPRO": {
-"chg": 0.82,
-"close": 202.55,
+"chg": 0.88,
+"close": 202.67,
 "name": "Wipro Limited",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 12:51"
 },
 "WOCKPHARMA": {
 "chg": 6.31,
