@@ -270,10 +270,10 @@
 "time": "2026-12-08 09:51"
 },
 "CHOLAHLDNG": {
-"chg": 1.51,
-"close": 1422.7,
+"chg": 1.48,
+"close": 1422.4,
 "name": "Cholamandalam Financial Holdings Ltd",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "CIPLA": {
 "chg": 1.89,
@@ -312,10 +312,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 7.11,
-"close": 4525.9,
+"chg": 7.54,
+"close": 4544.3,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "CRAFTSMAN": {
 "chg": 1.67,
@@ -468,16 +468,16 @@
 "time": "2026-12-08 09:31"
 },
 "GABRIEL": {
-"chg": 5.36,
-"close": 1520.8,
+"chg": 5.52,
+"close": 1523.2,
 "name": "Gabriel India Limited",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "GAIL": {
-"chg": 1.03,
-"close": 198.44,
+"chg": 1.62,
+"close": 199.6,
 "name": "Gail (india) Limited",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "GALLANTT": {
 "chg": 2.79,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:11"
 },
 "GRANULES": {
-"chg": 0.69,
-"close": 844,
+"chg": 1.04,
+"close": 846.95,
 "name": "Granules India Limited",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -744,10 +744,10 @@
 "time": "2026-12-08 13:56"
 },
 "KPRMILL": {
-"chg": 1.88,
-"close": 1235,
+"chg": 1.7,
+"close": 1232.8,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "LALPATHLAB": {
 "chg": 2.4,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 11:36"
 },
 "TENNIND": {
-"chg": 4.19,
-"close": 468.9,
+"chg": 4.2,
+"close": 468.95,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-08 15:16"
+"time": "2026-12-08 15:21"
 },
 "TITAN": {
 "chg": 3.62,
