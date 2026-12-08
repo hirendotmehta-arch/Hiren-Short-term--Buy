@@ -51,7 +51,7 @@
 "chg": 5.01,
 "close": 1973,
 "name": "Aether Industries Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:31"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -198,10 +198,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 0.99,
-"close": 383.85,
+"chg": 0.95,
+"close": 383.7,
 "name": "Biocon Limited",
-"time": "2026-12-08 12:06"
+"time": "2026-12-08 12:31"
 },
 "BLS": {
 "chg": 4.96,
@@ -306,10 +306,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 2.28,
-"close": 4322,
+"chg": 2.01,
+"close": 4310.7,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "CRAFTSMAN": {
 "chg": 1.84,
@@ -528,10 +528,10 @@
 "time": "2026-12-08 10:36"
 },
 "GRAVITA": {
-"chg": 3.99,
-"close": 1507,
+"chg": 4.2,
+"close": 1510,
 "name": "Gravita India Limited",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "GROWW": {
 "chg": 5.07,
@@ -666,10 +666,10 @@
 "time": "2026-12-07 15:16"
 },
 "JINDALSTEL": {
-"chg": 2.24,
-"close": 1134.9,
+"chg": 2.28,
+"close": 1135.3,
 "name": "Jindal Steel Ltd",
-"time": "2026-12-08 11:51"
+"time": "2026-12-08 12:31"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -702,10 +702,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 2.79,
-"close": 708.2,
+"chg": 2.75,
+"close": 707.95,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 10:41"
 },
 "LTM": {
-"chg": 2,
-"close": 4560,
+"chg": 2.09,
+"close": 4563.8,
 "name": "LTIMindtree Ltd",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "LTTS": {
 "chg": 4.23,
@@ -1045,9 +1045,9 @@
 },
 "SANSERA": {
 "chg": 2.79,
-"close": 5275.8,
+"close": 5275.9,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "SBIN": {
 "chg": 1.15,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 4.19,
-"close": 630.05,
+"chg": 4.23,
+"close": 630.3,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "SUNPHARMA": {
 "chg": 1.28,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-08 11:51"
 },
 "TITAN": {
-"chg": 3.09,
-"close": 4812.8,
+"chg": 3.21,
+"close": 4818.3,
 "name": "Titan Company Limited",
-"time": "2026-12-08 12:26"
+"time": "2026-12-08 12:31"
 },
 "TRIDENT": {
 "chg": 1.25,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-07 09:56"
 },
 "WIPRO": {
-"chg": 2.79,
-"close": 200.94,
+"chg": 0.82,
+"close": 202.55,
 "name": "Wipro Limited",
-"time": "2026-12-07 10:11"
+"time": "2026-12-08 12:31"
 },
 "WOCKPHARMA": {
 "chg": 6.31,
