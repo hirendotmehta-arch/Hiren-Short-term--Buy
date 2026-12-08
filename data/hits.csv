@@ -3519,10 +3519,9 @@ candle,symbol,sector,cap
 2026-12-08 13:00,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 13:00,CYIENT,I.T,Midcap
 2026-12-08 13:00,JINDALSTEL,Metals & Mining,Largecap
-2026-12-08 13:00,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 13:00,LTTS,I.T,Largecap
+2026-12-08 13:00,NHPC,Power & Utilities,Largecap
 2026-12-08 13:00,TITAN,Consumer Discretionary,Largecap
-2026-12-08 13:00,TRIDENT,Textiles,Midcap
 2026-12-08 13:00,VOLTAS,Consumer Discretionary,Largecap
 2026-12-08 13:00,WAAREEENER,Industrials,Largecap
 2026-12-08 13:15,AMBER,Consumer Discretionary,Largecap
@@ -3532,7 +3531,15 @@ candle,symbol,sector,cap
 2026-12-08 13:15,CYIENT,I.T,Midcap
 2026-12-08 13:15,GAIL,Energy,Largecap
 2026-12-08 13:15,HINDALCO,Metals & Mining,Largecap
-2026-12-08 13:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 13:15,LTTS,I.T,Largecap
 2026-12-08 13:15,TITAN,Consumer Discretionary,Largecap
 2026-12-08 13:15,WAAREEENER,Industrials,Largecap
+2026-12-08 13:30,AMBER,Consumer Discretionary,Largecap
+2026-12-08 13:30,ASAHIINDIA,Building Materials,Largecap
+2026-12-08 13:30,BBOX,I.T,Midcap
+2026-12-08 13:30,CPPLUS,Consumer Discretionary,Largecap
+2026-12-08 13:30,CYIENT,I.T,Midcap
+2026-12-08 13:30,GAIL,Energy,Largecap
+2026-12-08 13:30,JINDALSTEL,Metals & Mining,Largecap
+2026-12-08 13:30,LTTS,I.T,Largecap
+2026-12-08 13:30,NHPC,Power & Utilities,Largecap

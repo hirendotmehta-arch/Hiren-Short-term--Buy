@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 4.32,
-"close": 7129,
+"chg": 4.19,
+"close": 7120,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 13:36"
+"time": "2026-12-08 13:41"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -108,10 +108,10 @@
 "time": "2026-12-08 11:26"
 },
 "ASAHIINDIA": {
-"chg": 3.24,
-"close": 1223.8,
+"chg": 3.17,
+"close": 1223,
 "name": "Asahi India Glass Limited",
-"time": "2026-12-08 13:36"
+"time": "2026-12-08 13:41"
 },
 "ASIANPAINT": {
 "chg": 2.89,
@@ -174,10 +174,10 @@
 "time": "2026-12-08 09:51"
 },
 "BBOX": {
-"chg": 5.14,
-"close": 1100.45,
+"chg": 5.69,
+"close": 1106.25,
 "name": "Black Box Ltd",
-"time": "2026-12-08 13:36"
+"time": "2026-12-08 13:41"
 },
 "BEL": {
 "chg": 2.23,
@@ -312,10 +312,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 5.62,
-"close": 4463.1,
+"chg": 5.42,
+"close": 4454.8,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 13:36"
+"time": "2026-12-08 13:41"
 },
 "CRAFTSMAN": {
 "chg": 1.67,
@@ -324,10 +324,10 @@
 "time": "2026-12-08 13:26"
 },
 "CYIENT": {
-"chg": 3.42,
-"close": 1432.1,
+"chg": 3.32,
+"close": 1430.8,
 "name": "Cyient Limited",
-"time": "2026-12-08 13:36"
+"time": "2026-12-08 13:41"
 },
 "DABUR": {
 "chg": 1.75,
@@ -672,10 +672,10 @@
 "time": "2026-12-07 15:16"
 },
 "JINDALSTEL": {
-"chg": 3.02,
-"close": 1143.5,
+"chg": 3.04,
+"close": 1143.7,
 "name": "Jindal Steel Ltd",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:41"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -780,10 +780,10 @@
 "time": "2026-12-08 12:41"
 },
 "LTTS": {
-"chg": 1.38,
-"close": 4565.9,
+"chg": 1.4,
+"close": 4567,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-08 13:36"
+"time": "2026-12-08 13:41"
 },
 "MAHABANK": {
 "chg": 3.31,
@@ -909,7 +909,7 @@
 "chg": 0.19,
 "close": 79.14,
 "name": "Nhpc Limited",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:41"
 },
 "NYKAA": {
 "chg": 1.69,
