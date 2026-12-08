@@ -3134,7 +3134,7 @@ candle,symbol,sector,cap
 2026-12-08 09:15,ICICIBANK,Bank,Largecap
 2026-12-08 09:15,INDIGO,Transportation,Largecap
 2026-12-08 09:15,IOC,Energy,Largecap
-2026-12-08 09:15,JYOTICNC,Industrials,Largecap
+2026-12-08 09:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-08 09:15,LT,Realty,Largecap
 2026-12-08 09:15,MAHABANK,Bank,Largecap
 2026-12-08 09:15,NAVINFLUOR,Chemicals,Largecap
@@ -3171,6 +3171,7 @@ candle,symbol,sector,cap
 2026-12-08 09:30,ICICIBANK,Bank,Largecap
 2026-12-08 09:30,INDIGO,Transportation,Largecap
 2026-12-08 09:30,IOC,Energy,Largecap
+2026-12-08 09:30,JSWSTEEL,Metals & Mining,Largecap
 2026-12-08 09:30,LT,Realty,Largecap
 2026-12-08 09:30,MAHABANK,Bank,Largecap
 2026-12-08 09:30,MEESHO,Transportation,Largecap
@@ -3202,6 +3203,7 @@ candle,symbol,sector,cap
 2026-12-08 09:45,ICICIBANK,Bank,Largecap
 2026-12-08 09:45,INDIGO,Transportation,Largecap
 2026-12-08 09:45,IOC,Energy,Largecap
+2026-12-08 09:45,JSWSTEEL,Metals & Mining,Largecap
 2026-12-08 09:45,LT,Realty,Largecap
 2026-12-08 09:45,MAHABANK,Bank,Largecap
 2026-12-08 09:45,MEESHO,Transportation,Largecap
@@ -3266,6 +3268,7 @@ candle,symbol,sector,cap
 2026-12-08 10:15,ICICIBANK,Bank,Largecap
 2026-12-08 10:15,INDIGO,Transportation,Largecap
 2026-12-08 10:15,IOC,Energy,Largecap
+2026-12-08 10:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-08 10:15,LT,Realty,Largecap
 2026-12-08 10:15,MAHABANK,Bank,Largecap
 2026-12-08 10:15,MEESHO,Transportation,Largecap
@@ -3542,7 +3545,7 @@ candle,symbol,sector,cap
 2026-12-08 14:30,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 14:30,GAIL,Energy,Largecap
 2026-12-08 14:45,CHOLAHLDNG,Financials,Largecap
-2026-12-08 14:45,COHANCE,Healthcare,Largecap
 2026-12-08 14:45,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 14:45,GABRIEL,Auto,Largecap
 2026-12-08 14:45,GAIL,Energy,Largecap
+2026-12-08 14:45,GRANULES,Healthcare,Largecap
