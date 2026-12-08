@@ -198,10 +198,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 0.95,
-"close": 383.7,
+"chg": 1.04,
+"close": 384.05,
 "name": "Biocon Limited",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "BLS": {
 "chg": 4.96,
@@ -306,10 +306,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 2.01,
-"close": 4310.7,
+"chg": 2.16,
+"close": 4316.9,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "CRAFTSMAN": {
 "chg": 1.84,
@@ -528,10 +528,10 @@
 "time": "2026-12-08 10:36"
 },
 "GRAVITA": {
-"chg": 4.2,
-"close": 1510,
+"chg": 4.19,
+"close": 1509.9,
 "name": "Gravita India Limited",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "GROWW": {
 "chg": 5.07,
@@ -666,10 +666,10 @@
 "time": "2026-12-07 15:16"
 },
 "JINDALSTEL": {
-"chg": 2.28,
-"close": 1135.3,
+"chg": 2.69,
+"close": 1139.9,
 "name": "Jindal Steel Ltd",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -702,10 +702,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 2.75,
-"close": 707.95,
+"chg": 2.83,
+"close": 708.5,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -738,10 +738,10 @@
 "time": "2026-12-08 09:46"
 },
 "LALPATHLAB": {
-"chg": 1.99,
-"close": 2046.5,
+"chg": 2.33,
+"close": 2053.3,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-08 09:21"
+"time": "2026-12-08 12:36"
 },
 "LAURUSLABS": {
 "chg": 6.45,
@@ -768,16 +768,16 @@
 "time": "2026-12-08 10:41"
 },
 "LTM": {
-"chg": 2.09,
-"close": 4563.8,
+"chg": 2.2,
+"close": 4568.7,
 "name": "LTIMindtree Ltd",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "LTTS": {
-"chg": 4.23,
-"close": 4519.9,
+"chg": 0.74,
+"close": 4537.3,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-07 15:21"
+"time": "2026-12-08 12:36"
 },
 "MAHABANK": {
 "chg": 3.31,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 4.23,
-"close": 630.3,
+"chg": 4.51,
+"close": 632,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-08 12:31"
+"time": "2026-12-08 12:36"
 },
 "SUNPHARMA": {
 "chg": 1.28,

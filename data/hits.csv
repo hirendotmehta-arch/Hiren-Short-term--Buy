@@ -3475,7 +3475,6 @@ candle,symbol,sector,cap
 2026-12-08 11:45,HSCL,Chemicals,Largecap
 2026-12-08 11:45,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 11:45,LTM,I.T,Largecap
-2026-12-08 11:45,MEESHO,Transportation,Largecap
 2026-12-08 11:45,SANSERA,Auto,Largecap
 2026-12-08 11:45,STARHEALTH,Financials,Largecap
 2026-12-08 11:45,TITAN,Consumer Discretionary,Largecap
@@ -3487,18 +3486,19 @@ candle,symbol,sector,cap
 2026-12-08 12:00,GRAVITA,Metals & Mining,Midcap
 2026-12-08 12:00,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-08 12:00,LTM,I.T,Largecap
-2026-12-08 12:00,MEESHO,Transportation,Largecap
 2026-12-08 12:00,SANSERA,Auto,Largecap
 2026-12-08 12:00,STARHEALTH,Financials,Largecap
 2026-12-08 12:00,TITAN,Consumer Discretionary,Largecap
 2026-12-08 12:00,VOLTAS,Consumer Discretionary,Largecap
 2026-12-08 12:00,ZENSARTECH,I.T,Midcap
 2026-12-08 12:15,AETHER,Chemicals,Largecap
+2026-12-08 12:15,AMBER,Consumer Discretionary,Largecap
 2026-12-08 12:15,BIOCON,Healthcare,Largecap
 2026-12-08 12:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 12:15,GRAVITA,Metals & Mining,Midcap
 2026-12-08 12:15,JINDALSTEL,Metals & Mining,Largecap
 2026-12-08 12:15,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-08 12:15,LALPATHLAB,Healthcare,Largecap
 2026-12-08 12:15,LTM,I.T,Largecap
 2026-12-08 12:15,SANSERA,Auto,Largecap
 2026-12-08 12:15,STARHEALTH,Financials,Largecap
