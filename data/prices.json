@@ -270,10 +270,10 @@
 "time": "2026-12-08 09:51"
 },
 "CHOLAHLDNG": {
-"chg": 1.47,
-"close": 1422.2,
+"chg": 1.48,
+"close": 1422.3,
 "name": "Cholamandalam Financial Holdings Ltd",
-"time": "2026-12-08 15:06"
+"time": "2026-12-08 15:11"
 },
 "CIPLA": {
 "chg": 1.89,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:11"
 },
 "GRANULES": {
-"chg": 0.69,
-"close": 844,
+"chg": 0.75,
+"close": 844.45,
 "name": "Granules India Limited",
-"time": "2026-12-08 15:06"
+"time": "2026-12-08 15:11"
 },
 "GRAPHITE": {
 "chg": 1.48,
@@ -744,10 +744,10 @@
 "time": "2026-12-08 13:56"
 },
 "KPRMILL": {
-"chg": 1.6,
-"close": 1231.6,
+"chg": 1.8,
+"close": 1234,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-08 09:46"
+"time": "2026-12-08 15:11"
 },
 "LALPATHLAB": {
 "chg": 2.4,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 11:36"
 },
 "TENNIND": {
-"chg": 3.49,
-"close": 465.75,
+"chg": 4.16,
+"close": 468.75,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-08 14:56"
+"time": "2026-12-08 15:11"
 },
 "TITAN": {
 "chg": 3.62,
