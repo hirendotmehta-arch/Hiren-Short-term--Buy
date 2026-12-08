@@ -3110,10 +3110,12 @@ candle,symbol,sector,cap
 2026-12-07 15:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-08 09:15,AEGISVOPAK,Transportation,Largecap
 2026-12-08 09:15,AFCONS,Realty,Midcap
+2026-12-08 09:15,ATHERENERG,Auto,Largecap
 2026-12-08 09:15,BANKBARODA,Bank,Largecap
 2026-12-08 09:15,BANKINDIA,Bank,Largecap
 2026-12-08 09:15,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
+2026-12-08 09:15,BLUESTARCO,Consumer Discretionary,Largecap
 2026-12-08 09:15,BRIGADE,Realty,Midcap
 2026-12-08 09:15,CANBK,Bank,Largecap
 2026-12-08 09:15,CENTRALBK,Bank,Largecap
@@ -3127,10 +3129,10 @@ candle,symbol,sector,cap
 2026-12-08 09:15,DIXON,Consumer Discretionary,Largecap
 2026-12-08 09:15,FLUOROCHEM,Chemicals,Largecap
 2026-12-08 09:15,FORTIS,Healthcare,Largecap
-2026-12-08 09:15,FSL,I.T,Largecap
 2026-12-08 09:15,GALLANTT,Metals & Mining,Midcap
 2026-12-08 09:15,GRASIM,Textiles,Largecap
 2026-12-08 09:15,HDFCBANK,Bank,Largecap
+2026-12-08 09:15,HINDALCO,Metals & Mining,Largecap
 2026-12-08 09:15,HINDPETRO,Energy,Largecap
 2026-12-08 09:15,HINDUNILVR,FMCG,Largecap
 2026-12-08 09:15,HINDZINC,Metals & Mining,Largecap
@@ -3138,6 +3140,7 @@ candle,symbol,sector,cap
 2026-12-08 09:15,INDIGO,Transportation,Largecap
 2026-12-08 09:15,IOC,Energy,Largecap
 2026-12-08 09:15,JKTYRE,Auto,Midcap
+2026-12-08 09:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-08 09:15,JYOTICNC,Industrials,Largecap
 2026-12-08 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-08 09:15,LICHSGFIN,Financials,Largecap
@@ -3145,7 +3148,6 @@ candle,symbol,sector,cap
 2026-12-08 09:15,LT,Realty,Largecap
 2026-12-08 09:15,MAHABANK,Bank,Largecap
 2026-12-08 09:15,MARICO,FMCG,Largecap
-2026-12-08 09:15,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-08 09:15,MEDANTA,Healthcare,Largecap
 2026-12-08 09:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-08 09:15,PNB,Bank,Largecap
@@ -3159,4 +3161,5 @@ candle,symbol,sector,cap
 2026-12-08 09:15,VAML,Metals & Mining,Largecap
 2026-12-08 09:15,VBL,FMCG,Largecap
 2026-12-08 09:15,VIJAYA,Healthcare,Midcap
+2026-12-08 09:15,ZENSARTECH,I.T,Midcap
 2026-12-08 09:15,ZYDUSLIFE,Healthcare,Largecap
