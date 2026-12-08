@@ -3110,6 +3110,7 @@ candle,symbol,sector,cap
 2026-12-07 15:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-08 09:15,ASIANPAINT,Building Materials,Largecap
 2026-12-08 09:15,ATHERENERG,Auto,Largecap
+2026-12-08 09:15,BAJFINANCE,Financials,Largecap
 2026-12-08 09:15,BANKINDIA,Bank,Largecap
 2026-12-08 09:15,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
@@ -3154,6 +3155,7 @@ candle,symbol,sector,cap
 2026-12-08 09:30,360ONE,Financials,Largecap
 2026-12-08 09:30,ASIANPAINT,Building Materials,Largecap
 2026-12-08 09:30,ATHERENERG,Auto,Largecap
+2026-12-08 09:30,BAJFINANCE,Financials,Largecap
 2026-12-08 09:30,BANKINDIA,Bank,Largecap
 2026-12-08 09:30,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:30,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
@@ -3253,6 +3255,7 @@ candle,symbol,sector,cap
 2026-12-08 10:15,ASAHIINDIA,Building Materials,Largecap
 2026-12-08 10:15,ASIANPAINT,Building Materials,Largecap
 2026-12-08 10:15,ATHERENERG,Auto,Largecap
+2026-12-08 10:15,BAJFINANCE,Financials,Largecap
 2026-12-08 10:15,BEML,Aerospace & Defence,Largecap
 2026-12-08 10:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-08 10:15,BOSCHLTD,Auto,Largecap
@@ -3317,6 +3320,7 @@ candle,symbol,sector,cap
 2026-12-08 10:45,ASAHIINDIA,Building Materials,Largecap
 2026-12-08 10:45,ASIANPAINT,Building Materials,Largecap
 2026-12-08 10:45,ATHERENERG,Auto,Largecap
+2026-12-08 10:45,BAJFINANCE,Financials,Largecap
 2026-12-08 10:45,BRITANNIA,FMCG,Largecap
 2026-12-08 10:45,CIPLA,Healthcare,Largecap
 2026-12-08 10:45,DABUR,FMCG,Largecap
@@ -3409,7 +3413,6 @@ candle,symbol,sector,cap
 2026-12-08 11:15,WIPRO,I.T,Largecap
 2026-12-08 11:30,AMBER,Consumer Discretionary,Largecap
 2026-12-08 11:30,BRITANNIA,FMCG,Largecap
-2026-12-08 11:30,COFORGE,I.T,Largecap
 2026-12-08 11:30,DABUR,FMCG,Largecap
 2026-12-08 11:30,FACT,Chemicals,Largecap
 2026-12-08 11:30,GRAVITA,Metals & Mining,Midcap
@@ -3537,4 +3540,5 @@ candle,symbol,sector,cap
 2026-12-08 14:00,ANANDRATHI,Financials,Largecap
 2026-12-08 14:00,ASAHIINDIA,Building Materials,Largecap
 2026-12-08 14:00,CHOLAHLDNG,Financials,Largecap
+2026-12-08 14:00,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 14:00,LICI,Financials,Largecap
