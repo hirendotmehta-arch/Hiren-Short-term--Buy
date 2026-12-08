@@ -1,5 +1,5 @@
 id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_candle,exit_time,exit_price,status,peak,exit_reason
-1,SUNPHARMA,Healthcare,Largecap,2026-12-08 14:12:05,2026-12-08 10:30,2026-12-08 10:35:05,1938.80,25,2026-12-08 14:00,,,PENDING_SELL,1947.40,trailing stop
+1,SUNPHARMA,Healthcare,Largecap,2026-12-08 14:12:05,2026-12-08 10:30,2026-12-08 10:35:05,1938.80,25,2026-12-08 14:00,2026-12-08 14:19:19,1926.30,CLOSED,1947.40,trailing stop
 2,INDIGO,Transportation,Largecap,2026-12-08 10:30:05,2026-12-08 10:30,2026-12-08 10:35:05,5669.00,8,,,,OPEN,5694.50,
 3,SANSERA,Auto,Largecap,2026-12-08 10:30:05,2026-12-08 10:30,2026-12-08 10:35:05,5268.50,9,,,,OPEN,5286.00,
 4,HINDUNILVR,FMCG,Largecap,2026-12-08 10:30:05,2026-12-08 10:30,2026-12-08 10:35:05,2260.80,22,,,,OPEN,2271.80,

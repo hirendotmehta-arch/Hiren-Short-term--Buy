@@ -3413,6 +3413,7 @@ candle,symbol,sector,cap
 2026-12-08 11:15,WIPRO,I.T,Largecap
 2026-12-08 11:30,AMBER,Consumer Discretionary,Largecap
 2026-12-08 11:30,BRITANNIA,FMCG,Largecap
+2026-12-08 11:30,COFORGE,I.T,Largecap
 2026-12-08 11:30,DABUR,FMCG,Largecap
 2026-12-08 11:30,FACT,Chemicals,Largecap
 2026-12-08 11:30,GRAVITA,Metals & Mining,Midcap
@@ -3537,8 +3538,6 @@ candle,symbol,sector,cap
 2026-12-08 13:45,CHOLAHLDNG,Financials,Largecap
 2026-12-08 13:45,LICI,Financials,Largecap
 2026-12-08 13:45,LTTS,I.T,Largecap
-2026-12-08 14:00,ANANDRATHI,Financials,Largecap
-2026-12-08 14:00,ASAHIINDIA,Building Materials,Largecap
 2026-12-08 14:00,CHOLAHLDNG,Financials,Largecap
 2026-12-08 14:00,CPPLUS,Consumer Discretionary,Largecap
 2026-12-08 14:00,LICI,Financials,Largecap
