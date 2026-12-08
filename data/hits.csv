@@ -3108,16 +3108,19 @@ candle,symbol,sector,cap
 2026-12-07 15:15,VAML,Metals & Mining,Largecap
 2026-12-07 15:15,VIJAYA,Healthcare,Midcap
 2026-12-07 15:15,ZYDUSLIFE,Healthcare,Largecap
+2026-12-08 09:15,ADANIPORTS,Transportation,Largecap
 2026-12-08 09:15,ASIANPAINT,Building Materials,Largecap
 2026-12-08 09:15,ATHERENERG,Auto,Largecap
 2026-12-08 09:15,BAJFINANCE,Financials,Largecap
 2026-12-08 09:15,BANKINDIA,Bank,Largecap
 2026-12-08 09:15,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
+2026-12-08 09:15,BLUESTARCO,Consumer Discretionary,Largecap
 2026-12-08 09:15,BRIGADE,Realty,Midcap
 2026-12-08 09:15,CANBK,Bank,Largecap
 2026-12-08 09:15,CENTRALBK,Bank,Largecap
 2026-12-08 09:15,COROMANDEL,Chemicals,Largecap
+2026-12-08 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-08 09:15,CYIENT,I.T,Midcap
 2026-12-08 09:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-08 09:15,DEEPAKNTR,Chemicals,Largecap
@@ -3165,6 +3168,7 @@ candle,symbol,sector,cap
 2026-12-08 09:30,BANKINDIA,Bank,Largecap
 2026-12-08 09:30,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:30,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
+2026-12-08 09:30,BLUESTARCO,Consumer Discretionary,Largecap
 2026-12-08 09:30,CANBK,Bank,Largecap
 2026-12-08 09:30,CCL,FMCG,Midcap
 2026-12-08 09:30,CENTRALBK,Bank,Largecap
@@ -3195,7 +3199,6 @@ candle,symbol,sector,cap
 2026-12-08 09:30,TATACONSUM,FMCG,Largecap
 2026-12-08 09:30,TENNIND,Auto,Midcap
 2026-12-08 09:30,TITAN,Consumer Discretionary,Largecap
-2026-12-08 09:30,UNOMINDA,Auto,Largecap
 2026-12-08 09:30,VBL,FMCG,Largecap
 2026-12-08 09:30,VIJAYA,Healthcare,Midcap
 2026-12-08 09:30,ZYDUSLIFE,Healthcare,Largecap
@@ -3231,7 +3234,6 @@ candle,symbol,sector,cap
 2026-12-08 09:45,TATACONSUM,FMCG,Largecap
 2026-12-08 09:45,TENNIND,Auto,Midcap
 2026-12-08 09:45,TITAN,Consumer Discretionary,Largecap
-2026-12-08 09:45,UNOMINDA,Auto,Largecap
 2026-12-08 09:45,VBL,FMCG,Largecap
 2026-12-08 09:45,VIJAYA,Healthcare,Midcap
 2026-12-08 09:45,ZYDUSLIFE,Healthcare,Largecap
@@ -3266,11 +3268,12 @@ candle,symbol,sector,cap
 2026-12-08 10:00,TATACONSUM,FMCG,Largecap
 2026-12-08 10:00,TENNIND,Auto,Midcap
 2026-12-08 10:00,TITAN,Consumer Discretionary,Largecap
-2026-12-08 10:00,UNOMINDA,Auto,Largecap
 2026-12-08 10:00,VBL,FMCG,Largecap
 2026-12-08 10:00,ZYDUSLIFE,Healthcare,Largecap
 2026-12-08 10:15,360ONE,Financials,Largecap
+2026-12-08 10:15,ADANIPORTS,Transportation,Largecap
 2026-12-08 10:15,ANURAS,Chemicals,Midcap
+2026-12-08 10:15,ASAHIINDIA,Building Materials,Largecap
 2026-12-08 10:15,ASIANPAINT,Building Materials,Largecap
 2026-12-08 10:15,ATHERENERG,Auto,Largecap
 2026-12-08 10:15,BAJFINANCE,Financials,Largecap
@@ -3278,7 +3281,6 @@ candle,symbol,sector,cap
 2026-12-08 10:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-08 10:15,BOSCHLTD,Auto,Largecap
 2026-12-08 10:15,CCL,FMCG,Midcap
-2026-12-08 10:15,COHANCE,Healthcare,Largecap
 2026-12-08 10:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-08 10:15,EICHERMOT,Auto,Largecap
 2026-12-08 10:15,ETERNAL,I.T,Largecap
@@ -3290,6 +3292,7 @@ candle,symbol,sector,cap
 2026-12-08 10:15,ICICIBANK,Bank,Largecap
 2026-12-08 10:15,INDIGO,Transportation,Largecap
 2026-12-08 10:15,IOC,Energy,Largecap
+2026-12-08 10:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-08 10:15,LT,Realty,Largecap
 2026-12-08 10:15,MAHABANK,Bank,Largecap
 2026-12-08 10:15,MARICO,FMCG,Largecap
@@ -3303,6 +3306,28 @@ candle,symbol,sector,cap
 2026-12-08 10:15,TATACONSUM,FMCG,Largecap
 2026-12-08 10:15,TENNIND,Auto,Midcap
 2026-12-08 10:15,TITAN,Consumer Discretionary,Largecap
-2026-12-08 10:15,UNOMINDA,Auto,Largecap
 2026-12-08 10:15,VBL,FMCG,Largecap
 2026-12-08 10:15,ZYDUSLIFE,Healthcare,Largecap
+2026-12-08 10:30,ADANIPORTS,Transportation,Largecap
+2026-12-08 10:30,ANANDRATHI,Financials,Largecap
+2026-12-08 10:30,ASAHIINDIA,Building Materials,Largecap
+2026-12-08 10:30,ASIANPAINT,Building Materials,Largecap
+2026-12-08 10:30,ATHERENERG,Auto,Largecap
+2026-12-08 10:30,BEML,Aerospace & Defence,Largecap
+2026-12-08 10:30,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
+2026-12-08 10:30,DATAPATTNS,Aerospace & Defence,Largecap
+2026-12-08 10:30,ETERNAL,I.T,Largecap
+2026-12-08 10:30,GRASIM,Textiles,Largecap
+2026-12-08 10:30,HINDUNILVR,FMCG,Largecap
+2026-12-08 10:30,ICICIBANK,Bank,Largecap
+2026-12-08 10:30,INDIGO,Transportation,Largecap
+2026-12-08 10:30,INFY,I.T,Largecap
+2026-12-08 10:30,MAHABANK,Bank,Largecap
+2026-12-08 10:30,MARUTI,Auto,Largecap
+2026-12-08 10:30,NESTLEIND,FMCG,Largecap
+2026-12-08 10:30,NYKAA,I.T,Largecap
+2026-12-08 10:30,SANSERA,Auto,Largecap
+2026-12-08 10:30,SHYAMMETL,Metals & Mining,Largecap
+2026-12-08 10:30,SUNPHARMA,Healthcare,Largecap
+2026-12-08 10:30,VBL,FMCG,Largecap
+2026-12-08 10:30,ZENSARTECH,I.T,Midcap

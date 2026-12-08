@@ -30,10 +30,10 @@
 "time": "2026-12-07 14:51"
 },
 "ADANIPORTS": {
-"chg": 0.11,
-"close": 1924.6,
+"chg": 0.12,
+"close": 1924.9,
 "name": "Adani Ports And Special Economic Zone Limited",
-"time": "2026-12-08 09:26"
+"time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
 "chg": 2,
@@ -71,6 +71,12 @@
 "name": "Amber Enterprises India Ltd",
 "time": "2026-12-07 13:01"
 },
+"ANANDRATHI": {
+"chg": 0.04,
+"close": 2441,
+"name": "Anand Rathi Wealth Ltd",
+"time": "2026-12-08 10:36"
+},
 "ANTHEM": {
 "chg": 4.9,
 "close": 1093.5,
@@ -78,10 +84,10 @@
 "time": "2026-12-07 12:31"
 },
 "ANURAS": {
-"chg": 0.52,
-"close": 1402.2,
+"chg": 0.61,
+"close": 1403.4,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "APOLLOHOSP": {
 "chg": 0.04,
@@ -90,16 +96,16 @@
 "time": "2026-12-04 09:36"
 },
 "ASAHIINDIA": {
-"chg": 1.67,
-"close": 1205.2,
+"chg": 1.69,
+"close": 1205.4,
 "name": "Asahi India Glass Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "ASIANPAINT": {
-"chg": 2.97,
-"close": 2628.7,
+"chg": 2.95,
+"close": 2628.3,
 "name": "Asian Paints Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "ASTERDM": {
 "chg": 0.96,
@@ -108,10 +114,10 @@
 "time": "2026-12-08 10:26"
 },
 "ATHERENERG": {
-"chg": 4.77,
-"close": 2029,
+"chg": 4.7,
+"close": 2027.7,
 "name": "Ather Energy Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "AUROPHARMA": {
 "chg": 1.05,
@@ -132,10 +138,10 @@
 "time": "2026-12-04 12:31"
 },
 "BAJFINANCE": {
-"chg": 1.26,
-"close": 1101.6,
+"chg": 1.48,
+"close": 1104,
 "name": "Bajaj Finance Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "BALRAMCHIN": {
 "chg": 7.02,
@@ -168,10 +174,10 @@
 "time": "2026-12-03 10:46"
 },
 "BEML": {
-"chg": 6.48,
-"close": 2593.3,
+"chg": 4.91,
+"close": 2555,
 "name": "Beml Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -180,10 +186,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 8.87,
-"close": 2005.4,
+"chg": 9.14,
+"close": 2010.3,
 "name": "Bharat Forge Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "BIOCON": {
 "chg": 1.31,
@@ -204,10 +210,10 @@
 "time": "2026-12-08 09:41"
 },
 "BOSCHLTD": {
-"chg": 1.24,
-"close": 57000,
+"chg": 1.11,
+"close": 56925,
 "name": "Bosch Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -234,10 +240,10 @@
 "time": "2026-12-04 10:06"
 },
 "CCL": {
-"chg": 1.51,
-"close": 1009.55,
+"chg": 1.43,
+"close": 1008.8,
 "name": "Ccl Products (india) Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "CENTRALBK": {
 "chg": 4.03,
@@ -300,10 +306,10 @@
 "time": "2026-12-08 09:36"
 },
 "DATAPATTNS": {
-"chg": 13.3,
-"close": 4973.8,
+"chg": 13.35,
+"close": 4976,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -348,10 +354,10 @@
 "time": "2026-12-07 14:21"
 },
 "EICHERMOT": {
-"chg": 2.08,
-"close": 8278.5,
+"chg": 1.84,
+"close": 8259,
 "name": "Eicher Motors Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -378,10 +384,10 @@
 "time": "2026-12-03 11:36"
 },
 "ETERNAL": {
-"chg": 0.05,
-"close": 379.2,
+"chg": 0,
+"close": 379,
 "name": "Eternal Ltd",
-"time": "2026-12-08 10:26"
+"time": "2026-12-08 10:36"
 },
 "FACT": {
 "chg": 2.38,
@@ -486,10 +492,10 @@
 "time": "2026-12-03 09:51"
 },
 "GRASIM": {
-"chg": 2.06,
-"close": 3138.3,
+"chg": 2.11,
+"close": 3139.9,
 "name": "Grasim Industries Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "GROWW": {
 "chg": 5.07,
@@ -504,10 +510,10 @@
 "time": "2026-12-07 14:01"
 },
 "HDFCBANK": {
-"chg": 0.86,
-"close": 876.5,
+"chg": 0.83,
+"close": 876.25,
 "name": "Hdfc Bank Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "HEROMOTOCO": {
 "chg": 3.04,
@@ -516,10 +522,10 @@
 "time": "2026-12-07 12:01"
 },
 "HINDALCO": {
-"chg": 0.23,
-"close": 928,
+"chg": 0.33,
+"close": 929,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "HINDPETRO": {
 "chg": 1.78,
@@ -528,10 +534,10 @@
 "time": "2026-12-08 10:16"
 },
 "HINDUNILVR": {
-"chg": 1.33,
-"close": 2257.6,
+"chg": 1.35,
+"close": 2258,
 "name": "Hindustan Unilever Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "HINDZINC": {
 "chg": 0.37,
@@ -546,16 +552,16 @@
 "time": "2026-12-04 10:06"
 },
 "HSCL": {
-"chg": 6.21,
-"close": 599,
+"chg": 7.89,
+"close": 608.5,
 "name": "Himadri Speciality Chemical Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "ICICIBANK": {
-"chg": 1.64,
-"close": 1679.3,
+"chg": 1.6,
+"close": 1678.7,
 "name": "Icici Bank Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "IEX": {
 "chg": 2.87,
@@ -585,13 +591,13 @@
 "chg": 1.43,
 "close": 5660,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "INFY": {
-"chg": 3.27,
-"close": 1209.6,
+"chg": 1.41,
+"close": 1239.1,
 "name": "Infosys Limited",
-"time": "2026-12-07 10:31"
+"time": "2026-12-08 10:36"
 },
 "INOXINDIA": {
 "chg": 5.06,
@@ -609,7 +615,7 @@
 "chg": 1.79,
 "close": 147.6,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "ITI": {
 "chg": 1.05,
@@ -702,10 +708,10 @@
 "time": "2026-12-08 09:51"
 },
 "LT": {
-"chg": 0.84,
-"close": 4185,
+"chg": 1.04,
+"close": 4193,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "LTM": {
 "chg": 5.65,
@@ -723,7 +729,7 @@
 "chg": 2.33,
 "close": 101.2,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -732,10 +738,16 @@
 "time": "2026-12-08 10:21"
 },
 "MARICO": {
-"chg": 0.74,
-"close": 948.7,
+"chg": 0.71,
+"close": 948.4,
 "name": "Marico Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
+},
+"MARUTI": {
+"chg": 1.66,
+"close": 13817,
+"name": "Maruti Suzuki India Limited",
+"time": "2026-12-08 10:36"
 },
 "MAXHEALTH": {
 "chg": 5.53,
@@ -762,10 +774,10 @@
 "time": "2026-12-08 09:36"
 },
 "MEESHO": {
-"chg": 2.05,
-"close": 274.15,
+"chg": 2.27,
+"close": 274.75,
 "name": "Meesho Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -792,10 +804,10 @@
 "time": "2026-12-07 13:31"
 },
 "NATCOPHARM": {
-"chg": 0.45,
-"close": 817,
+"chg": 0.56,
+"close": 817.9,
 "name": "Natco Pharma Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "NAUKRI": {
 "chg": 1.75,
@@ -810,10 +822,10 @@
 "time": "2026-12-08 10:01"
 },
 "NESTLEIND": {
-"chg": 1.6,
-"close": 1331,
+"chg": 1.64,
+"close": 1331.5,
 "name": "Nestle India Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "NETWEB": {
 "chg": 6.7,
@@ -834,10 +846,10 @@
 "time": "2026-12-03 12:31"
 },
 "NYKAA": {
-"chg": 1.9,
-"close": 369.9,
+"chg": 1.69,
+"close": 369.15,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "PATANJALI": {
 "chg": 2.4,
@@ -966,10 +978,10 @@
 "time": "2026-12-07 13:51"
 },
 "SANSERA": {
-"chg": 2.64,
-"close": 5268,
+"chg": 2.73,
+"close": 5272.9,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "SBIN": {
 "chg": 1.15,
@@ -978,10 +990,10 @@
 "time": "2026-12-08 09:41"
 },
 "SHYAMMETL": {
-"chg": 2.47,
-"close": 1387.4,
+"chg": 2.96,
+"close": 1394,
 "name": "Shyam Metalics & Energy Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "SIGNATURE": {
 "chg": 4.34,
@@ -1008,10 +1020,10 @@
 "time": "2026-12-08 10:26"
 },
 "SUNPHARMA": {
-"chg": 1.04,
-"close": 1935,
+"chg": 1.25,
+"close": 1939,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1050,10 +1062,10 @@
 "time": "2026-12-04 15:16"
 },
 "TATACONSUM": {
-"chg": 1.83,
-"close": 1158.2,
+"chg": 1.84,
+"close": 1158.3,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1080,16 +1092,16 @@
 "time": "2026-12-07 12:16"
 },
 "TENNIND": {
-"chg": 2.94,
-"close": 463.3,
+"chg": 3.08,
+"close": 463.9,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "TITAN": {
-"chg": 2.08,
-"close": 4765.7,
+"chg": 2.27,
+"close": 4774.4,
 "name": "Titan Company Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "TRIDENT": {
 "chg": 1.04,
@@ -1134,10 +1146,10 @@
 "time": "2026-12-08 09:46"
 },
 "VBL": {
-"chg": 2.43,
-"close": 446,
+"chg": 2.45,
+"close": 446.05,
 "name": "Varun Beverages Limited",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 },
 "VEDPOWER": {
 "chg": 4.43,
@@ -1176,10 +1188,10 @@
 "time": "2026-12-07 12:11"
 },
 "ZENSARTECH": {
-"chg": 1.13,
-"close": 576.45,
+"chg": 1.48,
+"close": 578.45,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-08 09:36"
+"time": "2026-12-08 10:36"
 },
 "ZENTEC": {
 "chg": 1.64,
@@ -1188,9 +1200,9 @@
 "time": "2026-12-03 10:21"
 },
 "ZYDUSLIFE": {
-"chg": 1.74,
-"close": 1226,
+"chg": 1.86,
+"close": 1227.4,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-08 10:36"
 }
 }
