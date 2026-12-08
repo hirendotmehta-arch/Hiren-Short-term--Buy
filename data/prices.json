@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 4.05,
-"close": 7111,
+"chg": 4.39,
+"close": 7134,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -138,10 +138,10 @@
 "time": "2026-12-04 10:36"
 },
 "AVANTIFEED": {
-"chg": 0.35,
-"close": 722.85,
+"chg": 0.37,
+"close": 722.95,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -312,22 +312,22 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 3.85,
-"close": 4388.1,
+"chg": 5.27,
+"close": 4448.4,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "CRAFTSMAN": {
-"chg": 1.65,
-"close": 12601,
+"chg": 1.67,
+"close": 12604,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "CYIENT": {
-"chg": 3.39,
-"close": 1431.7,
+"chg": 3.18,
+"close": 1428.9,
 "name": "Cyient Limited",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "DABUR": {
 "chg": 1.75,
@@ -711,7 +711,7 @@
 "chg": 3.73,
 "close": 714.7,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -780,10 +780,10 @@
 "time": "2026-12-08 12:41"
 },
 "LTTS": {
-"chg": 1.25,
-"close": 4560.2,
+"chg": 1.36,
+"close": 4565,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "MAHABANK": {
 "chg": 3.31,
@@ -816,10 +816,10 @@
 "time": "2026-12-03 15:31"
 },
 "MAZDOCK": {
-"chg": 1.29,
-"close": 1965.1,
+"chg": 1.39,
+"close": 1966.9,
 "name": "Mazagon Dock Shipbuilders Ltd",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "MCX": {
 "chg": 1.05,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-08 10:06"
 },
 "VOLTAS": {
-"chg": 3.56,
-"close": 1247.7,
+"chg": 3.47,
+"close": 1246.6,
 "name": "Voltas Limited",
-"time": "2026-12-08 13:21"
+"time": "2026-12-08 13:26"
 },
 "VTL": {
 "chg": 1.89,
