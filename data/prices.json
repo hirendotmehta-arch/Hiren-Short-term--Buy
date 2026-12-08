@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 4.02,
-"close": 7109,
+"chg": 4.5,
+"close": 7141.5,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -96,10 +96,10 @@
 "time": "2026-12-08 11:16"
 },
 "APARINDS": {
-"chg": 3.68,
-"close": 15991,
+"chg": 3.4,
+"close": 15949,
 "name": "Apar Industries Limited",
-"time": "2026-12-08 12:46"
+"time": "2026-12-08 13:06"
 },
 "APOLLOHOSP": {
 "chg": 0.4,
@@ -120,10 +120,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 2.45,
-"close": 785.8,
+"chg": 2.05,
+"close": 782.75,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -204,10 +204,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.49,
-"close": 389.55,
+"chg": 2.42,
+"close": 389.3,
 "name": "Biocon Limited",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "BLS": {
 "chg": 4.96,
@@ -312,22 +312,22 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 3.32,
-"close": 4365.8,
+"chg": 3.56,
+"close": 4376,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "CRAFTSMAN": {
-"chg": 1.84,
-"close": 12625,
+"chg": 1.59,
+"close": 12594,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-08 09:36"
+"time": "2026-12-08 13:06"
 },
 "CYIENT": {
-"chg": 2.66,
-"close": 1421.6,
+"chg": 2.92,
+"close": 1425.2,
 "name": "Cyient Limited",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "DABUR": {
 "chg": 1.75,
@@ -474,10 +474,10 @@
 "time": "2026-12-07 13:16"
 },
 "GALLANTT": {
-"chg": 2.39,
-"close": 564.45,
+"chg": 2.81,
+"close": 566.8,
 "name": "Gallant Ispat Ltd",
-"time": "2026-12-08 09:51"
+"time": "2026-12-08 13:06"
 },
 "GESHIP": {
 "chg": 1.29,
@@ -672,10 +672,10 @@
 "time": "2026-12-07 15:16"
 },
 "JINDALSTEL": {
-"chg": 2.88,
-"close": 1142,
+"chg": 2.86,
+"close": 1141.7,
 "name": "Jindal Steel Ltd",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -708,10 +708,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.66,
-"close": 714.2,
+"chg": 3.74,
+"close": 714.8,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -780,10 +780,10 @@
 "time": "2026-12-08 12:41"
 },
 "LTTS": {
-"chg": 1.23,
-"close": 4559.1,
+"chg": 1.22,
+"close": 4558.9,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "MAHABANK": {
 "chg": 3.31,
@@ -864,10 +864,10 @@
 "time": "2026-12-07 13:31"
 },
 "NATCOPHARM": {
-"chg": 0.58,
-"close": 818.1,
+"chg": 0.55,
+"close": 817.85,
 "name": "Natco Pharma Limited",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "NAUKRI": {
 "chg": 1.75,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 13:01"
 },
 "TRIDENT": {
-"chg": 1.41,
-"close": 24.43,
+"chg": 1.37,
+"close": 24.42,
 "name": "Trident Limited",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "UBL": {
 "chg": 1.21,
@@ -1236,10 +1236,10 @@
 "time": "2026-12-08 10:06"
 },
 "VOLTAS": {
-"chg": 2.43,
-"close": 1234.1,
+"chg": 2.77,
+"close": 1238.2,
 "name": "Voltas Limited",
-"time": "2026-12-08 13:01"
+"time": "2026-12-08 13:06"
 },
 "VTL": {
 "chg": 1.89,
