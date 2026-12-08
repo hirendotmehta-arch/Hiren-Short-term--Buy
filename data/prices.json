@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 4.17,
-"close": 7119,
+"chg": 4.08,
+"close": 7113,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -96,10 +96,10 @@
 "time": "2026-12-08 11:16"
 },
 "APARINDS": {
-"chg": 3.48,
-"close": 15961,
+"chg": 3.36,
+"close": 15942,
 "name": "Apar Industries Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "APOLLOHOSP": {
 "chg": 0.4,
@@ -207,7 +207,7 @@
 "chg": 2.42,
 "close": 389.3,
 "name": "Biocon Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "BLS": {
 "chg": 4.96,
@@ -313,21 +313,21 @@
 },
 "CPPLUS": {
 "chg": 3.96,
-"close": 4392.8,
+"close": 4393,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "CRAFTSMAN": {
-"chg": 1.59,
-"close": 12594,
+"chg": 1.61,
+"close": 12596,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-08 13:06"
+"time": "2026-12-08 13:16"
 },
 "CYIENT": {
-"chg": 3.29,
-"close": 1430.3,
+"chg": 3.26,
+"close": 1430,
 "name": "Cyient Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "DABUR": {
 "chg": 1.75,
@@ -672,10 +672,10 @@
 "time": "2026-12-07 15:16"
 },
 "JINDALSTEL": {
-"chg": 3.04,
-"close": 1143.7,
+"chg": 2.97,
+"close": 1143,
 "name": "Jindal Steel Ltd",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "JKTYRE": {
 "chg": 0.72,
@@ -708,10 +708,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.66,
-"close": 714.2,
+"chg": 3.63,
+"close": 714,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -780,10 +780,10 @@
 "time": "2026-12-08 12:41"
 },
 "LTTS": {
-"chg": 1.2,
-"close": 4558,
+"chg": 1.29,
+"close": 4562,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "MAHABANK": {
 "chg": 3.31,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 13:01"
 },
 "TRIDENT": {
-"chg": 1.41,
-"close": 24.43,
+"chg": 1.45,
+"close": 24.44,
 "name": "Trident Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "UBL": {
 "chg": 1.21,
@@ -1236,10 +1236,10 @@
 "time": "2026-12-08 10:06"
 },
 "VOLTAS": {
-"chg": 3,
-"close": 1241,
+"chg": 3.74,
+"close": 1249.8,
 "name": "Voltas Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-08 13:16"
 },
 "VTL": {
 "chg": 1.89,
