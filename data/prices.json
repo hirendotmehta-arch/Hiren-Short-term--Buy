@@ -270,10 +270,10 @@
 "time": "2026-12-08 09:51"
 },
 "CHOLAHLDNG": {
-"chg": 1.52,
-"close": 1422.9,
+"chg": 1.48,
+"close": 1422.3,
 "name": "Cholamandalam Financial Holdings Ltd",
-"time": "2026-12-08 14:51"
+"time": "2026-12-08 15:01"
 },
 "CIPLA": {
 "chg": 1.89,
@@ -300,10 +300,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 2.29,
-"close": 561.95,
+"chg": 2.18,
+"close": 561.35,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-08 14:56"
+"time": "2026-12-08 15:01"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -312,10 +312,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 6.9,
-"close": 4517,
+"chg": 7.2,
+"close": 4530,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-08 14:56"
+"time": "2026-12-08 15:01"
 },
 "CRAFTSMAN": {
 "chg": 1.67,
@@ -467,11 +467,17 @@
 "name": "Firstsource Solutions Limited",
 "time": "2026-12-08 09:31"
 },
+"GABRIEL": {
+"chg": 5.23,
+"close": 1519,
+"name": "Gabriel India Limited",
+"time": "2026-12-08 15:01"
+},
 "GAIL": {
-"chg": 1.08,
-"close": 198.53,
+"chg": 1.03,
+"close": 198.44,
 "name": "Gail (india) Limited",
-"time": "2026-12-08 14:56"
+"time": "2026-12-08 15:01"
 },
 "GALLANTT": {
 "chg": 2.79,
