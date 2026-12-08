@@ -9,6 +9,10 @@ Rules are evaluated once per COMPLETED 15-min candle, so there is no in-candle f
   * square_off  : (optional) exit everything when this candle completes (intraday only)
   * mode live1  : decide on every 1-minute screener check instead of candle closes
   * entry_from / entry_until : (live strategies) only open new positions between these times
+  * stop_pct / trail_pct / target_pct / square_off_time : price-based exits (live strategies);
+    out_after = null means the screener signal is NOT used for exits
+  * min_day_chg / max_day_chg : only buy if the stock's % change today is within this range
+  * one_per_day : at most one trade per stock per day
 Buy = floor(capital_per_trade / price) shares.
 Free Chartink data is 5 min delayed, so:
   * a candle is judged only once it is complete in the delayed data (close + 6 min)
@@ -30,7 +34,7 @@ STATE = os.path.join(PDIR, "state.json")
 SIGNALS = os.path.join(PDIR, "signals_live.csv")   # scan result exactly as seen live, per candle
 OUT = os.path.join(ROOT, "docs", "paper.json")
 FIELDS = ["id", "symbol", "sector", "cap", "signal_time", "entry_candle", "entry_time", "entry_price", "qty",
-          "exit_candle", "exit_time", "exit_price", "status"]
+          "exit_candle", "exit_time", "exit_price", "status", "peak", "exit_reason"]
 UNIVERSE_CLAUSE = "( {57960} ( latest close > 0 ) )"
 
 
@@ -119,7 +123,7 @@ def charges(buy_val, sell_val, c, intraday=False):
     return brokerage + stt + exch + sebi + stamp + gst + dp
 
 
-def process(ck, bt, now, cfg, live_syms=None, candles=True, fill_all=False):
+def process(ck, bt, now, cfg, live_syms=None, candles=True, fill_all=False, live_chg=None):
     """bt = backtest list [(candle_label, [(sym, cap, sector)])] oldest first.
     candles=False: quick 1-min check (no candle-strategy decisions).
     fill_all=True: end-of-day, fill every pending order at the current (closing) price."""
@@ -236,16 +240,43 @@ def process(ck, bt, now, cfg, live_syms=None, candles=True, fill_all=False):
                 continue
             trades = books[strat["id"]]
             held = {t["symbol"]: t for t in trades if t["status"] in ACTIVE}
-            for sym, t in held.items():
-                if t["status"] == "OPEN" and cnt["out"].get(sym, 0) >= int(strat.get("out_after", 1)):
-                    t.update(exit_candle=lbl_now, signal_time=now_full, status="PENDING_SELL")
             hm = now.strftime("%H:%M")
+            for sym, t in held.items():                     # exits -> pending sell
+                if t["status"] != "OPEN":
+                    continue
+                why = None
+                oa = strat.get("out_after")
+                if oa and cnt["out"].get(sym, 0) >= int(oa):
+                    why = "signal"
+                p = prices.get(sym)
+                if p and t.get("entry_price"):
+                    e = float(t["entry_price"])
+                    pk = max(float(t.get("peak") or e), p)
+                    t["peak"] = f"{pk:.2f}"
+                    r = p / e - 1
+                    if strat.get("stop_pct") and r <= -strat["stop_pct"] / 100:
+                        why = "stop-loss"
+                    elif strat.get("trail_pct") and pk > e and p <= pk * (1 - strat["trail_pct"] / 100):
+                        why = "trailing stop"
+                    elif strat.get("target_pct") and r >= strat["target_pct"] / 100:
+                        why = "target"
+                if not why and strat.get("square_off_time") and hm >= strat["square_off_time"]:
+                    why = "square-off"
+                if why:
+                    t.update(exit_candle=lbl_now, signal_time=now_full, status="PENDING_SELL", exit_reason=why)
             if m >= 15 * 60 + 30 or hm < strat.get("entry_from", "09:15") or hm > strat.get("entry_until", "15:30"):
                 continue
             for sym in live_syms:
                 if sym in held:
                     continue
                 if cnt["in"].get(sym, 0) < int(strat.get("confirm", 1)):
+                    continue
+                if strat.get("one_per_day") and any(x["symbol"] == sym and x["entry_candle"][:10] == now_s[:10] for x in trades):
+                    continue
+                chg = (live_chg or {}).get(sym)
+                if strat.get("max_day_chg") is not None and chg is not None and chg > strat["max_day_chg"]:
+                    continue
+                if strat.get("min_day_chg") is not None and (chg is None or chg < strat["min_day_chg"]):
                     continue
                 cap, sec = info.get(sym, ("", ""))
                 trades.append({"id": len(trades) + 1, "symbol": sym, "sector": sec, "cap": cap,
@@ -399,5 +430,6 @@ def report(trades, prices, pcfg, bt, now):
         "byTime": group(lambda t: _tod(t["entry_candle"])),
         "byCap": group(lambda t: t["cap"] or "-"),
         "bySymbol": group(lambda t: t["symbol"]),
+        "byExit": group(lambda t: t.get("exit_reason") or "signal"),
     }
     return data

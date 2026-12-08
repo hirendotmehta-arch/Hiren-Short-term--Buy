@@ -183,6 +183,16 @@ def notify(data):
         print("Telegram failed:", e)
 
 
+def live_changes(live):
+    out = {}
+    for r in live:
+        try:
+            out[r.get("nsecode", "")] = float(r.get("per_chg"))
+        except (TypeError, ValueError):
+            pass
+    return out
+
+
 def stored_bt(n=160):
     candles = sorted(known_candles())[-n:]
     hm = {}
@@ -199,7 +209,8 @@ def quick():
     import paper
     ck = Chartink()
     live = ck.live()
-    paper.process(ck, stored_bt(), now, CONFIG, live_syms={r.get("nsecode", "") for r in live}, candles=False)
+    paper.process(ck, stored_bt(), now, CONFIG, live_syms={r.get("nsecode", "") for r in live}, candles=False,
+                  live_chg=live_changes(live))
 
 
 def main():
@@ -256,6 +267,7 @@ def main():
     try:
         import paper
         paper.process(ck, bt, now, CONFIG, live_syms={r.get('nsecode', '') for r in live} if is_open else None,
+                      live_chg=live_changes(live),
                       fill_all=force and not is_open)
     except Exception as e:  # paper trading must never break the scan logger
         print("PAPER ERROR:", e)

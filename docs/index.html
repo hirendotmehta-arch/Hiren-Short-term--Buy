@@ -365,6 +365,7 @@ function paperView() {
       [d.date.slice(5), d.entries, d.closed, d.wins, money(d.net), money(d.cum)])) : '<div class="empty">No days yet.</div>';
   } else {
     h += '<div class="card"><div class="ct">By holding time</div>' + grp(P.byHold) + '</div>';
+    if (P.byExit && P.byExit.length) h += '<div class="card"><div class="ct">By exit reason</div>' + grp(P.byExit) + '</div>';
     h += '<div class="card"><div class="ct">By entry time of day</div>' + grp(P.byTime) + '</div>';
     h += '<div class="card"><div class="ct">By sector</div>' + grp(P.bySector) + '</div>';
     h += '<div class="card"><div class="ct">By market cap</div>' + grp(P.byCap) + '</div>';
