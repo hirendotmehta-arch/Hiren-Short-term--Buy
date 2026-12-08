@@ -3108,11 +3108,8 @@ candle,symbol,sector,cap
 2026-12-07 15:15,VAML,Metals & Mining,Largecap
 2026-12-07 15:15,VIJAYA,Healthcare,Midcap
 2026-12-07 15:15,ZYDUSLIFE,Healthcare,Largecap
-2026-12-08 09:15,ADANIPORTS,Transportation,Largecap
 2026-12-08 09:15,AEGISVOPAK,Transportation,Largecap
 2026-12-08 09:15,AFCONS,Realty,Midcap
-2026-12-08 09:15,ASIANPAINT,Building Materials,Largecap
-2026-12-08 09:15,AVANTIFEED,FMCG,Midcap
 2026-12-08 09:15,BANKBARODA,Bank,Largecap
 2026-12-08 09:15,BANKINDIA,Bank,Largecap
 2026-12-08 09:15,BEML,Aerospace & Defence,Largecap
@@ -3128,8 +3125,10 @@ candle,symbol,sector,cap
 2026-12-08 09:15,DEEPAKNTR,Chemicals,Largecap
 2026-12-08 09:15,DELHIVERY,Transportation,Largecap
 2026-12-08 09:15,DIXON,Consumer Discretionary,Largecap
+2026-12-08 09:15,FLUOROCHEM,Chemicals,Largecap
 2026-12-08 09:15,FORTIS,Healthcare,Largecap
 2026-12-08 09:15,FSL,I.T,Largecap
+2026-12-08 09:15,GALLANTT,Metals & Mining,Midcap
 2026-12-08 09:15,GRASIM,Textiles,Largecap
 2026-12-08 09:15,HDFCBANK,Bank,Largecap
 2026-12-08 09:15,HINDPETRO,Energy,Largecap
@@ -3142,14 +3141,14 @@ candle,symbol,sector,cap
 2026-12-08 09:15,JYOTICNC,Industrials,Largecap
 2026-12-08 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-08 09:15,LICHSGFIN,Financials,Largecap
+2026-12-08 09:15,LICI,Financials,Largecap
 2026-12-08 09:15,LT,Realty,Largecap
+2026-12-08 09:15,MAHABANK,Bank,Largecap
 2026-12-08 09:15,MARICO,FMCG,Largecap
+2026-12-08 09:15,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-08 09:15,MEDANTA,Healthcare,Largecap
-2026-12-08 09:15,NATCOPHARM,Healthcare,Midcap
 2026-12-08 09:15,NAVINFLUOR,Chemicals,Largecap
-2026-12-08 09:15,NESTLEIND,FMCG,Largecap
 2026-12-08 09:15,PNB,Bank,Largecap
-2026-12-08 09:15,PRIVISCL,Chemicals,Midcap
 2026-12-08 09:15,RECLTD,Financials,Largecap
 2026-12-08 09:15,SIGNATURE,Realty,Midcap
 2026-12-08 09:15,SRF,Chemicals,Largecap
