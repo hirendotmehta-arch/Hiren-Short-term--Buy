@@ -72,10 +72,10 @@
 "time": "2026-12-07 11:06"
 },
 "AMBER": {
-"chg": 1.94,
-"close": 6966.5,
+"chg": 1.93,
+"close": 6966,
 "name": "Amber Enterprises India Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "ANANDRATHI": {
 "chg": 0.39,
@@ -198,10 +198,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 0.89,
-"close": 383.5,
+"chg": 0.99,
+"close": 383.85,
 "name": "Biocon Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "BLS": {
 "chg": 4.96,
@@ -360,10 +360,10 @@
 "time": "2026-12-04 10:36"
 },
 "DIXON": {
-"chg": 2.28,
-"close": 13784,
+"chg": 2.09,
+"close": 13759,
 "name": "Dixon Technologies Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "DLF": {
 "chg": 2.61,
@@ -528,10 +528,10 @@
 "time": "2026-12-08 10:36"
 },
 "GRAVITA": {
-"chg": 3.9,
-"close": 1505.7,
+"chg": 3.87,
+"close": 1505.3,
 "name": "Gravita India Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "GROWW": {
 "chg": 5.07,
@@ -558,10 +558,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.45,
-"close": 930.05,
+"chg": 0.44,
+"close": 930,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "HINDPETRO": {
 "chg": 1.78,
@@ -588,10 +588,10 @@
 "time": "2026-12-04 10:06"
 },
 "HSCL": {
-"chg": 12.32,
-"close": 633.5,
+"chg": 13.18,
+"close": 638.35,
 "name": "Himadri Speciality Chemical Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "ICICIBANK": {
 "chg": 1.6,
@@ -702,10 +702,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 2.55,
-"close": 706.6,
+"chg": 2.63,
+"close": 707.1,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "KFINTECH": {
 "chg": 0.73,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 10:41"
 },
 "LTM": {
-"chg": 2.06,
-"close": 4562.5,
+"chg": 2.01,
+"close": 4560.2,
 "name": "LTIMindtree Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "LTTS": {
 "chg": 4.23,
@@ -828,10 +828,10 @@
 "time": "2026-12-08 09:36"
 },
 "MEESHO": {
-"chg": 2.33,
-"close": 274.9,
+"chg": 2.29,
+"close": 274.8,
 "name": "Meesho Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "MINDACORP": {
 "chg": 1.17,
@@ -1038,16 +1038,16 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 6.34,
-"close": 1983,
+"chg": 1.62,
+"close": 2014.5,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-07 13:51"
+"time": "2026-12-08 12:06"
 },
 "SANSERA": {
-"chg": 2.77,
-"close": 5275,
+"chg": 2.75,
+"close": 5273.8,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "SBIN": {
 "chg": 1.15,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 4.65,
-"close": 632.8,
+"chg": 4.23,
+"close": 630.3,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "SUNPHARMA": {
 "chg": 1.28,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-08 11:51"
 },
 "TITAN": {
-"chg": 3.01,
-"close": 4809.1,
+"chg": 2.94,
+"close": 4805.8,
 "name": "Titan Company Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "TRIDENT": {
 "chg": 1.25,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-08 10:06"
 },
 "VOLTAS": {
-"chg": 1.73,
-"close": 1225.6,
+"chg": 2.06,
+"close": 1229.6,
 "name": "Voltas Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "VTL": {
 "chg": 1.89,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-07 12:11"
 },
 "ZENSARTECH": {
-"chg": 2.11,
-"close": 582,
+"chg": 2.06,
+"close": 581.75,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-08 12:01"
+"time": "2026-12-08 12:06"
 },
 "ZENTEC": {
 "chg": 1.64,
