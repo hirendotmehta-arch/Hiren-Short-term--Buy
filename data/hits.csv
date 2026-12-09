@@ -3710,7 +3710,6 @@ candle,symbol,sector,cap
 2026-12-09 11:00,CUPID,FMCG,Largecap
 2026-12-09 11:00,CYIENT,I.T,Midcap
 2026-12-09 11:00,ENGINERSIN,Realty,Midcap
-2026-12-09 11:00,JSWSTEEL,Metals & Mining,Largecap
 2026-12-09 11:00,JYOTICNC,Industrials,Largecap
 2026-12-09 11:00,NAVA,Miscellaneous,Midcap
 2026-12-09 11:00,NYKAA,I.T,Largecap
@@ -3747,3 +3746,18 @@ candle,symbol,sector,cap
 2026-12-09 11:30,PWL,Services,Largecap
 2026-12-09 11:30,SANSERA,Auto,Largecap
 2026-12-09 11:30,SUNPHARMA,Healthcare,Largecap
+2026-12-09 11:45,ASTERDM,Healthcare,Largecap
+2026-12-09 11:45,BANKBARODA,Bank,Largecap
+2026-12-09 11:45,BANKINDIA,Bank,Largecap
+2026-12-09 11:45,BIOCON,Healthcare,Largecap
+2026-12-09 11:45,CANBK,Bank,Largecap
+2026-12-09 11:45,CENTRALBK,Bank,Largecap
+2026-12-09 11:45,ENGINERSIN,Realty,Midcap
+2026-12-09 11:45,GRSE,Aerospace & Defence,Largecap
+2026-12-09 11:45,JYOTICNC,Industrials,Largecap
+2026-12-09 11:45,MAHABANK,Bank,Largecap
+2026-12-09 11:45,NAUKRI,I.T,Largecap
+2026-12-09 11:45,NAVINFLUOR,Chemicals,Largecap
+2026-12-09 11:45,PWL,Services,Largecap
+2026-12-09 11:45,SANSERA,Auto,Largecap
+2026-12-09 11:45,SUNPHARMA,Healthcare,Largecap
