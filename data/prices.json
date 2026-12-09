@@ -285,7 +285,7 @@
 "chg": 2.07,
 "close": 739,
 "name": "Computer Age Management Services Ltd",
-"time": "2026-12-09 14:36"
+"time": "2026-12-09 14:41"
 },
 "CANBK": {
 "chg": 3.56,
@@ -366,10 +366,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 0.52,
-"close": 4548,
+"chg": 0.96,
+"close": 4568,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-09 14:36"
+"time": "2026-12-09 14:41"
 },
 "CRAFTSMAN": {
 "chg": 1.11,
@@ -468,10 +468,10 @@
 "time": "2026-12-07 10:16"
 },
 "ELGIEQUIP": {
-"chg": 2.47,
-"close": 569.35,
+"chg": 2.49,
+"close": 569.45,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-09 14:36"
+"time": "2026-12-09 14:41"
 },
 "ENDURANCE": {
 "chg": 3.81,
@@ -978,16 +978,16 @@
 "time": "2026-12-09 14:06"
 },
 "NATCOPHARM": {
-"chg": 1.24,
-"close": 827.3,
+"chg": 1.29,
+"close": 827.7,
 "name": "Natco Pharma Limited",
-"time": "2026-12-09 14:36"
+"time": "2026-12-09 14:41"
 },
 "NAUKRI": {
-"chg": 6.46,
-"close": 1296,
+"chg": 6.7,
+"close": 1299,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 14:31"
+"time": "2026-12-09 14:41"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-09 09:51"
 },
 "PPLPHARMA": {
-"chg": 2.41,
-"close": 259.88,
+"chg": 2.4,
+"close": 259.85,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-09 14:21"
+"time": "2026-12-09 14:41"
 },
 "PRIVISCL": {
 "chg": 0.64,
