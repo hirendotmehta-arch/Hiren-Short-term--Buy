@@ -117,7 +117,7 @@
 "chg": 2.78,
 "close": 428.2,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-09 11:41"
+"time": "2026-12-09 12:11"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -132,10 +132,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 2.55,
-"close": 793.45,
+"chg": 2.58,
+"close": 793.7,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -180,10 +180,10 @@
 "time": "2026-12-04 11:46"
 },
 "BANKBARODA": {
-"chg": 1.8,
-"close": 297.7,
+"chg": 1.62,
+"close": 297.2,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "BANKINDIA": {
 "chg": 4.13,
@@ -228,10 +228,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 1.98,
-"close": 397.5,
+"chg": 2.21,
+"close": 398.4,
 "name": "Biocon Limited",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "BLS": {
 "chg": 4.96,
@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 2.8,
-"close": 308.4,
+"chg": 3.02,
+"close": 309.05,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "CAMS": {
 "chg": 2.78,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 2.08,
-"close": 34.28,
+"chg": 2.26,
+"close": 34.34,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -379,9 +379,9 @@
 },
 "CYIENT": {
 "chg": 2.62,
-"close": 1458.4,
+"close": 1458.5,
 "name": "Cyient Limited",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "DABUR": {
 "chg": 1.75,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 10:51"
 },
 "ENGINERSIN": {
-"chg": 3.65,
-"close": 313.9,
+"chg": 3.83,
+"close": 314.45,
 "name": "Engineers India Limited",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -618,10 +618,10 @@
 "time": "2026-12-04 13:31"
 },
 "GRSE": {
-"chg": 2.7,
-"close": 2268.4,
+"chg": 2.63,
+"close": 2266.8,
 "name": "Garden Reach Shipbuilders & Engineers Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:11"
 },
 "HCLTECH": {
 "chg": 2.19,
@@ -942,10 +942,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 1.72,
-"close": 170.38,
+"chg": 1.84,
+"close": 168.04,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-03 09:51"
+"time": "2026-12-09 12:11"
 },
 "MOTILALOFS": {
 "chg": 3.63,
@@ -966,10 +966,10 @@
 "time": "2026-12-09 12:06"
 },
 "NAUKRI": {
-"chg": 2.6,
-"close": 1249,
+"chg": 2.91,
+"close": 1252.8,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-09 10:31"
 },
 "SANSERA": {
-"chg": 5.1,
-"close": 5452.3,
+"chg": 5.09,
+"close": 5451.9,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:11"
 },
 "SBIN": {
 "chg": 1.15,
@@ -1428,9 +1428,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 1.83,
-"close": 1227,
+"chg": 2.07,
+"close": 1229.9,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-08 10:51"
+"time": "2026-12-09 12:11"
 }
 }
