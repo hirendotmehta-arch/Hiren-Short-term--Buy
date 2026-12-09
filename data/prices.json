@@ -228,16 +228,16 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.24,
-"close": 398.55,
+"chg": 2.17,
+"close": 398.25,
 "name": "Biocon Limited",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "BLS": {
-"chg": 4.96,
-"close": 240.4,
+"chg": 0.62,
+"close": 235.25,
 "name": "Bls International Services Limited",
-"time": "2026-12-04 09:51"
+"time": "2026-12-09 12:21"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 3.1,
-"close": 309.3,
+"chg": 3.52,
+"close": 310.55,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "CAMS": {
 "chg": 2.78,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 2.23,
-"close": 34.33,
+"chg": 2.11,
+"close": 34.29,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -372,16 +372,16 @@
 "time": "2026-12-09 09:26"
 },
 "CUPID": {
-"chg": 5.69,
-"close": 468.75,
+"chg": 5.9,
+"close": 469.65,
 "name": "Cupid Limited",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:21"
 },
 "CYIENT": {
-"chg": 2.65,
-"close": 1458.8,
+"chg": 2.59,
+"close": 1458,
 "name": "Cyient Limited",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "DABUR": {
 "chg": 1.75,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 10:51"
 },
 "ENGINERSIN": {
-"chg": 3.81,
-"close": 314.4,
+"chg": 3.67,
+"close": 313.95,
 "name": "Engineers India Limited",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -942,10 +942,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 1.96,
-"close": 168.23,
+"chg": 2.54,
+"close": 169.19,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "MOTILALOFS": {
 "chg": 3.63,
@@ -966,10 +966,10 @@
 "time": "2026-12-09 12:06"
 },
 "NAUKRI": {
-"chg": 2.79,
-"close": 1251.4,
+"chg": 3.24,
+"close": 1256.9,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "NAVA": {
 "chg": 1.67,
@@ -978,10 +978,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 1.05,
-"close": 11530,
+"chg": 1.26,
+"close": 11554,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:21"
 },
 "NESTLEIND": {
 "chg": 1.9,
@@ -1296,10 +1296,10 @@
 "time": "2026-12-07 09:41"
 },
 "TCS": {
-"chg": 1.51,
-"close": 2707.4,
+"chg": 1.67,
+"close": 2711.7,
 "name": "Tata Consultancy Services Limited",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:21"
 },
 "TENNIND": {
 "chg": 2.17,
