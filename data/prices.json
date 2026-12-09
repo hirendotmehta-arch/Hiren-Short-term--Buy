@@ -96,10 +96,10 @@
 "time": "2026-12-07 12:31"
 },
 "ANURAS": {
-"chg": 1.03,
-"close": 1428.1,
+"chg": 1.08,
+"close": 1428.9,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-09 10:11"
+"time": "2026-12-09 10:21"
 },
 "APARINDS": {
 "chg": 3.36,
@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 2.21,
-"close": 425.8,
+"chg": 2.14,
+"close": 425.5,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -132,10 +132,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 1.23,
-"close": 783.25,
+"chg": 1.1,
+"close": 782.25,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 09:26"
+"time": "2026-12-09 10:21"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -162,10 +162,10 @@
 "time": "2026-12-04 12:31"
 },
 "AZAD": {
-"chg": 4.25,
-"close": 2710.7,
+"chg": 4.4,
+"close": 2714.4,
 "name": "Azad Engineering Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -186,10 +186,10 @@
 "time": "2026-12-09 09:46"
 },
 "BANKINDIA": {
-"chg": 2.63,
-"close": 180.7,
+"chg": 3.06,
+"close": 181.45,
 "name": "Bank Of India Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "BBOX": {
 "chg": 8.34,
@@ -198,10 +198,10 @@
 "time": "2026-12-08 13:56"
 },
 "BDL": {
-"chg": 2.77,
-"close": 1157.7,
+"chg": 2.87,
+"close": 1158.8,
 "name": "Bharat Dynamics Ltd",
-"time": "2026-12-09 09:56"
+"time": "2026-12-09 10:21"
 },
 "BEL": {
 "chg": 2.23,
@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 2.33,
-"close": 307,
+"chg": 2.4,
+"close": 307.2,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "CAMS": {
 "chg": 2.78,
@@ -282,10 +282,10 @@
 "time": "2026-12-09 10:01"
 },
 "CANBK": {
-"chg": 2.26,
-"close": 135.96,
+"chg": 2.44,
+"close": 136.2,
 "name": "Canara Bank Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -303,7 +303,7 @@
 "chg": 3.41,
 "close": 1454.2,
 "name": "Central Depository Services Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
 "chg": 1.64,
@@ -420,10 +420,10 @@
 "time": "2026-12-08 11:16"
 },
 "DMART": {
-"chg": 3.48,
-"close": 3614.6,
+"chg": 2.65,
+"close": 3585.4,
 "name": "Avenue Supermarts Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "DOMS": {
 "chg": 4.73,
@@ -468,10 +468,10 @@
 "time": "2026-12-03 11:36"
 },
 "ETERNAL": {
-"chg": 5.27,
-"close": 399.4,
+"chg": 6.31,
+"close": 403.35,
 "name": "Eternal Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "FACT": {
 "chg": 2.3,
@@ -612,10 +612,10 @@
 "time": "2026-12-09 09:56"
 },
 "HCLTECH": {
-"chg": 1.97,
-"close": 1585.6,
+"chg": 2.19,
+"close": 1589.1,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "HDFCAMC": {
 "chg": 3.26,
@@ -816,10 +816,10 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 2.17,
-"close": 567.8,
+"chg": 2.38,
+"close": 569,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "KPRMILL": {
 "chg": 1.46,
@@ -870,10 +870,10 @@
 "time": "2026-12-08 14:06"
 },
 "MAHABANK": {
-"chg": 4.03,
-"close": 104.15,
+"chg": 3.97,
+"close": 104.09,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-09 10:06"
+"time": "2026-12-09 10:21"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -900,10 +900,10 @@
 "time": "2026-12-03 15:31"
 },
 "MAZDOCK": {
-"chg": 2.04,
-"close": 1987.8,
+"chg": 2.1,
+"close": 1989,
 "name": "Mazagon Dock Shipbuilders Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "MCX": {
 "chg": 1.05,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:51"
 },
 "MPHASIS": {
-"chg": 1.89,
-"close": 2505.1,
+"chg": 1.72,
+"close": 2501,
 "name": "Mphasis Limited",
-"time": "2026-12-09 10:11"
+"time": "2026-12-09 10:21"
 },
 "NATCOPHARM": {
 "chg": 0.53,
@@ -954,16 +954,16 @@
 "time": "2026-12-08 13:11"
 },
 "NAUKRI": {
-"chg": 1.08,
-"close": 1230.5,
+"chg": 1.35,
+"close": 1233.8,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "NAVA": {
-"chg": 1.5,
-"close": 547.9,
+"chg": 1.31,
+"close": 546.85,
 "name": "Nava Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "NAVINFLUOR": {
 "chg": 0.33,
@@ -1002,10 +1002,10 @@
 "time": "2026-12-09 09:51"
 },
 "NYKAA": {
-"chg": 1.19,
-"close": 374.8,
+"chg": 1.39,
+"close": 375.55,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-07 09:36"
 },
 "PNB": {
-"chg": 2.19,
-"close": 153.39,
+"chg": 2.18,
+"close": 153.37,
 "name": "Punjab National Bank Ltd",
-"time": "2026-12-09 10:11"
+"time": "2026-12-09 10:21"
 },
 "PNBHOUSING": {
 "chg": 4.77,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-07 12:21"
 },
 "PWL": {
-"chg": 4.49,
-"close": 144.11,
+"chg": 5.05,
+"close": 144.89,
 "name": "Physicswallah Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "RADICO": {
 "chg": 1.8,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-08 12:11"
 },
 "SAMMAANCAP": {
-"chg": 12.29,
-"close": 133.75,
+"chg": 12.05,
+"close": 133.46,
 "name": "Sammaan Capital Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "SANSERA": {
 "chg": 2.79,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 09:41"
 },
 "SCHNEIDER": {
-"chg": 0.95,
-"close": 1146.5,
+"chg": 1.17,
+"close": 1149,
 "name": "Schneider Electric Infrastructure Limited",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 09:46"
 },
 "SOLARINDS": {
-"chg": 1.38,
-"close": 20530,
+"chg": 1.33,
+"close": 20520,
 "name": "Solar Industries India Limited",
-"time": "2026-12-09 09:56"
+"time": "2026-12-09 10:21"
 },
 "SONACOMS": {
 "chg": 3.53,
@@ -1398,16 +1398,16 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 2.26,
-"close": 18.13,
+"chg": 2.09,
+"close": 18.1,
 "name": "Yes Bank Limited",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "ZENSARTECH": {
-"chg": 2.35,
-"close": 599.85,
+"chg": 2.4,
+"close": 600.1,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 10:21"
 },
 "ZENTEC": {
 "chg": 1.64,

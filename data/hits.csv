@@ -3557,6 +3557,7 @@ candle,symbol,sector,cap
 2026-12-09 09:15,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:15,AVANTIFEED,FMCG,Midcap
 2026-12-09 09:15,AZAD,Aerospace & Defence,Midcap
+2026-12-09 09:15,BANKBARODA,Bank,Largecap
 2026-12-09 09:15,BANKINDIA,Bank,Largecap
 2026-12-09 09:15,CAMS,Financials,Midcap
 2026-12-09 09:15,CANBK,Bank,Largecap
@@ -3575,6 +3576,7 @@ candle,symbol,sector,cap
 2026-12-09 09:15,NAVA,Miscellaneous,Midcap
 2026-12-09 09:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-09 09:15,NYKAA,I.T,Largecap
+2026-12-09 09:15,PETRONET,Energy,Largecap
 2026-12-09 09:15,PNB,Bank,Largecap
 2026-12-09 09:15,PWL,Services,Largecap
 2026-12-09 09:15,SAMMAANCAP,Financials,Midcap
@@ -3587,6 +3589,7 @@ candle,symbol,sector,cap
 2026-12-09 09:30,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-09 09:30,BANKINDIA,Bank,Largecap
+2026-12-09 09:30,BDL,Aerospace & Defence,Largecap
 2026-12-09 09:30,BSOFT,I.T,Midcap
 2026-12-09 09:30,CAMS,Financials,Midcap
 2026-12-09 09:30,CANBK,Bank,Largecap
@@ -3604,9 +3607,11 @@ candle,symbol,sector,cap
 2026-12-09 09:30,NAVA,Miscellaneous,Midcap
 2026-12-09 09:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-09 09:30,NYKAA,I.T,Largecap
+2026-12-09 09:30,PETRONET,Energy,Largecap
 2026-12-09 09:30,PNB,Bank,Largecap
 2026-12-09 09:30,PWL,Services,Largecap
 2026-12-09 09:30,SAMMAANCAP,Financials,Midcap
+2026-12-09 09:30,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-09 09:30,STARHEALTH,Financials,Largecap
 2026-12-09 09:30,TENNIND,Auto,Midcap
 2026-12-09 09:30,YESBANK,Bank,Largecap
@@ -3614,6 +3619,7 @@ candle,symbol,sector,cap
 2026-12-09 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:45,AZAD,Aerospace & Defence,Midcap
 2026-12-09 09:45,BANKINDIA,Bank,Largecap
+2026-12-09 09:45,BDL,Aerospace & Defence,Largecap
 2026-12-09 09:45,BSOFT,I.T,Midcap
 2026-12-09 09:45,CANBK,Bank,Largecap
 2026-12-09 09:45,CDSL,Financials,Largecap
@@ -3636,27 +3642,29 @@ candle,symbol,sector,cap
 2026-12-09 09:45,TCS,I.T,Largecap
 2026-12-09 09:45,TENNIND,Auto,Midcap
 2026-12-09 09:45,ZENSARTECH,I.T,Midcap
+2026-12-09 10:00,ANURAS,Chemicals,Midcap
 2026-12-09 10:00,APOLLOTYRE,Auto,Largecap
+2026-12-09 10:00,ASTERDM,Healthcare,Largecap
 2026-12-09 10:00,AZAD,Aerospace & Defence,Midcap
 2026-12-09 10:00,BANKINDIA,Bank,Largecap
+2026-12-09 10:00,BDL,Aerospace & Defence,Largecap
 2026-12-09 10:00,BSOFT,I.T,Midcap
 2026-12-09 10:00,CANBK,Bank,Largecap
 2026-12-09 10:00,CDSL,Financials,Largecap
-2026-12-09 10:00,CENTRALBK,Bank,Largecap
 2026-12-09 10:00,DMART,Consumer Discretionary,Largecap
 2026-12-09 10:00,ETERNAL,I.T,Largecap
-2026-12-09 10:00,FRACTAL,I.T,Midcap
 2026-12-09 10:00,HCLTECH,I.T,Largecap
 2026-12-09 10:00,KPITTECH,I.T,Midcap
+2026-12-09 10:00,MAHABANK,Bank,Largecap
 2026-12-09 10:00,MAZDOCK,Aerospace & Defence,Largecap
+2026-12-09 10:00,MPHASIS,I.T,Largecap
 2026-12-09 10:00,NAUKRI,I.T,Largecap
 2026-12-09 10:00,NAVA,Miscellaneous,Midcap
-2026-12-09 10:00,NAVINFLUOR,Chemicals,Largecap
 2026-12-09 10:00,NYKAA,I.T,Largecap
 2026-12-09 10:00,PNB,Bank,Largecap
 2026-12-09 10:00,PWL,Services,Largecap
 2026-12-09 10:00,SAMMAANCAP,Financials,Midcap
 2026-12-09 10:00,SCHNEIDER,Industrials,Largecap
-2026-12-09 10:00,TENNIND,Auto,Midcap
+2026-12-09 10:00,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-09 10:00,YESBANK,Bank,Largecap
 2026-12-09 10:00,ZENSARTECH,I.T,Midcap
