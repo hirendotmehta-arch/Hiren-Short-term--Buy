@@ -3747,7 +3747,6 @@ candle,symbol,sector,cap
 2026-12-09 11:30,SANSERA,Auto,Largecap
 2026-12-09 11:30,SUNPHARMA,Healthcare,Largecap
 2026-12-09 11:45,ASTERDM,Healthcare,Largecap
-2026-12-09 11:45,BANKBARODA,Bank,Largecap
 2026-12-09 11:45,BANKINDIA,Bank,Largecap
 2026-12-09 11:45,BIOCON,Healthcare,Largecap
 2026-12-09 11:45,BSOFT,I.T,Midcap
@@ -3782,3 +3781,10 @@ candle,symbol,sector,cap
 2026-12-09 12:15,NAUKRI,I.T,Largecap
 2026-12-09 12:15,NH,Healthcare,Largecap
 2026-12-09 12:15,WELSPUNLIV,Textiles,Largecap
+2026-12-09 12:30,BSOFT,I.T,Midcap
+2026-12-09 12:30,CUPID,FMCG,Largecap
+2026-12-09 12:30,MOTHERSON,Auto,Largecap
+2026-12-09 12:30,NATCOPHARM,Healthcare,Midcap
+2026-12-09 12:30,NAUKRI,I.T,Largecap
+2026-12-09 12:30,NH,Healthcare,Largecap
+2026-12-09 12:30,WELSPUNLIV,Textiles,Largecap

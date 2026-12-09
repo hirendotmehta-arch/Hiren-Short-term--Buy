@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 3.52,
-"close": 310.55,
+"chg": 3.88,
+"close": 311.65,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:36"
+"time": "2026-12-09 12:41"
 },
 "CAMS": {
 "chg": 2.78,
@@ -372,10 +372,10 @@
 "time": "2026-12-09 09:26"
 },
 "CUPID": {
-"chg": 5.79,
-"close": 469.2,
+"chg": 5.77,
+"close": 469.1,
 "name": "Cupid Limited",
-"time": "2026-12-09 12:36"
+"time": "2026-12-09 12:41"
 },
 "CYIENT": {
 "chg": 2.59,
@@ -942,10 +942,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 3.05,
-"close": 170.04,
+"chg": 3.42,
+"close": 170.65,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-09 12:36"
+"time": "2026-12-09 12:41"
 },
 "MOTILALOFS": {
 "chg": 3.63,
@@ -960,16 +960,16 @@
 "time": "2026-12-09 10:21"
 },
 "NATCOPHARM": {
-"chg": 0.52,
-"close": 821.4,
+"chg": 0.58,
+"close": 821.85,
 "name": "Natco Pharma Limited",
-"time": "2026-12-09 12:36"
+"time": "2026-12-09 12:41"
 },
 "NAUKRI": {
-"chg": 3.91,
-"close": 1265,
+"chg": 4.16,
+"close": 1268.1,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:36"
+"time": "2026-12-09 12:41"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1002,10 +1002,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 0.57,
-"close": 2068.9,
+"chg": 0.66,
+"close": 2070.8,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:41"
 },
 "NHPC": {
 "chg": 0,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELSPUNLIV": {
-"chg": 1.1,
-"close": 290.5,
+"chg": 1.34,
+"close": 291.2,
 "name": "Welspun Living Ltd",
-"time": "2026-12-09 12:36"
+"time": "2026-12-09 12:41"
 },
 "WIPRO": {
 "chg": 0.42,
