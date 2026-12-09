@@ -282,10 +282,10 @@
 "time": "2026-12-09 13:16"
 },
 "CAMS": {
-"chg": 2.07,
-"close": 739,
+"chg": 2.01,
+"close": 738.55,
 "name": "Computer Age Management Services Ltd",
-"time": "2026-12-09 14:41"
+"time": "2026-12-09 14:46"
 },
 "CANBK": {
 "chg": 3.56,
@@ -354,10 +354,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 2.14,
-"close": 569.7,
+"chg": 2.18,
+"close": 569.9,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-09 14:36"
+"time": "2026-12-09 14:46"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -366,10 +366,10 @@
 "time": "2026-12-08 10:01"
 },
 "CPPLUS": {
-"chg": 0.96,
-"close": 4568,
+"chg": 0.94,
+"close": 4567.1,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-09 14:41"
+"time": "2026-12-09 14:46"
 },
 "CRAFTSMAN": {
 "chg": 1.11,
@@ -468,10 +468,10 @@
 "time": "2026-12-07 10:16"
 },
 "ELGIEQUIP": {
-"chg": 2.49,
-"close": 569.45,
+"chg": 2.59,
+"close": 570,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-09 14:41"
+"time": "2026-12-09 14:46"
 },
 "ENDURANCE": {
 "chg": 3.81,
@@ -540,10 +540,10 @@
 "time": "2026-12-08 09:31"
 },
 "GABRIEL": {
-"chg": 1.58,
-"close": 1542,
+"chg": 0,
+"close": 1518,
 "name": "Gabriel India Limited",
-"time": "2026-12-09 09:26"
+"time": "2026-12-09 14:46"
 },
 "GAIL": {
 "chg": 0.42,
@@ -660,10 +660,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.44,
-"close": 930,
+"chg": 1.45,
+"close": 938.15,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-08 12:06"
+"time": "2026-12-09 14:46"
 },
 "HINDPETRO": {
 "chg": 0.21,
@@ -858,10 +858,10 @@
 "time": "2026-12-09 09:36"
 },
 "LALPATHLAB": {
-"chg": 2.4,
-"close": 2054.7,
+"chg": 1.9,
+"close": 2053,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-08 12:51"
+"time": "2026-12-09 14:46"
 },
 "LAURUSLABS": {
 "chg": 6.45,
@@ -981,13 +981,13 @@
 "chg": 1.29,
 "close": 827.7,
 "name": "Natco Pharma Limited",
-"time": "2026-12-09 14:41"
+"time": "2026-12-09 14:46"
 },
 "NAUKRI": {
-"chg": 6.7,
-"close": 1299,
+"chg": 7.14,
+"close": 1304.3,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 14:41"
+"time": "2026-12-09 14:46"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-09 09:51"
 },
 "PPLPHARMA": {
-"chg": 2.4,
-"close": 259.85,
+"chg": 2.38,
+"close": 259.81,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-09 14:41"
+"time": "2026-12-09 14:46"
 },
 "PRIVISCL": {
 "chg": 0.64,
