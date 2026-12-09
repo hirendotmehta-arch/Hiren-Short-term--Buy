@@ -3566,7 +3566,6 @@ candle,symbol,sector,cap
 2026-12-09 09:15,INDHOTEL,Services,Largecap
 2026-12-09 09:15,INDUSINDBK,Bank,Largecap
 2026-12-09 09:15,KPITTECH,I.T,Midcap
-2026-12-09 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-09 09:15,MAHABANK,Bank,Largecap
 2026-12-09 09:15,MOTILALOFS,Financials,Largecap
 2026-12-09 09:15,MPHASIS,I.T,Largecap
@@ -3825,3 +3824,12 @@ candle,symbol,sector,cap
 2026-12-09 13:15,NAUKRI,I.T,Largecap
 2026-12-09 13:15,TCS,I.T,Largecap
 2026-12-09 13:15,WIPRO,I.T,Largecap
+2026-12-09 13:30,ASTERDM,Healthcare,Largecap
+2026-12-09 13:30,AVANTIFEED,FMCG,Midcap
+2026-12-09 13:30,ENDURANCE,Auto,Largecap
+2026-12-09 13:30,HCLTECH,I.T,Largecap
+2026-12-09 13:30,KPITTECH,I.T,Midcap
+2026-12-09 13:30,MOTILALOFS,Financials,Largecap
+2026-12-09 13:30,MPHASIS,I.T,Largecap
+2026-12-09 13:30,TCS,I.T,Largecap
+2026-12-09 13:30,WIPRO,I.T,Largecap
