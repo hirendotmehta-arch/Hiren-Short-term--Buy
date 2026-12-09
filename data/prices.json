@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 2.16,
-"close": 425.6,
+"chg": 2.42,
+"close": 426.7,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -165,7 +165,7 @@
 "chg": 4.33,
 "close": 2712.7,
 "name": "Azad Engineering Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -186,10 +186,10 @@
 "time": "2026-12-09 09:46"
 },
 "BANKINDIA": {
-"chg": 3.45,
-"close": 182.15,
+"chg": 3.28,
+"close": 181.85,
 "name": "Bank Of India Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "BBOX": {
 "chg": 8.34,
@@ -228,10 +228,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 0.63,
-"close": 392.25,
+"chg": 0.59,
+"close": 392.1,
 "name": "Biocon Limited",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "BLS": {
 "chg": 4.96,
@@ -366,10 +366,10 @@
 "time": "2026-12-09 09:26"
 },
 "CYIENT": {
-"chg": 3.42,
-"close": 1432.1,
+"chg": 2.43,
+"close": 1455.8,
 "name": "Cyient Limited",
-"time": "2026-12-08 13:56"
+"time": "2026-12-09 10:41"
 },
 "DABUR": {
 "chg": 1.75,
@@ -420,10 +420,10 @@
 "time": "2026-12-08 11:16"
 },
 "DMART": {
-"chg": 2.86,
-"close": 3593,
+"chg": 2.9,
+"close": 3594.2,
 "name": "Avenue Supermarts Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "DOMS": {
 "chg": 4.73,
@@ -468,10 +468,10 @@
 "time": "2026-12-03 11:36"
 },
 "ETERNAL": {
-"chg": 5.88,
-"close": 401.7,
+"chg": 5.71,
+"close": 401.05,
 "name": "Eternal Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "FACT": {
 "chg": 2.3,
@@ -564,10 +564,10 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 6.62,
-"close": 1093.2,
+"chg": 6.34,
+"close": 1090.3,
 "name": "Godrej Industries Limited",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "GPIL": {
 "chg": 1.23,
@@ -870,10 +870,10 @@
 "time": "2026-12-08 14:06"
 },
 "MAHABANK": {
-"chg": 4.63,
-"close": 104.76,
+"chg": 4.36,
+"close": 104.49,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -954,10 +954,10 @@
 "time": "2026-12-08 13:11"
 },
 "NAUKRI": {
-"chg": 1.11,
-"close": 1230.9,
+"chg": 1.43,
+"close": 1234.8,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 10:31"
+"time": "2026-12-09 10:41"
 },
 "NAVA": {
 "chg": 1.65,
@@ -1002,10 +1002,10 @@
 "time": "2026-12-09 09:51"
 },
 "NYKAA": {
-"chg": 2.35,
-"close": 379.1,
+"chg": 2.4,
+"close": 379.3,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-07 12:21"
 },
 "PWL": {
-"chg": 6.76,
-"close": 147.25,
+"chg": 7.38,
+"close": 148.1,
 "name": "Physicswallah Ltd",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "RADICO": {
 "chg": 1.8,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-08 09:41"
 },
 "SCHNEIDER": {
-"chg": 3.01,
-"close": 1169.9,
+"chg": 2.71,
+"close": 1166.5,
 "name": "Schneider Electric Infrastructure Limited",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1212,10 +1212,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 1.86,
-"close": 642.05,
+"chg": 1.93,
+"close": 642.45,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-09 10:31"
+"time": "2026-12-09 10:41"
 },
 "SUNPHARMA": {
 "chg": 1.28,
@@ -1404,16 +1404,16 @@
 "time": "2026-12-09 10:26"
 },
 "ZENSARTECH": {
-"chg": 2.55,
-"close": 601,
+"chg": 2.46,
+"close": 600.45,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-09 10:36"
+"time": "2026-12-09 10:41"
 },
 "ZENTEC": {
-"chg": 1.64,
-"close": 1967.1,
+"chg": 8.14,
+"close": 2050.6,
 "name": "Zen Technologies Limited",
-"time": "2026-12-03 10:21"
+"time": "2026-12-09 10:41"
 },
 "ZYDUSLIFE": {
 "chg": 1.83,
