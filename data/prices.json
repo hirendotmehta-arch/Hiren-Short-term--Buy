@@ -228,10 +228,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.17,
-"close": 398.25,
+"chg": 2.1,
+"close": 398,
 "name": "Biocon Limited",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "BLS": {
 "chg": 0.62,
@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 3.52,
-"close": 310.55,
+"chg": 3.07,
+"close": 309.2,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "CAMS": {
 "chg": 2.78,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 2.11,
-"close": 34.29,
+"chg": 2.08,
+"close": 34.28,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -372,10 +372,10 @@
 "time": "2026-12-09 09:26"
 },
 "CUPID": {
-"chg": 5.9,
-"close": 469.65,
+"chg": 5.75,
+"close": 469,
 "name": "Cupid Limited",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "CYIENT": {
 "chg": 2.59,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 10:51"
 },
 "ENGINERSIN": {
-"chg": 3.67,
-"close": 313.95,
+"chg": 3.53,
+"close": 313.55,
 "name": "Engineers India Limited",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -942,10 +942,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 2.54,
-"close": 169.19,
+"chg": 3.18,
+"close": 170.25,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "MOTILALOFS": {
 "chg": 3.63,
@@ -966,10 +966,10 @@
 "time": "2026-12-09 12:06"
 },
 "NAUKRI": {
-"chg": 3.24,
-"close": 1256.9,
+"chg": 3.57,
+"close": 1260.8,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "NAVA": {
 "chg": 1.67,
@@ -978,10 +978,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 1.26,
-"close": 11554,
+"chg": 1.3,
+"close": 11558,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:26"
 },
 "NESTLEIND": {
 "chg": 1.9,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-09 11:06"
 },
 "SUNPHARMA": {
-"chg": 1.11,
-"close": 1941.4,
+"chg": 1.01,
+"close": 1939.4,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-09 11:56"
+"time": "2026-12-09 12:26"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1428,9 +1428,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 2.07,
-"close": 1229.9,
+"chg": 1.98,
+"close": 1228.9,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-09 12:11"
+"time": "2026-12-09 12:26"
 }
 }
