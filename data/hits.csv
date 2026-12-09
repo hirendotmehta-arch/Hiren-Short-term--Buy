@@ -3552,7 +3552,6 @@ candle,symbol,sector,cap
 2026-12-08 15:15,TENNIND,Auto,Midcap
 2026-12-09 09:15,360ONE,Financials,Largecap
 2026-12-09 09:15,ANANDRATHI,Financials,Largecap
-2026-12-09 09:15,ANGELONE,Financials,Largecap
 2026-12-09 09:15,ANURAS,Chemicals,Midcap
 2026-12-09 09:15,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:15,AVANTIFEED,FMCG,Midcap
@@ -3565,7 +3564,6 @@ candle,symbol,sector,cap
 2026-12-09 09:15,HDFCAMC,Financials,Largecap
 2026-12-09 09:15,INDHOTEL,Services,Largecap
 2026-12-09 09:15,INDUSINDBK,Bank,Largecap
-2026-12-09 09:15,KFINTECH,Financials,Midcap
 2026-12-09 09:15,KPITTECH,I.T,Midcap
 2026-12-09 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-09 09:15,MAHABANK,Bank,Largecap
@@ -3582,7 +3580,6 @@ candle,symbol,sector,cap
 2026-12-09 09:15,TRIDENT,Textiles,Midcap
 2026-12-09 09:15,YESBANK,Bank,Largecap
 2026-12-09 09:30,360ONE,Financials,Largecap
-2026-12-09 09:30,ANGELONE,Financials,Largecap
 2026-12-09 09:30,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-09 09:30,BANKINDIA,Bank,Largecap
@@ -3620,7 +3617,6 @@ candle,symbol,sector,cap
 2026-12-09 09:45,HCLTECH,I.T,Largecap
 2026-12-09 09:45,KPITTECH,I.T,Midcap
 2026-12-09 09:45,MAHABANK,Bank,Largecap
-2026-12-09 09:45,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 09:45,MPHASIS,I.T,Largecap
 2026-12-09 09:45,NAVA,Miscellaneous,Midcap
 2026-12-09 09:45,NAVINFLUOR,Chemicals,Largecap
@@ -3643,7 +3639,6 @@ candle,symbol,sector,cap
 2026-12-09 10:00,HCLTECH,I.T,Largecap
 2026-12-09 10:00,KPITTECH,I.T,Midcap
 2026-12-09 10:00,MAHABANK,Bank,Largecap
-2026-12-09 10:00,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 10:00,MPHASIS,I.T,Largecap
 2026-12-09 10:00,NAUKRI,I.T,Largecap
 2026-12-09 10:00,NAVA,Miscellaneous,Midcap
@@ -3786,6 +3781,7 @@ candle,symbol,sector,cap
 2026-12-09 12:30,BSOFT,I.T,Midcap
 2026-12-09 12:30,CENTRALBK,Bank,Largecap
 2026-12-09 12:30,ENDURANCE,Auto,Largecap
+2026-12-09 12:30,HINDPETRO,Energy,Largecap
 2026-12-09 12:30,KPITTECH,I.T,Midcap
 2026-12-09 12:30,MOTHERSON,Auto,Largecap
 2026-12-09 12:30,NAUKRI,I.T,Largecap
@@ -3799,6 +3795,7 @@ candle,symbol,sector,cap
 2026-12-09 12:45,BLS,I.T,Midcap
 2026-12-09 12:45,BSOFT,I.T,Midcap
 2026-12-09 12:45,ENDURANCE,Auto,Largecap
+2026-12-09 12:45,HINDPETRO,Energy,Largecap
 2026-12-09 12:45,KPITTECH,I.T,Midcap
 2026-12-09 12:45,MOTHERSON,Auto,Largecap
 2026-12-09 12:45,NAUKRI,I.T,Largecap
@@ -3810,6 +3807,7 @@ candle,symbol,sector,cap
 2026-12-09 12:45,WIPRO,I.T,Largecap
 2026-12-09 13:00,ASTERDM,Healthcare,Largecap
 2026-12-09 13:00,ENDURANCE,Auto,Largecap
+2026-12-09 13:00,HINDPETRO,Energy,Largecap
 2026-12-09 13:00,KPITTECH,I.T,Midcap
 2026-12-09 13:00,MEDANTA,Healthcare,Largecap
 2026-12-09 13:00,MOTILALOFS,Financials,Largecap
@@ -3817,7 +3815,6 @@ candle,symbol,sector,cap
 2026-12-09 13:00,TCS,I.T,Largecap
 2026-12-09 13:00,WELSPUNLIV,Textiles,Largecap
 2026-12-09 13:00,WIPRO,I.T,Largecap
-2026-12-09 13:00,ZYDUSLIFE,Healthcare,Largecap
 2026-12-09 13:15,ASTERDM,Healthcare,Largecap
 2026-12-09 13:15,ENDURANCE,Auto,Largecap
 2026-12-09 13:15,KPITTECH,I.T,Midcap
@@ -3827,7 +3824,6 @@ candle,symbol,sector,cap
 2026-12-09 13:15,NAUKRI,I.T,Largecap
 2026-12-09 13:15,TCS,I.T,Largecap
 2026-12-09 13:15,WIPRO,I.T,Largecap
-2026-12-09 13:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-09 13:30,ASTERDM,Healthcare,Largecap
 2026-12-09 13:30,KPITTECH,I.T,Midcap
 2026-12-09 13:30,MEDANTA,Healthcare,Largecap
@@ -3837,7 +3833,6 @@ candle,symbol,sector,cap
 2026-12-09 13:30,TCS,I.T,Largecap
 2026-12-09 13:30,WELSPUNLIV,Textiles,Largecap
 2026-12-09 13:30,WIPRO,I.T,Largecap
-2026-12-09 13:30,ZYDUSLIFE,Healthcare,Largecap
 2026-12-09 13:45,ASTERDM,Healthcare,Largecap
 2026-12-09 13:45,AVANTIFEED,FMCG,Midcap
 2026-12-09 13:45,HCLTECH,I.T,Largecap
@@ -3846,9 +3841,6 @@ candle,symbol,sector,cap
 2026-12-09 13:45,NAUKRI,I.T,Largecap
 2026-12-09 13:45,WELSPUNLIV,Textiles,Largecap
 2026-12-09 13:45,WIPRO,I.T,Largecap
-2026-12-09 13:45,ZYDUSLIFE,Healthcare,Largecap
-2026-12-09 14:00,AVANTIFEED,FMCG,Midcap
 2026-12-09 14:00,MEDANTA,Healthcare,Largecap
 2026-12-09 14:00,NAUKRI,I.T,Largecap
 2026-12-09 14:00,WELSPUNLIV,Textiles,Largecap
-2026-12-09 14:00,ZYDUSLIFE,Healthcare,Largecap
