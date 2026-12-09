@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 2.82,
-"close": 428.35,
+"chg": 3.1,
+"close": 429.5,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -132,10 +132,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 2.1,
-"close": 790,
+"chg": 2.09,
+"close": 789.9,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -180,10 +180,10 @@
 "time": "2026-12-04 11:46"
 },
 "BANKBARODA": {
-"chg": 0.65,
-"close": 294.35,
+"chg": 0.84,
+"close": 294.9,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "BANKINDIA": {
 "chg": 3.28,
@@ -228,10 +228,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 1.08,
-"close": 394,
+"chg": 1.33,
+"close": 395,
 "name": "Biocon Limited",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "BLS": {
 "chg": 4.96,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 1.64,
-"close": 34.13,
+"chg": 1.82,
+"close": 34.19,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 09:36"
+"time": "2026-12-09 11:26"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -366,10 +366,10 @@
 "time": "2026-12-09 09:26"
 },
 "CYIENT": {
-"chg": 2.33,
-"close": 1454.3,
+"chg": 2.29,
+"close": 1453.7,
 "name": "Cyient Limited",
-"time": "2026-12-09 11:16"
+"time": "2026-12-09 11:26"
 },
 "DABUR": {
 "chg": 1.75,
@@ -459,7 +459,7 @@
 "chg": 3.22,
 "close": 312.6,
 "name": "Engineers India Limited",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -606,10 +606,10 @@
 "time": "2026-12-04 13:31"
 },
 "GRSE": {
-"chg": 2.32,
-"close": 2260,
+"chg": 2.74,
+"close": 2269.2,
 "name": "Garden Reach Shipbuilders & Engineers Ltd",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "HCLTECH": {
 "chg": 2.19,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 09:36"
 },
 "JSWSTEEL": {
-"chg": 0.37,
-"close": 1358.3,
+"chg": 0.44,
+"close": 1359.3,
 "name": "Jsw Steel Limited",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -780,10 +780,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 1.73,
-"close": 1204,
+"chg": 1.85,
+"close": 1205.4,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -960,10 +960,10 @@
 "time": "2026-12-09 11:06"
 },
 "NAVA": {
-"chg": 1.77,
-"close": 549.35,
+"chg": 1.67,
+"close": 548.8,
 "name": "Nava Ltd",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
 "chg": 0.33,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-09 10:31"
 },
 "SANSERA": {
-"chg": 4.48,
-"close": 5420,
+"chg": 4.78,
+"close": 5435.6,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "SBIN": {
 "chg": 1.15,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 4.51,
-"close": 18.53,
+"chg": 4.57,
+"close": 18.54,
 "name": "Yes Bank Limited",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "ZENSARTECH": {
 "chg": 3.81,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-09 11:11"
 },
 "ZENTEC": {
-"chg": 10.64,
-"close": 2097.9,
+"chg": 10.54,
+"close": 2096,
 "name": "Zen Technologies Limited",
-"time": "2026-12-09 11:21"
+"time": "2026-12-09 11:26"
 },
 "ZYDUSLIFE": {
 "chg": 1.83,

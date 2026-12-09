@@ -3572,6 +3572,7 @@ candle,symbol,sector,cap
 2026-12-09 09:15,MOTILALOFS,Financials,Largecap
 2026-12-09 09:15,MPHASIS,I.T,Largecap
 2026-12-09 09:15,NAVA,Miscellaneous,Midcap
+2026-12-09 09:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-09 09:15,NYKAA,I.T,Largecap
 2026-12-09 09:15,PNB,Bank,Largecap
 2026-12-09 09:15,PWL,Services,Largecap
@@ -3598,6 +3599,7 @@ candle,symbol,sector,cap
 2026-12-09 09:30,MOTILALOFS,Financials,Largecap
 2026-12-09 09:30,MPHASIS,I.T,Largecap
 2026-12-09 09:30,NAVA,Miscellaneous,Midcap
+2026-12-09 09:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-09 09:30,NYKAA,I.T,Largecap
 2026-12-09 09:30,PNB,Bank,Largecap
 2026-12-09 09:30,PWL,Services,Largecap
@@ -3622,6 +3624,7 @@ candle,symbol,sector,cap
 2026-12-09 09:45,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 09:45,MPHASIS,I.T,Largecap
 2026-12-09 09:45,NAVA,Miscellaneous,Midcap
+2026-12-09 09:45,NAVINFLUOR,Chemicals,Largecap
 2026-12-09 09:45,NYKAA,I.T,Largecap
 2026-12-09 09:45,PNB,Bank,Largecap
 2026-12-09 09:45,PWL,Services,Largecap
@@ -3671,7 +3674,6 @@ candle,symbol,sector,cap
 2026-12-09 10:30,AZAD,Aerospace & Defence,Midcap
 2026-12-09 10:30,BIOCON,Healthcare,Largecap
 2026-12-09 10:30,CYIENT,I.T,Midcap
-2026-12-09 10:30,DMART,Consumer Discretionary,Largecap
 2026-12-09 10:30,ENGINERSIN,Realty,Midcap
 2026-12-09 10:30,ETERNAL,I.T,Largecap
 2026-12-09 10:30,GODREJIND,Chemicals,Largecap
@@ -3714,3 +3716,18 @@ candle,symbol,sector,cap
 2026-12-09 11:00,SANSERA,Auto,Largecap
 2026-12-09 11:00,YESBANK,Bank,Largecap
 2026-12-09 11:00,ZENTEC,Aerospace & Defence,Midcap
+2026-12-09 11:15,APOLLOTYRE,Auto,Largecap
+2026-12-09 11:15,ASTERDM,Healthcare,Largecap
+2026-12-09 11:15,BANKBARODA,Bank,Largecap
+2026-12-09 11:15,BIOCON,Healthcare,Largecap
+2026-12-09 11:15,CENTRALBK,Bank,Largecap
+2026-12-09 11:15,CYIENT,I.T,Midcap
+2026-12-09 11:15,ENGINERSIN,Realty,Midcap
+2026-12-09 11:15,GODREJIND,Chemicals,Largecap
+2026-12-09 11:15,GRSE,Aerospace & Defence,Largecap
+2026-12-09 11:15,JSWSTEEL,Metals & Mining,Largecap
+2026-12-09 11:15,JYOTICNC,Industrials,Largecap
+2026-12-09 11:15,NAVA,Miscellaneous,Midcap
+2026-12-09 11:15,SANSERA,Auto,Largecap
+2026-12-09 11:15,YESBANK,Bank,Largecap
+2026-12-09 11:15,ZENTEC,Aerospace & Defence,Midcap
