@@ -150,10 +150,10 @@
 "time": "2026-12-04 10:36"
 },
 "AVANTIFEED": {
-"chg": 2.19,
-"close": 741.15,
+"chg": 2.36,
+"close": 742.35,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-09 13:46"
+"time": "2026-12-09 14:06"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -936,10 +936,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 0.69,
-"close": 1511,
+"chg": 0.81,
+"close": 1512.7,
 "name": "Global Health Ltd",
-"time": "2026-12-09 14:01"
+"time": "2026-12-09 14:06"
 },
 "MEESHO": {
 "chg": 0.6,
@@ -966,10 +966,10 @@
 "time": "2026-12-09 13:56"
 },
 "MPHASIS": {
-"chg": 2.69,
-"close": 2524.7,
+"chg": 2.67,
+"close": 2524.2,
 "name": "Mphasis Limited",
-"time": "2026-12-09 14:01"
+"time": "2026-12-09 14:06"
 },
 "NATCOPHARM": {
 "chg": 0.58,
@@ -978,10 +978,10 @@
 "time": "2026-12-09 12:41"
 },
 "NAUKRI": {
-"chg": 6.07,
-"close": 1291.3,
+"chg": 6.05,
+"close": 1291.1,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 14:01"
+"time": "2026-12-09 14:06"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELSPUNLIV": {
-"chg": 1.43,
-"close": 291.45,
+"chg": 1.44,
+"close": 291.5,
 "name": "Welspun Living Ltd",
-"time": "2026-12-09 14:01"
+"time": "2026-12-09 14:06"
 },
 "WIPRO": {
 "chg": 1.03,
@@ -1446,9 +1446,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 2.03,
-"close": 1229.5,
+"chg": 2.61,
+"close": 1236.5,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-09 14:01"
+"time": "2026-12-09 14:06"
 }
 }
