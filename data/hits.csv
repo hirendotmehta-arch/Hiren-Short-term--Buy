@@ -3611,6 +3611,7 @@ candle,symbol,sector,cap
 2026-12-09 09:45,CDSL,Financials,Largecap
 2026-12-09 09:45,DMART,Consumer Discretionary,Largecap
 2026-12-09 09:45,ETERNAL,I.T,Largecap
+2026-12-09 09:45,FRACTAL,I.T,Midcap
 2026-12-09 09:45,GODREJIND,Chemicals,Largecap
 2026-12-09 09:45,HCLTECH,I.T,Largecap
 2026-12-09 09:45,KPITTECH,I.T,Midcap
@@ -3846,3 +3847,7 @@ candle,symbol,sector,cap
 2026-12-09 14:00,MEDANTA,Healthcare,Largecap
 2026-12-09 14:00,NAUKRI,I.T,Largecap
 2026-12-09 14:00,WELSPUNLIV,Textiles,Largecap
+2026-12-09 14:15,JAINREC,Metals & Mining,Midcap
+2026-12-09 14:15,MEDANTA,Healthcare,Largecap
+2026-12-09 14:15,NAUKRI,I.T,Largecap
+2026-12-09 14:15,SCHNEIDER,Industrials,Largecap
