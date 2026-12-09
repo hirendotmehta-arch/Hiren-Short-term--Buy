@@ -3620,7 +3620,6 @@ candle,symbol,sector,cap
 2026-12-09 09:45,HCLTECH,I.T,Largecap
 2026-12-09 09:45,KPITTECH,I.T,Midcap
 2026-12-09 09:45,MAHABANK,Bank,Largecap
-2026-12-09 09:45,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 09:45,MPHASIS,I.T,Largecap
 2026-12-09 09:45,NAVA,Miscellaneous,Midcap
 2026-12-09 09:45,NAVINFLUOR,Chemicals,Largecap
@@ -3644,7 +3643,6 @@ candle,symbol,sector,cap
 2026-12-09 10:00,HCLTECH,I.T,Largecap
 2026-12-09 10:00,KPITTECH,I.T,Midcap
 2026-12-09 10:00,MAHABANK,Bank,Largecap
-2026-12-09 10:00,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 10:00,MPHASIS,I.T,Largecap
 2026-12-09 10:00,NAUKRI,I.T,Largecap
 2026-12-09 10:00,NAVA,Miscellaneous,Midcap
@@ -3822,6 +3820,7 @@ candle,symbol,sector,cap
 2026-12-09 13:00,NH,Healthcare,Largecap
 2026-12-09 13:00,TCS,I.T,Largecap
 2026-12-09 13:00,WELSPUNLIV,Textiles,Largecap
+2026-12-09 13:00,WIPRO,I.T,Largecap
 2026-12-09 13:15,ASTERDM,Healthcare,Largecap
 2026-12-09 13:15,ENDURANCE,Auto,Largecap
 2026-12-09 13:15,HINDPETRO,Energy,Largecap
@@ -3832,3 +3831,4 @@ candle,symbol,sector,cap
 2026-12-09 13:15,NH,Healthcare,Largecap
 2026-12-09 13:15,TCS,I.T,Largecap
 2026-12-09 13:15,WELSPUNLIV,Textiles,Largecap
+2026-12-09 13:15,WIPRO,I.T,Largecap
