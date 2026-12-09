@@ -3667,11 +3667,11 @@ candle,symbol,sector,cap
 2026-12-09 10:15,PWL,Services,Largecap
 2026-12-09 10:15,SCHNEIDER,Industrials,Largecap
 2026-12-09 10:15,ZENSARTECH,I.T,Midcap
-2026-12-09 10:30,APARINDS,Industrials,Largecap
 2026-12-09 10:30,APOLLOTYRE,Auto,Largecap
 2026-12-09 10:30,AZAD,Aerospace & Defence,Midcap
 2026-12-09 10:30,BIOCON,Healthcare,Largecap
 2026-12-09 10:30,CYIENT,I.T,Midcap
+2026-12-09 10:30,DMART,Consumer Discretionary,Largecap
 2026-12-09 10:30,ENGINERSIN,Realty,Midcap
 2026-12-09 10:30,ETERNAL,I.T,Largecap
 2026-12-09 10:30,GODREJIND,Chemicals,Largecap
@@ -3682,7 +3682,6 @@ candle,symbol,sector,cap
 2026-12-09 10:30,STARHEALTH,Financials,Largecap
 2026-12-09 10:30,ZENSARTECH,I.T,Midcap
 2026-12-09 10:30,ZENTEC,Aerospace & Defence,Midcap
-2026-12-09 10:45,APARINDS,Industrials,Largecap
 2026-12-09 10:45,APOLLOTYRE,Auto,Largecap
 2026-12-09 10:45,AZAD,Aerospace & Defence,Midcap
 2026-12-09 10:45,BIOCON,Healthcare,Largecap
@@ -3701,3 +3700,20 @@ candle,symbol,sector,cap
 2026-12-09 10:45,STARHEALTH,Financials,Largecap
 2026-12-09 10:45,ZENSARTECH,I.T,Midcap
 2026-12-09 10:45,ZENTEC,Aerospace & Defence,Midcap
+2026-12-09 11:00,APOLLOTYRE,Auto,Largecap
+2026-12-09 11:00,ASTERDM,Healthcare,Largecap
+2026-12-09 11:00,AZAD,Aerospace & Defence,Midcap
+2026-12-09 11:00,BANKBARODA,Bank,Largecap
+2026-12-09 11:00,BIOCON,Healthcare,Largecap
+2026-12-09 11:00,CYIENT,I.T,Midcap
+2026-12-09 11:00,ENGINERSIN,Realty,Midcap
+2026-12-09 11:00,GODREJIND,Chemicals,Largecap
+2026-12-09 11:00,GRSE,Aerospace & Defence,Largecap
+2026-12-09 11:00,JYOTICNC,Industrials,Largecap
+2026-12-09 11:00,NAVA,Miscellaneous,Midcap
+2026-12-09 11:00,NYKAA,I.T,Largecap
+2026-12-09 11:00,PWL,Services,Largecap
+2026-12-09 11:00,SANSERA,Auto,Largecap
+2026-12-09 11:00,YESBANK,Bank,Largecap
+2026-12-09 11:00,ZENSARTECH,I.T,Midcap
+2026-12-09 11:00,ZENTEC,Aerospace & Defence,Midcap
