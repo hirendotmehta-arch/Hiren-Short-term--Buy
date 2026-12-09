@@ -132,10 +132,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 2.35,
-"close": 791.9,
+"chg": 2.49,
+"close": 793,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 12:16"
+"time": "2026-12-09 12:31"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -231,7 +231,7 @@
 "chg": 2.1,
 "close": 398,
 "name": "Biocon Limited",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "BLS": {
 "chg": 0.62,
@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 3.07,
-"close": 309.2,
+"chg": 3.42,
+"close": 310.25,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "CAMS": {
 "chg": 2.78,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 2.08,
-"close": 34.28,
+"chg": 2.14,
+"close": 34.3,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -372,10 +372,10 @@
 "time": "2026-12-09 09:26"
 },
 "CUPID": {
-"chg": 5.75,
-"close": 469,
+"chg": 5.72,
+"close": 468.85,
 "name": "Cupid Limited",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "CYIENT": {
 "chg": 2.59,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 10:51"
 },
 "ENGINERSIN": {
-"chg": 3.53,
-"close": 313.55,
+"chg": 3.57,
+"close": 313.65,
 "name": "Engineers India Limited",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -942,10 +942,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 3.18,
-"close": 170.25,
+"chg": 3.03,
+"close": 170,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "MOTILALOFS": {
 "chg": 3.63,
@@ -966,10 +966,10 @@
 "time": "2026-12-09 12:06"
 },
 "NAUKRI": {
-"chg": 3.57,
-"close": 1260.8,
+"chg": 3.62,
+"close": 1261.5,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:26"
+"time": "2026-12-09 12:31"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1002,10 +1002,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 0.64,
-"close": 2070.3,
+"chg": 0.57,
+"close": 2068.9,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-09 09:31"
+"time": "2026-12-09 12:31"
 },
 "NHPC": {
 "chg": 0,
@@ -1396,6 +1396,12 @@
 "close": 2448.4,
 "name": "Waaree Energies Ltd",
 "time": "2026-12-08 13:36"
+},
+"WELSPUNLIV": {
+"chg": 0.82,
+"close": 289.7,
+"name": "Welspun Living Ltd",
+"time": "2026-12-09 12:31"
 },
 "WIPRO": {
 "chg": 0.42,
