@@ -132,10 +132,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 2.73,
-"close": 794.85,
+"chg": 2.7,
+"close": 794.65,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -840,10 +840,10 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 7.06,
-"close": 595,
+"chg": 6.28,
+"close": 590.65,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 },
 "KPRMILL": {
 "chg": 1.46,
@@ -936,10 +936,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 0.71,
-"close": 1511.2,
+"chg": 0.69,
+"close": 1511,
 "name": "Global Health Ltd",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 },
 "MEESHO": {
 "chg": 0.6,
@@ -966,10 +966,10 @@
 "time": "2026-12-09 13:56"
 },
 "MPHASIS": {
-"chg": 2.82,
-"close": 2527.9,
+"chg": 2.69,
+"close": 2524.7,
 "name": "Mphasis Limited",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 },
 "NATCOPHARM": {
 "chg": 0.58,
@@ -978,10 +978,10 @@
 "time": "2026-12-09 12:41"
 },
 "NAUKRI": {
-"chg": 6.29,
-"close": 1294,
+"chg": 6.07,
+"close": 1291.3,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1410,16 +1410,16 @@
 "time": "2026-12-08 13:36"
 },
 "WELSPUNLIV": {
-"chg": 1.31,
-"close": 291.1,
+"chg": 1.43,
+"close": 291.45,
 "name": "Welspun Living Ltd",
-"time": "2026-12-09 13:51"
+"time": "2026-12-09 14:01"
 },
 "WIPRO": {
-"chg": 1.16,
-"close": 204.7,
+"chg": 1.03,
+"close": 204.45,
 "name": "Wipro Limited",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 },
 "WOCKPHARMA": {
 "chg": 6.31,
@@ -1446,9 +1446,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 2.07,
-"close": 1229.9,
+"chg": 2.03,
+"close": 1229.5,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-09 13:56"
+"time": "2026-12-09 14:01"
 }
 }
