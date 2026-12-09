@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 3.42,
-"close": 310.25,
+"chg": 3.52,
+"close": 310.55,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:36"
 },
 "CAMS": {
 "chg": 2.78,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 2.14,
-"close": 34.3,
+"chg": 2.17,
+"close": 34.31,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:36"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -372,10 +372,10 @@
 "time": "2026-12-09 09:26"
 },
 "CUPID": {
-"chg": 5.72,
-"close": 468.85,
+"chg": 5.79,
+"close": 469.2,
 "name": "Cupid Limited",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:36"
 },
 "CYIENT": {
 "chg": 2.59,
@@ -828,10 +828,10 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 2.72,
-"close": 570.85,
+"chg": 4.67,
+"close": 581.7,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-09 11:06"
+"time": "2026-12-09 12:36"
 },
 "KPRMILL": {
 "chg": 1.46,
@@ -942,10 +942,10 @@
 "time": "2026-12-03 08:51"
 },
 "MOTHERSON": {
-"chg": 3.03,
-"close": 170,
+"chg": 3.05,
+"close": 170.04,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:36"
 },
 "MOTILALOFS": {
 "chg": 3.63,
@@ -960,16 +960,16 @@
 "time": "2026-12-09 10:21"
 },
 "NATCOPHARM": {
-"chg": 0.13,
-"close": 818.2,
+"chg": 0.52,
+"close": 821.4,
 "name": "Natco Pharma Limited",
-"time": "2026-12-09 12:06"
+"time": "2026-12-09 12:36"
 },
 "NAUKRI": {
-"chg": 3.62,
-"close": 1261.5,
+"chg": 3.91,
+"close": 1265,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:36"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1296,10 +1296,10 @@
 "time": "2026-12-07 09:41"
 },
 "TCS": {
-"chg": 1.67,
-"close": 2711.7,
+"chg": 1.47,
+"close": 2706.4,
 "name": "Tata Consultancy Services Limited",
-"time": "2026-12-09 12:21"
+"time": "2026-12-09 12:36"
 },
 "TENNIND": {
 "chg": 2.17,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELSPUNLIV": {
-"chg": 0.82,
-"close": 289.7,
+"chg": 1.1,
+"close": 290.5,
 "name": "Welspun Living Ltd",
-"time": "2026-12-09 12:31"
+"time": "2026-12-09 12:36"
 },
 "WIPRO": {
 "chg": 0.42,
