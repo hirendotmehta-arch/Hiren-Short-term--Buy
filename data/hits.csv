@@ -1801,7 +1801,7 @@ candle,symbol,sector,cap
 2026-12-01 10:00,MTARTECH,Aerospace & Defence,Largecap
 2026-12-01 10:00,NHPC,Power & Utilities,Largecap
 2026-12-01 10:00,NUVAMA,Financials,Largecap
-2026-12-01 10:00,PINELABS,I.T,Largecap
+2026-12-01 10:00,PINELABS,I.T,Midcap
 2026-12-01 10:00,POWERINDIA,Industrials,Largecap
 2026-12-01 10:00,PWL,Services,Largecap
 2026-12-01 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -2000,7 +2000,7 @@ candle,symbol,sector,cap
 2026-12-01 13:00,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:00,KOTAKBANK,Bank,Largecap
 2026-12-01 13:00,LUPIN,Healthcare,Largecap
-2026-12-01 13:00,PINELABS,I.T,Largecap
+2026-12-01 13:00,PINELABS,I.T,Midcap
 2026-12-01 13:00,POWERINDIA,Industrials,Largecap
 2026-12-01 13:15,BBOX,I.T,Midcap
 2026-12-01 13:15,BHARATCOAL,Metals & Mining,Midcap
@@ -2008,26 +2008,26 @@ candle,symbol,sector,cap
 2026-12-01 13:15,FRACTAL,I.T,Midcap
 2026-12-01 13:15,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:15,KOTAKBANK,Bank,Largecap
-2026-12-01 13:15,PINELABS,I.T,Largecap
+2026-12-01 13:15,PINELABS,I.T,Midcap
 2026-12-01 13:15,POWERINDIA,Industrials,Largecap
 2026-12-01 13:30,BHARATCOAL,Metals & Mining,Midcap
 2026-12-01 13:30,BHEL,Industrials,Largecap
 2026-12-01 13:30,GAIL,Energy,Largecap
 2026-12-01 13:30,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:30,KOTAKBANK,Bank,Largecap
-2026-12-01 13:30,PINELABS,I.T,Largecap
+2026-12-01 13:30,PINELABS,I.T,Midcap
 2026-12-01 13:30,ZENTEC,Aerospace & Defence,Midcap
 2026-12-01 13:45,BHEL,Industrials,Largecap
 2026-12-01 13:45,FRACTAL,I.T,Midcap
 2026-12-01 13:45,GAIL,Energy,Largecap
 2026-12-01 13:45,HEGAM,Power & Utilities,Midcap
 2026-12-01 13:45,KOTAKBANK,Bank,Largecap
-2026-12-01 13:45,PINELABS,I.T,Largecap
+2026-12-01 13:45,PINELABS,I.T,Midcap
 2026-12-01 13:45,ZENTEC,Aerospace & Defence,Midcap
 2026-12-01 14:00,FRACTAL,I.T,Midcap
 2026-12-01 14:00,GAIL,Energy,Largecap
 2026-12-01 14:00,KOTAKBANK,Bank,Largecap
-2026-12-01 14:00,PINELABS,I.T,Largecap
+2026-12-01 14:00,PINELABS,I.T,Midcap
 2026-12-01 14:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-01 14:15,BHEL,Industrials,Largecap
 2026-12-01 14:15,BIOCON,Healthcare,Largecap
@@ -2043,7 +2043,7 @@ candle,symbol,sector,cap
 2026-12-01 14:30,JKTYRE,Auto,Midcap
 2026-12-01 14:30,JSWENERGY,Power & Utilities,Largecap
 2026-12-01 14:30,MANKIND,Healthcare,Largecap
-2026-12-01 14:30,POONAWALLA,Financials,Largecap
+2026-12-01 14:30,POONAWALLA,Financials,Smallcap
 2026-12-01 14:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-01 14:30,SYNGENE,Healthcare,Midcap
 2026-12-01 14:30,WIPRO,I.T,Largecap
@@ -2055,7 +2055,7 @@ candle,symbol,sector,cap
 2026-12-01 14:45,JSWENERGY,Power & Utilities,Largecap
 2026-12-01 14:45,KAJARIACER,Building Materials,Midcap
 2026-12-01 14:45,MANKIND,Healthcare,Largecap
-2026-12-01 14:45,POONAWALLA,Financials,Largecap
+2026-12-01 14:45,POONAWALLA,Financials,Smallcap
 2026-12-01 14:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-01 14:45,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-01 14:45,WIPRO,I.T,Largecap
@@ -2068,7 +2068,7 @@ candle,symbol,sector,cap
 2026-12-01 15:00,KAJARIACER,Building Materials,Midcap
 2026-12-01 15:00,MANKIND,Healthcare,Largecap
 2026-12-01 15:00,MARICO,FMCG,Largecap
-2026-12-01 15:00,POONAWALLA,Financials,Largecap
+2026-12-01 15:00,POONAWALLA,Financials,Smallcap
 2026-12-01 15:00,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-01 15:00,SCHAEFFLER,Industrials,Largecap
 2026-12-01 15:00,SOLARINDS,Aerospace & Defence,Largecap
@@ -2078,7 +2078,7 @@ candle,symbol,sector,cap
 2026-12-01 15:15,JKTYRE,Auto,Midcap
 2026-12-01 15:15,KAJARIACER,Building Materials,Midcap
 2026-12-01 15:15,MRF,Auto,Largecap
-2026-12-01 15:15,POONAWALLA,Financials,Largecap
+2026-12-01 15:15,POONAWALLA,Financials,Smallcap
 2026-12-01 15:15,VEDPOWER,Power & Utilities,Midcap
 2026-12-02 09:15,AEGISVOPAK,Transportation,Largecap
 2026-12-02 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
@@ -3115,7 +3115,7 @@ candle,symbol,sector,cap
 2026-12-08 09:15,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-08 09:15,BLUESTARCO,Consumer Discretionary,Largecap
-2026-12-08 09:15,BRIGADE,Realty,Midcap
+2026-12-08 09:15,BRIGADE,Realty,Largecap
 2026-12-08 09:15,CENTRALBK,Bank,Largecap
 2026-12-08 09:15,COROMANDEL,Chemicals,Largecap
 2026-12-08 09:15,CRAFTSMAN,Auto,Largecap
