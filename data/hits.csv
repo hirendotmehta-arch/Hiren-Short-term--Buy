@@ -3551,7 +3551,6 @@ candle,symbol,sector,cap
 2026-12-08 15:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-08 15:15,TENNIND,Auto,Midcap
 2026-12-09 09:15,360ONE,Financials,Largecap
-2026-12-09 09:15,ANANDRATHI,Financials,Largecap
 2026-12-09 09:15,ANGELONE,Financials,Largecap
 2026-12-09 09:15,ANURAS,Chemicals,Midcap
 2026-12-09 09:15,APOLLOTYRE,Auto,Largecap
@@ -3618,6 +3617,7 @@ candle,symbol,sector,cap
 2026-12-09 09:45,HCLTECH,I.T,Largecap
 2026-12-09 09:45,KPITTECH,I.T,Midcap
 2026-12-09 09:45,MAHABANK,Bank,Largecap
+2026-12-09 09:45,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 09:45,MPHASIS,I.T,Largecap
 2026-12-09 09:45,NAVA,Miscellaneous,Midcap
 2026-12-09 09:45,NAVINFLUOR,Chemicals,Largecap
@@ -3640,6 +3640,7 @@ candle,symbol,sector,cap
 2026-12-09 10:00,HCLTECH,I.T,Largecap
 2026-12-09 10:00,KPITTECH,I.T,Midcap
 2026-12-09 10:00,MAHABANK,Bank,Largecap
+2026-12-09 10:00,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-09 10:00,MPHASIS,I.T,Largecap
 2026-12-09 10:00,NAUKRI,I.T,Largecap
 2026-12-09 10:00,NAVA,Miscellaneous,Midcap
@@ -3853,16 +3854,16 @@ candle,symbol,sector,cap
 2026-12-09 14:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-09 14:15,ELGIEQUIP,Industrials,Midcap
 2026-12-09 14:15,LALPATHLAB,Healthcare,Largecap
+2026-12-09 14:15,MEDANTA,Healthcare,Largecap
 2026-12-09 14:15,NATCOPHARM,Healthcare,Midcap
 2026-12-09 14:15,NAUKRI,I.T,Largecap
-2026-12-09 14:15,PPLPHARMA,Healthcare,Largecap
-2026-12-09 14:30,CAMS,Financials,Midcap
 2026-12-09 14:30,COHANCE,Healthcare,Largecap
 2026-12-09 14:30,CPPLUS,Consumer Discretionary,Largecap
 2026-12-09 14:30,ELGIEQUIP,Industrials,Midcap
-2026-12-09 14:30,GABRIEL,Auto,Largecap
+2026-12-09 14:30,ENGINERSIN,Realty,Midcap
+2026-12-09 14:30,HCLTECH,I.T,Largecap
 2026-12-09 14:30,HINDALCO,Metals & Mining,Largecap
 2026-12-09 14:30,LALPATHLAB,Healthcare,Largecap
+2026-12-09 14:30,MEDANTA,Healthcare,Largecap
 2026-12-09 14:30,NATCOPHARM,Healthcare,Midcap
 2026-12-09 14:30,NAUKRI,I.T,Largecap
-2026-12-09 14:30,PPLPHARMA,Healthcare,Largecap
