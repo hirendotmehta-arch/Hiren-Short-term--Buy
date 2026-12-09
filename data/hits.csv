@@ -3585,6 +3585,7 @@ candle,symbol,sector,cap
 2026-12-09 09:30,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-09 09:30,BANKINDIA,Bank,Largecap
+2026-12-09 09:30,BSOFT,I.T,Midcap
 2026-12-09 09:30,CAMS,Financials,Midcap
 2026-12-09 09:30,CANBK,Bank,Largecap
 2026-12-09 09:30,CDSL,Financials,Largecap
@@ -3607,12 +3608,15 @@ candle,symbol,sector,cap
 2026-12-09 09:30,STARHEALTH,Financials,Largecap
 2026-12-09 09:30,TENNIND,Auto,Midcap
 2026-12-09 09:45,ANURAS,Chemicals,Midcap
+2026-12-09 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-09 09:45,AZAD,Aerospace & Defence,Midcap
 2026-12-09 09:45,BANKINDIA,Bank,Largecap
-2026-12-09 09:45,CAMS,Financials,Midcap
+2026-12-09 09:45,BSOFT,I.T,Midcap
 2026-12-09 09:45,CANBK,Bank,Largecap
 2026-12-09 09:45,CDSL,Financials,Largecap
+2026-12-09 09:45,DMART,Consumer Discretionary,Largecap
 2026-12-09 09:45,ETERNAL,I.T,Largecap
+2026-12-09 09:45,FRACTAL,I.T,Midcap
 2026-12-09 09:45,GODREJIND,Chemicals,Largecap
 2026-12-09 09:45,HCLTECH,I.T,Largecap
 2026-12-09 09:45,KPITTECH,I.T,Midcap
