@@ -3701,7 +3701,6 @@ candle,symbol,sector,cap
 2026-12-09 11:00,CUPID,FMCG,Largecap
 2026-12-09 11:00,CYIENT,I.T,Midcap
 2026-12-09 11:00,ENGINERSIN,Realty,Midcap
-2026-12-09 11:00,JSWSTEEL,Metals & Mining,Largecap
 2026-12-09 11:00,JYOTICNC,Industrials,Largecap
 2026-12-09 11:00,NAVA,Miscellaneous,Midcap
 2026-12-09 11:00,NYKAA,I.T,Largecap
@@ -3739,7 +3738,6 @@ candle,symbol,sector,cap
 2026-12-09 11:30,SANSERA,Auto,Largecap
 2026-12-09 11:30,SUNPHARMA,Healthcare,Largecap
 2026-12-09 11:45,ASTERDM,Healthcare,Largecap
-2026-12-09 11:45,BAJAJFINSV,Financials,Largecap
 2026-12-09 11:45,BANKINDIA,Bank,Largecap
 2026-12-09 11:45,BIOCON,Healthcare,Largecap
 2026-12-09 11:45,BSOFT,I.T,Midcap
@@ -3776,7 +3774,6 @@ candle,symbol,sector,cap
 2026-12-09 12:15,WELSPUNLIV,Textiles,Largecap
 2026-12-09 12:15,WIPRO,I.T,Largecap
 2026-12-09 12:30,ASTERDM,Healthcare,Largecap
-2026-12-09 12:30,BAJAJFINSV,Financials,Largecap
 2026-12-09 12:30,BLS,I.T,Midcap
 2026-12-09 12:30,BSOFT,I.T,Midcap
 2026-12-09 12:30,CENTRALBK,Bank,Largecap
@@ -3791,7 +3788,6 @@ candle,symbol,sector,cap
 2026-12-09 12:30,WELSPUNLIV,Textiles,Largecap
 2026-12-09 12:30,WIPRO,I.T,Largecap
 2026-12-09 12:45,ASTERDM,Healthcare,Largecap
-2026-12-09 12:45,BAJAJFINSV,Financials,Largecap
 2026-12-09 12:45,BLS,I.T,Midcap
 2026-12-09 12:45,BSOFT,I.T,Midcap
 2026-12-09 12:45,ENDURANCE,Auto,Largecap
@@ -3850,7 +3846,6 @@ candle,symbol,sector,cap
 2026-12-09 14:00,WELSPUNLIV,Textiles,Largecap
 2026-12-09 14:15,COHANCE,Healthcare,Largecap
 2026-12-09 14:15,LALPATHLAB,Healthcare,Largecap
-2026-12-09 14:15,MEDANTA,Healthcare,Largecap
 2026-12-09 14:15,NATCOPHARM,Healthcare,Midcap
 2026-12-09 14:15,NAUKRI,I.T,Largecap
 2026-12-09 14:30,COHANCE,Healthcare,Largecap
@@ -3858,11 +3853,11 @@ candle,symbol,sector,cap
 2026-12-09 14:30,HCLTECH,I.T,Largecap
 2026-12-09 14:30,HINDALCO,Metals & Mining,Largecap
 2026-12-09 14:30,LALPATHLAB,Healthcare,Largecap
-2026-12-09 14:30,MEDANTA,Healthcare,Largecap
 2026-12-09 14:30,NATCOPHARM,Healthcare,Midcap
 2026-12-09 14:30,NAUKRI,I.T,Largecap
 2026-12-09 14:45,COHANCE,Healthcare,Largecap
+2026-12-09 14:45,ENGINERSIN,Realty,Midcap
 2026-12-09 14:45,HINDALCO,Metals & Mining,Largecap
+2026-12-09 14:45,HINDPETRO,Energy,Largecap
 2026-12-09 14:45,LALPATHLAB,Healthcare,Largecap
-2026-12-09 14:45,MEDANTA,Healthcare,Largecap
 2026-12-09 14:45,NAUKRI,I.T,Largecap

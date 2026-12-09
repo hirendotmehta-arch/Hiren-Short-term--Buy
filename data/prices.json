@@ -354,10 +354,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 2.26,
-"close": 570.35,
+"chg": 2.24,
+"close": 570.25,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-09 15:01"
+"time": "2026-12-09 15:06"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -480,10 +480,10 @@
 "time": "2026-12-09 13:46"
 },
 "ENGINERSIN": {
-"chg": 5.12,
-"close": 318.35,
+"chg": 5.42,
+"close": 319.25,
 "name": "Engineers India Limited",
-"time": "2026-12-09 14:56"
+"time": "2026-12-09 15:06"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -660,16 +660,16 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 1.02,
-"close": 934.15,
+"chg": 0.97,
+"close": 933.65,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-09 15:01"
+"time": "2026-12-09 15:06"
 },
 "HINDPETRO": {
-"chg": 0.21,
-"close": 388.8,
+"chg": 0.41,
+"close": 389.6,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 15:06"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -858,10 +858,10 @@
 "time": "2026-12-09 09:36"
 },
 "LALPATHLAB": {
-"chg": 2.23,
-"close": 2059.6,
+"chg": 2.18,
+"close": 2058.6,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-09 15:01"
+"time": "2026-12-09 15:06"
 },
 "LAURUSLABS": {
 "chg": 6.45,
@@ -984,10 +984,10 @@
 "time": "2026-12-09 14:46"
 },
 "NAUKRI": {
-"chg": 6.89,
-"close": 1301.3,
+"chg": 6.91,
+"close": 1301.5,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 15:01"
+"time": "2026-12-09 15:06"
 },
 "NAVA": {
 "chg": 1.67,
