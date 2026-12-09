@@ -354,10 +354,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 2.2,
-"close": 570,
+"chg": 2.8,
+"close": 573.35,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-09 15:16"
+"time": "2026-12-09 15:21"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -474,10 +474,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENDURANCE": {
-"chg": 3.81,
-"close": 2622,
+"chg": 4.86,
+"close": 2648.4,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-09 13:46"
+"time": "2026-12-09 15:21"
 },
 "ENGINERSIN": {
 "chg": 5.3,
@@ -498,10 +498,10 @@
 "time": "2026-12-09 11:51"
 },
 "EXIDEIND": {
-"chg": 4.19,
-"close": 385.25,
+"chg": 4.75,
+"close": 387.3,
 "name": "Exide Industries Limited",
-"time": "2026-12-09 15:16"
+"time": "2026-12-09 15:21"
 },
 "FACT": {
 "chg": 2.3,
@@ -574,6 +574,12 @@
 "close": 7662,
 "name": "Gillette India Limited",
 "time": "2026-12-07 10:16"
+},
+"GLAND": {
+"chg": 2.08,
+"close": 3495,
+"name": "Gland Pharma Ltd",
+"time": "2026-12-09 15:21"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -672,10 +678,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 0.52,
-"close": 390,
+"chg": 0.5,
+"close": 389.95,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-09 15:16"
+"time": "2026-12-09 15:21"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -762,10 +768,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 1.84,
-"close": 147.67,
+"chg": 0.54,
+"close": 148.5,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-08 10:41"
+"time": "2026-12-09 15:21"
 },
 "ITC": {
 "chg": 0.61,
@@ -990,10 +996,10 @@
 "time": "2026-12-09 14:46"
 },
 "NAUKRI": {
-"chg": 6.78,
-"close": 1300,
+"chg": 6.86,
+"close": 1300.9,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 15:16"
+"time": "2026-12-09 15:21"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1290,10 +1296,10 @@
 "time": "2026-12-08 10:11"
 },
 "TATACOMM": {
-"chg": 0.69,
-"close": 1768.4,
+"chg": 0.7,
+"close": 1768.6,
 "name": "Tata Communications Limited",
-"time": "2026-12-09 15:16"
+"time": "2026-12-09 15:21"
 },
 "TATACONSUM": {
 "chg": 2.4,
@@ -1326,10 +1332,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 2.17,
-"close": 477.8,
+"chg": 2.52,
+"close": 479.45,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-09 10:16"
+"time": "2026-12-09 15:21"
 },
 "TITAN": {
 "chg": 3.62,
