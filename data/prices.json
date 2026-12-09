@@ -477,7 +477,7 @@
 "chg": 5.78,
 "close": 2671.6,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-09 15:36"
+"time": "2026-12-09 15:41"
 },
 "ENGINERSIN": {
 "chg": 5.3,
@@ -498,10 +498,10 @@
 "time": "2026-12-09 11:51"
 },
 "EXIDEIND": {
-"chg": 4.53,
-"close": 386.5,
+"chg": 4.39,
+"close": 386,
 "name": "Exide Industries Limited",
-"time": "2026-12-09 15:36"
+"time": "2026-12-09 15:41"
 },
 "FACT": {
 "chg": 2.3,
@@ -579,7 +579,7 @@
 "chg": 2.42,
 "close": 3506.6,
 "name": "Gland Pharma Ltd",
-"time": "2026-12-09 15:36"
+"time": "2026-12-09 15:41"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -591,7 +591,7 @@
 "chg": 2.4,
 "close": 3056.5,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-09 15:36"
+"time": "2026-12-09 15:41"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -771,7 +771,7 @@
 "chg": 0.61,
 "close": 148.6,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-09 15:36"
+"time": "2026-12-09 15:41"
 },
 "ITC": {
 "chg": 0.61,
@@ -1335,7 +1335,7 @@
 "chg": 2.51,
 "close": 479.4,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-09 15:36"
+"time": "2026-12-09 15:41"
 },
 "TITAN": {
 "chg": 3.62,
