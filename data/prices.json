@@ -354,10 +354,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 2.8,
-"close": 573.35,
+"chg": 2.55,
+"close": 572,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-09 15:21"
+"time": "2026-12-09 15:26"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -450,10 +450,10 @@
 "time": "2026-12-07 15:01"
 },
 "DRREDDY": {
-"chg": 0.69,
-"close": 1446.9,
+"chg": 0.03,
+"close": 1447.2,
 "name": "Dr. Reddy's Laboratories Limited",
-"time": "2026-12-08 11:41"
+"time": "2026-12-09 15:26"
 },
 "EICHERMOT": {
 "chg": 1.9,
@@ -498,10 +498,10 @@
 "time": "2026-12-09 11:51"
 },
 "EXIDEIND": {
-"chg": 4.75,
-"close": 387.3,
+"chg": 4.71,
+"close": 387.15,
 "name": "Exide Industries Limited",
-"time": "2026-12-09 15:21"
+"time": "2026-12-09 15:26"
 },
 "FACT": {
 "chg": 2.3,
@@ -576,10 +576,10 @@
 "time": "2026-12-07 10:16"
 },
 "GLAND": {
-"chg": 2.08,
-"close": 3495,
+"chg": 2.15,
+"close": 3497.5,
 "name": "Gland Pharma Ltd",
-"time": "2026-12-09 15:21"
+"time": "2026-12-09 15:26"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -678,10 +678,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 0.5,
-"close": 389.95,
+"chg": 0.48,
+"close": 389.85,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-09 15:21"
+"time": "2026-12-09 15:26"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -768,10 +768,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 0.54,
-"close": 148.5,
+"chg": 0.55,
+"close": 148.51,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-09 15:21"
+"time": "2026-12-09 15:26"
 },
 "ITC": {
 "chg": 0.61,
@@ -1332,10 +1332,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 2.52,
-"close": 479.45,
+"chg": 2.43,
+"close": 479,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-09 15:21"
+"time": "2026-12-09 15:26"
 },
 "TITAN": {
 "chg": 3.62,
