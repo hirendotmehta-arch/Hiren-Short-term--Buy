@@ -133,9 +133,9 @@
 },
 "ASTERDM": {
 "chg": 2.64,
-"close": 794.2,
+"close": 794.15,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -150,10 +150,10 @@
 "time": "2026-12-04 10:36"
 },
 "AVANTIFEED": {
-"chg": 4.12,
-"close": 755.1,
+"chg": 2.17,
+"close": 741,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-09 09:36"
+"time": "2026-12-09 13:36"
 },
 "AXISBANK": {
 "chg": 3.6,
@@ -474,10 +474,10 @@
 "time": "2026-12-04 10:51"
 },
 "ENDURANCE": {
-"chg": 3.63,
-"close": 2617.3,
+"chg": 3.76,
+"close": 2620.6,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "ENGINERSIN": {
 "chg": 3.57,
@@ -636,10 +636,10 @@
 "time": "2026-12-09 12:11"
 },
 "HCLTECH": {
-"chg": 2.19,
-"close": 1589.1,
+"chg": 2.5,
+"close": 1593.8,
 "name": "Hcl Technologies Limited",
-"time": "2026-12-09 10:21"
+"time": "2026-12-09 13:36"
 },
 "HDFCAMC": {
 "chg": 3.26,
@@ -840,10 +840,10 @@
 "time": "2026-12-04 11:46"
 },
 "KPITTECH": {
-"chg": 6.71,
-"close": 593.05,
+"chg": 6.32,
+"close": 590.9,
 "name": "KPIT Technologies Ltd",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "KPRMILL": {
 "chg": 1.46,
@@ -960,16 +960,16 @@
 "time": "2026-12-09 13:16"
 },
 "MOTILALOFS": {
-"chg": 5.22,
-"close": 1288.8,
+"chg": 5.12,
+"close": 1287.6,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "MPHASIS": {
 "chg": 2.66,
-"close": 2524,
+"close": 2523.9,
 "name": "Mphasis Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "NATCOPHARM": {
 "chg": 0.58,
@@ -978,10 +978,10 @@
 "time": "2026-12-09 12:41"
 },
 "NAUKRI": {
-"chg": 5.18,
-"close": 1280.4,
+"chg": 5.45,
+"close": 1283.7,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1308,10 +1308,10 @@
 "time": "2026-12-09 12:51"
 },
 "TCS": {
-"chg": 2.77,
-"close": 2741,
+"chg": 2.52,
+"close": 2734.3,
 "name": "Tata Consultancy Services Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "TENNIND": {
 "chg": 2.17,
@@ -1416,10 +1416,10 @@
 "time": "2026-12-09 13:31"
 },
 "WIPRO": {
-"chg": 1,
-"close": 204.38,
+"chg": 1.08,
+"close": 204.54,
 "name": "Wipro Limited",
-"time": "2026-12-09 13:31"
+"time": "2026-12-09 13:36"
 },
 "WOCKPHARMA": {
 "chg": 6.31,
