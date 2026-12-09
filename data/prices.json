@@ -42,10 +42,10 @@
 "time": "2026-12-04 11:51"
 },
 "AEGISVOPAK": {
-"chg": 1.8,
-"close": 311.5,
+"chg": 1.88,
+"close": 311.75,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "AETHER": {
 "chg": 5.17,
@@ -132,10 +132,10 @@
 "time": "2026-12-08 11:41"
 },
 "ASTERDM": {
-"chg": 2.58,
-"close": 793.7,
+"chg": 2.55,
+"close": 793.45,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "ATHERENERG": {
 "chg": 4.71,
@@ -180,16 +180,16 @@
 "time": "2026-12-04 11:46"
 },
 "BANKBARODA": {
-"chg": 1.93,
-"close": 298.1,
+"chg": 1.8,
+"close": 297.7,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "BANKINDIA": {
-"chg": 4.28,
-"close": 183.61,
+"chg": 4.13,
+"close": 183.35,
 "name": "Bank Of India Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "BBOX": {
 "chg": 8.34,
@@ -228,10 +228,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.12,
-"close": 398.05,
+"chg": 1.98,
+"close": 397.5,
 "name": "Biocon Limited",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "BLS": {
 "chg": 4.96,
@@ -270,10 +270,10 @@
 "time": "2026-12-04 14:16"
 },
 "BSOFT": {
-"chg": 2.67,
-"close": 308,
+"chg": 2.8,
+"close": 308.4,
 "name": "Birlasoft Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "CAMS": {
 "chg": 2.78,
@@ -282,10 +282,10 @@
 "time": "2026-12-09 10:01"
 },
 "CANBK": {
-"chg": 3.57,
-"close": 137.7,
+"chg": 3.56,
+"close": 137.69,
 "name": "Canara Bank Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -306,10 +306,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 2.2,
-"close": 34.32,
+"chg": 2.08,
+"close": 34.28,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "CHOLAHLDNG": {
 "chg": 1.51,
@@ -372,16 +372,16 @@
 "time": "2026-12-09 09:26"
 },
 "CUPID": {
-"chg": 5.66,
-"close": 468.6,
+"chg": 5.69,
+"close": 468.75,
 "name": "Cupid Limited",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "CYIENT": {
-"chg": 2.66,
-"close": 1459,
+"chg": 2.62,
+"close": 1458.4,
 "name": "Cyient Limited",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "DABUR": {
 "chg": 1.75,
@@ -468,10 +468,10 @@
 "time": "2026-12-04 10:51"
 },
 "ENGINERSIN": {
-"chg": 3.47,
-"close": 313.35,
+"chg": 3.65,
+"close": 313.9,
 "name": "Engineers India Limited",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "ENRIN": {
 "chg": 4.43,
@@ -960,16 +960,16 @@
 "time": "2026-12-09 10:21"
 },
 "NATCOPHARM": {
-"chg": 0.53,
-"close": 817.65,
+"chg": 0.13,
+"close": 818.2,
 "name": "Natco Pharma Limited",
-"time": "2026-12-08 13:11"
+"time": "2026-12-09 12:06"
 },
 "NAUKRI": {
-"chg": 2.34,
-"close": 1245.9,
+"chg": 2.6,
+"close": 1249,
 "name": "Info Edge (india) Limited",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "NAVA": {
 "chg": 1.67,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-09 10:31"
 },
 "SANSERA": {
-"chg": 4.86,
-"close": 5440,
+"chg": 5.1,
+"close": 5452.3,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-09 12:06"
 },
 "SBIN": {
 "chg": 1.15,
