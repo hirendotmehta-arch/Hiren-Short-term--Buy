@@ -3850,15 +3850,11 @@ candle,symbol,sector,cap
 2026-12-09 14:00,MEDANTA,Healthcare,Largecap
 2026-12-09 14:00,NAUKRI,I.T,Largecap
 2026-12-09 14:00,WELSPUNLIV,Textiles,Largecap
-2026-12-09 14:15,COHANCE,Healthcare,Largecap
-2026-12-09 14:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-09 14:15,ELGIEQUIP,Industrials,Midcap
 2026-12-09 14:15,LALPATHLAB,Healthcare,Largecap
 2026-12-09 14:15,MEDANTA,Healthcare,Largecap
 2026-12-09 14:15,NATCOPHARM,Healthcare,Midcap
 2026-12-09 14:15,NAUKRI,I.T,Largecap
-2026-12-09 14:30,COHANCE,Healthcare,Largecap
-2026-12-09 14:30,CPPLUS,Consumer Discretionary,Largecap
 2026-12-09 14:30,ELGIEQUIP,Industrials,Midcap
 2026-12-09 14:30,ENGINERSIN,Realty,Midcap
 2026-12-09 14:30,HCLTECH,I.T,Largecap
@@ -3867,3 +3863,9 @@ candle,symbol,sector,cap
 2026-12-09 14:30,MEDANTA,Healthcare,Largecap
 2026-12-09 14:30,NATCOPHARM,Healthcare,Midcap
 2026-12-09 14:30,NAUKRI,I.T,Largecap
+2026-12-09 14:45,ELGIEQUIP,Industrials,Midcap
+2026-12-09 14:45,ENGINERSIN,Realty,Midcap
+2026-12-09 14:45,HINDALCO,Metals & Mining,Largecap
+2026-12-09 14:45,LALPATHLAB,Healthcare,Largecap
+2026-12-09 14:45,MEDANTA,Healthcare,Largecap
+2026-12-09 14:45,NAUKRI,I.T,Largecap
