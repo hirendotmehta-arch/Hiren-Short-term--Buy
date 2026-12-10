@@ -3950,12 +3950,14 @@ candle,symbol,sector,cap
 2026-12-10 10:45,BIOCON,Healthcare,Largecap
 2026-12-10 10:45,CANBK,Bank,Largecap
 2026-12-10 10:45,CEATLTD,Auto,Midcap
+2026-12-10 10:45,INDIANB,Bank,Largecap
 2026-12-10 10:45,NH,Healthcare,Largecap
 2026-12-10 10:45,TENNIND,Auto,Midcap
 2026-12-10 10:45,TRIDENT,Textiles,Midcap
 2026-12-10 10:45,UNIONBANK,Bank,Largecap
 2026-12-10 11:00,CANBK,Bank,Largecap
 2026-12-10 11:00,CENTRALBK,Bank,Largecap
+2026-12-10 11:00,INDIANB,Bank,Largecap
 2026-12-10 11:00,IOB,Bank,Largecap
 2026-12-10 11:00,NH,Healthcare,Largecap
 2026-12-10 11:00,TRIDENT,Textiles,Midcap
@@ -3969,6 +3971,7 @@ candle,symbol,sector,cap
 2026-12-10 11:30,CEATLTD,Auto,Midcap
 2026-12-10 11:30,CENTRALBK,Bank,Largecap
 2026-12-10 11:30,IGL,Energy,Largecap
+2026-12-10 11:30,INDIANB,Bank,Largecap
 2026-12-10 11:30,IOB,Bank,Largecap
 2026-12-10 11:30,LTFOODS,FMCG,Midcap
 2026-12-10 11:30,MAHABANK,Bank,Largecap
@@ -3976,12 +3979,14 @@ candle,symbol,sector,cap
 2026-12-10 11:30,VTL,Textiles,Midcap
 2026-12-10 11:45,CANBK,Bank,Largecap
 2026-12-10 11:45,CENTRALBK,Bank,Largecap
+2026-12-10 11:45,INDIANB,Bank,Largecap
 2026-12-10 11:45,IOB,Bank,Largecap
 2026-12-10 11:45,LTFOODS,FMCG,Midcap
 2026-12-10 11:45,NH,Healthcare,Largecap
 2026-12-10 11:45,UCOBANK,Bank,Largecap
 2026-12-10 12:00,CANBK,Bank,Largecap
 2026-12-10 12:00,CENTRALBK,Bank,Largecap
+2026-12-10 12:00,INDIANB,Bank,Largecap
 2026-12-10 12:00,IOB,Bank,Largecap
 2026-12-10 12:00,LTFOODS,FMCG,Midcap
 2026-12-10 12:00,NH,Healthcare,Largecap
@@ -4008,4 +4013,4 @@ candle,symbol,sector,cap
 2026-12-10 13:45,UBL,FMCG,Largecap
 2026-12-10 14:00,FACT,Chemicals,Largecap
 2026-12-10 14:00,UBL,FMCG,Largecap
-2026-12-10 14:15,FACT,Chemicals,Largecap
+2026-12-10 14:15,UBL,FMCG,Largecap
