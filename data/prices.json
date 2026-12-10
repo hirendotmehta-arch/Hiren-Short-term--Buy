@@ -312,16 +312,16 @@
 "time": "2026-12-09 10:21"
 },
 "CEATLTD": {
-"chg": 1.66,
-"close": 3575.7,
+"chg": 1.67,
+"close": 3576,
 "name": "Ceat Limited",
-"time": "2026-12-10 12:46"
+"time": "2026-12-10 12:51"
 },
 "CENTRALBK": {
-"chg": 6.3,
-"close": 36.11,
+"chg": 6.21,
+"close": 36.08,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 12:46"
+"time": "2026-12-10 12:51"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -474,10 +474,10 @@
 "time": "2026-12-07 10:16"
 },
 "EIHOTEL": {
-"chg": 1.99,
-"close": 356.4,
+"chg": 3.45,
+"close": 361.5,
 "name": "Eih Limited",
-"time": "2026-12-10 10:51"
+"time": "2026-12-10 12:51"
 },
 "ELECON": {
 "chg": 3.79,
@@ -750,10 +750,10 @@
 "time": "2026-12-04 09:21"
 },
 "IGL": {
-"chg": 0.94,
-"close": 151.75,
+"chg": 1.44,
+"close": 152.5,
 "name": "Indraprastha Gas Limited",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 12:51"
 },
 "INDHOTEL": {
 "chg": 3.02,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 5.09,
-"close": 32.21,
+"chg": 4.86,
+"close": 32.14,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 12:46"
+"time": "2026-12-10 12:51"
 },
 "IOC": {
 "chg": 0.17,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:56"
 },
 "LTFOODS": {
-"chg": 1.24,
-"close": 413.45,
+"chg": 1.29,
+"close": 413.65,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 12:46"
+"time": "2026-12-10 12:51"
 },
 "LTM": {
 "chg": 1.22,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 4.06,
-"close": 24.84,
+"chg": 3.81,
+"close": 24.78,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 12:46"
+"time": "2026-12-10 12:51"
 },
 "UNIONBANK": {
 "chg": 2.16,
@@ -1524,10 +1524,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELSPUNLIV": {
-"chg": 0.12,
-"close": 292.25,
+"chg": 0,
+"close": 291.9,
 "name": "Welspun Living Ltd",
-"time": "2026-12-10 12:46"
+"time": "2026-12-10 12:51"
 },
 "WIPRO": {
 "chg": 1.03,
