@@ -3886,7 +3886,6 @@ candle,symbol,sector,cap
 2026-12-10 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-10 09:15,ELECON,Industrials,Midcap
 2026-12-10 09:15,ELGIEQUIP,Industrials,Midcap
-2026-12-10 09:15,ENDURANCE,Auto,Largecap
 2026-12-10 09:15,ENRIN,Industrials,Largecap
 2026-12-10 09:15,GRAPHITE,Industrials,Midcap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
@@ -3900,7 +3899,6 @@ candle,symbol,sector,cap
 2026-12-10 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:15,SIGNATURE,Realty,Midcap
 2026-12-10 09:15,TENNIND,Auto,Midcap
-2026-12-10 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-10 09:15,TRIDENT,Textiles,Midcap
 2026-12-10 09:15,VTL,Textiles,Midcap
 2026-12-10 09:15,ZYDUSLIFE,Healthcare,Largecap
@@ -3929,7 +3927,6 @@ candle,symbol,sector,cap
 2026-12-10 09:45,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:45,TENNIND,Auto,Midcap
-2026-12-10 09:45,TORNTPHARM,Healthcare,Largecap
 2026-12-10 09:45,VTL,Textiles,Midcap
 2026-12-10 10:00,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:00,BIOCON,Healthcare,Largecap
@@ -3941,7 +3938,6 @@ candle,symbol,sector,cap
 2026-12-10 10:00,PIDILITIND,Chemicals,Largecap
 2026-12-10 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:00,SIGNATURE,Realty,Midcap
-2026-12-10 10:00,TORNTPHARM,Healthcare,Largecap
 2026-12-10 10:00,VTL,Textiles,Midcap
 2026-12-10 10:15,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:15,BIOCON,Healthcare,Largecap
@@ -3950,13 +3946,13 @@ candle,symbol,sector,cap
 2026-12-10 10:15,NH,Healthcare,Largecap
 2026-12-10 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:15,TENNIND,Auto,Midcap
-2026-12-10 10:15,TORNTPHARM,Healthcare,Largecap
 2026-12-10 10:15,TRIDENT,Textiles,Midcap
 2026-12-10 10:15,VTL,Textiles,Midcap
 2026-12-10 10:30,APOLLOTYRE,Auto,Largecap
-2026-12-10 10:30,BALRAMCHIN,FMCG,Midcap
+2026-12-10 10:30,BIOCON,Healthcare,Largecap
 2026-12-10 10:30,EIHOTEL,Services,Largecap
 2026-12-10 10:30,GODREJIND,Chemicals,Largecap
+2026-12-10 10:30,NH,Healthcare,Largecap
 2026-12-10 10:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:30,TENNIND,Auto,Midcap
 2026-12-10 10:30,TRIDENT,Textiles,Midcap
