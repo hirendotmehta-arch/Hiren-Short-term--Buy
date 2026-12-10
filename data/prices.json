@@ -576,10 +576,10 @@
 "time": "2026-12-07 10:16"
 },
 "GLAND": {
-"chg": 1.93,
+"chg": 0,
 "close": 3489.9,
 "name": "Gland Pharma Ltd",
-"time": "2026-12-09 21:21"
+"time": "2026-12-10 09:21"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -588,10 +588,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.45,
-"close": 3058,
+"chg": 0.4,
+"close": 3070.2,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-09 21:21"
+"time": "2026-12-10 09:21"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -768,10 +768,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOC": {
-"chg": 0.72,
-"close": 148.76,
+"chg": 0.63,
+"close": 149.7,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-09 21:21"
+"time": "2026-12-10 09:21"
 },
 "ITC": {
 "chg": 0.61,
@@ -1332,10 +1332,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 2.3,
+"chg": 0,
 "close": 478.4,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-09 21:21"
+"time": "2026-12-10 09:21"
 },
 "TITAN": {
 "chg": 3.62,
@@ -1384,6 +1384,12 @@
 "close": 198.52,
 "name": "Urban Company Ltd",
 "time": "2026-12-03 11:56"
+},
+"UTIAMC": {
+"chg": 0.46,
+"close": 851.95,
+"name": "UTI Asset Management Company Ltd",
+"time": "2026-12-10 09:21"
 },
 "VAML": {
 "chg": 1.11,
