@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 1,
-"close": 137.36,
+"chg": 1.32,
+"close": 137.8,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,10 +312,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 1.83,
-"close": 34.59,
+"chg": 2.59,
+"close": 34.85,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -354,10 +354,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 1.2,
-"close": 579,
+"chg": 1.35,
+"close": 579.9,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -756,10 +756,10 @@
 "time": "2026-12-09 09:36"
 },
 "INDIANB": {
-"chg": 0.76,
-"close": 935.95,
+"chg": 0.83,
+"close": 936.6,
 "name": "Indian Bank Ltd",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "INDIGO": {
 "chg": 1.7,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 11:51"
 },
 "INDUSINDBK": {
-"chg": 3.87,
-"close": 973.8,
+"chg": 0.47,
+"close": 982.6,
 "name": "Indusind Bank Limited",
-"time": "2026-12-09 09:51"
+"time": "2026-12-10 11:16"
 },
 "INFY": {
 "chg": 2.69,
@@ -792,10 +792,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 0.95,
-"close": 30.94,
+"chg": 2.12,
+"close": 31.3,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "IOC": {
 "chg": 0.17,
@@ -816,10 +816,10 @@
 "time": "2026-12-08 11:46"
 },
 "ITCHOTELS": {
-"chg": 3.15,
-"close": 205.91,
+"chg": 3.46,
+"close": 206.53,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "ITI": {
 "chg": 1.05,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 1.57,
-"close": 2096,
+"chg": 2.42,
+"close": 2113.7,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "NHPC": {
 "chg": 0,
@@ -1236,10 +1236,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.51,
-"close": 838.3,
+"chg": 2.29,
+"close": 836.5,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-10 09:36"
 },
 "TATACHEM": {
-"chg": 2.47,
-"close": 711,
+"chg": 2.38,
+"close": 717.6,
 "name": "Tata Chemicals Limited",
-"time": "2026-12-08 10:11"
+"time": "2026-12-10 11:16"
 },
 "TATACOMM": {
 "chg": 0.67,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 4.72,
-"close": 501,
+"chg": 4.44,
+"close": 499.65,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-10 11:06"
+"time": "2026-12-10 11:16"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1416,10 +1416,10 @@
 "time": "2026-12-10 10:41"
 },
 "TRIDENT": {
-"chg": 13.02,
-"close": 28.55,
+"chg": 11.56,
+"close": 28.18,
 "name": "Trident Limited",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:16"
 },
 "UBL": {
 "chg": 1.21,
