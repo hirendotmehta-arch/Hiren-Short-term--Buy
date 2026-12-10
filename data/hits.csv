@@ -3888,10 +3888,8 @@ candle,symbol,sector,cap
 2026-12-10 09:15,ENRIN,Industrials,Largecap
 2026-12-10 09:15,GRAPHITE,Industrials,Midcap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
-2026-12-10 09:15,GVT&D,Industrials,Largecap
 2026-12-10 09:15,IEX,Financials,Midcap
 2026-12-10 09:15,ITCHOTELS,Services,Largecap
-2026-12-10 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 09:15,OLAELEC,Auto,Midcap
 2026-12-10 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
@@ -3919,7 +3917,6 @@ candle,symbol,sector,cap
 2026-12-10 09:30,VTL,Textiles,Midcap
 2026-12-10 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:45,BDL,Aerospace & Defence,Largecap
-2026-12-10 09:45,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 09:45,MOTHERSON,Auto,Largecap
 2026-12-10 09:45,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:45,PIDILITIND,Chemicals,Largecap
@@ -3930,7 +3927,6 @@ candle,symbol,sector,cap
 2026-12-10 10:00,BIOCON,Healthcare,Largecap
 2026-12-10 10:00,CRAFTSMAN,Auto,Largecap
 2026-12-10 10:00,GODREJIND,Chemicals,Largecap
-2026-12-10 10:00,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:00,NH,Healthcare,Largecap
 2026-12-10 10:00,PHOENIXLTD,Realty,Largecap
 2026-12-10 10:00,PIDILITIND,Chemicals,Largecap
@@ -3940,7 +3936,6 @@ candle,symbol,sector,cap
 2026-12-10 10:15,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:15,BIOCON,Healthcare,Largecap
 2026-12-10 10:15,GODREJIND,Chemicals,Largecap
-2026-12-10 10:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:15,NH,Healthcare,Largecap
 2026-12-10 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:15,TENNIND,Auto,Midcap
@@ -3967,14 +3962,9 @@ candle,symbol,sector,cap
 2026-12-10 11:00,IOB,Bank,Largecap
 2026-12-10 11:00,NH,Healthcare,Largecap
 2026-12-10 11:00,PNB,Bank,Largecap
-2026-12-10 11:00,TATACHEM,Chemicals,Midcap
 2026-12-10 11:00,TRIDENT,Textiles,Midcap
+2026-12-10 11:15,BIOCON,Healthcare,Largecap
 2026-12-10 11:15,CANBK,Bank,Largecap
 2026-12-10 11:15,CENTRALBK,Bank,Largecap
-2026-12-10 11:15,INDIANB,Bank,Largecap
 2026-12-10 11:15,INDUSINDBK,Bank,Largecap
 2026-12-10 11:15,IOB,Bank,Largecap
-2026-12-10 11:15,MAHABANK,Bank,Largecap
-2026-12-10 11:15,PNB,Bank,Largecap
-2026-12-10 11:15,TATACHEM,Chemicals,Midcap
-2026-12-10 11:15,YESBANK,Bank,Largecap
