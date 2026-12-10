@@ -3898,6 +3898,7 @@ candle,symbol,sector,cap
 2026-12-10 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-10 09:15,SIGNATURE,Realty,Midcap
 2026-12-10 09:15,TENNIND,Auto,Midcap
 2026-12-10 09:15,TRIDENT,Textiles,Midcap
 2026-12-10 09:15,VTL,Textiles,Midcap
@@ -3915,6 +3916,7 @@ candle,symbol,sector,cap
 2026-12-10 09:30,PETRONET,Energy,Largecap
 2026-12-10 09:30,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:30,PIDILITIND,Chemicals,Largecap
+2026-12-10 09:30,RADICO,FMCG,Largecap
 2026-12-10 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:30,TENNIND,Auto,Midcap
 2026-12-10 09:30,VTL,Textiles,Midcap
@@ -3925,6 +3927,19 @@ candle,symbol,sector,cap
 2026-12-10 09:45,MOTHERSON,Auto,Largecap
 2026-12-10 09:45,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:45,PIDILITIND,Chemicals,Largecap
+2026-12-10 09:45,RADICO,FMCG,Largecap
 2026-12-10 09:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:45,TENNIND,Auto,Midcap
 2026-12-10 09:45,VTL,Textiles,Midcap
+2026-12-10 10:00,APOLLOTYRE,Auto,Largecap
+2026-12-10 10:00,AZAD,Aerospace & Defence,Midcap
+2026-12-10 10:00,BIOCON,Healthcare,Largecap
+2026-12-10 10:00,CIEINDIA,"Castings, Forgings & Fasteners",Midcap
+2026-12-10 10:00,KPRMILL,Readymade Garments/Apparels,Largecap
+2026-12-10 10:00,PHOENIXLTD,Realty,Largecap
+2026-12-10 10:00,PIDILITIND,Chemicals,Largecap
+2026-12-10 10:00,RADICO,FMCG,Largecap
+2026-12-10 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-10 10:00,SIGNATURE,Realty,Midcap
+2026-12-10 10:00,TENNIND,Auto,Midcap
+2026-12-10 10:00,VTL,Textiles,Midcap
