@@ -237,7 +237,7 @@
 "chg": 2.97,
 "close": 406.15,
 "name": "Biocon Limited",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 11:56"
 },
 "BLS": {
 "chg": 0.8,
@@ -312,16 +312,16 @@
 "time": "2026-12-09 10:21"
 },
 "CEATLTD": {
-"chg": 1.79,
-"close": 3580.4,
+"chg": 1.71,
+"close": 3577.6,
 "name": "Ceat Limited",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 11:56"
 },
 "CENTRALBK": {
-"chg": 5,
-"close": 35.67,
+"chg": 4.89,
+"close": 35.63,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 11:56"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 3.78,
-"close": 31.81,
+"chg": 3.92,
+"close": 31.85,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 11:56"
 },
 "IOC": {
 "chg": 0.17,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:56"
 },
 "LTFOODS": {
-"chg": 1.19,
-"close": 413.25,
+"chg": 1.37,
+"close": 414,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 11:56"
 },
 "LTM": {
 "chg": 1.22,
@@ -1440,16 +1440,16 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 3.27,
-"close": 24.65,
+"chg": 2.43,
+"close": 24.45,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:56"
 },
 "UNIONBANK": {
-"chg": 2.32,
-"close": 215.9,
+"chg": 2.07,
+"close": 215.36,
 "name": "Union Bank Of India Ltd",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 11:56"
 },
 "UNITDSPR": {
 "chg": 0.61,
