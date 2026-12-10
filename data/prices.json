@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 1.85,
-"close": 437.8,
+"chg": 1.88,
+"close": 437.95,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -234,10 +234,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.1,
-"close": 402.75,
+"chg": 2.41,
+"close": 403.95,
 "name": "Biocon Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "BLS": {
 "chg": 0.8,
@@ -606,10 +606,10 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 1.77,
-"close": 1090.8,
+"chg": 2.26,
+"close": 1096,
 "name": "Godrej Industries Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "GPIL": {
 "chg": 1.23,
@@ -882,10 +882,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 2.21,
-"close": 1260.9,
+"chg": 2.12,
+"close": 1259.7,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "LALPATHLAB": {
 "chg": 2.46,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 0.67,
-"close": 2077.5,
+"chg": 0.92,
+"close": 2082.6,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "NHPC": {
 "chg": 0,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 1.31,
-"close": 2287.3,
+"chg": 1.22,
+"close": 2285.2,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "PIDILITIND": {
 "chg": 3.53,
@@ -1218,16 +1218,16 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.12,
-"close": 835.15,
+"chg": 2.02,
+"close": 834.35,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "RUBICON": {
-"chg": 1.41,
-"close": 2005.7,
+"chg": 1.45,
+"close": 2006.5,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1380,10 +1380,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 2.41,
-"close": 489.95,
+"chg": 2.51,
+"close": 490.4,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:26"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1470,10 +1470,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 1.88,
-"close": 538,
+"chg": 1.98,
+"close": 538.5,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 10:21"
+"time": "2026-12-10 10:26"
 },
 "WAAREEENER": {
 "chg": 4.45,
