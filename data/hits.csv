@@ -3885,6 +3885,7 @@ candle,symbol,sector,cap
 2026-12-10 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-10 09:15,ELECON,Industrials,Midcap
 2026-12-10 09:15,ELGIEQUIP,Industrials,Midcap
+2026-12-10 09:15,ENDURANCE,Auto,Largecap
 2026-12-10 09:15,ENRIN,Industrials,Largecap
 2026-12-10 09:15,GRAPHITE,Industrials,Midcap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
@@ -3949,7 +3950,6 @@ candle,symbol,sector,cap
 2026-12-10 10:15,VTL,Textiles,Midcap
 2026-12-10 10:30,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:30,BIOCON,Healthcare,Largecap
-2026-12-10 10:30,EIHOTEL,Services,Largecap
 2026-12-10 10:30,NH,Healthcare,Largecap
 2026-12-10 10:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:30,TENNIND,Auto,Midcap
@@ -3958,8 +3958,19 @@ candle,symbol,sector,cap
 2026-12-10 10:45,BIOCON,Healthcare,Largecap
 2026-12-10 10:45,CANBK,Bank,Largecap
 2026-12-10 10:45,COHANCE,Healthcare,Largecap
-2026-12-10 10:45,EIHOTEL,Services,Largecap
+2026-12-10 10:45,INDIANB,Bank,Largecap
 2026-12-10 10:45,NH,Healthcare,Largecap
 2026-12-10 10:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:45,TENNIND,Auto,Midcap
 2026-12-10 10:45,TRIDENT,Textiles,Midcap
+2026-12-10 11:00,CANBK,Bank,Largecap
+2026-12-10 11:00,CENTRALBK,Bank,Largecap
+2026-12-10 11:00,COHANCE,Healthcare,Largecap
+2026-12-10 11:00,INDIANB,Bank,Largecap
+2026-12-10 11:00,IOB,Bank,Largecap
+2026-12-10 11:00,ITCHOTELS,Services,Largecap
+2026-12-10 11:00,NH,Healthcare,Largecap
+2026-12-10 11:00,PNB,Bank,Largecap
+2026-12-10 11:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-10 11:00,TRIDENT,Textiles,Midcap
+2026-12-10 11:00,VTL,Textiles,Midcap
