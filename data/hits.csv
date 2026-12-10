@@ -3885,11 +3885,9 @@ candle,symbol,sector,cap
 2026-12-10 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-10 09:15,ELECON,Industrials,Midcap
 2026-12-10 09:15,ELGIEQUIP,Industrials,Midcap
-2026-12-10 09:15,ENDURANCE,Auto,Largecap
 2026-12-10 09:15,ENRIN,Industrials,Largecap
 2026-12-10 09:15,GRAPHITE,Industrials,Midcap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
-2026-12-10 09:15,GRSE,Aerospace & Defence,Largecap
 2026-12-10 09:15,GVT&D,Industrials,Largecap
 2026-12-10 09:15,IEX,Financials,Midcap
 2026-12-10 09:15,ITCHOTELS,Services,Largecap
@@ -3899,7 +3897,6 @@ candle,symbol,sector,cap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:15,RAINBOW,Healthcare,Midcap
 2026-12-10 09:15,SIGNATURE,Realty,Midcap
-2026-12-10 09:15,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-10 09:15,TENNIND,Auto,Midcap
 2026-12-10 09:15,TRIDENT,Textiles,Midcap
 2026-12-10 09:15,VTL,Textiles,Midcap
@@ -3910,26 +3907,19 @@ candle,symbol,sector,cap
 2026-12-10 09:30,ELECON,Industrials,Midcap
 2026-12-10 09:30,ELGIEQUIP,Industrials,Midcap
 2026-12-10 09:30,ENRIN,Industrials,Largecap
-2026-12-10 09:30,GRSE,Aerospace & Defence,Largecap
 2026-12-10 09:30,IEX,Financials,Midcap
 2026-12-10 09:30,ITCHOTELS,Services,Largecap
 2026-12-10 09:30,OLAELEC,Auto,Midcap
 2026-12-10 09:30,PETRONET,Energy,Largecap
 2026-12-10 09:30,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:30,PIDILITIND,Chemicals,Largecap
-2026-12-10 09:30,SOLARINDS,Aerospace & Defence,Largecap
+2026-12-10 09:30,RADICO,FMCG,Largecap
 2026-12-10 09:30,TENNIND,Auto,Midcap
 2026-12-10 09:30,VTL,Textiles,Midcap
+2026-12-10 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:45,BDL,Aerospace & Defence,Largecap
-2026-12-10 09:45,CRAFTSMAN,Auto,Largecap
-2026-12-10 09:45,ELGIEQUIP,Industrials,Midcap
-2026-12-10 09:45,ENRIN,Industrials,Largecap
-2026-12-10 09:45,ITCHOTELS,Services,Largecap
-2026-12-10 09:45,OLAELEC,Auto,Midcap
-2026-12-10 09:45,PETRONET,Energy,Largecap
 2026-12-10 09:45,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:45,PIDILITIND,Chemicals,Largecap
+2026-12-10 09:45,RADICO,FMCG,Largecap
 2026-12-10 09:45,SIGNATURE,Realty,Midcap
-2026-12-10 09:45,SOLARINDS,Aerospace & Defence,Largecap
-2026-12-10 09:45,TENNIND,Auto,Midcap
 2026-12-10 09:45,VTL,Textiles,Midcap
