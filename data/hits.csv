@@ -3929,6 +3929,7 @@ candle,symbol,sector,cap
 2026-12-10 10:00,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:00,BIOCON,Healthcare,Largecap
 2026-12-10 10:00,CRAFTSMAN,Auto,Largecap
+2026-12-10 10:00,GODREJIND,Chemicals,Largecap
 2026-12-10 10:00,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:00,NH,Healthcare,Largecap
 2026-12-10 10:00,PHOENIXLTD,Realty,Largecap
@@ -3938,6 +3939,7 @@ candle,symbol,sector,cap
 2026-12-10 10:00,VTL,Textiles,Midcap
 2026-12-10 10:15,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:15,BIOCON,Healthcare,Largecap
+2026-12-10 10:15,GODREJIND,Chemicals,Largecap
 2026-12-10 10:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:15,NH,Healthcare,Largecap
 2026-12-10 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -3994,7 +3996,6 @@ candle,symbol,sector,cap
 2026-12-10 11:45,IOB,Bank,Largecap
 2026-12-10 11:45,LTFOODS,FMCG,Midcap
 2026-12-10 11:45,NH,Healthcare,Largecap
-2026-12-10 11:45,SAILIFE,Healthcare,Largecap
 2026-12-10 11:45,UCOBANK,Bank,Largecap
 2026-12-10 11:45,UNIONBANK,Bank,Largecap
 2026-12-10 12:00,CANBK,Bank,Largecap
@@ -4004,7 +4005,6 @@ candle,symbol,sector,cap
 2026-12-10 12:00,IOB,Bank,Largecap
 2026-12-10 12:00,LTFOODS,FMCG,Midcap
 2026-12-10 12:00,NH,Healthcare,Largecap
-2026-12-10 12:00,SAILIFE,Healthcare,Largecap
 2026-12-10 12:00,UCOBANK,Bank,Largecap
 2026-12-10 12:00,UNIONBANK,Bank,Largecap
 2026-12-10 12:15,CEATLTD,Auto,Midcap
@@ -4012,12 +4012,10 @@ candle,symbol,sector,cap
 2026-12-10 12:15,IOB,Bank,Largecap
 2026-12-10 12:15,LTFOODS,FMCG,Midcap
 2026-12-10 12:15,NH,Healthcare,Largecap
-2026-12-10 12:15,SAILIFE,Healthcare,Largecap
 2026-12-10 12:15,UCOBANK,Bank,Largecap
 2026-12-10 12:30,CEATLTD,Auto,Midcap
 2026-12-10 12:30,CENTRALBK,Bank,Largecap
 2026-12-10 12:30,IOB,Bank,Largecap
 2026-12-10 12:30,LTFOODS,FMCG,Midcap
-2026-12-10 12:30,SAILIFE,Healthcare,Largecap
 2026-12-10 12:30,UCOBANK,Bank,Largecap
 2026-12-10 12:30,WELSPUNLIV,Textiles,Largecap
