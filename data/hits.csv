@@ -3910,6 +3910,7 @@ candle,symbol,sector,cap
 2026-12-10 09:30,IEX,Financials,Midcap
 2026-12-10 09:30,ITCHOTELS,Services,Largecap
 2026-12-10 09:30,OLAELEC,Auto,Midcap
+2026-12-10 09:30,PETRONET,Energy,Largecap
 2026-12-10 09:30,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:30,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -4009,8 +4010,6 @@ candle,symbol,sector,cap
 2026-12-10 12:45,IOB,Bank,Largecap
 2026-12-10 12:45,LTFOODS,FMCG,Midcap
 2026-12-10 12:45,UCOBANK,Bank,Largecap
-2026-12-10 13:00,LTFOODS,FMCG,Midcap
 2026-12-10 13:00,UCOBANK,Bank,Largecap
-2026-12-10 13:30,SIGNATURE,Realty,Midcap
 2026-12-10 13:45,BLS,I.T,Midcap
-2026-12-10 13:45,SIGNATURE,Realty,Midcap
+2026-12-10 13:45,FACT,Chemicals,Largecap
