@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 1.98,
-"close": 138.69,
+"chg": 2.04,
+"close": 138.77,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:46"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,16 +312,16 @@
 "time": "2026-12-09 10:21"
 },
 "CEATLTD": {
-"chg": 2.16,
-"close": 3593.3,
+"chg": 1.82,
+"close": 3581.3,
 "name": "Ceat Limited",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:46"
 },
 "CENTRALBK": {
-"chg": 5.95,
-"close": 35.99,
+"chg": 5.18,
+"close": 35.73,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:46"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 5.35,
-"close": 32.29,
+"chg": 4.27,
+"close": 31.96,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:46"
 },
 "IOC": {
 "chg": 0.17,
@@ -941,6 +941,12 @@
 "name": "Larsen & Toubro Limited",
 "time": "2026-12-09 09:56"
 },
+"LTFOODS": {
+"chg": 1.19,
+"close": 413.25,
+"name": "L T Foods Ltd",
+"time": "2026-12-10 11:46"
+},
 "LTM": {
 "chg": 1.22,
 "close": 4602.4,
@@ -954,10 +960,10 @@
 "time": "2026-12-08 14:06"
 },
 "MAHABANK": {
-"chg": 1.21,
-"close": 106.98,
+"chg": 1.14,
+"close": 106.9,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:46"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -1152,10 +1158,10 @@
 "time": "2026-12-07 09:36"
 },
 "PNB": {
-"chg": 0.55,
-"close": 154.36,
+"chg": 0.81,
+"close": 154.77,
 "name": "Punjab National Bank Ltd",
-"time": "2026-12-10 11:26"
+"time": "2026-12-10 11:46"
 },
 "PNBHOUSING": {
 "chg": 4.77,
@@ -1440,10 +1446,10 @@
 "time": "2026-12-10 11:41"
 },
 "UNIONBANK": {
-"chg": 2.25,
-"close": 215.75,
+"chg": 2.46,
+"close": 216.18,
 "name": "Union Bank Of India Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 11:46"
 },
 "UNITDSPR": {
 "chg": 0.61,
