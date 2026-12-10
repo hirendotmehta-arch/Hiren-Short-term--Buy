@@ -306,10 +306,10 @@
 "time": "2026-12-08 10:46"
 },
 "CDSL": {
-"chg": 1.1,
-"close": 1448.8,
+"chg": 1.01,
+"close": 1447.5,
 "name": "Central Depository Services Ltd",
-"time": "2026-12-10 13:01"
+"time": "2026-12-10 13:21"
 },
 "CEATLTD": {
 "chg": 1.67,
@@ -318,10 +318,10 @@
 "time": "2026-12-10 12:51"
 },
 "CENTRALBK": {
-"chg": 6.39,
-"close": 36.14,
+"chg": 6.56,
+"close": 36.2,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 13:16"
+"time": "2026-12-10 13:21"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 4.06,
-"close": 24.84,
+"chg": 4.15,
+"close": 24.86,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 13:11"
+"time": "2026-12-10 13:21"
 },
 "UNIONBANK": {
 "chg": 2.16,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 2.53,
-"close": 541.4,
+"chg": 3,
+"close": 543.9,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 13:21"
 },
 "WAAREEENER": {
 "chg": 4.45,
