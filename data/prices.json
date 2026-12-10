@@ -1434,10 +1434,10 @@
 "time": "2026-12-10 11:21"
 },
 "UBL": {
-"chg": 2.39,
-"close": 1303.9,
+"chg": 2.59,
+"close": 1306.5,
 "name": "United Breweries Limited",
-"time": "2026-12-10 14:46"
+"time": "2026-12-10 14:51"
 },
 "UCOBANK": {
 "chg": 4.15,
@@ -1560,9 +1560,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 1.43,
-"close": 1247.6,
+"chg": 1.51,
+"close": 1248.6,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-10 09:36"
+"time": "2026-12-10 14:51"
 }
 }
