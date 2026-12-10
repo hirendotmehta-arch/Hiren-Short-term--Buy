@@ -234,10 +234,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.7,
-"close": 405.1,
+"chg": 2.78,
+"close": 405.4,
 "name": "Biocon Limited",
-"time": "2026-12-10 10:51"
+"time": "2026-12-10 11:06"
 },
 "BLS": {
 "chg": 0.8,
@@ -354,10 +354,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 0.54,
-"close": 575.25,
+"chg": 1.01,
+"close": 577.9,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-10 11:01"
+"time": "2026-12-10 11:06"
 },
 "COROMANDEL": {
 "chg": 1.22,
@@ -743,6 +743,12 @@
 "name": "International Gemmological Institute (India) Ltd",
 "time": "2026-12-04 09:21"
 },
+"IGL": {
+"chg": 0.47,
+"close": 151.03,
+"name": "Indraprastha Gas Limited",
+"time": "2026-12-10 11:06"
+},
 "INDHOTEL": {
 "chg": 3.02,
 "close": 931.85,
@@ -1062,10 +1068,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 1.63,
-"close": 2097.3,
+"chg": 1.57,
+"close": 2096,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 11:01"
+"time": "2026-12-10 11:06"
 },
 "NHPC": {
 "chg": 0,
@@ -1224,10 +1230,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.35,
-"close": 837.05,
+"chg": 2.36,
+"close": 837.1,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-10 11:01"
+"time": "2026-12-10 11:06"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1386,10 +1392,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 4.1,
-"close": 498,
+"chg": 4.72,
+"close": 501,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-10 11:01"
+"time": "2026-12-10 11:06"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1404,10 +1410,10 @@
 "time": "2026-12-10 10:41"
 },
 "TRIDENT": {
-"chg": 11.05,
-"close": 28.05,
+"chg": 11.52,
+"close": 28.17,
 "name": "Trident Limited",
-"time": "2026-12-10 11:01"
+"time": "2026-12-10 11:06"
 },
 "UBL": {
 "chg": 1.21,
