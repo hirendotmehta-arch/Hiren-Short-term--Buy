@@ -3888,7 +3888,6 @@ candle,symbol,sector,cap
 2026-12-10 09:15,ENDURANCE,Auto,Largecap
 2026-12-10 09:15,ENRIN,Industrials,Largecap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
-2026-12-10 09:15,GVT&D,Industrials,Largecap
 2026-12-10 09:15,IEX,Financials,Midcap
 2026-12-10 09:15,ITCHOTELS,Services,Largecap
 2026-12-10 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
@@ -3952,6 +3951,7 @@ candle,symbol,sector,cap
 2026-12-10 10:45,BIOCON,Healthcare,Largecap
 2026-12-10 10:45,CANBK,Bank,Largecap
 2026-12-10 10:45,CEATLTD,Auto,Midcap
+2026-12-10 10:45,COHANCE,Healthcare,Largecap
 2026-12-10 10:45,INDIANB,Bank,Largecap
 2026-12-10 10:45,NH,Healthcare,Largecap
 2026-12-10 10:45,TENNIND,Auto,Midcap
@@ -3959,6 +3959,7 @@ candle,symbol,sector,cap
 2026-12-10 10:45,UNIONBANK,Bank,Largecap
 2026-12-10 11:00,CANBK,Bank,Largecap
 2026-12-10 11:00,CENTRALBK,Bank,Largecap
+2026-12-10 11:00,COHANCE,Healthcare,Largecap
 2026-12-10 11:00,INDIANB,Bank,Largecap
 2026-12-10 11:00,IOB,Bank,Largecap
 2026-12-10 11:00,NH,Healthcare,Largecap
@@ -4015,4 +4016,7 @@ candle,symbol,sector,cap
 2026-12-10 13:45,UBL,FMCG,Largecap
 2026-12-10 14:00,FACT,Chemicals,Largecap
 2026-12-10 14:00,UBL,FMCG,Largecap
+2026-12-10 14:15,KFINTECH,Financials,Midcap
 2026-12-10 14:15,UBL,FMCG,Largecap
+2026-12-10 14:30,KFINTECH,Financials,Midcap
+2026-12-10 14:30,UBL,FMCG,Largecap

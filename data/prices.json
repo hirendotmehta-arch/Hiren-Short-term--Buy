@@ -882,10 +882,10 @@
 "time": "2026-12-10 09:36"
 },
 "KFINTECH": {
-"chg": 1.89,
-"close": 997.5,
+"chg": 0.92,
+"close": 985,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-09 09:46"
+"time": "2026-12-10 14:46"
 },
 "KIMS": {
 "chg": 3.53,
@@ -1434,10 +1434,10 @@
 "time": "2026-12-10 11:21"
 },
 "UBL": {
-"chg": 2.19,
-"close": 1301.4,
+"chg": 2.39,
+"close": 1303.9,
 "name": "United Breweries Limited",
-"time": "2026-12-10 14:31"
+"time": "2026-12-10 14:46"
 },
 "UCOBANK": {
 "chg": 4.15,
