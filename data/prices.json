@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 2.17,
-"close": 138.95,
+"chg": 2.15,
+"close": 138.93,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,16 +312,16 @@
 "time": "2026-12-09 10:21"
 },
 "CEATLTD": {
-"chg": 1.71,
-"close": 3577.6,
+"chg": 1.66,
+"close": 3575.8,
 "name": "Ceat Limited",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:21"
 },
 "CENTRALBK": {
-"chg": 6.51,
-"close": 36.18,
+"chg": 6.36,
+"close": 36.13,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -366,10 +366,10 @@
 "time": "2026-12-10 11:21"
 },
 "COROMANDEL": {
-"chg": 1.22,
-"close": 2009.5,
+"chg": 1.42,
+"close": 2013.8,
 "name": "Coromandel International Limited",
-"time": "2026-12-08 10:01"
+"time": "2026-12-10 12:21"
 },
 "CPPLUS": {
 "chg": 1.78,
@@ -762,10 +762,10 @@
 "time": "2026-12-09 09:36"
 },
 "INDIANB": {
-"chg": 1.59,
-"close": 943.6,
+"chg": 1.47,
+"close": 942.55,
 "name": "Indian Bank Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "INDIGO": {
 "chg": 1.7,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 4.86,
-"close": 32.14,
+"chg": 4.76,
+"close": 32.11,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "IOC": {
 "chg": 0.17,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:56"
 },
 "LTFOODS": {
-"chg": 1.31,
-"close": 413.75,
+"chg": 1.25,
+"close": 413.5,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "LTM": {
 "chg": 1.22,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 2.2,
-"close": 2109,
+"chg": 2.18,
+"close": 2108.6,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "NHPC": {
 "chg": 0,
@@ -1284,10 +1284,10 @@
 "time": "2026-12-09 12:16"
 },
 "SBIN": {
-"chg": 0.77,
-"close": 1141.2,
+"chg": 0.79,
+"close": 1141.5,
 "name": "State Bank Of India Ltd",
-"time": "2026-12-10 11:41"
+"time": "2026-12-10 12:21"
 },
 "SCHNEIDER": {
 "chg": 4.04,
@@ -1440,16 +1440,16 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 3.52,
-"close": 24.71,
+"chg": 4.15,
+"close": 24.86,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "UNIONBANK": {
-"chg": 2.31,
-"close": 215.87,
+"chg": 2.21,
+"close": 215.67,
 "name": "Union Bank Of India Ltd",
-"time": "2026-12-10 12:16"
+"time": "2026-12-10 12:21"
 },
 "UNITDSPR": {
 "chg": 0.61,
