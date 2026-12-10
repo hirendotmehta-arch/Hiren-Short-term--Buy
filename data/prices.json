@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 1.36,
-"close": 435.7,
+"chg": 1.85,
+"close": 437.8,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -234,10 +234,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.38,
-"close": 403.85,
+"chg": 2.1,
+"close": 402.75,
 "name": "Biocon Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "BLS": {
 "chg": 0.8,
@@ -324,10 +324,10 @@
 "time": "2026-12-10 09:36"
 },
 "CIEINDIA": {
-"chg": 0.58,
-"close": 398.75,
+"chg": 0.39,
+"close": 398,
 "name": "CIE Automotive India Ltd",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "CIPLA": {
 "chg": 1.89,
@@ -372,10 +372,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 1.62,
-"close": 12757,
+"chg": 1.87,
+"close": 12789,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-10 09:56"
+"time": "2026-12-10 10:21"
 },
 "CUPID": {
 "chg": 5.69,
@@ -606,10 +606,10 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 6.53,
-"close": 1092.3,
+"chg": 1.77,
+"close": 1090.8,
 "name": "Godrej Industries Limited",
-"time": "2026-12-09 11:41"
+"time": "2026-12-10 10:21"
 },
 "GPIL": {
 "chg": 1.23,
@@ -885,7 +885,7 @@
 "chg": 2.21,
 "close": 1260.9,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "LALPATHLAB": {
 "chg": 2.46,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 0.79,
-"close": 2080,
+"chg": 0.67,
+"close": 2077.5,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 09:46"
+"time": "2026-12-10 10:21"
 },
 "NHPC": {
 "chg": 0,
@@ -1110,16 +1110,16 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 1.36,
-"close": 2288.5,
+"chg": 1.31,
+"close": 2287.3,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "PIDILITIND": {
-"chg": 2.93,
-"close": 1605.7,
+"chg": 3.53,
+"close": 1615,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1218,10 +1218,16 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.24,
-"close": 836.15,
+"chg": 2.12,
+"close": 835.15,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
+},
+"RUBICON": {
+"chg": 1.41,
+"close": 2005.7,
+"name": "Rubicon Research Ltd",
+"time": "2026-12-10 10:21"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1272,10 +1278,10 @@
 "time": "2026-12-10 09:41"
 },
 "SIGNATURE": {
-"chg": 2.66,
-"close": 915.6,
+"chg": 2.86,
+"close": 917.4,
 "name": "SignatureGlobal India Ltd",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "SOLARINDS": {
 "chg": 2.43,
@@ -1464,10 +1470,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 2.24,
-"close": 539.9,
+"chg": 1.88,
+"close": 538,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 10:16"
+"time": "2026-12-10 10:21"
 },
 "WAAREEENER": {
 "chg": 4.45,
