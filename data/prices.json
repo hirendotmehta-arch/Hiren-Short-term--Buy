@@ -234,10 +234,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.86,
-"close": 405.75,
+"chg": 2.8,
+"close": 405.5,
 "name": "Biocon Limited",
-"time": "2026-12-10 11:31"
+"time": "2026-12-10 11:36"
 },
 "BLS": {
 "chg": 0.8,
@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 1.42,
-"close": 137.93,
+"chg": 1.54,
+"close": 138.1,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 11:31"
+"time": "2026-12-10 11:36"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,10 +312,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 4.24,
-"close": 35.41,
+"chg": 3.03,
+"close": 35,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:31"
+"time": "2026-12-10 11:36"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 11:51"
 },
 "INDUSINDBK": {
-"chg": 0.35,
-"close": 981.4,
+"chg": 0.34,
+"close": 981.35,
 "name": "Indusind Bank Limited",
-"time": "2026-12-10 11:31"
+"time": "2026-12-10 11:36"
 },
 "INFY": {
 "chg": 2.69,
@@ -792,10 +792,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 3.85,
-"close": 31.83,
+"chg": 3.1,
+"close": 31.6,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:31"
+"time": "2026-12-10 11:36"
 },
 "IOC": {
 "chg": 0.17,
@@ -948,10 +948,10 @@
 "time": "2026-12-08 14:06"
 },
 "MAHABANK": {
-"chg": 1.2,
-"close": 106.97,
+"chg": 0.94,
+"close": 106.69,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-10 11:26"
+"time": "2026-12-10 11:36"
 },
 "MANKIND": {
 "chg": 1.29,
