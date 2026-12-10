@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 1.98,
-"close": 138.69,
+"chg": 2.17,
+"close": 138.95,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -318,10 +318,10 @@
 "time": "2026-12-10 12:11"
 },
 "CENTRALBK": {
-"chg": 5.62,
-"close": 35.88,
+"chg": 6.51,
+"close": 36.18,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -762,10 +762,10 @@
 "time": "2026-12-09 09:36"
 },
 "INDIANB": {
-"chg": 1.45,
-"close": 942.3,
+"chg": 1.59,
+"close": 943.6,
 "name": "Indian Bank Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "INDIGO": {
 "chg": 1.7,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 4.54,
-"close": 32.04,
+"chg": 4.86,
+"close": 32.14,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "IOC": {
 "chg": 0.17,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:56"
 },
 "LTFOODS": {
-"chg": 1.27,
-"close": 413.6,
+"chg": 1.31,
+"close": 413.75,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "LTM": {
 "chg": 1.22,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 2.08,
-"close": 2106.7,
+"chg": 2.2,
+"close": 2109,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "NHPC": {
 "chg": 0,
@@ -1440,16 +1440,16 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 2.68,
-"close": 24.51,
+"chg": 3.52,
+"close": 24.71,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "UNIONBANK": {
-"chg": 2.18,
-"close": 215.61,
+"chg": 2.31,
+"close": 215.87,
 "name": "Union Bank Of India Ltd",
-"time": "2026-12-10 12:11"
+"time": "2026-12-10 12:16"
 },
 "UNITDSPR": {
 "chg": 0.61,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 2.15,
-"close": 539.4,
+"chg": 2.53,
+"close": 541.4,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 12:16"
 },
 "WAAREEENER": {
 "chg": 4.45,
