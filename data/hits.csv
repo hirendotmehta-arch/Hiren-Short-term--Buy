@@ -3964,7 +3964,6 @@ candle,symbol,sector,cap
 2026-12-10 11:00,CENTRALBK,Bank,Largecap
 2026-12-10 11:00,COHANCE,Healthcare,Largecap
 2026-12-10 11:00,INDIANB,Bank,Largecap
-2026-12-10 11:00,INDUSINDBK,Bank,Largecap
 2026-12-10 11:00,IOB,Bank,Largecap
 2026-12-10 11:00,NH,Healthcare,Largecap
 2026-12-10 11:00,PNB,Bank,Largecap
@@ -3973,7 +3972,6 @@ candle,symbol,sector,cap
 2026-12-10 11:15,BIOCON,Healthcare,Largecap
 2026-12-10 11:15,CANBK,Bank,Largecap
 2026-12-10 11:15,CENTRALBK,Bank,Largecap
-2026-12-10 11:15,INDUSINDBK,Bank,Largecap
 2026-12-10 11:15,IOB,Bank,Largecap
 2026-12-10 11:15,UNIONBANK,Bank,Largecap
 2026-12-10 11:30,CANBK,Bank,Largecap
