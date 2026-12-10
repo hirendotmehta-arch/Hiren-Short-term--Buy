@@ -486,10 +486,10 @@
 "time": "2026-12-10 09:51"
 },
 "ELGIEQUIP": {
-"chg": 0.8,
-"close": 573.8,
+"chg": 0.94,
+"close": 574.6,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-10 09:56"
+"time": "2026-12-10 14:56"
 },
 "ENDURANCE": {
 "chg": 0.69,
@@ -1434,10 +1434,10 @@
 "time": "2026-12-10 11:21"
 },
 "UBL": {
-"chg": 2.59,
-"close": 1306.5,
+"chg": 2.92,
+"close": 1310.7,
 "name": "United Breweries Limited",
-"time": "2026-12-10 14:51"
+"time": "2026-12-10 14:56"
 },
 "UCOBANK": {
 "chg": 4.15,
@@ -1560,9 +1560,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 1.51,
-"close": 1248.6,
+"chg": 1.79,
+"close": 1252,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-10 14:51"
+"time": "2026-12-10 14:56"
 }
 }
