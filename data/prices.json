@@ -486,10 +486,10 @@
 "time": "2026-12-10 09:51"
 },
 "ELGIEQUIP": {
-"chg": 0.83,
-"close": 574,
+"chg": 0.87,
+"close": 574.2,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-10 15:36"
+"time": "2026-12-10 15:41"
 },
 "ENDURANCE": {
 "chg": 0.69,
@@ -1341,7 +1341,7 @@
 "chg": 4.39,
 "close": 4298,
 "name": "Sundaram Finance Limited",
-"time": "2026-12-10 15:36"
+"time": "2026-12-10 15:41"
 },
 "SUNPHARMA": {
 "chg": 1.01,
@@ -1569,6 +1569,6 @@
 "chg": 1.95,
 "close": 1254,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-10 15:36"
+"time": "2026-12-10 15:41"
 }
 }
