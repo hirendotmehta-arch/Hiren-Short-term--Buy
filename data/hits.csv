@@ -3883,7 +3883,6 @@ candle,symbol,sector,cap
 2026-12-10 09:15,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:15,ATHERENERG,Auto,Largecap
 2026-12-10 09:15,BDL,Aerospace & Defence,Largecap
-2026-12-10 09:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-10 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-10 09:15,ELECON,Industrials,Midcap
 2026-12-10 09:15,ELGIEQUIP,Industrials,Midcap
@@ -3895,38 +3894,29 @@ candle,symbol,sector,cap
 2026-12-10 09:15,GRSE,Aerospace & Defence,Largecap
 2026-12-10 09:15,GVT&D,Industrials,Largecap
 2026-12-10 09:15,IEX,Financials,Midcap
-2026-12-10 09:15,IRCON,Realty,Midcap
 2026-12-10 09:15,ITCHOTELS,Services,Largecap
 2026-12-10 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
-2026-12-10 09:15,LICI,Financials,Largecap
-2026-12-10 09:15,MINDACORP,Auto,Midcap
 2026-12-10 09:15,OLAELEC,Auto,Midcap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
-2026-12-10 09:15,PNB,Bank,Largecap
 2026-12-10 09:15,RAINBOW,Healthcare,Midcap
 2026-12-10 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:15,SIEMENS,Industrials,Largecap
-2026-12-10 09:15,SIGNATURE,Realty,Midcap
 2026-12-10 09:15,SOLARINDS,Aerospace & Defence,Largecap
+2026-12-10 09:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-10 09:15,TENNIND,Auto,Midcap
 2026-12-10 09:15,TRIDENT,Textiles,Midcap
 2026-12-10 09:15,VTL,Textiles,Midcap
-2026-12-10 09:15,ZYDUSLIFE,Healthcare,Largecap
+2026-12-10 09:30,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:30,ATHERENERG,Auto,Largecap
 2026-12-10 09:30,BDL,Aerospace & Defence,Largecap
 2026-12-10 09:30,BLS,I.T,Midcap
 2026-12-10 09:30,CRAFTSMAN,Auto,Largecap
-2026-12-10 09:30,DRREDDY,Healthcare,Largecap
 2026-12-10 09:30,ELECON,Industrials,Midcap
+2026-12-10 09:30,ELGIEQUIP,Industrials,Midcap
 2026-12-10 09:30,ENRIN,Industrials,Largecap
-2026-12-10 09:30,GRAPHITE,Industrials,Midcap
 2026-12-10 09:30,GRSE,Aerospace & Defence,Largecap
-2026-12-10 09:30,GVT&D,Industrials,Largecap
-2026-12-10 09:30,HINDPETRO,Energy,Largecap
-2026-12-10 09:30,IEX,Financials,Midcap
-2026-12-10 09:30,IRCON,Realty,Midcap
+2026-12-10 09:30,ITCHOTELS,Services,Largecap
 2026-12-10 09:30,KPRMILL,Readymade Garments/Apparels,Largecap
-2026-12-10 09:30,LICI,Financials,Largecap
 2026-12-10 09:30,NETWEB,I.T,Largecap
 2026-12-10 09:30,NH,Healthcare,Largecap
 2026-12-10 09:30,OLAELEC,Auto,Midcap
@@ -3934,7 +3924,6 @@ candle,symbol,sector,cap
 2026-12-10 09:30,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:30,RAINBOW,Healthcare,Midcap
 2026-12-10 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2026-12-10 09:30,SIEMENS,Industrials,Largecap
-2026-12-10 09:30,SIGNATURE,Realty,Midcap
 2026-12-10 09:30,SOLARINDS,Aerospace & Defence,Largecap
+2026-12-10 09:30,TENNIND,Auto,Midcap
 2026-12-10 09:30,VTL,Textiles,Midcap

@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 0.74,
-"close": 433.05,
+"chg": 0.85,
+"close": 433.5,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-10 09:36"
+"time": "2026-12-10 09:46"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -138,10 +138,10 @@
 "time": "2026-12-09 14:01"
 },
 "ATHERENERG": {
-"chg": 1.44,
-"close": 2034.9,
+"chg": 1.58,
+"close": 2037.7,
 "name": "Ather Energy Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "AUROPHARMA": {
 "chg": 1.05,
@@ -204,10 +204,10 @@
 "time": "2026-12-10 09:26"
 },
 "BDL": {
-"chg": 4.36,
-"close": 1176.5,
+"chg": 4.38,
+"close": 1176.8,
 "name": "Bharat Dynamics Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "BEL": {
 "chg": 2.23,
@@ -240,10 +240,10 @@
 "time": "2026-12-09 12:31"
 },
 "BLS": {
-"chg": 0.44,
-"close": 236.84,
+"chg": 0.8,
+"close": 237.68,
 "name": "Bls International Services Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -372,10 +372,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 1.95,
-"close": 12799,
+"chg": 1.73,
+"close": 12771,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "CUPID": {
 "chg": 5.69,
@@ -468,16 +468,16 @@
 "time": "2026-12-07 10:16"
 },
 "ELECON": {
-"chg": 3.56,
-"close": 462,
+"chg": 4.08,
+"close": 464.3,
 "name": "Elecon Engineering Company Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "ELGIEQUIP": {
-"chg": 0.95,
-"close": 574.65,
+"chg": 0.8,
+"close": 573.8,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-10 09:36"
+"time": "2026-12-10 09:46"
 },
 "ENDURANCE": {
 "chg": 0.69,
@@ -492,10 +492,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 2.04,
-"close": 3444,
+"chg": 1.85,
+"close": 3437.6,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -648,10 +648,10 @@
 "time": "2026-12-04 13:31"
 },
 "GRSE": {
-"chg": 1.56,
-"close": 2284,
+"chg": 1.44,
+"close": 2281.4,
 "name": "Garden Reach Shipbuilders & Engineers Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "GVT&D": {
 "chg": 2.52,
@@ -798,10 +798,10 @@
 "time": "2026-12-08 11:46"
 },
 "ITCHOTELS": {
-"chg": 1.86,
-"close": 203.35,
+"chg": 2.91,
+"close": 205.44,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-10 09:36"
+"time": "2026-12-10 09:46"
 },
 "ITI": {
 "chg": 1.05,
@@ -882,10 +882,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 1.6,
-"close": 1253.3,
+"chg": 1.54,
+"close": 1252.6,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "LALPATHLAB": {
 "chg": 2.46,
@@ -1044,10 +1044,10 @@
 "time": "2026-12-08 11:56"
 },
 "NETWEB": {
-"chg": 0.98,
-"close": 4496.7,
+"chg": 1.01,
+"close": 4497.9,
 "name": "Netweb Technologies India Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
 "chg": 3.64,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 0.8,
-"close": 2080.2,
+"chg": 0.79,
+"close": 2080,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "NHPC": {
 "chg": 0,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-08 11:26"
 },
 "OLAELEC": {
-"chg": 1.8,
-"close": 34.58,
+"chg": 1.94,
+"close": 34.63,
 "name": "Ola Electric Mobility Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "PATANJALI": {
 "chg": 2.4,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-09 13:16"
 },
 "PETRONET": {
-"chg": 1.53,
-"close": 351.95,
+"chg": 1.46,
+"close": 351.7,
 "name": "Petronet Lng Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "PGEL": {
 "chg": 2.44,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-09 09:51"
 },
 "PIDILITIND": {
-"chg": 3.09,
-"close": 1608.2,
+"chg": 2.9,
+"close": 1605.3,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 11:16"
 },
 "RAINBOW": {
-"chg": 2.77,
-"close": 1379.5,
+"chg": 2.06,
+"close": 1370,
 "name": "Rainbow Childrens Medicare Ltd",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "RBLBANK": {
 "chg": 3.96,
@@ -1212,10 +1212,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.35,
-"close": 837,
+"chg": 2.29,
+"close": 836.55,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-10 09:41"
 },
 "SOLARINDS": {
-"chg": 2.52,
-"close": 20710,
+"chg": 2.25,
+"close": 20655,
 "name": "Solar Industries India Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "SONACOMS": {
 "chg": 3.53,
@@ -1368,10 +1368,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 2.11,
-"close": 488.5,
+"chg": 2.32,
+"close": 489.5,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-10 09:36"
+"time": "2026-12-10 09:46"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1458,10 +1458,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 1.26,
-"close": 534.7,
+"chg": 1.41,
+"close": 535.5,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-10 09:46"
 },
 "WAAREEENER": {
 "chg": 4.45,
