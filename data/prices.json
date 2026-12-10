@@ -462,10 +462,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 0.35,
-"close": 8257.5,
+"chg": 0.4,
+"close": 8262,
 "name": "Eicher Motors Limited",
-"time": "2026-12-10 09:36"
+"time": "2026-12-10 15:01"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -486,10 +486,10 @@
 "time": "2026-12-10 09:51"
 },
 "ELGIEQUIP": {
-"chg": 0.94,
-"close": 574.6,
+"chg": 0.97,
+"close": 574.75,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-10 14:56"
+"time": "2026-12-10 15:01"
 },
 "ENDURANCE": {
 "chg": 0.69,
@@ -1560,9 +1560,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 1.79,
-"close": 1252,
+"chg": 1.58,
+"close": 1249.4,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-10 14:56"
+"time": "2026-12-10 15:01"
 }
 }
