@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 1.57,
-"close": 138.13,
+"chg": 1.65,
+"close": 138.25,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,10 +312,10 @@
 "time": "2026-12-09 10:21"
 },
 "CENTRALBK": {
-"chg": 3.33,
-"close": 35.1,
+"chg": 4.5,
+"close": 35.5,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -756,10 +756,10 @@
 "time": "2026-12-09 09:36"
 },
 "INDIANB": {
-"chg": 1.19,
-"close": 939.9,
+"chg": 1.31,
+"close": 941,
 "name": "Indian Bank Ltd",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "INDIGO": {
 "chg": 1.7,
@@ -768,10 +768,10 @@
 "time": "2026-12-08 11:51"
 },
 "INDUSINDBK": {
-"chg": 0.45,
-"close": 982.4,
+"chg": 0.58,
+"close": 983.65,
 "name": "Indusind Bank Limited",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "INFY": {
 "chg": 2.69,
@@ -792,10 +792,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 2.51,
-"close": 31.42,
+"chg": 4.44,
+"close": 32.01,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "IOC": {
 "chg": 0.17,
@@ -948,10 +948,10 @@
 "time": "2026-12-08 14:06"
 },
 "MAHABANK": {
-"chg": 6.15,
-"close": 106.28,
+"chg": 1.2,
+"close": 106.97,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-09 12:01"
+"time": "2026-12-10 11:26"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -1146,10 +1146,10 @@
 "time": "2026-12-07 09:36"
 },
 "PNB": {
-"chg": 0.5,
-"close": 154.29,
+"chg": 0.55,
+"close": 154.36,
 "name": "Punjab National Bank Ltd",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "PNBHOUSING": {
 "chg": 4.77,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-10 09:36"
 },
 "TATACHEM": {
-"chg": 2.7,
-"close": 719.9,
+"chg": 2.62,
+"close": 719.3,
 "name": "Tata Chemicals Limited",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 11:26"
 },
 "TATACOMM": {
 "chg": 0.67,
@@ -1524,10 +1524,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 4.12,
-"close": 18.46,
+"chg": 0.27,
+"close": 18.34,
 "name": "Yes Bank Limited",
-"time": "2026-12-09 11:31"
+"time": "2026-12-10 11:26"
 },
 "ZENSARTECH": {
 "chg": 3.88,
