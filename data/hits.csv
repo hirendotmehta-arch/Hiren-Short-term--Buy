@@ -2077,7 +2077,6 @@ candle,symbol,sector,cap
 2026-12-01 15:15,GRAVITA,Metals & Mining,Midcap
 2026-12-01 15:15,JKTYRE,Auto,Midcap
 2026-12-01 15:15,KAJARIACER,Building Materials,Midcap
-2026-12-01 15:15,MRF,Auto,Largecap
 2026-12-01 15:15,POONAWALLA,Financials,Smallcap
 2026-12-01 15:15,VEDPOWER,Power & Utilities,Midcap
 2026-12-02 09:15,AEGISVOPAK,Transportation,Largecap
@@ -3950,10 +3949,13 @@ candle,symbol,sector,cap
 2026-12-10 10:15,VTL,Textiles,Midcap
 2026-12-10 10:30,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:30,BIOCON,Healthcare,Largecap
-2026-12-10 10:30,EIHOTEL,Services,Largecap
 2026-12-10 10:30,GODREJIND,Chemicals,Largecap
-2026-12-10 10:30,NH,Healthcare,Largecap
 2026-12-10 10:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:30,TENNIND,Auto,Midcap
 2026-12-10 10:30,TRIDENT,Textiles,Midcap
 2026-12-10 10:30,VTL,Textiles,Midcap
+2026-12-10 10:45,APOLLOTYRE,Auto,Largecap
+2026-12-10 10:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-10 10:45,TENNIND,Auto,Midcap
+2026-12-10 10:45,TRIDENT,Textiles,Midcap
+2026-12-10 10:45,VTL,Textiles,Midcap
