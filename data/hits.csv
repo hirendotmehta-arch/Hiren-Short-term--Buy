@@ -3885,6 +3885,7 @@ candle,symbol,sector,cap
 2026-12-10 09:15,BDL,Aerospace & Defence,Largecap
 2026-12-10 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-10 09:15,ELECON,Industrials,Midcap
+2026-12-10 09:15,ELGIEQUIP,Industrials,Midcap
 2026-12-10 09:15,ENRIN,Industrials,Largecap
 2026-12-10 09:15,GRAPHITE,Industrials,Midcap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
@@ -3906,6 +3907,7 @@ candle,symbol,sector,cap
 2026-12-10 09:30,BDL,Aerospace & Defence,Largecap
 2026-12-10 09:30,BIOCON,Healthcare,Largecap
 2026-12-10 09:30,ELECON,Industrials,Midcap
+2026-12-10 09:30,ELGIEQUIP,Industrials,Midcap
 2026-12-10 09:30,ENRIN,Industrials,Largecap
 2026-12-10 09:30,IEX,Financials,Midcap
 2026-12-10 09:30,ITCHOTELS,Services,Largecap
@@ -3988,9 +3990,12 @@ candle,symbol,sector,cap
 2026-12-10 11:30,PNB,Bank,Largecap
 2026-12-10 11:30,UNIONBANK,Bank,Largecap
 2026-12-10 11:30,VTL,Textiles,Midcap
+2026-12-10 11:45,CANBK,Bank,Largecap
 2026-12-10 11:45,CEATLTD,Auto,Midcap
 2026-12-10 11:45,CENTRALBK,Bank,Largecap
+2026-12-10 11:45,INDIANB,Bank,Largecap
 2026-12-10 11:45,IOB,Bank,Largecap
 2026-12-10 11:45,LTFOODS,FMCG,Midcap
 2026-12-10 11:45,NH,Healthcare,Largecap
 2026-12-10 11:45,UCOBANK,Bank,Largecap
+2026-12-10 11:45,UNIONBANK,Bank,Largecap

@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 1.98,
-"close": 138.69,
+"chg": 1.88,
+"close": 138.56,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 11:51"
+"time": "2026-12-10 12:06"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,16 +312,16 @@
 "time": "2026-12-09 10:21"
 },
 "CEATLTD": {
-"chg": 1.71,
-"close": 3577.6,
+"chg": 1.64,
+"close": 3575.1,
 "name": "Ceat Limited",
-"time": "2026-12-10 11:56"
+"time": "2026-12-10 12:06"
 },
 "CENTRALBK": {
-"chg": 4.8,
-"close": 35.6,
+"chg": 5.09,
+"close": 35.7,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 12:01"
+"time": "2026-12-10 12:06"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -762,10 +762,10 @@
 "time": "2026-12-09 09:36"
 },
 "INDIANB": {
-"chg": 1.31,
-"close": 941,
+"chg": 1.28,
+"close": 940.75,
 "name": "Indian Bank Ltd",
-"time": "2026-12-10 11:26"
+"time": "2026-12-10 12:06"
 },
 "INDIGO": {
 "chg": 1.7,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 3.92,
-"close": 31.85,
+"chg": 3.65,
+"close": 31.77,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 12:01"
+"time": "2026-12-10 12:06"
 },
 "IOC": {
 "chg": 0.17,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:56"
 },
 "LTFOODS": {
-"chg": 1.25,
-"close": 413.5,
+"chg": 1.32,
+"close": 413.8,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 12:01"
+"time": "2026-12-10 12:06"
 },
 "LTM": {
 "chg": 1.22,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 2.04,
-"close": 2105.8,
+"chg": 2.01,
+"close": 2105.1,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 12:01"
+"time": "2026-12-10 12:06"
 },
 "NHPC": {
 "chg": 0,
@@ -1440,16 +1440,16 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 2.56,
-"close": 24.48,
+"chg": 2.43,
+"close": 24.45,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 12:01"
+"time": "2026-12-10 12:06"
 },
 "UNIONBANK": {
-"chg": 2.07,
-"close": 215.36,
+"chg": 2.16,
+"close": 215.56,
 "name": "Union Bank Of India Ltd",
-"time": "2026-12-10 11:56"
+"time": "2026-12-10 12:06"
 },
 "UNITDSPR": {
 "chg": 0.61,
