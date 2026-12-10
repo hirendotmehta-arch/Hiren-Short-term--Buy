@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 1.71,
-"close": 437.2,
+"chg": 1.72,
+"close": 437.25,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -138,10 +138,10 @@
 "time": "2026-12-09 14:01"
 },
 "ATHERENERG": {
-"chg": 1.88,
-"close": 2043.8,
+"chg": 1.83,
+"close": 2042.8,
 "name": "Ather Energy Ltd",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "AUROPHARMA": {
 "chg": 1.05,
@@ -234,10 +234,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.37,
-"close": 403.8,
+"chg": 2.8,
+"close": 405.5,
 "name": "Biocon Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "BLS": {
 "chg": 0.8,
@@ -606,10 +606,10 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 2.44,
-"close": 1098,
+"chg": 2.07,
+"close": 1094,
 "name": "Godrej Industries Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "GPIL": {
 "chg": 1.23,
@@ -882,10 +882,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 2.22,
-"close": 1261,
+"chg": 2.05,
+"close": 1258.9,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "LALPATHLAB": {
 "chg": 2.46,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 0.85,
-"close": 2081.2,
+"chg": 0.78,
+"close": 2079.7,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "NHPC": {
 "chg": 0,
@@ -1218,10 +1218,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.16,
-"close": 835.5,
+"chg": 2.43,
+"close": 837.7,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1380,10 +1380,10 @@
 "time": "2026-12-09 13:56"
 },
 "TENNIND": {
-"chg": 2.5,
-"close": 490.35,
+"chg": 2.79,
+"close": 491.75,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1392,16 +1392,16 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.18,
-"close": 5039,
+"chg": 0.22,
+"close": 5041,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "TRIDENT": {
-"chg": 8.27,
-"close": 27.35,
+"chg": 10.37,
+"close": 27.88,
 "name": "Trident Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "UBL": {
 "chg": 1.21,
@@ -1476,10 +1476,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 1.93,
-"close": 538.25,
+"chg": 1.98,
+"close": 538.5,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 10:31"
+"time": "2026-12-10 10:36"
 },
 "WAAREEENER": {
 "chg": 4.45,

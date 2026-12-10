@@ -3896,13 +3896,13 @@ candle,symbol,sector,cap
 2026-12-10 09:15,OLAELEC,Auto,Midcap
 2026-12-10 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
-2026-12-10 09:15,RAINBOW,Healthcare,Midcap
 2026-12-10 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:15,SIGNATURE,Realty,Midcap
 2026-12-10 09:15,TENNIND,Auto,Midcap
 2026-12-10 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-10 09:15,TRIDENT,Textiles,Midcap
 2026-12-10 09:15,VTL,Textiles,Midcap
+2026-12-10 09:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-10 09:30,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:30,ATHERENERG,Auto,Largecap
 2026-12-10 09:30,AZAD,Aerospace & Defence,Midcap
@@ -3922,7 +3922,6 @@ candle,symbol,sector,cap
 2026-12-10 09:30,VTL,Textiles,Midcap
 2026-12-10 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:45,BDL,Aerospace & Defence,Largecap
-2026-12-10 09:45,CIEINDIA,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 09:45,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 09:45,MOTHERSON,Auto,Largecap
 2026-12-10 09:45,PHOENIXLTD,Realty,Largecap
@@ -3933,7 +3932,6 @@ candle,symbol,sector,cap
 2026-12-10 09:45,VTL,Textiles,Midcap
 2026-12-10 10:00,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:00,BIOCON,Healthcare,Largecap
-2026-12-10 10:00,CIEINDIA,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:00,CRAFTSMAN,Auto,Largecap
 2026-12-10 10:00,GODREJIND,Chemicals,Largecap
 2026-12-10 10:00,KPRMILL,Readymade Garments/Apparels,Largecap
@@ -3945,14 +3943,12 @@ candle,symbol,sector,cap
 2026-12-10 10:00,TORNTPHARM,Healthcare,Largecap
 2026-12-10 10:00,VTL,Textiles,Midcap
 2026-12-10 10:15,APOLLOTYRE,Auto,Largecap
-2026-12-10 10:15,ATHERENERG,Auto,Largecap
 2026-12-10 10:15,BIOCON,Healthcare,Largecap
-2026-12-10 10:15,CRAFTSMAN,Auto,Largecap
 2026-12-10 10:15,GODREJIND,Chemicals,Largecap
 2026-12-10 10:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:15,NH,Healthcare,Largecap
-2026-12-10 10:15,PHOENIXLTD,Realty,Largecap
 2026-12-10 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:15,TENNIND,Auto,Midcap
 2026-12-10 10:15,TORNTPHARM,Healthcare,Largecap
+2026-12-10 10:15,TRIDENT,Textiles,Midcap
 2026-12-10 10:15,VTL,Textiles,Midcap
