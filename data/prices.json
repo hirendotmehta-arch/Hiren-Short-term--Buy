@@ -234,10 +234,10 @@
 "time": "2026-12-08 11:41"
 },
 "BIOCON": {
-"chg": 2.8,
-"close": 405.5,
+"chg": 2.97,
+"close": 406.15,
 "name": "Biocon Limited",
-"time": "2026-12-10 11:36"
+"time": "2026-12-10 11:51"
 },
 "BLS": {
 "chg": 0.8,
@@ -288,10 +288,10 @@
 "time": "2026-12-09 14:46"
 },
 "CANBK": {
-"chg": 2.04,
-"close": 138.77,
+"chg": 1.98,
+"close": 138.69,
 "name": "Canara Bank Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "CANHLIFE": {
 "chg": 5.57,
@@ -312,16 +312,16 @@
 "time": "2026-12-09 10:21"
 },
 "CEATLTD": {
-"chg": 1.82,
-"close": 3581.3,
+"chg": 1.79,
+"close": 3580.4,
 "name": "Ceat Limited",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "CENTRALBK": {
-"chg": 5.18,
-"close": 35.73,
+"chg": 5,
+"close": 35.67,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -750,10 +750,10 @@
 "time": "2026-12-04 09:21"
 },
 "IGL": {
-"chg": 0.47,
-"close": 151.03,
+"chg": 0.94,
+"close": 151.75,
 "name": "Indraprastha Gas Limited",
-"time": "2026-12-10 11:06"
+"time": "2026-12-10 11:51"
 },
 "INDHOTEL": {
 "chg": 3.02,
@@ -798,10 +798,10 @@
 "time": "2026-12-07 13:51"
 },
 "IOB": {
-"chg": 4.27,
-"close": 31.96,
+"chg": 3.78,
+"close": 31.81,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "IOC": {
 "chg": 0.17,
@@ -945,7 +945,7 @@
 "chg": 1.19,
 "close": 413.25,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "LTM": {
 "chg": 1.22,
@@ -960,10 +960,10 @@
 "time": "2026-12-08 14:06"
 },
 "MAHABANK": {
-"chg": 1.14,
-"close": 106.9,
+"chg": 0.79,
+"close": 106.53,
 "name": "Bank Of Maharashtra Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "MANKIND": {
 "chg": 1.29,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-07 09:36"
 },
 "PNB": {
-"chg": 0.81,
-"close": 154.77,
+"chg": 0.88,
+"close": 154.87,
 "name": "Punjab National Bank Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "PNBHOUSING": {
 "chg": 4.77,
@@ -1446,10 +1446,10 @@
 "time": "2026-12-10 11:41"
 },
 "UNIONBANK": {
-"chg": 2.46,
-"close": 216.18,
+"chg": 2.32,
+"close": 215.9,
 "name": "Union Bank Of India Ltd",
-"time": "2026-12-10 11:46"
+"time": "2026-12-10 11:51"
 },
 "UNITDSPR": {
 "chg": 0.61,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-08 13:26"
 },
 "VTL": {
-"chg": 2.02,
-"close": 538.7,
+"chg": 2.15,
+"close": 539.4,
 "name": "Vardhman Textiles Limited",
-"time": "2026-12-10 11:11"
+"time": "2026-12-10 11:51"
 },
 "WAAREEENER": {
 "chg": 4.45,

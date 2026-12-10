@@ -3890,6 +3890,7 @@ candle,symbol,sector,cap
 2026-12-10 09:15,GRASIM,Textiles,Largecap
 2026-12-10 09:15,IEX,Financials,Midcap
 2026-12-10 09:15,ITCHOTELS,Services,Largecap
+2026-12-10 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 09:15,OLAELEC,Auto,Midcap
 2026-12-10 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
@@ -3917,6 +3918,7 @@ candle,symbol,sector,cap
 2026-12-10 09:30,VTL,Textiles,Midcap
 2026-12-10 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-10 09:45,BDL,Aerospace & Defence,Largecap
+2026-12-10 09:45,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 09:45,MOTHERSON,Auto,Largecap
 2026-12-10 09:45,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:45,PIDILITIND,Chemicals,Largecap
@@ -3927,6 +3929,7 @@ candle,symbol,sector,cap
 2026-12-10 10:00,BIOCON,Healthcare,Largecap
 2026-12-10 10:00,CRAFTSMAN,Auto,Largecap
 2026-12-10 10:00,GODREJIND,Chemicals,Largecap
+2026-12-10 10:00,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:00,NH,Healthcare,Largecap
 2026-12-10 10:00,PHOENIXLTD,Realty,Largecap
 2026-12-10 10:00,PIDILITIND,Chemicals,Largecap
@@ -3936,6 +3939,7 @@ candle,symbol,sector,cap
 2026-12-10 10:15,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:15,BIOCON,Healthcare,Largecap
 2026-12-10 10:15,GODREJIND,Chemicals,Largecap
+2026-12-10 10:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:15,NH,Healthcare,Largecap
 2026-12-10 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:15,TENNIND,Auto,Midcap
@@ -3976,7 +3980,11 @@ candle,symbol,sector,cap
 2026-12-10 11:30,CANBK,Bank,Largecap
 2026-12-10 11:30,CEATLTD,Auto,Midcap
 2026-12-10 11:30,CENTRALBK,Bank,Largecap
+2026-12-10 11:30,IGL,Energy,Largecap
+2026-12-10 11:30,INDIANB,Bank,Largecap
 2026-12-10 11:30,IOB,Bank,Largecap
 2026-12-10 11:30,LTFOODS,FMCG,Midcap
 2026-12-10 11:30,MAHABANK,Bank,Largecap
+2026-12-10 11:30,PNB,Bank,Largecap
 2026-12-10 11:30,UNIONBANK,Bank,Largecap
+2026-12-10 11:30,VTL,Textiles,Midcap
