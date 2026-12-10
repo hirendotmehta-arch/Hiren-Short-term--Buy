@@ -318,10 +318,10 @@
 "time": "2026-12-10 11:56"
 },
 "CENTRALBK": {
-"chg": 4.89,
-"close": 35.63,
+"chg": 4.8,
+"close": 35.6,
 "name": "Central Bank Of India Ltd",
-"time": "2026-12-10 11:56"
+"time": "2026-12-10 12:01"
 },
 "CHOLAHLDNG": {
 "chg": 0.46,
@@ -801,7 +801,7 @@
 "chg": 3.92,
 "close": 31.85,
 "name": "Indian Overseas Bank Ltd",
-"time": "2026-12-10 11:56"
+"time": "2026-12-10 12:01"
 },
 "IOC": {
 "chg": 0.17,
@@ -942,10 +942,10 @@
 "time": "2026-12-09 09:56"
 },
 "LTFOODS": {
-"chg": 1.37,
-"close": 414,
+"chg": 1.25,
+"close": 413.5,
 "name": "L T Foods Ltd",
-"time": "2026-12-10 11:56"
+"time": "2026-12-10 12:01"
 },
 "LTM": {
 "chg": 1.22,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 1.97,
-"close": 2104.3,
+"chg": 2.04,
+"close": 2105.8,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-10 11:21"
+"time": "2026-12-10 12:01"
 },
 "NHPC": {
 "chg": 0,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-07 12:56"
 },
 "UCOBANK": {
-"chg": 2.43,
-"close": 24.45,
+"chg": 2.56,
+"close": 24.48,
 "name": "Uco Bank Ltd",
-"time": "2026-12-10 11:56"
+"time": "2026-12-10 12:01"
 },
 "UNIONBANK": {
 "chg": 2.07,
