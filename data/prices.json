@@ -1338,10 +1338,10 @@
 "time": "2026-12-09 11:06"
 },
 "SUNDARMFIN": {
-"chg": 3.26,
-"close": 4251.6,
+"chg": 4.9,
+"close": 4319.2,
 "name": "Sundaram Finance Limited",
-"time": "2026-12-10 15:21"
+"time": "2026-12-10 15:26"
 },
 "SUNPHARMA": {
 "chg": 1.01,
@@ -1566,9 +1566,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 1.49,
-"close": 1248.3,
+"chg": 1.64,
+"close": 1250.2,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-10 15:21"
+"time": "2026-12-10 15:26"
 }
 }

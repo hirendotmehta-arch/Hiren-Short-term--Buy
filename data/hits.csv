@@ -3891,7 +3891,6 @@ candle,symbol,sector,cap
 2026-12-10 09:15,IEX,Financials,Midcap
 2026-12-10 09:15,ITCHOTELS,Services,Largecap
 2026-12-10 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
-2026-12-10 09:15,OLAELEC,Auto,Midcap
 2026-12-10 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:15,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -3909,7 +3908,6 @@ candle,symbol,sector,cap
 2026-12-10 09:30,ENRIN,Industrials,Largecap
 2026-12-10 09:30,IEX,Financials,Midcap
 2026-12-10 09:30,ITCHOTELS,Services,Largecap
-2026-12-10 09:30,OLAELEC,Auto,Midcap
 2026-12-10 09:30,PHOENIXLTD,Realty,Largecap
 2026-12-10 09:30,PIDILITIND,Chemicals,Largecap
 2026-12-10 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -4016,3 +4014,5 @@ candle,symbol,sector,cap
 2026-12-10 15:00,ELGIEQUIP,Industrials,Midcap
 2026-12-10 15:00,SUNDARMFIN,Financials,Largecap
 2026-12-10 15:00,ZYDUSLIFE,Healthcare,Largecap
+2026-12-10 15:15,SUNDARMFIN,Financials,Largecap
+2026-12-10 15:15,ZYDUSLIFE,Healthcare,Largecap
