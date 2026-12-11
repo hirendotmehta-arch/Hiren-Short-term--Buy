@@ -126,10 +126,10 @@
 "time": "2026-12-09 09:26"
 },
 "ASIANPAINT": {
-"chg": 2.16,
-"close": 2628.2,
+"chg": 2.12,
+"close": 2627.2,
 "name": "Asian Paints Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "ASTERDM": {
 "chg": 2.7,
@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.61,
-"close": 1461.1,
+"chg": 2.58,
+"close": 1460.8,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "AZAD": {
 "chg": 2.36,
@@ -168,10 +168,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJFINSV": {
-"chg": 2.13,
-"close": 1874.6,
+"chg": 2.14,
+"close": 1874.7,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 3.16,
-"close": 305.15,
+"chg": 3.52,
+"close": 306.2,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -486,10 +486,10 @@
 "time": "2026-12-07 10:16"
 },
 "EIHOTEL": {
-"chg": 3.52,
-"close": 361.75,
+"chg": 2.2,
+"close": 364.2,
 "name": "Eih Limited",
-"time": "2026-12-10 13:11"
+"time": "2026-12-11 14:21"
 },
 "ELECON": {
 "chg": 3.79,
@@ -504,10 +504,10 @@
 "time": "2026-12-10 23:06"
 },
 "ENDURANCE": {
-"chg": 3.22,
-"close": 2751,
+"chg": 3.35,
+"close": 2754.3,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "ENGINERSIN": {
 "chg": 5.3,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.69,
-"close": 395.15,
+"chg": 2.64,
+"close": 394.95,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -744,10 +744,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIBANK": {
-"chg": 1.6,
-"close": 1678.7,
+"chg": 0.96,
+"close": 1675.9,
 "name": "Icici Bank Limited",
-"time": "2026-12-08 10:36"
+"time": "2026-12-11 14:21"
 },
 "IEX": {
 "chg": 1.95,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.79,
-"close": 5765.5,
+"chg": 1.71,
+"close": 5761,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -990,10 +990,10 @@
 "time": "2026-12-11 13:21"
 },
 "MARICO": {
-"chg": 0.74,
-"close": 945.4,
+"chg": 0.88,
+"close": 946.75,
 "name": "Marico Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-10 10:11"
 },
 "MOTILALOFS": {
-"chg": 1.26,
-"close": 1299.2,
+"chg": 1.4,
+"close": 1301,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "MPHASIS": {
 "chg": 2.67,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-11 14:16"
 },
 "PIDILITIND": {
-"chg": 1.38,
-"close": 1621.8,
+"chg": 1.67,
+"close": 1626.5,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-07 14:01"
 },
 "POONAWALLA": {
-"chg": 1.53,
-"close": 509.85,
+"chg": 1.49,
+"close": 509.65,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "POWERGRID": {
 "chg": 2.25,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.44,
-"close": 4425.4,
+"chg": 2.59,
+"close": 4432,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-11 14:16"
+"time": "2026-12-11 14:21"
 },
 "UBL": {
 "chg": 2.92,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.83,
-"close": 1445.9,
+"chg": 2.05,
+"close": 1441,
 "name": "Uno Minda Ltd",
-"time": "2026-12-08 10:31"
+"time": "2026-12-11 14:21"
 },
 "UPL": {
 "chg": 2.53,
@@ -1560,10 +1560,10 @@
 "time": "2026-12-09 09:31"
 },
 "VOLTAS": {
-"chg": 3.47,
-"close": 1246.6,
+"chg": 0.54,
+"close": 1236.4,
 "name": "Voltas Limited",
-"time": "2026-12-08 13:26"
+"time": "2026-12-11 14:21"
 },
 "VTL": {
 "chg": 2.94,
