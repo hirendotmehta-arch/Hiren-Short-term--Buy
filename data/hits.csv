@@ -4015,12 +4015,14 @@ candle,symbol,sector,cap
 2026-12-11 09:15,CARBORUNIV,Industrials,Midcap
 2026-12-11 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-11 09:15,EICHERMOT,Auto,Largecap
+2026-12-11 09:15,NH,Healthcare,Largecap
 2026-12-11 09:30,APOLLOTYRE,Auto,Largecap
 2026-12-11 09:30,BEL,Aerospace & Defence,Largecap
 2026-12-11 09:30,CARBORUNIV,Industrials,Midcap
 2026-12-11 09:30,CEATLTD,Auto,Midcap
 2026-12-11 09:30,CRAFTSMAN,Auto,Largecap
 2026-12-11 09:30,EICHERMOT,Auto,Largecap
+2026-12-11 09:30,NH,Healthcare,Largecap
 2026-12-11 09:45,APOLLOTYRE,Auto,Largecap
 2026-12-11 09:45,BEL,Aerospace & Defence,Largecap
 2026-12-11 09:45,CARBORUNIV,Industrials,Midcap
@@ -4032,6 +4034,7 @@ candle,symbol,sector,cap
 2026-12-11 10:00,BEL,Aerospace & Defence,Largecap
 2026-12-11 10:00,CARBORUNIV,Industrials,Midcap
 2026-12-11 10:00,CEATLTD,Auto,Midcap
+2026-12-11 10:00,NH,Healthcare,Largecap
 2026-12-11 10:00,SWIGGY,I.T,Largecap
 2026-12-11 10:15,APOLLOTYRE,Auto,Largecap
 2026-12-11 10:15,BEL,Aerospace & Defence,Largecap
@@ -4059,11 +4062,14 @@ candle,symbol,sector,cap
 2026-12-11 12:00,DEVYANI,Consumer Discretionary,Midcap
 2026-12-11 12:00,ENDURANCE,Auto,Largecap
 2026-12-11 12:00,SWIGGY,I.T,Largecap
+2026-12-11 12:15,AXISBANK,Bank,Largecap
 2026-12-11 12:15,DEVYANI,Consumer Discretionary,Midcap
 2026-12-11 12:15,ENDURANCE,Auto,Largecap
 2026-12-11 12:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-11 12:15,SWIGGY,I.T,Largecap
+2026-12-11 12:30,AXISBANK,Bank,Largecap
 2026-12-11 12:30,DEVYANI,Consumer Discretionary,Midcap
 2026-12-11 12:30,ENDURANCE,Auto,Largecap
 2026-12-11 12:30,INDIGO,Transportation,Largecap
+2026-12-11 12:30,PHOENIXLTD,Realty,Largecap
 2026-12-11 12:30,SWIGGY,I.T,Largecap
