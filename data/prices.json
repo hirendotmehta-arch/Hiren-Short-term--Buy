@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 2.46,
-"close": 446.4,
+"chg": 2.85,
+"close": 448.1,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -300,10 +300,10 @@
 "time": "2026-12-04 10:06"
 },
 "CARBORUNIV": {
-"chg": 13.5,
-"close": 1175,
+"chg": 12.23,
+"close": 1161.8,
 "name": "Carborundum Universal Limited",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "CCL": {
 "chg": 1.56,
@@ -318,10 +318,10 @@
 "time": "2026-12-10 13:46"
 },
 "CEATLTD": {
-"chg": 1.95,
-"close": 3639.6,
+"chg": 2.01,
+"close": 3641.8,
 "name": "Ceat Limited",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -384,10 +384,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 4.29,
-"close": 13286,
+"chg": 5.72,
+"close": 13468,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "CUPID": {
 "chg": 5.69,
@@ -468,10 +468,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 0.99,
-"close": 8334,
+"chg": 0.82,
+"close": 8319.5,
 "name": "Eicher Motors Limited",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -546,10 +546,10 @@
 "time": "2026-12-08 09:41"
 },
 "FORCEMOT": {
-"chg": 3.01,
-"close": 24945,
+"chg": 2.68,
+"close": 24865,
 "name": "Force Motors Ltd",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "FORTIS": {
 "chg": 3.15,
@@ -978,10 +978,10 @@
 "time": "2026-12-08 11:36"
 },
 "MARICO": {
-"chg": 0.72,
-"close": 945.3,
+"chg": 0.75,
+"close": 945.5,
 "name": "Marico Limited",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -990,10 +990,10 @@
 "time": "2026-12-08 10:36"
 },
 "MAXHEALTH": {
-"chg": 2.22,
-"close": 1087.6,
+"chg": 2.47,
+"close": 1090.3,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "MAZDOCK": {
 "chg": 2.12,
@@ -1092,10 +1092,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 1.83,
-"close": 2127.8,
+"chg": 1.84,
+"close": 2128,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 },
 "NHPC": {
 "chg": 0,
@@ -1572,9 +1572,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 0.71,
-"close": 1257.9,
+"chg": 1.04,
+"close": 1262,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-11 09:46"
+"time": "2026-12-11 09:51"
 }
 }
