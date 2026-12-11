@@ -21,4 +21,4 @@ jobs:
       - run: python ${{ inputs.script }} ${{ inputs.args }}
       - run: |
           git config user.name scan-bot; git config user.email scan-bot@users.noreply.github.com
-          git add research/ && git commit -m "research results" && git pull --rebase -X ours && git push || true
+          git add research/ data/prices1m/ 2>/dev/null; git commit -m "research results" && git pull --rebase -X ours && git push || true
