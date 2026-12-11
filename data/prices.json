@@ -126,10 +126,10 @@
 "time": "2026-12-09 09:26"
 },
 "ASIANPAINT": {
-"chg": 2.12,
-"close": 2627.2,
+"chg": 2.26,
+"close": 2630.8,
 "name": "Asian Paints Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "ASTERDM": {
 "chg": 2.7,
@@ -159,7 +159,7 @@
 "chg": 2.58,
 "close": 1460.8,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "AZAD": {
 "chg": 2.36,
@@ -171,7 +171,7 @@
 "chg": 2.14,
 "close": 1874.7,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 3.52,
-"close": 306.2,
+"chg": 3.48,
+"close": 306.1,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -486,10 +486,10 @@
 "time": "2026-12-07 10:16"
 },
 "EIHOTEL": {
-"chg": 2.2,
-"close": 364.2,
+"chg": 2.16,
+"close": 364.05,
 "name": "Eih Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "ELECON": {
 "chg": 3.79,
@@ -552,10 +552,10 @@
 "time": "2026-12-08 09:41"
 },
 "FORCEMOT": {
-"chg": 2.89,
-"close": 24915,
+"chg": 2.13,
+"close": 24730,
 "name": "Force Motors Ltd",
-"time": "2026-12-11 10:01"
+"time": "2026-12-11 14:26"
 },
 "FORTIS": {
 "chg": 3.15,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.64,
-"close": 394.95,
+"chg": 2.56,
+"close": 394.65,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -744,10 +744,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIBANK": {
-"chg": 0.96,
-"close": 1675.9,
+"chg": 0.9,
+"close": 1675,
 "name": "Icici Bank Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "IEX": {
 "chg": 1.95,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.71,
-"close": 5761,
+"chg": 1.91,
+"close": 5772,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -990,10 +990,10 @@
 "time": "2026-12-11 13:21"
 },
 "MARICO": {
-"chg": 0.88,
-"close": 946.75,
+"chg": 0.9,
+"close": 946.9,
 "name": "Marico Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-11 14:16"
 },
 "PIDILITIND": {
-"chg": 1.67,
-"close": 1626.5,
+"chg": 2.14,
+"close": 1634,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-07 14:01"
 },
 "POONAWALLA": {
-"chg": 1.49,
-"close": 509.65,
+"chg": 1.33,
+"close": 508.85,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "POWERGRID": {
 "chg": 2.25,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.59,
-"close": 4432,
+"chg": 2.85,
+"close": 4443.2,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "UBL": {
 "chg": 2.92,
@@ -1560,10 +1560,10 @@
 "time": "2026-12-09 09:31"
 },
 "VOLTAS": {
-"chg": 0.54,
-"close": 1236.4,
+"chg": 0.52,
+"close": 1236.1,
 "name": "Voltas Limited",
-"time": "2026-12-11 14:21"
+"time": "2026-12-11 14:26"
 },
 "VTL": {
 "chg": 2.94,
