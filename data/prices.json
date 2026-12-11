@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 2.89,
-"close": 448.3,
+"chg": 2.78,
+"close": 447.8,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-11 10:16"
+"time": "2026-12-11 10:21"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:06"
 },
 "BEL": {
-"chg": 2.44,
-"close": 421.75,
+"chg": 0.5,
+"close": 421.4,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-10 09:51"
+"time": "2026-12-11 10:21"
 },
 "BEML": {
 "chg": 4.69,
@@ -300,10 +300,10 @@
 "time": "2026-12-04 10:06"
 },
 "CARBORUNIV": {
-"chg": 11.96,
-"close": 1159,
+"chg": 11.77,
+"close": 1157,
 "name": "Carborundum Universal Limited",
-"time": "2026-12-11 10:16"
+"time": "2026-12-11 10:21"
 },
 "CCL": {
 "chg": 1.56,
@@ -318,10 +318,10 @@
 "time": "2026-12-10 13:46"
 },
 "CEATLTD": {
-"chg": 2.08,
-"close": 3644.3,
+"chg": 1.94,
+"close": 3639.4,
 "name": "Ceat Limited",
-"time": "2026-12-11 10:16"
+"time": "2026-12-11 10:21"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 1.81,
-"close": 2127.4,
+"chg": 1.94,
+"close": 2130,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-11 10:16"
+"time": "2026-12-11 10:21"
 },
 "NHPC": {
 "chg": 0,
@@ -1372,6 +1372,12 @@
 "close": 259.77,
 "name": "Swan Corp Ltd",
 "time": "2026-12-07 14:06"
+},
+"SWIGGY": {
+"chg": 6.17,
+"close": 204.7,
+"name": "Swiggy Ltd",
+"time": "2026-12-11 10:21"
 },
 "SYNGENE": {
 "chg": 4.98,
