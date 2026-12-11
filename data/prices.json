@@ -126,10 +126,10 @@
 "time": "2026-12-09 09:26"
 },
 "ASIANPAINT": {
-"chg": 1.3,
-"close": 2606.1,
+"chg": 1.64,
+"close": 2614.8,
 "name": "Asian Paints Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "ASTERDM": {
 "chg": 2.7,
@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.44,
-"close": 1458.8,
+"chg": 2.33,
+"close": 1457.2,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "AZAD": {
 "chg": 2.36,
@@ -168,10 +168,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJFINSV": {
-"chg": 1.74,
-"close": 1867.5,
+"chg": 1.72,
+"close": 1867,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 2.4,
-"close": 302.9,
+"chg": 2.33,
+"close": 302.7,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -636,10 +636,10 @@
 "time": "2026-12-10 10:51"
 },
 "GPIL": {
-"chg": 2.85,
-"close": 218.87,
+"chg": 3.9,
+"close": 221.1,
 "name": "Godawari Power And Ispat Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "GRANULES": {
 "chg": 0.44,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.48,
-"close": 394.35,
+"chg": 2.36,
+"close": 393.9,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.09,
-"close": 5725.5,
+"chg": 1.17,
+"close": 5730,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -990,10 +990,10 @@
 "time": "2026-12-11 13:21"
 },
 "MARICO": {
-"chg": 0.69,
-"close": 945,
+"chg": 0.48,
+"close": 943,
 "name": "Marico Limited",
-"time": "2026-12-11 10:01"
+"time": "2026-12-11 13:51"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 1.08,
-"close": 2284.5,
+"chg": 1.12,
+"close": 2285.3,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "PIDILITIND": {
-"chg": 0.7,
-"close": 1611,
+"chg": 0.79,
+"close": 1612.5,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 13:46"
+"time": "2026-12-11 13:51"
 },
 "PINELABS": {
 "chg": 1.48,
