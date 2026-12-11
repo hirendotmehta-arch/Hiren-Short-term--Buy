@@ -159,7 +159,7 @@
 "chg": 3.05,
 "close": 1467.5,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "AZAD": {
 "chg": 2.36,
@@ -174,10 +174,10 @@
 "time": "2026-12-11 14:41"
 },
 "BAJAJHLDNG": {
-"chg": 3.33,
-"close": 12227,
+"chg": 2.89,
+"close": 12175,
 "name": "Bajaj Holdings & Investment Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "BAJFINANCE": {
 "chg": 2.52,
@@ -186,10 +186,10 @@
 "time": "2026-12-11 14:31"
 },
 "BALKRISIND": {
-"chg": 2.31,
-"close": 2362,
+"chg": 2.1,
+"close": 2357,
 "name": "Balkrishna Industries Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "BALRAMCHIN": {
 "chg": 0.31,
@@ -516,10 +516,10 @@
 "time": "2026-12-07 10:16"
 },
 "EIHOTEL": {
-"chg": 2.1,
-"close": 363.85,
+"chg": 1.91,
+"close": 363.15,
 "name": "Eih Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "ELECON": {
 "chg": 3.79,
@@ -735,7 +735,7 @@
 "chg": 1.91,
 "close": 591.85,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -783,7 +783,7 @@
 "chg": 0.84,
 "close": 1674,
 "name": "Icici Bank Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "IEX": {
 "chg": 1.95,
@@ -819,7 +819,7 @@
 "chg": 2.75,
 "close": 5820,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -1011,7 +1011,7 @@
 "chg": 2.17,
 "close": 3480,
 "name": "Mahindra & Mahindra Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "MAHABANK": {
 "chg": 0.79,
@@ -1029,7 +1029,7 @@
 "chg": 1.52,
 "close": 952.8,
 "name": "Marico Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-09 09:26"
 },
 "MINDACORP": {
-"chg": 1.94,
-"close": 723.05,
+"chg": 2.04,
+"close": 723.8,
 "name": "Minda Corporation Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "MMTC": {
 "chg": 7.17,
@@ -1203,13 +1203,13 @@
 "chg": 1.58,
 "close": 2295.8,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "PIDILITIND": {
 "chg": 2.39,
 "close": 1638,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1428,10 +1428,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 3.47,
-"close": 269.6,
+"chg": 3.25,
+"close": 269.01,
 "name": "Swan Corp Ltd",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "SWIGGY": {
 "chg": 12.4,
@@ -1521,7 +1521,7 @@
 "chg": 3.7,
 "close": 4480,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-11 15:46"
+"time": "2026-12-12 00:26"
 },
 "UBL": {
 "chg": 0.26,
