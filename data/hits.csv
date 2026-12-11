@@ -4103,7 +4103,6 @@ candle,symbol,sector,cap
 2026-12-11 13:15,PIDILITIND,Chemicals,Largecap
 2026-12-11 13:15,POONAWALLA,Financials,Smallcap
 2026-12-11 13:15,TVSMOTOR,Auto,Largecap
-2026-12-11 13:30,AEGISVOPAK,Transportation,Largecap
 2026-12-11 13:30,ASIANPAINT,Building Materials,Largecap
 2026-12-11 13:30,AXISBANK,Bank,Largecap
 2026-12-11 13:30,BAJAJFINSV,Financials,Largecap
@@ -4117,7 +4116,6 @@ candle,symbol,sector,cap
 2026-12-11 13:30,POONAWALLA,Financials,Smallcap
 2026-12-11 13:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-11 13:30,TVSMOTOR,Auto,Largecap
-2026-12-11 13:45,AEGISVOPAK,Transportation,Largecap
 2026-12-11 13:45,ASIANPAINT,Building Materials,Largecap
 2026-12-11 13:45,AXISBANK,Bank,Largecap
 2026-12-11 13:45,BAJAJFINSV,Financials,Largecap
@@ -4163,6 +4161,7 @@ candle,symbol,sector,cap
 2026-12-11 14:30,CASTROLIND,Chemicals,Midcap
 2026-12-11 14:30,CHOLAFIN,Financials,Largecap
 2026-12-11 14:30,CHOLAHLDNG,Financials,Largecap
+2026-12-11 14:30,DELHIVERY,Transportation,Largecap
 2026-12-11 14:30,EIHOTEL,Services,Largecap
 2026-12-11 14:30,ENDURANCE,Auto,Largecap
 2026-12-11 14:30,INDIGO,Transportation,Largecap
@@ -4172,16 +4171,17 @@ candle,symbol,sector,cap
 2026-12-11 14:30,TVSMOTOR,Auto,Largecap
 2026-12-11 14:30,UBL,FMCG,Largecap
 2026-12-11 14:45,APOLLOTYRE,Auto,Largecap
-2026-12-11 14:45,ASIANPAINT,Building Materials,Largecap
 2026-12-11 14:45,AXISBANK,Bank,Largecap
 2026-12-11 14:45,CASTROLIND,Chemicals,Midcap
 2026-12-11 14:45,CHOLAFIN,Financials,Largecap
 2026-12-11 14:45,CHOLAHLDNG,Financials,Largecap
+2026-12-11 14:45,DELHIVERY,Transportation,Largecap
 2026-12-11 14:45,EIHOTEL,Services,Largecap
+2026-12-11 14:45,ENDURANCE,Auto,Largecap
 2026-12-11 14:45,INDIGO,Transportation,Largecap
 2026-12-11 14:45,MARICO,FMCG,Largecap
 2026-12-11 14:45,MINDACORP,Auto,Midcap
-2026-12-11 14:45,PHOENIXLTD,Realty,Largecap
 2026-12-11 14:45,PIDILITIND,Chemicals,Largecap
 2026-12-11 14:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-11 14:45,TVSMOTOR,Auto,Largecap
+2026-12-11 14:45,UNOMINDA,Auto,Largecap
