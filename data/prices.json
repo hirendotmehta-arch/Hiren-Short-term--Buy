@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.31,
-"close": 1456.9,
+"chg": 2.42,
+"close": 1458.4,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "AZAD": {
 "chg": 2.36,
@@ -168,10 +168,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJFINSV": {
-"chg": 1.38,
-"close": 1860.8,
+"chg": 1.2,
+"close": 1857.5,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 1.94,
-"close": 301.55,
+"chg": 1.91,
+"close": 301.45,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -432,10 +432,10 @@
 "time": "2026-12-08 09:56"
 },
 "DEVYANI": {
-"chg": 4.31,
-"close": 130.3,
+"chg": 3.31,
+"close": 129.05,
 "name": "Devyani International Ltd",
-"time": "2026-12-11 13:16"
+"time": "2026-12-11 13:26"
 },
 "DIVISLAB": {
 "chg": 1.75,
@@ -504,10 +504,10 @@
 "time": "2026-12-10 23:06"
 },
 "ENDURANCE": {
-"chg": 2.58,
-"close": 2733.9,
+"chg": 2.54,
+"close": 2732.7,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "ENGINERSIN": {
 "chg": 5.3,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.6,
-"close": 394.8,
+"chg": 2.56,
+"close": 394.65,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1,
-"close": 5720.5,
+"chg": 1.01,
+"close": 5721,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 1.06,
-"close": 2284,
+"chg": 0.95,
+"close": 2281.4,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-11 13:21"
+"time": "2026-12-11 13:26"
 },
 "PIDILITIND": {
 "chg": 3.39,
