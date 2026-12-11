@@ -2160,7 +2160,7 @@ candle,symbol,sector,cap
 2026-12-02 13:45,SAILIFE,Healthcare,Largecap
 2026-12-02 13:45,TRENT,Consumer Discretionary,Largecap
 2026-12-02 14:00,AEGISVOPAK,Transportation,Largecap
-2026-12-02 14:00,IGIL,Miscellaneous,Largecap
+2026-12-02 14:00,IGIL,Miscellaneous,Midcap
 2026-12-02 14:00,SAILIFE,Healthcare,Largecap
 2026-12-02 14:00,TRENT,Consumer Discretionary,Largecap
 2026-12-02 14:15,VAML,Metals & Mining,Largecap
@@ -2377,7 +2377,7 @@ candle,symbol,sector,cap
 2026-12-03 12:30,NYKAA,I.T,Largecap
 2026-12-03 12:30,TATACOMM,Telecom-Service,Largecap
 2026-12-03 12:45,BERGEPAINT,Building Materials,Largecap
-2026-12-03 12:45,IGIL,Miscellaneous,Largecap
+2026-12-03 12:45,IGIL,Miscellaneous,Midcap
 2026-12-03 12:45,MEDANTA,Healthcare,Largecap
 2026-12-03 12:45,TATACOMM,Telecom-Service,Largecap
 2026-12-03 13:00,ABBOTINDIA,Healthcare,Largecap
@@ -2441,7 +2441,7 @@ candle,symbol,sector,cap
 2026-12-03 14:15,FORTIS,Healthcare,Largecap
 2026-12-03 14:15,GLAXO,Healthcare,Largecap
 2026-12-03 14:15,GPIL,Metals & Mining,Midcap
-2026-12-03 14:15,IGIL,Miscellaneous,Largecap
+2026-12-03 14:15,IGIL,Miscellaneous,Midcap
 2026-12-03 14:15,MARICO,FMCG,Largecap
 2026-12-03 14:15,NEULANDLAB,Healthcare,Largecap
 2026-12-03 14:15,RAINBOW,Healthcare,Midcap
@@ -2452,7 +2452,7 @@ candle,symbol,sector,cap
 2026-12-03 14:30,FORTIS,Healthcare,Largecap
 2026-12-03 14:30,GLAXO,Healthcare,Largecap
 2026-12-03 14:30,GPIL,Metals & Mining,Midcap
-2026-12-03 14:30,IGIL,Miscellaneous,Largecap
+2026-12-03 14:30,IGIL,Miscellaneous,Midcap
 2026-12-03 14:30,MARICO,FMCG,Largecap
 2026-12-03 14:30,NEULANDLAB,Healthcare,Largecap
 2026-12-03 14:45,ABBOTINDIA,Healthcare,Largecap
@@ -2485,7 +2485,7 @@ candle,symbol,sector,cap
 2026-12-03 15:15,GLAXO,Healthcare,Largecap
 2026-12-03 15:15,GPIL,Metals & Mining,Midcap
 2026-12-03 15:15,GROWW,Financials,Largecap
-2026-12-03 15:15,IGIL,Miscellaneous,Largecap
+2026-12-03 15:15,IGIL,Miscellaneous,Midcap
 2026-12-03 15:15,RAINBOW,Healthcare,Midcap
 2026-12-04 09:15,AEGISLOG,Services,Largecap
 2026-12-04 09:15,AUROPHARMA,Healthcare,Largecap
@@ -3115,7 +3115,7 @@ candle,symbol,sector,cap
 2026-12-08 09:15,BEML,Aerospace & Defence,Largecap
 2026-12-08 09:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-08 09:15,BLUESTARCO,Consumer Discretionary,Largecap
-2026-12-08 09:15,BRIGADE,Realty,Largecap
+2026-12-08 09:15,BRIGADE,Realty,Midcap
 2026-12-08 09:15,CENTRALBK,Bank,Largecap
 2026-12-08 09:15,COROMANDEL,Chemicals,Largecap
 2026-12-08 09:15,CRAFTSMAN,Auto,Largecap
