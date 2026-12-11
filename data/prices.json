@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 3.02,
-"close": 1467,
+"chg": 2.98,
+"close": 1466.4,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "AZAD": {
 "chg": 2.36,
@@ -174,10 +174,10 @@
 "time": "2026-12-11 14:41"
 },
 "BAJAJHLDNG": {
-"chg": 2.59,
-"close": 12140,
+"chg": 3.03,
+"close": 12191,
 "name": "Bajaj Holdings & Investment Limited",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "BAJFINANCE": {
 "chg": 2.52,
@@ -354,22 +354,22 @@
 "time": "2026-12-10 13:21"
 },
 "CGCL": {
-"chg": 3.35,
-"close": 248,
+"chg": 3.07,
+"close": 247.34,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-11 15:11"
+"time": "2026-12-11 15:21"
 },
 "CHOLAFIN": {
-"chg": 0.9,
-"close": 1782.8,
+"chg": 0.86,
+"close": 1782.1,
 "name": "Cholamandalam Investment And Finance Company Limited",
-"time": "2026-12-11 15:11"
+"time": "2026-12-11 15:21"
 },
 "CHOLAHLDNG": {
-"chg": 2.43,
-"close": 1422.6,
+"chg": 2.39,
+"close": 1422,
 "name": "Cholamandalam Financial Holdings Ltd",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "CIEINDIA": {
 "chg": 0.39,
@@ -731,6 +731,12 @@
 "name": "Hdfc Bank Limited",
 "time": "2026-12-08 10:46"
 },
+"HDFCLIFE": {
+"chg": 1.41,
+"close": 588.95,
+"name": "HDFC Life Insurance Company Ltd",
+"time": "2026-12-11 15:21"
+},
 "HEROMOTOCO": {
 "chg": 3.07,
 "close": 5581.5,
@@ -810,10 +816,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 2.65,
-"close": 5814,
+"chg": 2.49,
+"close": 5805,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -888,10 +894,10 @@
 "time": "2026-12-08 13:41"
 },
 "JKTYRE": {
-"chg": 2.36,
-"close": 386.55,
+"chg": 2.71,
+"close": 387.9,
 "name": "Jk Tyre & Industries Limited",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "JSWSTEEL": {
 "chg": 0.34,
@@ -1002,10 +1008,10 @@
 "time": "2026-12-08 14:06"
 },
 "M&M": {
-"chg": 1.29,
-"close": 3450,
+"chg": 2.06,
+"close": 3476,
 "name": "Mahindra & Mahindra Limited",
-"time": "2026-12-11 10:11"
+"time": "2026-12-11 15:21"
 },
 "MAHABANK": {
 "chg": 0.79,
@@ -1065,7 +1071,7 @@
 "chg": 2.02,
 "close": 723.6,
 "name": "Minda Corporation Limited",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "MMTC": {
 "chg": 7.17,
@@ -1146,10 +1152,10 @@
 "time": "2026-12-09 09:51"
 },
 "NUVOCO": {
-"chg": 2.81,
-"close": 364.15,
+"chg": 2.26,
+"close": 362.2,
 "name": "Nuvoco Vistas Corporation Ltd",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "NYKAA": {
 "chg": 2.32,
@@ -1200,10 +1206,10 @@
 "time": "2026-12-11 15:16"
 },
 "PIDILITIND": {
-"chg": 2.19,
-"close": 1634.9,
+"chg": 2.31,
+"close": 1636.7,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 15:16"
+"time": "2026-12-11 15:21"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1422,10 +1428,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 8.37,
-"close": 259.77,
+"chg": 3.99,
+"close": 270.94,
 "name": "Swan Corp Ltd",
-"time": "2026-12-07 14:06"
+"time": "2026-12-11 15:21"
 },
 "SWIGGY": {
 "chg": 12.4,
@@ -1512,10 +1518,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.81,
-"close": 4441.3,
+"chg": 3.01,
+"close": 4450,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-11 15:06"
+"time": "2026-12-11 15:21"
 },
 "UBL": {
 "chg": 0.26,
@@ -1542,10 +1548,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 2.07,
-"close": 1441.2,
+"chg": 2.12,
+"close": 1441.9,
 "name": "Uno Minda Ltd",
-"time": "2026-12-11 15:01"
+"time": "2026-12-11 15:21"
 },
 "UPL": {
 "chg": 2.53,
@@ -1590,10 +1596,10 @@
 "time": "2026-12-09 09:31"
 },
 "VOLTAS": {
-"chg": 0.51,
-"close": 1236,
+"chg": 0.71,
+"close": 1238.4,
 "name": "Voltas Limited",
-"time": "2026-12-11 14:31"
+"time": "2026-12-11 15:21"
 },
 "VTL": {
 "chg": 2.94,
