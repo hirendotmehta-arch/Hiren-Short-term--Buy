@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 2.71,
-"close": 447.5,
+"chg": 3.02,
+"close": 448.85,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-11 10:31"
+"time": "2026-12-11 10:36"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:06"
 },
 "BEL": {
-"chg": 0.5,
-"close": 421.4,
+"chg": 0.39,
+"close": 420.95,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-11 10:21"
+"time": "2026-12-11 10:36"
 },
 "BEML": {
 "chg": 4.69,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-07 14:06"
 },
 "SWIGGY": {
-"chg": 6.15,
-"close": 204.65,
+"chg": 7.28,
+"close": 206.84,
 "name": "Swiggy Ltd",
-"time": "2026-12-11 10:31"
+"time": "2026-12-11 10:36"
 },
 "SYNGENE": {
 "chg": 4.98,
