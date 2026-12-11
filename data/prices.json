@@ -126,10 +126,10 @@
 "time": "2026-12-09 09:26"
 },
 "ASIANPAINT": {
-"chg": 1.12,
-"close": 2601.5,
+"chg": 1.3,
+"close": 2606.1,
 "name": "Asian Paints Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:46"
 },
 "ASTERDM": {
 "chg": 2.7,
@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.39,
-"close": 1458.1,
+"chg": 2.44,
+"close": 1458.8,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 13:41"
+"time": "2026-12-11 13:46"
 },
 "AZAD": {
 "chg": 2.36,
@@ -168,10 +168,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJFINSV": {
-"chg": 1.69,
-"close": 1866.5,
+"chg": 1.74,
+"close": 1867.5,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-11 13:41"
+"time": "2026-12-11 13:46"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 2.33,
-"close": 302.7,
+"chg": 2.4,
+"close": 302.9,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 13:41"
+"time": "2026-12-11 13:46"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -636,10 +636,10 @@
 "time": "2026-12-10 10:51"
 },
 "GPIL": {
-"chg": 2.12,
-"close": 217.33,
+"chg": 2.85,
+"close": 218.87,
 "name": "Godawari Power And Ispat Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:46"
 },
 "GRANULES": {
 "chg": 0.44,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.49,
-"close": 394.4,
+"chg": 2.48,
+"close": 394.35,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 13:41"
+"time": "2026-12-11 13:46"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.11,
-"close": 5727,
+"chg": 1.09,
+"close": 5725.5,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 13:41"
+"time": "2026-12-11 13:46"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 0.98,
-"close": 2282.2,
+"chg": 1.08,
+"close": 2284.5,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-11 13:41"
+"time": "2026-12-11 13:46"
 },
 "PIDILITIND": {
-"chg": 0.71,
-"close": 1611.1,
+"chg": 0.7,
+"close": 1611,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:46"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1278,10 +1278,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 1.67,
-"close": 839.15,
+"chg": 1.74,
+"close": 839.75,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-11 12:46"
+"time": "2026-12-11 13:46"
 },
 "RUBICON": {
 "chg": 1.45,
