@@ -126,10 +126,10 @@
 "time": "2026-12-09 09:26"
 },
 "ASIANPAINT": {
-"chg": 2.89,
-"close": 2626.7,
+"chg": 1.22,
+"close": 2604,
 "name": "Asian Paints Limited",
-"time": "2026-12-08 11:41"
+"time": "2026-12-11 13:06"
 },
 "ASTERDM": {
 "chg": 2.7,
@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.26,
-"close": 1456.2,
+"chg": 2.2,
+"close": 1455.3,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 13:01"
+"time": "2026-12-11 13:06"
 },
 "AZAD": {
 "chg": 2.36,
@@ -168,10 +168,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJFINSV": {
-"chg": 0.8,
-"close": 1848.9,
+"chg": 1.35,
+"close": 1860.2,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-09 13:16"
+"time": "2026-12-11 13:06"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -426,10 +426,10 @@
 "time": "2026-12-08 09:56"
 },
 "DEVYANI": {
-"chg": 3.59,
-"close": 129.41,
+"chg": 3.58,
+"close": 129.39,
 "name": "Devyani International Ltd",
-"time": "2026-12-11 13:01"
+"time": "2026-12-11 13:06"
 },
 "DIVISLAB": {
 "chg": 1.75,
@@ -498,10 +498,10 @@
 "time": "2026-12-10 23:06"
 },
 "ENDURANCE": {
-"chg": 2.45,
-"close": 2730.5,
+"chg": 2.63,
+"close": 2735.1,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-11 13:01"
+"time": "2026-12-11 13:06"
 },
 "ENGINERSIN": {
 "chg": 5.3,
@@ -708,10 +708,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.04,
-"close": 392.65,
+"chg": 1.82,
+"close": 391.8,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 09:41"
+"time": "2026-12-11 13:06"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -774,10 +774,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.13,
-"close": 5728,
+"chg": 1.18,
+"close": 5731,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 13:01"
+"time": "2026-12-11 13:06"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -1596,9 +1596,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 1.04,
-"close": 1262,
+"chg": 0.92,
+"close": 1260.5,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-11 09:51"
+"time": "2026-12-11 13:06"
 }
 }
