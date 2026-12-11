@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.48,
-"close": 1459.3,
+"chg": 2.39,
+"close": 1458.1,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:41"
 },
 "AZAD": {
 "chg": 2.36,
@@ -168,10 +168,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJFINSV": {
-"chg": 1.83,
-"close": 1869,
+"chg": 1.69,
+"close": 1866.5,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:41"
 },
 "BAJFINANCE": {
 "chg": 2.18,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 2.27,
-"close": 302.5,
+"chg": 2.33,
+"close": 302.7,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:41"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.56,
-"close": 394.65,
+"chg": 2.49,
+"close": 394.4,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:41"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.09,
-"close": 5725.5,
+"chg": 1.11,
+"close": 5727,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:41"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-10 10:11"
 },
 "MOTILALOFS": {
-"chg": 5.12,
-"close": 1287.6,
+"chg": 1.1,
+"close": 1297.1,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-09 13:56"
+"time": "2026-12-11 13:41"
 },
 "MPHASIS": {
 "chg": 2.67,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 1.16,
-"close": 2286.2,
+"chg": 0.98,
+"close": 2282.2,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-11 13:36"
+"time": "2026-12-11 13:41"
 },
 "PIDILITIND": {
 "chg": 0.71,
