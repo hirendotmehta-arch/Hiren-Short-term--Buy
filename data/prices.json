@@ -300,10 +300,10 @@
 "time": "2026-12-04 10:06"
 },
 "CARBORUNIV": {
-"chg": 13.76,
-"close": 1177.6,
+"chg": 13.22,
+"close": 1172.1,
 "name": "Carborundum Universal Limited",
-"time": "2026-12-11 09:31"
+"time": "2026-12-11 09:36"
 },
 "CCL": {
 "chg": 1.56,
@@ -384,10 +384,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 1.45,
-"close": 12924,
+"chg": 2.05,
+"close": 13000,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-11 09:31"
+"time": "2026-12-11 09:36"
 },
 "CUPID": {
 "chg": 5.69,
@@ -468,10 +468,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 0.18,
-"close": 8267,
+"chg": 0.63,
+"close": 8304,
 "name": "Eicher Motors Limited",
-"time": "2026-12-11 09:31"
+"time": "2026-12-11 09:36"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -708,10 +708,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.68,
-"close": 395.1,
+"chg": 2.39,
+"close": 394,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 09:31"
+"time": "2026-12-11 09:36"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -978,10 +978,10 @@
 "time": "2026-12-08 11:36"
 },
 "MARICO": {
-"chg": 0.82,
-"close": 949.45,
+"chg": 0.46,
+"close": 942.8,
 "name": "Marico Limited",
-"time": "2026-12-08 11:06"
+"time": "2026-12-11 09:36"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -990,10 +990,10 @@
 "time": "2026-12-08 10:36"
 },
 "MAXHEALTH": {
-"chg": 5.53,
-"close": 1106,
+"chg": 2.22,
+"close": 1087.6,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-03 15:31"
+"time": "2026-12-11 09:36"
 },
 "MAZDOCK": {
 "chg": 2.12,
@@ -1092,10 +1092,10 @@
 "time": "2026-12-07 14:31"
 },
 "NH": {
-"chg": 1.4,
-"close": 2118.7,
+"chg": 1.65,
+"close": 2123.9,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-11 09:31"
+"time": "2026-12-11 09:36"
 },
 "NHPC": {
 "chg": 0,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 1.51,
-"close": 837.85,
+"chg": 1.53,
+"close": 838,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-11 09:31"
+"time": "2026-12-11 09:36"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1572,9 +1572,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 0.48,
-"close": 1255,
+"chg": 0.4,
+"close": 1254,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-11 09:26"
+"time": "2026-12-11 09:36"
 }
 }
