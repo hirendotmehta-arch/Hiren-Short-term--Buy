@@ -126,10 +126,10 @@
 "time": "2026-12-09 09:26"
 },
 "ASIANPAINT": {
-"chg": 1.64,
-"close": 2614.8,
+"chg": 1.81,
+"close": 2619.3,
 "name": "Asian Paints Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "ASTERDM": {
 "chg": 2.7,
@@ -156,10 +156,10 @@
 "time": "2026-12-09 14:11"
 },
 "AXISBANK": {
-"chg": 2.33,
-"close": 1457.2,
+"chg": 2.35,
+"close": 1457.5,
 "name": "Axis Bank Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "AZAD": {
 "chg": 2.36,
@@ -258,10 +258,10 @@
 "time": "2026-12-08 10:36"
 },
 "BPCL": {
-"chg": 2.33,
-"close": 302.7,
+"chg": 2.77,
+"close": 304,
 "name": "Bharat Petroleum Corporation Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "BRIGADE": {
 "chg": 2.5,
@@ -714,10 +714,10 @@
 "time": "2026-12-09 15:16"
 },
 "HINDPETRO": {
-"chg": 2.36,
-"close": 393.9,
+"chg": 2.62,
+"close": 394.9,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -780,10 +780,10 @@
 "time": "2026-12-10 12:21"
 },
 "INDIGO": {
-"chg": 1.17,
-"close": 5730,
+"chg": 1.47,
+"close": 5747,
 "name": "Interglobe Aviation Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "INDUSINDBK": {
 "chg": 0.33,
@@ -990,10 +990,10 @@
 "time": "2026-12-11 13:21"
 },
 "MARICO": {
-"chg": 0.48,
-"close": 943,
+"chg": 0.47,
+"close": 942.95,
 "name": "Marico Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "MARUTI": {
 "chg": 1.66,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-03 09:51"
 },
 "PHOENIXLTD": {
-"chg": 1.12,
-"close": 2285.3,
+"chg": 1.14,
+"close": 2285.8,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "PIDILITIND": {
-"chg": 0.79,
-"close": 1612.5,
+"chg": 0.95,
+"close": 1615,
 "name": "Pidilite Industries Limited",
-"time": "2026-12-11 13:51"
+"time": "2026-12-11 13:56"
 },
 "PINELABS": {
 "chg": 1.48,
@@ -1204,6 +1204,12 @@
 "close": 1648.1,
 "name": "Poly Medicure Limited",
 "time": "2026-12-07 14:01"
+},
+"POONAWALLA": {
+"chg": 1.22,
+"close": 508.3,
+"name": "Poonawalla Fincorp Ltd",
+"time": "2026-12-11 13:56"
 },
 "POWERGRID": {
 "chg": 2.25,
