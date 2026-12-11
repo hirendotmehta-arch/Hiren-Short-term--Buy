@@ -4144,9 +4144,9 @@ candle,symbol,sector,cap
 2026-12-11 14:00,TVSMOTOR,Auto,Largecap
 2026-12-11 14:15,ASIANPAINT,Building Materials,Largecap
 2026-12-11 14:15,AXISBANK,Bank,Largecap
-2026-12-11 14:15,BAJAJFINSV,Financials,Largecap
 2026-12-11 14:15,BPCL,Energy,Largecap
 2026-12-11 14:15,CASTROLIND,Chemicals,Midcap
+2026-12-11 14:15,CGCL,Financials,Largecap
 2026-12-11 14:15,CHOLAFIN,Financials,Largecap
 2026-12-11 14:15,CHOLAHLDNG,Financials,Largecap
 2026-12-11 14:15,EIHOTEL,Services,Largecap
@@ -4175,6 +4175,7 @@ candle,symbol,sector,cap
 2026-12-11 14:45,AXISBANK,Bank,Largecap
 2026-12-11 14:45,BAJAJHLDNG,Financials,Largecap
 2026-12-11 14:45,CASTROLIND,Chemicals,Midcap
+2026-12-11 14:45,CGCL,Financials,Largecap
 2026-12-11 14:45,CHOLAFIN,Financials,Largecap
 2026-12-11 14:45,CHOLAHLDNG,Financials,Largecap
 2026-12-11 14:45,EIHOTEL,Services,Largecap
@@ -4186,3 +4187,15 @@ candle,symbol,sector,cap
 2026-12-11 14:45,PIDILITIND,Chemicals,Largecap
 2026-12-11 14:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-11 14:45,TVSMOTOR,Auto,Largecap
+2026-12-11 15:00,APOLLOTYRE,Auto,Largecap
+2026-12-11 15:00,AXISBANK,Bank,Largecap
+2026-12-11 15:00,CGCL,Financials,Largecap
+2026-12-11 15:00,CHOLAFIN,Financials,Largecap
+2026-12-11 15:00,CHOLAHLDNG,Financials,Largecap
+2026-12-11 15:00,EIHOTEL,Services,Largecap
+2026-12-11 15:00,INDIGO,Transportation,Largecap
+2026-12-11 15:00,JKTYRE,Auto,Midcap
+2026-12-11 15:00,MARICO,FMCG,Largecap
+2026-12-11 15:00,MINDACORP,Auto,Midcap
+2026-12-11 15:00,NUVOCO,Building Materials,Midcap
+2026-12-11 15:00,PIDILITIND,Chemicals,Largecap
