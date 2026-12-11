@@ -114,10 +114,10 @@
 "time": "2026-12-08 11:26"
 },
 "APOLLOTYRE": {
-"chg": 3.96,
-"close": 452.95,
+"chg": 3.97,
+"close": 453,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-11 11:56"
+"time": "2026-12-11 12:01"
 },
 "ASAHIINDIA": {
 "chg": 0.58,
@@ -426,10 +426,10 @@
 "time": "2026-12-08 09:56"
 },
 "DEVYANI": {
-"chg": 2.77,
-"close": 128.38,
+"chg": 2.75,
+"close": 128.35,
 "name": "Devyani International Ltd",
-"time": "2026-12-11 11:56"
+"time": "2026-12-11 12:01"
 },
 "DIVISLAB": {
 "chg": 1.75,
@@ -1109,6 +1109,12 @@
 "name": "Nhpc Limited",
 "time": "2026-12-09 09:51"
 },
+"NUVOCO": {
+"chg": 1.44,
+"close": 359.3,
+"name": "Nuvoco Vistas Corporation Ltd",
+"time": "2026-12-11 12:01"
+},
 "NYKAA": {
 "chg": 2.32,
 "close": 379,
@@ -1380,10 +1386,10 @@
 "time": "2026-12-07 14:06"
 },
 "SWIGGY": {
-"chg": 10.79,
-"close": 213.61,
+"chg": 11.46,
+"close": 214.9,
 "name": "Swiggy Ltd",
-"time": "2026-12-11 11:56"
+"time": "2026-12-11 12:01"
 },
 "SYNGENE": {
 "chg": 4.98,
