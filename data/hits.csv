@@ -4147,9 +4147,9 @@ candle,symbol,sector,cap
 2026-12-11 14:00,TVSMOTOR,Auto,Largecap
 2026-12-11 14:15,ASIANPAINT,Building Materials,Largecap
 2026-12-11 14:15,AXISBANK,Bank,Largecap
-2026-12-11 14:15,CGCL,Financials,Largecap
-2026-12-11 14:15,CHOLAHLDNG,Financials,Largecap
+2026-12-11 14:15,BPCL,Energy,Largecap
 2026-12-11 14:15,EIHOTEL,Services,Largecap
+2026-12-11 14:15,ICICIBANK,Bank,Largecap
 2026-12-11 14:15,INDIGO,Transportation,Largecap
 2026-12-11 14:15,JKTYRE,Auto,Midcap
 2026-12-11 14:15,MARICO,FMCG,Largecap
@@ -4160,7 +4160,6 @@ candle,symbol,sector,cap
 2026-12-11 14:30,ASIANPAINT,Building Materials,Largecap
 2026-12-11 14:30,AXISBANK,Bank,Largecap
 2026-12-11 14:30,BAJAJHLDNG,Financials,Largecap
-2026-12-11 14:30,CHOLAHLDNG,Financials,Largecap
 2026-12-11 14:30,EIHOTEL,Services,Largecap
 2026-12-11 14:30,ENDURANCE,Auto,Largecap
 2026-12-11 14:30,INDIGO,Transportation,Largecap
@@ -4170,14 +4169,12 @@ candle,symbol,sector,cap
 2026-12-11 14:30,PIDILITIND,Chemicals,Largecap
 2026-12-11 14:30,SWANCORP,Textiles,Midcap
 2026-12-11 14:30,TVSMOTOR,Auto,Largecap
-2026-12-11 14:30,UBL,FMCG,Largecap
 2026-12-11 14:45,APOLLOTYRE,Auto,Largecap
 2026-12-11 14:45,AXISBANK,Bank,Largecap
 2026-12-11 14:45,BAJAJHLDNG,Financials,Largecap
 2026-12-11 14:45,BALKRISIND,Auto,Largecap
-2026-12-11 14:45,CGCL,Financials,Largecap
-2026-12-11 14:45,CHOLAHLDNG,Financials,Largecap
 2026-12-11 14:45,EIHOTEL,Services,Largecap
+2026-12-11 14:45,HDFCLIFE,Financials,Largecap
 2026-12-11 14:45,INDIGO,Transportation,Largecap
 2026-12-11 14:45,JKTYRE,Auto,Midcap
 2026-12-11 14:45,MARICO,FMCG,Largecap
@@ -4189,8 +4186,7 @@ candle,symbol,sector,cap
 2026-12-11 15:00,AXISBANK,Bank,Largecap
 2026-12-11 15:00,BAJAJHLDNG,Financials,Largecap
 2026-12-11 15:00,BALKRISIND,Auto,Largecap
-2026-12-11 15:00,CGCL,Financials,Largecap
-2026-12-11 15:00,CHOLAHLDNG,Financials,Largecap
+2026-12-11 15:00,HDFCLIFE,Financials,Largecap
 2026-12-11 15:00,INDIGO,Transportation,Largecap
 2026-12-11 15:00,JKTYRE,Auto,Midcap
 2026-12-11 15:00,M&M,Auto,Largecap
@@ -4203,13 +4199,14 @@ candle,symbol,sector,cap
 2026-12-11 15:15,AXISBANK,Bank,Largecap
 2026-12-11 15:15,BAJAJHLDNG,Financials,Largecap
 2026-12-11 15:15,BALKRISIND,Auto,Largecap
-2026-12-11 15:15,CGCL,Financials,Largecap
-2026-12-11 15:15,CHOLAHLDNG,Financials,Largecap
 2026-12-11 15:15,EIHOTEL,Services,Largecap
+2026-12-11 15:15,HDFCLIFE,Financials,Largecap
+2026-12-11 15:15,ICICIBANK,Bank,Largecap
 2026-12-11 15:15,INDIGO,Transportation,Largecap
 2026-12-11 15:15,M&M,Auto,Largecap
 2026-12-11 15:15,MARICO,FMCG,Largecap
 2026-12-11 15:15,MINDACORP,Auto,Midcap
 2026-12-11 15:15,PHOENIXLTD,Realty,Largecap
 2026-12-11 15:15,PIDILITIND,Chemicals,Largecap
+2026-12-11 15:15,SWANCORP,Textiles,Midcap
 2026-12-11 15:15,TVSMOTOR,Auto,Largecap
