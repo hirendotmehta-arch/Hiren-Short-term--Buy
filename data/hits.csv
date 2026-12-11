@@ -4022,7 +4022,6 @@ candle,symbol,sector,cap
 2026-12-11 09:30,CEATLTD,Auto,Midcap
 2026-12-11 09:30,CRAFTSMAN,Auto,Largecap
 2026-12-11 09:30,EICHERMOT,Auto,Largecap
-2026-12-11 09:30,FORCEMOT,Auto,Largecap
 2026-12-11 09:30,MARICO,FMCG,Largecap
 2026-12-11 09:30,NH,Healthcare,Largecap
 2026-12-11 09:30,ZYDUSLIFE,Healthcare,Largecap
@@ -4031,5 +4030,8 @@ candle,symbol,sector,cap
 2026-12-11 09:45,CEATLTD,Auto,Midcap
 2026-12-11 09:45,CRAFTSMAN,Auto,Largecap
 2026-12-11 09:45,EICHERMOT,Auto,Largecap
-2026-12-11 09:45,JKTYRE,Auto,Midcap
 2026-12-11 09:45,M&M,Auto,Largecap
+2026-12-11 10:00,APOLLOTYRE,Auto,Largecap
+2026-12-11 10:00,CARBORUNIV,Industrials,Midcap
+2026-12-11 10:00,CRAFTSMAN,Auto,Largecap
+2026-12-11 10:00,M&M,Auto,Largecap
