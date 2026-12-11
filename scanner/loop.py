@@ -48,6 +48,8 @@ while True:
     now = datetime.now(IST)
     if now.weekday() >= 5 or after_stop(now):
         r = subprocess.run([sys.executable, "scanner/scan.py", "--force"], cwd=ROOT)  # final sync + fill pending orders
+        if now.weekday() < 5:
+            subprocess.run([sys.executable, "scanner/record_prices.py"], cwd=ROOT)   # save today's 1-min prices
         save()
         print("Session over.")
         break
