@@ -690,10 +690,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 1.94,
-"close": 7526,
+"chg": 1.99,
+"close": 7530,
 "name": "Gillette India Limited",
-"time": "2026-12-14 13:06"
+"time": "2026-12-14 13:11"
 },
 "GLAND": {
 "chg": 0,
@@ -756,10 +756,10 @@
 "time": "2026-12-10 09:36"
 },
 "GRAVITA": {
-"chg": 1.85,
-"close": 1522.2,
+"chg": 1.79,
+"close": 1521.3,
 "name": "Gravita India Limited",
-"time": "2026-12-14 09:51"
+"time": "2026-12-14 13:11"
 },
 "GROWW": {
 "chg": 5.07,
@@ -1257,7 +1257,7 @@
 "chg": 5.37,
 "close": 23165,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 13:06"
+"time": "2026-12-14 13:11"
 },
 "NH": {
 "chg": 1.94,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 2.43,
-"close": 194.44,
+"chg": 2.36,
+"close": 194.31,
 "name": "Urban Company Ltd",
-"time": "2026-12-14 13:06"
+"time": "2026-12-14 13:11"
 },
 "UTIAMC": {
 "chg": 0.46,
