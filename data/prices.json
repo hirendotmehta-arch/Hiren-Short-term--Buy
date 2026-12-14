@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 1.37,
-"close": 5190,
+"chg": 1.39,
+"close": 5191,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "AMBER": {
 "chg": 4.16,
@@ -180,10 +180,10 @@
 "time": "2026-12-14 09:56"
 },
 "AVANTIFEED": {
-"chg": 13.22,
-"close": 814,
+"chg": 13.13,
+"close": 813.35,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "AXISBANK": {
 "chg": 0.31,
@@ -384,10 +384,10 @@
 "time": "2026-12-10 13:46"
 },
 "CEATLTD": {
-"chg": 0.87,
-"close": 3747.7,
+"chg": 0.93,
+"close": 3750.1,
 "name": "Ceat Limited",
-"time": "2026-12-14 10:41"
+"time": "2026-12-14 10:51"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -780,10 +780,10 @@
 "time": "2026-12-14 09:36"
 },
 "HDFCLIFE": {
-"chg": 1.83,
-"close": 602.7,
+"chg": 1.77,
+"close": 602.35,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-14 09:36"
 },
 "MSUMI": {
-"chg": 3.7,
-"close": 42.64,
+"chg": 3.6,
+"close": 42.6,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "NAM-INDIA": {
 "chg": 2.56,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-10 09:56"
 },
 "PARADEEP": {
-"chg": 5,
-"close": 144.81,
+"chg": 5.21,
+"close": 145.09,
 "name": "Paradeep Phosphates Ltd",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "PATANJALI": {
 "chg": 2.4,
@@ -1578,16 +1578,16 @@
 "time": "2026-12-10 11:26"
 },
 "TATACOMM": {
-"chg": 4.31,
-"close": 1809.1,
+"chg": 4.24,
+"close": 1808,
 "name": "Tata Communications Limited",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "TATACONSUM": {
-"chg": 0.65,
-"close": 1153.6,
+"chg": 0.74,
+"close": 1154.6,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 2.01,
-"close": 1464.9,
+"chg": 1.98,
+"close": 1464.5,
 "name": "Uno Minda Ltd",
-"time": "2026-12-14 10:46"
+"time": "2026-12-14 10:51"
 },
 "UPL": {
 "chg": 2.53,
