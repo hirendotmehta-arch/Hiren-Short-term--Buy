@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 2.03,
-"close": 5224,
+"chg": 2.11,
+"close": 5228,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 12:51"
+"time": "2026-12-14 12:56"
 },
 "AMBER": {
 "chg": 4.16,
@@ -396,10 +396,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 2.14,
-"close": 1277.2,
+"chg": 2.1,
+"close": 1276.8,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-14 12:46"
+"time": "2026-12-14 12:56"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -587,6 +587,12 @@
 "name": "Elgi Equipments Limited",
 "time": "2026-12-10 23:06"
 },
+"EMCURE": {
+"chg": 3.35,
+"close": 2246.5,
+"name": "Emcure Pharmaceuticals Ltd",
+"time": "2026-12-14 12:56"
+},
 "ENDURANCE": {
 "chg": 10.36,
 "close": 3043.6,
@@ -684,10 +690,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 2.06,
-"close": 7535,
+"chg": 2,
+"close": 7530.5,
 "name": "Gillette India Limited",
-"time": "2026-12-14 12:51"
+"time": "2026-12-14 12:56"
 },
 "GLAND": {
 "chg": 0,
@@ -1098,10 +1104,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2.65,
-"close": 2817.1,
+"chg": 2.49,
+"close": 2812.6,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:51"
+"time": "2026-12-14 12:56"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1254,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 5.34,
-"close": 23160,
+"chg": 5.32,
+"close": 23155,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 12:51"
+"time": "2026-12-14 12:56"
 },
 "NH": {
 "chg": 1.94,
@@ -1800,9 +1806,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 0.72,
-"close": 1263.9,
+"chg": 0.65,
+"close": 1263.1,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-14 12:51"
+"time": "2026-12-14 12:56"
 }
 }
