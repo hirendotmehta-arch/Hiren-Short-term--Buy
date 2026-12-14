@@ -4218,10 +4218,10 @@ candle,symbol,sector,cap
 2026-12-14 09:15,BALKRISIND,Auto,Largecap
 2026-12-14 09:15,BEL,Aerospace & Defence,Largecap
 2026-12-14 09:15,BLS,I.T,Midcap
+2026-12-14 09:15,CAMS,Financials,Midcap
 2026-12-14 09:15,CEATLTD,Auto,Midcap
 2026-12-14 09:15,CGCL,Financials,Largecap
 2026-12-14 09:15,CHOLAFIN,Financials,Largecap
-2026-12-14 09:15,CHOLAHLDNG,Financials,Largecap
 2026-12-14 09:15,CIPLA,Healthcare,Largecap
 2026-12-14 09:15,DLF,Realty,Largecap
 2026-12-14 09:15,DMART,Consumer Discretionary,Largecap
@@ -4230,29 +4230,32 @@ candle,symbol,sector,cap
 2026-12-14 09:15,ENDURANCE,Auto,Largecap
 2026-12-14 09:15,EXIDEIND,Auto,Largecap
 2026-12-14 09:15,FORCEMOT,Auto,Largecap
-2026-12-14 09:15,GLENMARK,Healthcare,Largecap
+2026-12-14 09:15,HDFCAMC,Financials,Largecap
+2026-12-14 09:15,HDFCBANK,Bank,Largecap
 2026-12-14 09:15,HDFCLIFE,Financials,Largecap
 2026-12-14 09:15,IGL,Energy,Largecap
 2026-12-14 09:15,INDUSINDBK,Bank,Largecap
-2026-12-14 09:15,ITCHOTELS,Services,Largecap
+2026-12-14 09:15,KFINTECH,Financials,Midcap
 2026-12-14 09:15,LEMONTREE,Services,Midcap
 2026-12-14 09:15,LT,Realty,Largecap
 2026-12-14 09:15,M&M,Auto,Largecap
-2026-12-14 09:15,MANKIND,Healthcare,Largecap
 2026-12-14 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-14 09:15,MGL,Energy,Midcap
 2026-12-14 09:15,MINDACORP,Auto,Midcap
+2026-12-14 09:15,MRF,Auto,Largecap
 2026-12-14 09:15,MSUMI,Auto,Largecap
 2026-12-14 09:15,NATCOPHARM,Healthcare,Midcap
+2026-12-14 09:15,NBCC,Miscellaneous,Midcap
 2026-12-14 09:15,NEULANDLAB,Healthcare,Largecap
 2026-12-14 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-14 09:15,PIDILITIND,Chemicals,Largecap
+2026-12-14 09:15,POONAWALLA,Financials,Smallcap
 2026-12-14 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-14 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2026-12-14 09:15,SHRIPISTON,Auto,Largecap
 2026-12-14 09:15,SONACOMS,Auto,Largecap
 2026-12-14 09:15,SUNPHARMA,Healthcare,Largecap
 2026-12-14 09:15,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:15,TATACONSUM,FMCG,Largecap
+2026-12-14 09:15,TIMKEN,Industrials,Largecap
 2026-12-14 09:15,TORNTPHARM,Healthcare,Largecap
-2026-12-14 09:15,UNOMINDA,Auto,Largecap
+2026-12-14 09:15,ZEEL,Media,Midcap
