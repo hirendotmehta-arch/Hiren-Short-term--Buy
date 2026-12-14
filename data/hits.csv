@@ -4261,7 +4261,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,TIMKEN,Industrials,Largecap
 2026-12-14 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-14 09:15,UNOMINDA,Auto,Largecap
-2026-12-14 09:15,WHIRLPOOL,Consumer Discretionary,Midcap
 2026-12-14 09:30,ALKEM,Healthcare,Largecap
 2026-12-14 09:30,ANGELONE,Financials,Largecap
 2026-12-14 09:30,ASTERDM,Healthcare,Largecap
@@ -4443,10 +4442,16 @@ candle,symbol,sector,cap
 2026-12-14 11:30,AUBANK,Bank,Largecap
 2026-12-14 11:30,CEMPRO,Realty,Largecap
 2026-12-14 11:30,COROMANDEL,Chemicals,Largecap
-2026-12-14 11:30,FACT,Chemicals,Largecap
+2026-12-14 11:30,INOXINDIA,Industrials,Largecap
 2026-12-14 11:30,ITCHOTELS,Services,Largecap
 2026-12-14 11:30,LICI,Financials,Largecap
+2026-12-14 11:30,LT,Realty,Largecap
+2026-12-14 11:30,M&M,Auto,Largecap
+2026-12-14 11:30,MANKIND,Healthcare,Largecap
+2026-12-14 11:30,MSUMI,Auto,Largecap
 2026-12-14 11:30,NEULANDLAB,Healthcare,Largecap
-2026-12-14 11:30,PARADEEP,Chemicals,Midcap
+2026-12-14 11:30,PHOENIXLTD,Realty,Largecap
+2026-12-14 11:30,POLICYBZR,I.T,Largecap
 2026-12-14 11:30,SCHAEFFLER,Industrials,Largecap
+2026-12-14 11:30,TATACONSUM,FMCG,Largecap
 2026-12-14 11:30,URBANCO,I.T,Largecap
