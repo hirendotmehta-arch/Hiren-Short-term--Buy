@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 2.09,
-"close": 5227,
+"chg": 2.03,
+"close": 5224,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 13:01"
+"time": "2026-12-14 13:06"
 },
 "AMBER": {
 "chg": 4.16,
@@ -690,10 +690,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 2.02,
-"close": 7532.5,
+"chg": 1.94,
+"close": 7526,
 "name": "Gillette India Limited",
-"time": "2026-12-14 13:01"
+"time": "2026-12-14 13:06"
 },
 "GLAND": {
 "chg": 0,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2.49,
-"close": 2812.6,
+"chg": 2.51,
+"close": 2813.2,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:56"
+"time": "2026-12-14 13:06"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 5.28,
-"close": 23145,
+"chg": 5.37,
+"close": 23165,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 13:01"
+"time": "2026-12-14 13:06"
 },
 "NH": {
 "chg": 1.94,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 2.52,
-"close": 194.62,
+"chg": 2.43,
+"close": 194.44,
 "name": "Urban Company Ltd",
-"time": "2026-12-14 13:01"
+"time": "2026-12-14 13:06"
 },
 "UTIAMC": {
 "chg": 0.46,
