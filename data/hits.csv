@@ -4223,7 +4223,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,BLS,I.T,Midcap
 2026-12-14 09:15,CAMS,Financials,Midcap
 2026-12-14 09:15,CGCL,Financials,Largecap
-2026-12-14 09:15,CHOLAFIN,Financials,Largecap
 2026-12-14 09:15,CHOLAHLDNG,Financials,Largecap
 2026-12-14 09:15,CIPLA,Healthcare,Largecap
 2026-12-14 09:15,DLF,Realty,Largecap
@@ -4272,7 +4271,6 @@ candle,symbol,sector,cap
 2026-12-14 09:30,BALKRISIND,Auto,Largecap
 2026-12-14 09:30,CAMS,Financials,Midcap
 2026-12-14 09:30,CGCL,Financials,Largecap
-2026-12-14 09:30,CHOLAFIN,Financials,Largecap
 2026-12-14 09:30,CHOLAHLDNG,Financials,Largecap
 2026-12-14 09:30,DLF,Realty,Largecap
 2026-12-14 09:30,DOMS,Miscellaneous,Midcap
@@ -4356,7 +4354,6 @@ candle,symbol,sector,cap
 2026-12-14 10:00,MINDACORP,Auto,Midcap
 2026-12-14 10:00,MSUMI,Auto,Largecap
 2026-12-14 10:00,NATCOPHARM,Healthcare,Midcap
-2026-12-14 10:00,NUVOCO,Building Materials,Midcap
 2026-12-14 10:00,PARADEEP,Chemicals,Midcap
 2026-12-14 10:00,PHOENIXLTD,Realty,Largecap
 2026-12-14 10:00,PRESTIGE,Realty,Largecap
@@ -4429,6 +4426,7 @@ candle,symbol,sector,cap
 2026-12-14 11:15,ASTERDM,Healthcare,Largecap
 2026-12-14 11:15,AUBANK,Bank,Largecap
 2026-12-14 11:15,BAJAJFINSV,Financials,Largecap
+2026-12-14 11:15,CEMPRO,Realty,Largecap
 2026-12-14 11:15,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:15,FACT,Chemicals,Largecap
 2026-12-14 11:15,ITCHOTELS,Services,Largecap
@@ -4440,15 +4438,15 @@ candle,symbol,sector,cap
 2026-12-14 11:15,SCHAEFFLER,Industrials,Largecap
 2026-12-14 11:15,TATACONSUM,FMCG,Largecap
 2026-12-14 11:15,URBANCO,I.T,Largecap
+2026-12-14 11:30,ALKEM,Healthcare,Largecap
 2026-12-14 11:30,ASTERDM,Healthcare,Largecap
 2026-12-14 11:30,AUBANK,Bank,Largecap
-2026-12-14 11:30,BEL,Aerospace & Defence,Largecap
+2026-12-14 11:30,CEMPRO,Realty,Largecap
 2026-12-14 11:30,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:30,FACT,Chemicals,Largecap
 2026-12-14 11:30,ITCHOTELS,Services,Largecap
 2026-12-14 11:30,LICI,Financials,Largecap
 2026-12-14 11:30,NEULANDLAB,Healthcare,Largecap
 2026-12-14 11:30,PARADEEP,Chemicals,Midcap
-2026-12-14 11:30,PHOENIXLTD,Realty,Largecap
 2026-12-14 11:30,SCHAEFFLER,Industrials,Largecap
 2026-12-14 11:30,URBANCO,I.T,Largecap
