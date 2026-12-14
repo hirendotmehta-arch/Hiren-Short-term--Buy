@@ -4220,6 +4220,7 @@ candle,symbol,sector,cap
 2026-12-14 09:15,BELRISE,Auto,Largecap
 2026-12-14 09:15,BLS,I.T,Midcap
 2026-12-14 09:15,CAMS,Financials,Midcap
+2026-12-14 09:15,CEATLTD,Auto,Midcap
 2026-12-14 09:15,CGCL,Financials,Largecap
 2026-12-14 09:15,CIPLA,Healthcare,Largecap
 2026-12-14 09:15,DOMS,Miscellaneous,Midcap
@@ -4467,4 +4468,8 @@ candle,symbol,sector,cap
 2026-12-14 14:15,SWANCORP,Textiles,Midcap
 2026-12-14 14:15,TATACOMM,Telecom-Service,Largecap
 2026-12-14 14:30,APOLLOTYRE,Auto,Largecap
+2026-12-14 14:30,CEMPRO,Realty,Largecap
 2026-12-14 14:30,MEDANTA,Healthcare,Largecap
+2026-12-14 14:30,MOTILALOFS,Financials,Largecap
+2026-12-14 14:30,PPLPHARMA,Healthcare,Largecap
+2026-12-14 14:30,SWANCORP,Textiles,Midcap
