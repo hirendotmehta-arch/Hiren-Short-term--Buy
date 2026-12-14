@@ -4419,6 +4419,7 @@ candle,symbol,sector,cap
 2026-12-14 11:30,INOXINDIA,Industrials,Largecap
 2026-12-14 11:30,ITCHOTELS,Services,Largecap
 2026-12-14 11:30,LICI,Financials,Largecap
+2026-12-14 11:30,LT,Realty,Largecap
 2026-12-14 11:30,M&M,Auto,Largecap
 2026-12-14 11:30,MANKIND,Healthcare,Largecap
 2026-12-14 11:30,MSUMI,Auto,Largecap
@@ -4468,5 +4469,6 @@ candle,symbol,sector,cap
 2026-12-14 13:45,TATACOMM,Telecom-Service,Largecap
 2026-12-14 13:45,URBANCO,I.T,Largecap
 2026-12-14 14:00,TATACOMM,Telecom-Service,Largecap
+2026-12-14 14:15,APOLLOTYRE,Auto,Largecap
 2026-12-14 14:15,MEDANTA,Healthcare,Largecap
 2026-12-14 14:15,TATACOMM,Telecom-Service,Largecap
