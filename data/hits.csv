@@ -4213,7 +4213,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,ALKEM,Healthcare,Largecap
 2026-12-14 09:15,ANGELONE,Financials,Largecap
 2026-12-14 09:15,APOLLOHOSP,Healthcare,Largecap
-2026-12-14 09:15,ARE&M,Auto,Midcap
 2026-12-14 09:15,ASTERDM,Healthcare,Largecap
 2026-12-14 09:15,AUROPHARMA,Healthcare,Largecap
 2026-12-14 09:15,AVANTIFEED,FMCG,Midcap
@@ -4455,3 +4454,11 @@ candle,symbol,sector,cap
 2026-12-14 11:30,SCHAEFFLER,Industrials,Largecap
 2026-12-14 11:30,TATACONSUM,FMCG,Largecap
 2026-12-14 11:30,URBANCO,I.T,Largecap
+2026-12-14 11:45,ALKEM,Healthcare,Largecap
+2026-12-14 11:45,ASTERDM,Healthcare,Largecap
+2026-12-14 11:45,MANKIND,Healthcare,Largecap
+2026-12-14 11:45,NEULANDLAB,Healthcare,Largecap
+2026-12-14 11:45,POONAWALLA,Financials,Smallcap
+2026-12-14 11:45,SCHAEFFLER,Industrials,Largecap
+2026-12-14 11:45,TATACONSUM,FMCG,Largecap
+2026-12-14 11:45,URBANCO,I.T,Largecap
