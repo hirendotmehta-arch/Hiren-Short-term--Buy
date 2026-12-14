@@ -4213,6 +4213,7 @@ candle,symbol,sector,cap
 2026-12-14 09:15,ALKEM,Healthcare,Largecap
 2026-12-14 09:15,ANGELONE,Financials,Largecap
 2026-12-14 09:15,APOLLOHOSP,Healthcare,Largecap
+2026-12-14 09:15,ARE&M,Auto,Midcap
 2026-12-14 09:15,ASTERDM,Healthcare,Largecap
 2026-12-14 09:15,AUROPHARMA,Healthcare,Largecap
 2026-12-14 09:15,AVANTIFEED,FMCG,Midcap
@@ -4384,7 +4385,6 @@ candle,symbol,sector,cap
 2026-12-14 10:15,TORNTPHARM,Healthcare,Largecap
 2026-12-14 10:15,UNOMINDA,Auto,Largecap
 2026-12-14 10:30,ALKEM,Healthcare,Largecap
-2026-12-14 10:30,AVANTIFEED,FMCG,Midcap
 2026-12-14 10:30,BAJAJ-AUTO,Auto,Largecap
 2026-12-14 10:30,BAJAJFINSV,Financials,Largecap
 2026-12-14 10:30,HDFCLIFE,Financials,Largecap
@@ -4398,12 +4398,10 @@ candle,symbol,sector,cap
 2026-12-14 10:30,UNOMINDA,Auto,Largecap
 2026-12-14 10:45,ALKEM,Healthcare,Largecap
 2026-12-14 10:45,AUBANK,Bank,Largecap
-2026-12-14 10:45,AVANTIFEED,FMCG,Midcap
 2026-12-14 10:45,FACT,Chemicals,Largecap
 2026-12-14 10:45,ITCHOTELS,Services,Largecap
 2026-12-14 10:45,LICI,Financials,Largecap
 2026-12-14 10:45,M&M,Auto,Largecap
-2026-12-14 10:45,MFSL,Financials,Largecap
 2026-12-14 10:45,MSUMI,Auto,Largecap
 2026-12-14 10:45,PARADEEP,Chemicals,Midcap
 2026-12-14 10:45,SHRIPISTON,Auto,Largecap
@@ -4417,23 +4415,21 @@ candle,symbol,sector,cap
 2026-12-14 11:00,ITCHOTELS,Services,Largecap
 2026-12-14 11:00,LICI,Financials,Largecap
 2026-12-14 11:00,M&M,Auto,Largecap
-2026-12-14 11:00,MFSL,Financials,Largecap
 2026-12-14 11:00,MSUMI,Auto,Largecap
 2026-12-14 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-14 11:00,PARADEEP,Chemicals,Midcap
 2026-12-14 11:00,TATACONSUM,FMCG,Largecap
 2026-12-14 11:00,UNOMINDA,Auto,Largecap
+2026-12-14 11:00,URBANCO,I.T,Largecap
 2026-12-14 11:15,ALKEM,Healthcare,Largecap
 2026-12-14 11:15,ASTERDM,Healthcare,Largecap
 2026-12-14 11:15,AUBANK,Bank,Largecap
-2026-12-14 11:15,BEL,Aerospace & Defence,Largecap
+2026-12-14 11:15,BAJAJFINSV,Financials,Largecap
 2026-12-14 11:15,FACT,Chemicals,Largecap
 2026-12-14 11:15,ITCHOTELS,Services,Largecap
 2026-12-14 11:15,LICI,Financials,Largecap
 2026-12-14 11:15,M&M,Auto,Largecap
-2026-12-14 11:15,MFSL,Financials,Largecap
 2026-12-14 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-14 11:15,NUVOCO,Building Materials,Midcap
 2026-12-14 11:15,PARADEEP,Chemicals,Midcap
 2026-12-14 11:15,TATACONSUM,FMCG,Largecap
-2026-12-14 11:15,UNOMINDA,Auto,Largecap
+2026-12-14 11:15,URBANCO,I.T,Largecap
