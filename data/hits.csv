@@ -4252,7 +4252,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-14 09:15,PRESTIGE,Realty,Largecap
 2026-12-14 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2026-12-14 09:15,SONACOMS,Auto,Largecap
 2026-12-14 09:15,SUNPHARMA,Healthcare,Largecap
 2026-12-14 09:15,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:15,TATACONSUM,FMCG,Largecap
@@ -4293,7 +4292,6 @@ candle,symbol,sector,cap
 2026-12-14 09:30,PRESTIGE,Realty,Largecap
 2026-12-14 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 09:30,SHRIPISTON,Auto,Largecap
-2026-12-14 09:30,SONACOMS,Auto,Largecap
 2026-12-14 09:30,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:30,TATACONSUM,FMCG,Largecap
 2026-12-14 09:30,UNOMINDA,Auto,Largecap
@@ -4328,7 +4326,6 @@ candle,symbol,sector,cap
 2026-12-14 09:45,PRESTIGE,Realty,Largecap
 2026-12-14 09:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 09:45,SHRIPISTON,Auto,Largecap
-2026-12-14 09:45,SONACOMS,Auto,Largecap
 2026-12-14 09:45,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:45,TORNTPHARM,Healthcare,Largecap
 2026-12-14 09:45,UNOMINDA,Auto,Largecap
@@ -4356,7 +4353,6 @@ candle,symbol,sector,cap
 2026-12-14 10:00,PRESTIGE,Realty,Largecap
 2026-12-14 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 10:00,SHRIPISTON,Auto,Largecap
-2026-12-14 10:00,SONACOMS,Auto,Largecap
 2026-12-14 10:00,TATACOMM,Telecom-Service,Largecap
 2026-12-14 10:00,TATACONSUM,FMCG,Largecap
 2026-12-14 10:00,UNOMINDA,Auto,Largecap
@@ -4469,6 +4465,8 @@ candle,symbol,sector,cap
 2026-12-14 12:15,MANKIND,Healthcare,Largecap
 2026-12-14 12:15,NEULANDLAB,Healthcare,Largecap
 2026-12-14 12:15,POONAWALLA,Financials,Smallcap
+2026-12-14 12:30,ALKEM,Healthcare,Largecap
+2026-12-14 12:30,BEL,Aerospace & Defence,Largecap
 2026-12-14 12:30,CEMPRO,Realty,Largecap
 2026-12-14 12:30,GILLETTE,FMCG,Largecap
 2026-12-14 12:30,MANKIND,Healthcare,Largecap

@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 1.56,
-"close": 5200,
+"chg": 2.03,
+"close": 5224,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 12:31"
+"time": "2026-12-14 12:51"
 },
 "AMBER": {
 "chg": 4.16,
@@ -684,10 +684,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 1.95,
-"close": 7527,
+"chg": 2.06,
+"close": 7535,
 "name": "Gillette India Limited",
-"time": "2026-12-14 12:46"
+"time": "2026-12-14 12:51"
 },
 "GLAND": {
 "chg": 0,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2.47,
-"close": 2812.3,
+"chg": 2.65,
+"close": 2817.1,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:46"
+"time": "2026-12-14 12:51"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 5.23,
-"close": 23135,
+"chg": 5.34,
+"close": 23160,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 12:46"
+"time": "2026-12-14 12:51"
 },
 "NH": {
 "chg": 1.94,
@@ -1800,9 +1800,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 0.92,
-"close": 1260.5,
+"chg": 0.72,
+"close": 1263.9,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-11 13:06"
+"time": "2026-12-14 12:51"
 }
 }
