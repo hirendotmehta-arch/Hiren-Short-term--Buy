@@ -4213,7 +4213,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,ALKEM,Healthcare,Largecap
 2026-12-14 09:15,ANGELONE,Financials,Largecap
 2026-12-14 09:15,APOLLOHOSP,Healthcare,Largecap
-2026-12-14 09:15,ARE&M,Auto,Midcap
 2026-12-14 09:15,ASTERDM,Healthcare,Largecap
 2026-12-14 09:15,AUROPHARMA,Healthcare,Largecap
 2026-12-14 09:15,AVANTIFEED,FMCG,Midcap
@@ -4255,12 +4254,12 @@ candle,symbol,sector,cap
 2026-12-14 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-14 09:15,PRESTIGE,Realty,Largecap
 2026-12-14 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2026-12-14 09:15,SONACOMS,Auto,Largecap
 2026-12-14 09:15,SUNPHARMA,Healthcare,Largecap
 2026-12-14 09:15,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:15,TATACONSUM,FMCG,Largecap
 2026-12-14 09:15,TIMKEN,Industrials,Largecap
 2026-12-14 09:15,TORNTPHARM,Healthcare,Largecap
+2026-12-14 09:15,WHIRLPOOL,Consumer Discretionary,Midcap
 2026-12-14 09:30,ALKEM,Healthcare,Largecap
 2026-12-14 09:30,ANGELONE,Financials,Largecap
 2026-12-14 09:30,ASTERDM,Healthcare,Largecap
@@ -4295,7 +4294,6 @@ candle,symbol,sector,cap
 2026-12-14 09:30,PRESTIGE,Realty,Largecap
 2026-12-14 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 09:30,SHRIPISTON,Auto,Largecap
-2026-12-14 09:30,SONACOMS,Auto,Largecap
 2026-12-14 09:30,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:30,TATACONSUM,FMCG,Largecap
 2026-12-14 09:45,ALKEM,Healthcare,Largecap
@@ -4328,7 +4326,6 @@ candle,symbol,sector,cap
 2026-12-14 09:45,PRESTIGE,Realty,Largecap
 2026-12-14 09:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 09:45,SHRIPISTON,Auto,Largecap
-2026-12-14 09:45,SONACOMS,Auto,Largecap
 2026-12-14 09:45,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:45,TORNTPHARM,Healthcare,Largecap
 2026-12-14 10:00,ALKEM,Healthcare,Largecap
@@ -4354,7 +4351,6 @@ candle,symbol,sector,cap
 2026-12-14 10:00,PRESTIGE,Realty,Largecap
 2026-12-14 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 10:00,SHRIPISTON,Auto,Largecap
-2026-12-14 10:00,SONACOMS,Auto,Largecap
 2026-12-14 10:00,TATACOMM,Telecom-Service,Largecap
 2026-12-14 10:00,TATACONSUM,FMCG,Largecap
 2026-12-14 10:15,ALKEM,Healthcare,Largecap
