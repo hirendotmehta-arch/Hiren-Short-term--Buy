@@ -795,7 +795,7 @@
 "chg": 0.72,
 "close": 873.9,
 "name": "Hdfc Bank Limited",
-"time": "2026-12-14 15:31"
+"time": "2026-12-14 15:36"
 },
 "HDFCLIFE": {
 "chg": 1.77,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 2.74,
-"close": 11718,
+"chg": 2.67,
+"close": 11710,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-14 15:31"
+"time": "2026-12-14 15:36"
 },
 "NBCC": {
 "chg": 3.33,
@@ -1386,10 +1386,10 @@
 "time": "2026-12-10 09:51"
 },
 "PPLPHARMA": {
-"chg": 2.19,
-"close": 265.5,
+"chg": 2.17,
+"close": 265.45,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-14 15:31"
+"time": "2026-12-14 15:36"
 },
 "PRESTIGE": {
 "chg": 2.39,
@@ -1476,10 +1476,10 @@
 "time": "2026-12-08 12:11"
 },
 "SAMMAANCAP": {
-"chg": 2.13,
-"close": 131.6,
+"chg": 2.05,
+"close": 131.5,
 "name": "Sammaan Capital Ltd",
-"time": "2026-12-14 15:31"
+"time": "2026-12-14 15:36"
 },
 "SANSERA": {
 "chg": 4.86,
@@ -1656,10 +1656,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 1.8,
-"close": 5078,
+"chg": 1.94,
+"close": 5085,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-14 15:31"
+"time": "2026-12-14 15:36"
 },
 "TRIDENT": {
 "chg": 12.35,
