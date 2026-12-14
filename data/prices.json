@@ -138,10 +138,10 @@
 "time": "2026-12-14 10:21"
 },
 "APOLLOTYRE": {
-"chg": 1.3,
-"close": 462.75,
+"chg": 1.63,
+"close": 464.25,
 "name": "Apollo Tyres Limited",
-"time": "2026-12-14 14:31"
+"time": "2026-12-14 14:41"
 },
 "ARE&M": {
 "chg": 2.81,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 2.44,
-"close": 1517.8,
+"chg": 2.48,
+"close": 1518.4,
 "name": "Global Health Ltd",
-"time": "2026-12-14 14:36"
+"time": "2026-12-14 14:41"
 },
 "MEESHO": {
 "chg": 0.6,
@@ -1182,10 +1182,10 @@
 "time": "2026-12-10 10:11"
 },
 "MOTILALOFS": {
-"chg": 0.96,
-"close": 1307.8,
+"chg": 1.07,
+"close": 1309.2,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-14 14:36"
+"time": "2026-12-14 14:41"
 },
 "MPHASIS": {
 "chg": 2.67,
@@ -1387,9 +1387,9 @@
 },
 "PPLPHARMA": {
 "chg": 1.72,
-"close": 264.29,
+"close": 264.3,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-14 14:06"
+"time": "2026-12-14 14:41"
 },
 "PRESTIGE": {
 "chg": 2.39,
