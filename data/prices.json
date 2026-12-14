@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 1.59,
-"close": 5201.5,
+"chg": 1.54,
+"close": 5199,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 12:01"
+"time": "2026-12-14 12:06"
 },
 "AMBER": {
 "chg": 4.16,
@@ -162,10 +162,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 4.34,
-"close": 828,
+"chg": 4.49,
+"close": 829.2,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-14 12:01"
+"time": "2026-12-14 12:06"
 },
 "ATHERENERG": {
 "chg": 1.95,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2,
-"close": 2799.2,
+"chg": 2.11,
+"close": 2802.2,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:01"
+"time": "2026-12-14 12:06"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 3.93,
-"close": 22850,
+"chg": 4.03,
+"close": 22870,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 12:01"
+"time": "2026-12-14 12:06"
 },
 "NH": {
 "chg": 1.94,
@@ -1605,7 +1605,7 @@
 "chg": 1.05,
 "close": 1158.1,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-14 12:01"
+"time": "2026-12-14 12:06"
 },
 "TATAELXSI": {
 "chg": 7.7,
