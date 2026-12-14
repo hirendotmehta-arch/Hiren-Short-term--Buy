@@ -180,10 +180,10 @@
 "time": "2026-12-14 09:56"
 },
 "AVANTIFEED": {
-"chg": 13.13,
-"close": 813.35,
+"chg": 13.44,
+"close": 815.6,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 10:56"
 },
 "AXISBANK": {
 "chg": 0.31,
@@ -198,16 +198,16 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 0,
-"close": 10450,
+"chg": 2,
+"close": 10659,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-14 09:21"
+"time": "2026-12-14 10:56"
 },
 "BAJAJFINSV": {
-"chg": 1.99,
-"close": 1902.1,
+"chg": 2.02,
+"close": 1902.7,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-14 10:41"
+"time": "2026-12-14 10:56"
 },
 "BAJAJHLDNG": {
 "chg": 0.21,
@@ -384,10 +384,10 @@
 "time": "2026-12-10 13:46"
 },
 "CEATLTD": {
-"chg": 0.93,
-"close": 3750.1,
+"chg": 0.92,
+"close": 3749.6,
 "name": "Ceat Limited",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 10:56"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -918,10 +918,10 @@
 "time": "2026-12-08 11:46"
 },
 "ITCHOTELS": {
-"chg": 1.32,
-"close": 205.34,
+"chg": 1.37,
+"close": 205.43,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-14 10:36"
+"time": "2026-12-14 10:56"
 },
 "ITI": {
 "chg": 1.05,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-14 09:36"
 },
 "MSUMI": {
-"chg": 3.6,
-"close": 42.6,
+"chg": 3.65,
+"close": 42.62,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 10:56"
 },
 "NAM-INDIA": {
 "chg": 2.56,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-09 09:51"
 },
 "NUVOCO": {
-"chg": 0.21,
-"close": 363.4,
+"chg": 0.41,
+"close": 364.15,
 "name": "Nuvoco Vistas Corporation Ltd",
-"time": "2026-12-14 10:21"
+"time": "2026-12-14 10:56"
 },
 "NYKAA": {
 "chg": 2.32,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-10 09:56"
 },
 "PARADEEP": {
-"chg": 5.21,
-"close": 145.09,
+"chg": 7.27,
+"close": 147.94,
 "name": "Paradeep Phosphates Ltd",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 10:56"
 },
 "PATANJALI": {
 "chg": 2.4,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.15,
-"close": 4387.7,
+"chg": 2.58,
+"close": 4450,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-14 10:26"
+"time": "2026-12-14 10:56"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1584,10 +1584,10 @@
 "time": "2026-12-14 10:51"
 },
 "TATACONSUM": {
-"chg": 0.74,
-"close": 1154.6,
+"chg": 0.86,
+"close": 1156,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 10:56"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.98,
-"close": 1464.5,
+"chg": 2.05,
+"close": 1465.5,
 "name": "Uno Minda Ltd",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 10:56"
 },
 "UPL": {
 "chg": 2.53,
