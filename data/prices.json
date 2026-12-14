@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 1.63,
-"close": 5203.5,
+"chg": 1.58,
+"close": 5201,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 12:21"
+"time": "2026-12-14 12:26"
 },
 "AMBER": {
 "chg": 4.16,
@@ -396,10 +396,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 2.03,
-"close": 1275.9,
+"chg": 2.3,
+"close": 1279.2,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-14 12:21"
+"time": "2026-12-14 12:26"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -684,10 +684,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 1.58,
-"close": 7662,
+"chg": 2.1,
+"close": 7538,
 "name": "Gillette India Limited",
-"time": "2026-12-07 10:16"
+"time": "2026-12-14 12:26"
 },
 "GLAND": {
 "chg": 0,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2.2,
-"close": 2804.8,
+"chg": 2.13,
+"close": 2802.8,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:21"
+"time": "2026-12-14 12:26"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 5.14,
-"close": 23115,
+"chg": 5.28,
+"close": 23145,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 12:21"
+"time": "2026-12-14 12:26"
 },
 "NH": {
 "chg": 1.94,
