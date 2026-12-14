@@ -396,10 +396,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 2.3,
-"close": 1279.2,
+"chg": 2.02,
+"close": 1275.7,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-14 12:26"
+"time": "2026-12-14 12:36"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2.3,
-"close": 2807.6,
+"chg": 2.32,
+"close": 2808,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:31"
+"time": "2026-12-14 12:36"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 5.32,
-"close": 23155,
+"chg": 5,
+"close": 23085,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 12:31"
+"time": "2026-12-14 12:36"
 },
 "NH": {
 "chg": 1.94,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-14 10:21"
 },
 "POONAWALLA": {
-"chg": 1.96,
-"close": 518.05,
+"chg": 1.83,
+"close": 517.4,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-14 12:21"
+"time": "2026-12-14 12:36"
 },
 "POWERGRID": {
 "chg": 2.25,
