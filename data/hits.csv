@@ -4236,6 +4236,7 @@ candle,symbol,sector,cap
 2026-12-14 09:15,INDUSINDBK,Bank,Largecap
 2026-12-14 09:15,ITCHOTELS,Services,Largecap
 2026-12-14 09:15,KFINTECH,Financials,Midcap
+2026-12-14 09:15,LTF,Financials,Largecap
 2026-12-14 09:15,LTFOODS,FMCG,Midcap
 2026-12-14 09:15,M&M,Auto,Largecap
 2026-12-14 09:15,MAXHEALTH,Healthcare,Largecap
@@ -4279,6 +4280,7 @@ candle,symbol,sector,cap
 2026-12-14 09:30,HDFCLIFE,Financials,Largecap
 2026-12-14 09:30,ITCHOTELS,Services,Largecap
 2026-12-14 09:30,KFINTECH,Financials,Midcap
+2026-12-14 09:30,LTF,Financials,Largecap
 2026-12-14 09:30,M&M,Auto,Largecap
 2026-12-14 09:30,MAXHEALTH,Healthcare,Largecap
 2026-12-14 09:30,MGL,Energy,Midcap
@@ -4441,6 +4443,7 @@ candle,symbol,sector,cap
 2026-12-14 11:30,INOXINDIA,Industrials,Largecap
 2026-12-14 11:30,ITCHOTELS,Services,Largecap
 2026-12-14 11:30,LICI,Financials,Largecap
+2026-12-14 11:30,LT,Realty,Largecap
 2026-12-14 11:30,M&M,Auto,Largecap
 2026-12-14 11:30,MANKIND,Healthcare,Largecap
 2026-12-14 11:30,MSUMI,Auto,Largecap
@@ -4470,4 +4473,3 @@ candle,symbol,sector,cap
 2026-12-14 12:30,GILLETTE,FMCG,Largecap
 2026-12-14 12:30,MANKIND,Healthcare,Largecap
 2026-12-14 12:30,NEULANDLAB,Healthcare,Largecap
-2026-12-14 12:30,ZYDUSLIFE,Healthcare,Largecap
