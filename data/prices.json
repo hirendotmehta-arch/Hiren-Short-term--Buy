@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 1.39,
-"close": 5191,
+"chg": 1.5,
+"close": 5197,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 10:51"
+"time": "2026-12-14 11:01"
 },
 "AMBER": {
 "chg": 4.16,
@@ -180,10 +180,10 @@
 "time": "2026-12-14 09:56"
 },
 "AVANTIFEED": {
-"chg": 13.44,
-"close": 815.6,
+"chg": 13.64,
+"close": 817.05,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "AXISBANK": {
 "chg": 0.31,
@@ -918,10 +918,10 @@
 "time": "2026-12-08 11:46"
 },
 "ITCHOTELS": {
-"chg": 1.37,
-"close": 205.43,
+"chg": 1.3,
+"close": 205.29,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "ITI": {
 "chg": 1.05,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-14 09:36"
 },
 "MSUMI": {
-"chg": 3.65,
-"close": 42.62,
+"chg": 3.89,
+"close": 42.72,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "NAM-INDIA": {
 "chg": 2.56,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-10 09:56"
 },
 "PARADEEP": {
-"chg": 7.27,
-"close": 147.94,
+"chg": 9.32,
+"close": 150.77,
 "name": "Paradeep Phosphates Ltd",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "PATANJALI": {
 "chg": 2.4,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 2.58,
-"close": 4450,
+"chg": 3.05,
+"close": 4470,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1584,10 +1584,10 @@
 "time": "2026-12-14 10:51"
 },
 "TATACONSUM": {
-"chg": 0.86,
-"close": 1156,
+"chg": 0.89,
+"close": 1156.3,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 2.05,
-"close": 1465.5,
+"chg": 2.08,
+"close": 1465.8,
 "name": "Uno Minda Ltd",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:01"
 },
 "UPL": {
 "chg": 2.53,

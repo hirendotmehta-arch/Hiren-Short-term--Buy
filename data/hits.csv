@@ -4248,7 +4248,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,MRF,Auto,Largecap
 2026-12-14 09:15,MSUMI,Auto,Largecap
 2026-12-14 09:15,NATCOPHARM,Healthcare,Midcap
-2026-12-14 09:15,NBCC,Miscellaneous,Midcap
 2026-12-14 09:15,NEULANDLAB,Healthcare,Largecap
 2026-12-14 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-14 09:15,PIDILITIND,Chemicals,Largecap
@@ -4356,7 +4355,6 @@ candle,symbol,sector,cap
 2026-12-14 10:00,MINDACORP,Auto,Midcap
 2026-12-14 10:00,MSUMI,Auto,Largecap
 2026-12-14 10:00,NATCOPHARM,Healthcare,Midcap
-2026-12-14 10:00,NUVOCO,Building Materials,Midcap
 2026-12-14 10:00,PARADEEP,Chemicals,Midcap
 2026-12-14 10:00,PHOENIXLTD,Realty,Largecap
 2026-12-14 10:00,PRESTIGE,Realty,Largecap
@@ -4392,16 +4390,15 @@ candle,symbol,sector,cap
 2026-12-14 10:30,BAJAJ-AUTO,Auto,Largecap
 2026-12-14 10:30,BAJAJFINSV,Financials,Largecap
 2026-12-14 10:30,CEATLTD,Auto,Midcap
+2026-12-14 10:30,HDFCLIFE,Financials,Largecap
 2026-12-14 10:30,ITCHOTELS,Services,Largecap
 2026-12-14 10:30,MSUMI,Auto,Largecap
 2026-12-14 10:30,PARADEEP,Chemicals,Midcap
 2026-12-14 10:30,SHRIPISTON,Auto,Largecap
 2026-12-14 10:30,TATACONSUM,FMCG,Largecap
 2026-12-14 10:30,UNOMINDA,Auto,Largecap
+2026-12-14 10:45,ALKEM,Healthcare,Largecap
 2026-12-14 10:45,AVANTIFEED,FMCG,Midcap
-2026-12-14 10:45,BAJAJ-AUTO,Auto,Largecap
-2026-12-14 10:45,BAJAJFINSV,Financials,Largecap
-2026-12-14 10:45,CEATLTD,Auto,Midcap
 2026-12-14 10:45,ITCHOTELS,Services,Largecap
 2026-12-14 10:45,MSUMI,Auto,Largecap
 2026-12-14 10:45,PARADEEP,Chemicals,Midcap
