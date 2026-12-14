@@ -90,10 +90,10 @@
 "time": "2026-12-14 10:31"
 },
 "ALKEM": {
-"chg": 1.55,
-"close": 5199.5,
+"chg": 1.59,
+"close": 5201.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 11:56"
+"time": "2026-12-14 12:01"
 },
 "AMBER": {
 "chg": 4.16,
@@ -162,10 +162,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 4.37,
-"close": 828.2,
+"chg": 4.34,
+"close": 828,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-14 11:56"
+"time": "2026-12-14 12:01"
 },
 "ATHERENERG": {
 "chg": 1.95,
@@ -174,10 +174,10 @@
 "time": "2026-12-10 10:41"
 },
 "AUBANK": {
-"chg": 2.16,
-"close": 975.7,
+"chg": 2.12,
+"close": 975.3,
 "name": "AU Small Finance Bank Ltd",
-"time": "2026-12-14 11:51"
+"time": "2026-12-14 12:01"
 },
 "AUROPHARMA": {
 "chg": 1.24,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.81,
-"close": 2794.1,
+"chg": 2,
+"close": 2799.2,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 11:56"
+"time": "2026-12-14 12:01"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 4.21,
-"close": 22910,
+"chg": 3.93,
+"close": 22850,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 11:56"
+"time": "2026-12-14 12:01"
 },
 "NH": {
 "chg": 1.94,
@@ -1605,7 +1605,7 @@
 "chg": 1.05,
 "close": 1158.1,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-14 11:56"
+"time": "2026-12-14 12:01"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 1.84,
-"close": 193.33,
+"chg": 1.82,
+"close": 193.29,
 "name": "Urban Company Ltd",
-"time": "2026-12-14 11:56"
+"time": "2026-12-14 12:01"
 },
 "UTIAMC": {
 "chg": 0.46,
