@@ -6,10 +6,10 @@
 "time": "2026-12-09 09:51"
 },
 "ABB": {
-"chg": 2.12,
-"close": 7498.5,
+"chg": 2.11,
+"close": 7498,
 "name": "Abb India Limited",
-"time": "2026-12-14 13:51"
+"time": "2026-12-14 13:56"
 },
 "ABBOTINDIA": {
 "chg": 4.2,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-14 10:06"
 },
 "MINDACORP": {
-"chg": 9.77,
-"close": 794.5,
+"chg": 9.7,
+"close": 794,
 "name": "Minda Corporation Limited",
-"time": "2026-12-14 13:51"
+"time": "2026-12-14 13:56"
 },
 "MMTC": {
 "chg": 7.17,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 2.64,
-"close": 194.84,
+"chg": 3.19,
+"close": 195.88,
 "name": "Urban Company Ltd",
-"time": "2026-12-14 13:46"
+"time": "2026-12-14 13:56"
 },
 "UTIAMC": {
 "chg": 0.46,
