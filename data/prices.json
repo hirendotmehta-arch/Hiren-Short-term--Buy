@@ -173,6 +173,12 @@
 "name": "Ather Energy Ltd",
 "time": "2026-12-10 10:41"
 },
+"AUBANK": {
+"chg": 2.04,
+"close": 974.6,
+"name": "AU Small Finance Bank Ltd",
+"time": "2026-12-14 11:11"
+},
 "AUROPHARMA": {
 "chg": 1.24,
 "close": 1924.7,
@@ -180,10 +186,10 @@
 "time": "2026-12-14 09:56"
 },
 "AVANTIFEED": {
-"chg": 13.5,
-"close": 816,
+"chg": 13.32,
+"close": 814.7,
 "name": "Avanti Feeds Limited",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "AXISBANK": {
 "chg": 0.31,
@@ -204,10 +210,10 @@
 "time": "2026-12-14 10:56"
 },
 "BAJAJFINSV": {
-"chg": 2.02,
-"close": 1902.7,
+"chg": 2.08,
+"close": 1903.7,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-14 10:56"
+"time": "2026-12-14 11:11"
 },
 "BAJAJHLDNG": {
 "chg": 0.21,
@@ -258,10 +264,10 @@
 "time": "2026-12-10 10:06"
 },
 "BEL": {
-"chg": 0.64,
-"close": 423.7,
+"chg": 1,
+"close": 425.2,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-14 09:41"
+"time": "2026-12-14 11:11"
 },
 "BELRISE": {
 "chg": 3.08,
@@ -606,10 +612,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 2.93,
-"close": 801.7,
+"chg": 4.02,
+"close": 810.25,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -882,10 +888,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 5.06,
-"close": 2354,
+"chg": 2.06,
+"close": 2387.1,
 "name": "Inox India Ltd",
-"time": "2026-12-04 11:51"
+"time": "2026-12-14 11:11"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1074,10 +1080,10 @@
 "time": "2026-12-08 14:06"
 },
 "M&M": {
-"chg": 0.85,
-"close": 3509.6,
+"chg": 0.88,
+"close": 3510.6,
 "name": "Mahindra & Mahindra Limited",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "MAHABANK": {
 "chg": 0.79,
@@ -1176,10 +1182,10 @@
 "time": "2026-12-14 09:36"
 },
 "MSUMI": {
-"chg": 3.6,
-"close": 42.6,
+"chg": 3.45,
+"close": 42.54,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "NAM-INDIA": {
 "chg": 2.56,
@@ -1230,10 +1236,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 2.16,
-"close": 22460,
+"chg": 2.37,
+"close": 22505,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 10:06"
+"time": "2026-12-14 11:11"
 },
 "NH": {
 "chg": 1.94,
@@ -1272,10 +1278,10 @@
 "time": "2026-12-10 09:56"
 },
 "PARADEEP": {
-"chg": 11.06,
-"close": 153.16,
+"chg": 11.88,
+"close": 154.29,
 "name": "Paradeep Phosphates Ltd",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "PATANJALI": {
 "chg": 2.4,
@@ -1332,10 +1338,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 2.98,
-"close": 1234.3,
+"chg": 0.64,
+"close": 1239.6,
 "name": "PB Fintech Ltd",
-"time": "2026-12-09 13:16"
+"time": "2026-12-14 11:11"
 },
 "POLYMED": {
 "chg": 4.8,
@@ -1482,10 +1488,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.89,
-"close": 4420,
+"chg": 1.78,
+"close": 4414.9,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1584,10 +1590,10 @@
 "time": "2026-12-14 10:51"
 },
 "TATACONSUM": {
-"chg": 0.94,
-"close": 1156.9,
+"chg": 0.87,
+"close": 1156.1,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1674,10 +1680,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 2.12,
-"close": 1466.5,
+"chg": 2.44,
+"close": 1471.1,
 "name": "Uno Minda Ltd",
-"time": "2026-12-14 11:06"
+"time": "2026-12-14 11:11"
 },
 "UPL": {
 "chg": 2.53,
