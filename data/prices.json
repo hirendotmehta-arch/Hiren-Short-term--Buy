@@ -93,7 +93,7 @@
 "chg": 1.47,
 "close": 5195.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-14 12:11"
+"time": "2026-12-14 12:16"
 },
 "AMBER": {
 "chg": 4.16,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 2.3,
-"close": 2807.6,
+"chg": 2.25,
+"close": 2806.2,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 12:11"
+"time": "2026-12-14 12:16"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 4.75,
-"close": 23030,
+"chg": 4.8,
+"close": 23040,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 12:11"
+"time": "2026-12-14 12:16"
 },
 "NH": {
 "chg": 1.94,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-14 10:21"
 },
 "POONAWALLA": {
-"chg": 1.75,
-"close": 517,
+"chg": 1.63,
+"close": 516.4,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-14 12:11"
+"time": "2026-12-14 12:16"
 },
 "POWERGRID": {
 "chg": 2.25,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 1.82,
-"close": 193.29,
+"chg": 1.84,
+"close": 193.32,
 "name": "Urban Company Ltd",
-"time": "2026-12-14 12:01"
+"time": "2026-12-14 12:16"
 },
 "UTIAMC": {
 "chg": 0.46,
