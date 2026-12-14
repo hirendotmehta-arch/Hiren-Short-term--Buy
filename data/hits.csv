@@ -4216,9 +4216,11 @@ candle,symbol,sector,cap
 2026-12-14 09:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-14 09:15,ARE&M,Auto,Midcap
 2026-12-14 09:15,ASTERDM,Healthcare,Largecap
+2026-12-14 09:15,AUROPHARMA,Healthcare,Largecap
 2026-12-14 09:15,AVANTIFEED,FMCG,Midcap
 2026-12-14 09:15,BALKRISIND,Auto,Largecap
 2026-12-14 09:15,BEL,Aerospace & Defence,Largecap
+2026-12-14 09:15,BELRISE,Auto,Largecap
 2026-12-14 09:15,BLS,I.T,Midcap
 2026-12-14 09:15,CAMS,Financials,Midcap
 2026-12-14 09:15,CEATLTD,Auto,Midcap
@@ -4240,6 +4242,7 @@ candle,symbol,sector,cap
 2026-12-14 09:15,ITCHOTELS,Services,Largecap
 2026-12-14 09:15,KFINTECH,Financials,Midcap
 2026-12-14 09:15,LTF,Financials,Largecap
+2026-12-14 09:15,LTFOODS,FMCG,Midcap
 2026-12-14 09:15,M&M,Auto,Largecap
 2026-12-14 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-14 09:15,MGL,Energy,Midcap
@@ -4253,7 +4256,9 @@ candle,symbol,sector,cap
 2026-12-14 09:15,PIDILITIND,Chemicals,Largecap
 2026-12-14 09:15,POONAWALLA,Financials,Smallcap
 2026-12-14 09:15,PPLPHARMA,Healthcare,Largecap
+2026-12-14 09:15,PRESTIGE,Realty,Largecap
 2026-12-14 09:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-14 09:15,SONACOMS,Auto,Largecap
 2026-12-14 09:15,SUNPHARMA,Healthcare,Largecap
 2026-12-14 09:15,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:15,TATACONSUM,FMCG,Largecap
@@ -4264,6 +4269,7 @@ candle,symbol,sector,cap
 2026-12-14 09:30,ALKEM,Healthcare,Largecap
 2026-12-14 09:30,ANGELONE,Financials,Largecap
 2026-12-14 09:30,ASTERDM,Healthcare,Largecap
+2026-12-14 09:30,AUROPHARMA,Healthcare,Largecap
 2026-12-14 09:30,AVANTIFEED,FMCG,Midcap
 2026-12-14 09:30,BAJFINANCE,Financials,Largecap
 2026-12-14 09:30,BALKRISIND,Auto,Largecap
@@ -4291,8 +4297,10 @@ candle,symbol,sector,cap
 2026-12-14 09:30,NATCOPHARM,Healthcare,Midcap
 2026-12-14 09:30,PHOENIXLTD,Realty,Largecap
 2026-12-14 09:30,PIDILITIND,Chemicals,Largecap
+2026-12-14 09:30,PRESTIGE,Realty,Largecap
 2026-12-14 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 09:30,SHRIPISTON,Auto,Largecap
+2026-12-14 09:30,SONACOMS,Auto,Largecap
 2026-12-14 09:30,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:30,TATACONSUM,FMCG,Largecap
 2026-12-14 09:30,UNOMINDA,Auto,Largecap
@@ -4316,6 +4324,7 @@ candle,symbol,sector,cap
 2026-12-14 09:45,ITCHOTELS,Services,Largecap
 2026-12-14 09:45,JKTYRE,Auto,Midcap
 2026-12-14 09:45,KFINTECH,Financials,Midcap
+2026-12-14 09:45,LTFOODS,FMCG,Midcap
 2026-12-14 09:45,MGL,Energy,Midcap
 2026-12-14 09:45,MINDACORP,Auto,Midcap
 2026-12-14 09:45,MSUMI,Auto,Largecap
@@ -4323,8 +4332,10 @@ candle,symbol,sector,cap
 2026-12-14 09:45,NATCOPHARM,Healthcare,Midcap
 2026-12-14 09:45,NEULANDLAB,Healthcare,Largecap
 2026-12-14 09:45,PHOENIXLTD,Realty,Largecap
+2026-12-14 09:45,PRESTIGE,Realty,Largecap
 2026-12-14 09:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 09:45,SHRIPISTON,Auto,Largecap
+2026-12-14 09:45,SONACOMS,Auto,Largecap
 2026-12-14 09:45,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:45,TORNTPHARM,Healthcare,Largecap
 2026-12-14 09:45,UNOMINDA,Auto,Largecap
@@ -4334,6 +4345,7 @@ candle,symbol,sector,cap
 2026-12-14 10:00,ASTERDM,Healthcare,Largecap
 2026-12-14 10:00,AVANTIFEED,FMCG,Midcap
 2026-12-14 10:00,BALKRISIND,Auto,Largecap
+2026-12-14 10:00,BELRISE,Auto,Largecap
 2026-12-14 10:00,CAMS,Financials,Midcap
 2026-12-14 10:00,DELHIVERY,Transportation,Largecap
 2026-12-14 10:00,DLF,Realty,Largecap
@@ -4347,9 +4359,12 @@ candle,symbol,sector,cap
 2026-12-14 10:00,MINDACORP,Auto,Midcap
 2026-12-14 10:00,MSUMI,Auto,Largecap
 2026-12-14 10:00,NATCOPHARM,Healthcare,Midcap
+2026-12-14 10:00,NUVOCO,Building Materials,Midcap
 2026-12-14 10:00,PHOENIXLTD,Realty,Largecap
+2026-12-14 10:00,PRESTIGE,Realty,Largecap
 2026-12-14 10:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-14 10:00,SHRIPISTON,Auto,Largecap
+2026-12-14 10:00,SONACOMS,Auto,Largecap
 2026-12-14 10:00,TATACOMM,Telecom-Service,Largecap
 2026-12-14 10:00,TATACONSUM,FMCG,Largecap
 2026-12-14 10:00,UNOMINDA,Auto,Largecap
@@ -4359,11 +4374,18 @@ candle,symbol,sector,cap
 2026-12-14 10:15,AVANTIFEED,FMCG,Midcap
 2026-12-14 10:15,BAJAJFINSV,Financials,Largecap
 2026-12-14 10:15,BALKRISIND,Auto,Largecap
+2026-12-14 10:15,BELRISE,Auto,Largecap
 2026-12-14 10:15,DELHIVERY,Transportation,Largecap
+2026-12-14 10:15,DLF,Realty,Largecap
+2026-12-14 10:15,EXIDEIND,Auto,Largecap
+2026-12-14 10:15,GODREJPROP,Realty,Largecap
 2026-12-14 10:15,HDFCLIFE,Financials,Largecap
 2026-12-14 10:15,ITCHOTELS,Services,Largecap
 2026-12-14 10:15,MINDACORP,Auto,Midcap
 2026-12-14 10:15,MSUMI,Auto,Largecap
+2026-12-14 10:15,PHOENIXLTD,Realty,Largecap
+2026-12-14 10:15,PRESTIGE,Realty,Largecap
 2026-12-14 10:15,TATACOMM,Telecom-Service,Largecap
+2026-12-14 10:15,TATACONSUM,FMCG,Largecap
 2026-12-14 10:15,TORNTPHARM,Healthcare,Largecap
 2026-12-14 10:15,UNOMINDA,Auto,Largecap
