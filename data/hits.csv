@@ -4355,6 +4355,7 @@ candle,symbol,sector,cap
 2026-12-14 10:00,MINDACORP,Auto,Midcap
 2026-12-14 10:00,MSUMI,Auto,Largecap
 2026-12-14 10:00,NATCOPHARM,Healthcare,Midcap
+2026-12-14 10:00,NUVOCO,Building Materials,Midcap
 2026-12-14 10:00,PARADEEP,Chemicals,Midcap
 2026-12-14 10:00,PHOENIXLTD,Realty,Largecap
 2026-12-14 10:00,PRESTIGE,Realty,Largecap
@@ -4399,9 +4400,12 @@ candle,symbol,sector,cap
 2026-12-14 10:30,UNOMINDA,Auto,Largecap
 2026-12-14 10:45,ALKEM,Healthcare,Largecap
 2026-12-14 10:45,AVANTIFEED,FMCG,Midcap
+2026-12-14 10:45,FACT,Chemicals,Largecap
 2026-12-14 10:45,ITCHOTELS,Services,Largecap
+2026-12-14 10:45,M&M,Auto,Largecap
 2026-12-14 10:45,MSUMI,Auto,Largecap
 2026-12-14 10:45,PARADEEP,Chemicals,Midcap
+2026-12-14 10:45,PRIVISCL,Chemicals,Midcap
 2026-12-14 10:45,SHRIPISTON,Auto,Largecap
 2026-12-14 10:45,TATACONSUM,FMCG,Largecap
 2026-12-14 10:45,UNOMINDA,Auto,Largecap
