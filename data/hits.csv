@@ -4391,7 +4391,6 @@ candle,symbol,sector,cap
 2026-12-14 10:30,BAJAJ-AUTO,Auto,Largecap
 2026-12-14 10:30,BAJAJFINSV,Financials,Largecap
 2026-12-14 10:30,HDFCLIFE,Financials,Largecap
-2026-12-14 10:30,HINDALCO,Metals & Mining,Largecap
 2026-12-14 10:30,ITCHOTELS,Services,Largecap
 2026-12-14 10:30,LICI,Financials,Largecap
 2026-12-14 10:30,MSUMI,Auto,Largecap
@@ -4403,7 +4402,6 @@ candle,symbol,sector,cap
 2026-12-14 10:45,ALKEM,Healthcare,Largecap
 2026-12-14 10:45,AUBANK,Bank,Largecap
 2026-12-14 10:45,FACT,Chemicals,Largecap
-2026-12-14 10:45,HINDALCO,Metals & Mining,Largecap
 2026-12-14 10:45,ITCHOTELS,Services,Largecap
 2026-12-14 10:45,LICI,Financials,Largecap
 2026-12-14 10:45,M&M,Auto,Largecap
@@ -4418,7 +4416,6 @@ candle,symbol,sector,cap
 2026-12-14 11:00,BEL,Aerospace & Defence,Largecap
 2026-12-14 11:00,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:00,FACT,Chemicals,Largecap
-2026-12-14 11:00,HINDALCO,Metals & Mining,Largecap
 2026-12-14 11:00,ITCHOTELS,Services,Largecap
 2026-12-14 11:00,LICI,Financials,Largecap
 2026-12-14 11:00,M&M,Auto,Largecap
@@ -4434,7 +4431,6 @@ candle,symbol,sector,cap
 2026-12-14 11:15,BAJAJFINSV,Financials,Largecap
 2026-12-14 11:15,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:15,FACT,Chemicals,Largecap
-2026-12-14 11:15,HINDALCO,Metals & Mining,Largecap
 2026-12-14 11:15,ITCHOTELS,Services,Largecap
 2026-12-14 11:15,LICI,Financials,Largecap
 2026-12-14 11:15,M&M,Auto,Largecap
@@ -4444,3 +4440,15 @@ candle,symbol,sector,cap
 2026-12-14 11:15,SCHAEFFLER,Industrials,Largecap
 2026-12-14 11:15,TATACONSUM,FMCG,Largecap
 2026-12-14 11:15,URBANCO,I.T,Largecap
+2026-12-14 11:30,ASTERDM,Healthcare,Largecap
+2026-12-14 11:30,AUBANK,Bank,Largecap
+2026-12-14 11:30,BEL,Aerospace & Defence,Largecap
+2026-12-14 11:30,COROMANDEL,Chemicals,Largecap
+2026-12-14 11:30,FACT,Chemicals,Largecap
+2026-12-14 11:30,ITCHOTELS,Services,Largecap
+2026-12-14 11:30,LICI,Financials,Largecap
+2026-12-14 11:30,NEULANDLAB,Healthcare,Largecap
+2026-12-14 11:30,PARADEEP,Chemicals,Midcap
+2026-12-14 11:30,PHOENIXLTD,Realty,Largecap
+2026-12-14 11:30,SCHAEFFLER,Industrials,Largecap
+2026-12-14 11:30,URBANCO,I.T,Largecap
