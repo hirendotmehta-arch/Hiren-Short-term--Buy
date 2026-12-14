@@ -3067,7 +3067,6 @@ candle,symbol,sector,cap
 2026-12-07 14:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-07 14:30,CYIENT,I.T,Midcap
 2026-12-07 14:30,DOMS,Miscellaneous,Midcap
-2026-12-07 14:30,FSL,I.T,Largecap
 2026-12-07 14:30,JKTYRE,Auto,Midcap
 2026-12-07 14:30,JYOTICNC,Industrials,Largecap
 2026-12-07 14:30,MEDANTA,Healthcare,Largecap
@@ -4455,6 +4454,7 @@ candle,symbol,sector,cap
 2026-12-14 12:45,NEULANDLAB,Healthcare,Largecap
 2026-12-14 12:45,URBANCO,I.T,Largecap
 2026-12-14 13:00,ABB,Industrials,Largecap
+2026-12-14 13:00,APOLLOTYRE,Auto,Largecap
 2026-12-14 13:00,GILLETTE,FMCG,Largecap
 2026-12-14 13:00,MANKIND,Healthcare,Largecap
 2026-12-14 13:00,NEULANDLAB,Healthcare,Largecap
@@ -4467,6 +4467,11 @@ candle,symbol,sector,cap
 2026-12-14 13:30,ABB,Industrials,Largecap
 2026-12-14 13:30,MOTILALOFS,Financials,Largecap
 2026-12-14 13:30,NAM-INDIA,Financials,Largecap
+2026-12-14 13:45,APOLLOTYRE,Auto,Largecap
 2026-12-14 13:45,PPLPHARMA,Healthcare,Largecap
 2026-12-14 13:45,TATACOMM,Telecom-Service,Largecap
 2026-12-14 13:45,URBANCO,I.T,Largecap
+2026-12-14 14:00,ABB,Industrials,Largecap
+2026-12-14 14:00,APOLLOTYRE,Auto,Largecap
+2026-12-14 14:00,PPLPHARMA,Healthcare,Largecap
+2026-12-14 14:00,TATACOMM,Telecom-Service,Largecap
