@@ -1107,7 +1107,7 @@
 "chg": 2.57,
 "close": 2815,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-14 13:21"
+"time": "2026-12-14 13:26"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1182,10 +1182,10 @@
 "time": "2026-12-10 10:11"
 },
 "MOTILALOFS": {
-"chg": 0.76,
-"close": 1305.3,
+"chg": 0.82,
+"close": 1306,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-14 13:21"
+"time": "2026-12-14 13:26"
 },
 "MPHASIS": {
 "chg": 2.67,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-14 11:51"
 },
 "NAM-INDIA": {
-"chg": 4.06,
-"close": 1056.25,
+"chg": 4.36,
+"close": 1059.25,
 "name": "Nippon Life India Asset Management Ltd",
-"time": "2026-12-14 13:21"
+"time": "2026-12-14 13:26"
 },
 "NATCOPHARM": {
 "chg": 5.09,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-10 09:46"
 },
 "NEULANDLAB": {
-"chg": 6.21,
-"close": 23350,
+"chg": 6.44,
+"close": 23400,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-14 13:21"
+"time": "2026-12-14 13:26"
 },
 "NH": {
 "chg": 1.94,
@@ -1386,10 +1386,10 @@
 "time": "2026-12-10 09:51"
 },
 "PPLPHARMA": {
-"chg": 1.41,
-"close": 263.49,
+"chg": 1.53,
+"close": 263.8,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-14 13:21"
+"time": "2026-12-14 13:26"
 },
 "PRESTIGE": {
 "chg": 2.39,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 2.33,
-"close": 194.25,
+"chg": 2.29,
+"close": 194.17,
 "name": "Urban Company Ltd",
-"time": "2026-12-14 13:21"
+"time": "2026-12-14 13:26"
 },
 "UTIAMC": {
 "chg": 0.46,

@@ -4221,6 +4221,7 @@ candle,symbol,sector,cap
 2026-12-14 09:15,BELRISE,Auto,Largecap
 2026-12-14 09:15,BLS,I.T,Midcap
 2026-12-14 09:15,CAMS,Financials,Midcap
+2026-12-14 09:15,CEATLTD,Auto,Midcap
 2026-12-14 09:15,CGCL,Financials,Largecap
 2026-12-14 09:15,CIPLA,Healthcare,Largecap
 2026-12-14 09:15,DLF,Realty,Largecap
@@ -4257,7 +4258,6 @@ candle,symbol,sector,cap
 2026-12-14 09:15,TATACONSUM,FMCG,Largecap
 2026-12-14 09:15,TIMKEN,Industrials,Largecap
 2026-12-14 09:15,TORNTPHARM,Healthcare,Largecap
-2026-12-14 09:15,UNOMINDA,Auto,Largecap
 2026-12-14 09:30,ALKEM,Healthcare,Largecap
 2026-12-14 09:30,ANGELONE,Financials,Largecap
 2026-12-14 09:30,ASTERDM,Healthcare,Largecap
@@ -4293,7 +4293,6 @@ candle,symbol,sector,cap
 2026-12-14 09:30,SHRIPISTON,Auto,Largecap
 2026-12-14 09:30,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:30,TATACONSUM,FMCG,Largecap
-2026-12-14 09:30,UNOMINDA,Auto,Largecap
 2026-12-14 09:45,ALKEM,Healthcare,Largecap
 2026-12-14 09:45,ANGELONE,Financials,Largecap
 2026-12-14 09:45,ASTERDM,Healthcare,Largecap
@@ -4327,7 +4326,6 @@ candle,symbol,sector,cap
 2026-12-14 09:45,SHRIPISTON,Auto,Largecap
 2026-12-14 09:45,TATACOMM,Telecom-Service,Largecap
 2026-12-14 09:45,TORNTPHARM,Healthcare,Largecap
-2026-12-14 09:45,UNOMINDA,Auto,Largecap
 2026-12-14 10:00,ALKEM,Healthcare,Largecap
 2026-12-14 10:00,APOLLOHOSP,Healthcare,Largecap
 2026-12-14 10:00,ASTERDM,Healthcare,Largecap
@@ -4354,7 +4352,6 @@ candle,symbol,sector,cap
 2026-12-14 10:00,SHRIPISTON,Auto,Largecap
 2026-12-14 10:00,TATACOMM,Telecom-Service,Largecap
 2026-12-14 10:00,TATACONSUM,FMCG,Largecap
-2026-12-14 10:00,UNOMINDA,Auto,Largecap
 2026-12-14 10:15,ALKEM,Healthcare,Largecap
 2026-12-14 10:15,ASTERDM,Healthcare,Largecap
 2026-12-14 10:15,AVANTIFEED,FMCG,Midcap
@@ -4375,7 +4372,6 @@ candle,symbol,sector,cap
 2026-12-14 10:15,TATACOMM,Telecom-Service,Largecap
 2026-12-14 10:15,TATACONSUM,FMCG,Largecap
 2026-12-14 10:15,TORNTPHARM,Healthcare,Largecap
-2026-12-14 10:15,UNOMINDA,Auto,Largecap
 2026-12-14 10:30,ALKEM,Healthcare,Largecap
 2026-12-14 10:30,BAJAJ-AUTO,Auto,Largecap
 2026-12-14 10:30,BAJAJFINSV,Financials,Largecap
@@ -4387,7 +4383,6 @@ candle,symbol,sector,cap
 2026-12-14 10:30,SHRIPISTON,Auto,Largecap
 2026-12-14 10:30,TATACOMM,Telecom-Service,Largecap
 2026-12-14 10:30,TATACONSUM,FMCG,Largecap
-2026-12-14 10:30,UNOMINDA,Auto,Largecap
 2026-12-14 10:45,ALKEM,Healthcare,Largecap
 2026-12-14 10:45,AUBANK,Bank,Largecap
 2026-12-14 10:45,FACT,Chemicals,Largecap
@@ -4398,12 +4393,10 @@ candle,symbol,sector,cap
 2026-12-14 10:45,PARADEEP,Chemicals,Midcap
 2026-12-14 10:45,SHRIPISTON,Auto,Largecap
 2026-12-14 10:45,TATACONSUM,FMCG,Largecap
-2026-12-14 10:45,UNOMINDA,Auto,Largecap
 2026-12-14 11:00,ALKEM,Healthcare,Largecap
 2026-12-14 11:00,ASTERDM,Healthcare,Largecap
 2026-12-14 11:00,AUBANK,Bank,Largecap
 2026-12-14 11:00,BEL,Aerospace & Defence,Largecap
-2026-12-14 11:00,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:00,FACT,Chemicals,Largecap
 2026-12-14 11:00,ITCHOTELS,Services,Largecap
 2026-12-14 11:00,LICI,Financials,Largecap
@@ -4412,14 +4405,12 @@ candle,symbol,sector,cap
 2026-12-14 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-14 11:00,PARADEEP,Chemicals,Midcap
 2026-12-14 11:00,TATACONSUM,FMCG,Largecap
-2026-12-14 11:00,UNOMINDA,Auto,Largecap
 2026-12-14 11:00,URBANCO,I.T,Largecap
 2026-12-14 11:15,ALKEM,Healthcare,Largecap
 2026-12-14 11:15,ASTERDM,Healthcare,Largecap
 2026-12-14 11:15,AUBANK,Bank,Largecap
 2026-12-14 11:15,BAJAJFINSV,Financials,Largecap
 2026-12-14 11:15,CEMPRO,Realty,Largecap
-2026-12-14 11:15,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:15,FACT,Chemicals,Largecap
 2026-12-14 11:15,ITCHOTELS,Services,Largecap
 2026-12-14 11:15,LICI,Financials,Largecap
@@ -4434,11 +4425,9 @@ candle,symbol,sector,cap
 2026-12-14 11:30,ASTERDM,Healthcare,Largecap
 2026-12-14 11:30,AUBANK,Bank,Largecap
 2026-12-14 11:30,CEMPRO,Realty,Largecap
-2026-12-14 11:30,COROMANDEL,Chemicals,Largecap
 2026-12-14 11:30,INOXINDIA,Industrials,Largecap
 2026-12-14 11:30,ITCHOTELS,Services,Largecap
 2026-12-14 11:30,LICI,Financials,Largecap
-2026-12-14 11:30,LT,Realty,Largecap
 2026-12-14 11:30,M&M,Auto,Largecap
 2026-12-14 11:30,MANKIND,Healthcare,Largecap
 2026-12-14 11:30,MSUMI,Auto,Largecap
@@ -4478,3 +4467,9 @@ candle,symbol,sector,cap
 2026-12-14 13:00,NEULANDLAB,Healthcare,Largecap
 2026-12-14 13:00,PPLPHARMA,Healthcare,Largecap
 2026-12-14 13:00,URBANCO,I.T,Largecap
+2026-12-14 13:15,MANKIND,Healthcare,Largecap
+2026-12-14 13:15,MOTILALOFS,Financials,Largecap
+2026-12-14 13:15,NAM-INDIA,Financials,Largecap
+2026-12-14 13:15,NEULANDLAB,Healthcare,Largecap
+2026-12-14 13:15,PPLPHARMA,Healthcare,Largecap
+2026-12-14 13:15,URBANCO,I.T,Largecap
