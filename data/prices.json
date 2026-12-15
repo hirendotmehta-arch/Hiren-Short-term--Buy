@@ -474,10 +474,10 @@
 "time": "2026-12-10 11:21"
 },
 "COROMANDEL": {
-"chg": 1.59,
-"close": 2082,
+"chg": 1.58,
+"close": 2081.9,
 "name": "Coromandel International Limited",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "CPPLUS": {
 "chg": 1.78,
@@ -570,10 +570,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 0.71,
-"close": 8387,
+"chg": 0.73,
+"close": 8389,
 "name": "Eicher Motors Limited",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -990,10 +990,10 @@
 "time": "2026-12-14 10:06"
 },
 "JSWENERGY": {
-"chg": 1.27,
-"close": 500.75,
+"chg": 1.29,
+"close": 500.85,
 "name": "Jsw Energy Limited",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "JSWSTEEL": {
 "chg": 0.34,
@@ -1224,10 +1224,10 @@
 "time": "2026-12-15 09:36"
 },
 "MPHASIS": {
-"chg": 3.68,
-"close": 2509,
+"chg": 3.71,
+"close": 2509.8,
 "name": "Mphasis Limited",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "MRF": {
 "chg": 0.13,
@@ -1422,10 +1422,10 @@
 "time": "2026-12-10 09:51"
 },
 "PPLPHARMA": {
-"chg": 2.17,
-"close": 271.27,
+"chg": 2.45,
+"close": 272,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "PRESTIGE": {
 "chg": 2.39,
@@ -1566,10 +1566,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 9.41,
-"close": 56.85,
+"chg": 9.6,
+"close": 56.95,
 "name": "Sjvn Limited",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "SOLARINDS": {
 "chg": 2.43,
@@ -1668,10 +1668,10 @@
 "time": "2026-12-08 10:06"
 },
 "TATATECH": {
-"chg": 1.36,
-"close": 713.6,
+"chg": 1.63,
+"close": 715.45,
 "name": "Tata Technologies Ltd",
-"time": "2026-12-15 11:11"
+"time": "2026-12-15 11:16"
 },
 "TCS": {
 "chg": 2.55,
