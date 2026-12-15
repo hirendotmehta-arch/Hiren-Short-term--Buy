@@ -4661,13 +4661,12 @@ candle,symbol,sector,cap
 2026-12-15 12:45,MSUMI,Auto,Largecap
 2026-12-15 12:45,POLYMED,Healthcare,Midcap
 2026-12-15 12:45,SUNPHARMA,Healthcare,Largecap
-2026-12-15 13:00,BAJAJ-AUTO,Auto,Largecap
 2026-12-15 13:00,BELRISE,Auto,Largecap
 2026-12-15 13:00,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-15 13:00,CIPLA,Healthcare,Largecap
 2026-12-15 13:00,HDFCLIFE,Financials,Largecap
-2026-12-15 13:00,HINDALCO,Metals & Mining,Largecap
 2026-12-15 13:00,LAURUSLABS,Healthcare,Largecap
+2026-12-15 13:00,LENSKART,FMCG,Largecap
 2026-12-15 13:00,LT,Realty,Largecap
 2026-12-15 13:00,LTFOODS,FMCG,Midcap
 2026-12-15 13:00,MARICO,FMCG,Largecap
@@ -4675,12 +4674,10 @@ candle,symbol,sector,cap
 2026-12-15 13:00,MSUMI,Auto,Largecap
 2026-12-15 13:00,POLYMED,Healthcare,Midcap
 2026-12-15 13:00,SUNPHARMA,Healthcare,Largecap
-2026-12-15 13:15,BAJAJ-AUTO,Auto,Largecap
 2026-12-15 13:15,BELRISE,Auto,Largecap
 2026-12-15 13:15,CIPLA,Healthcare,Largecap
 2026-12-15 13:15,DLF,Realty,Largecap
 2026-12-15 13:15,HDFCLIFE,Financials,Largecap
-2026-12-15 13:15,HINDALCO,Metals & Mining,Largecap
 2026-12-15 13:15,LAURUSLABS,Healthcare,Largecap
 2026-12-15 13:15,LT,Realty,Largecap
 2026-12-15 13:15,MARICO,FMCG,Largecap
@@ -4698,14 +4695,12 @@ candle,symbol,sector,cap
 2026-12-15 13:30,MRF,Auto,Largecap
 2026-12-15 13:30,MSUMI,Auto,Largecap
 2026-12-15 13:30,POLYMED,Healthcare,Midcap
-2026-12-15 13:30,SONACOMS,Auto,Largecap
 2026-12-15 13:30,SUNPHARMA,Healthcare,Largecap
 2026-12-15 13:30,TORNTPHARM,Healthcare,Largecap
 2026-12-15 13:45,CIPLA,Healthcare,Largecap
 2026-12-15 13:45,DIVISLAB,Healthcare,Largecap
 2026-12-15 13:45,EICHERMOT,Auto,Largecap
 2026-12-15 13:45,GLENMARK,Healthcare,Largecap
-2026-12-15 13:45,HINDALCO,Metals & Mining,Largecap
 2026-12-15 13:45,LAURUSLABS,Healthcare,Largecap
 2026-12-15 13:45,LTFOODS,FMCG,Midcap
 2026-12-15 13:45,MARICO,FMCG,Largecap
@@ -4713,15 +4708,14 @@ candle,symbol,sector,cap
 2026-12-15 13:45,MSUMI,Auto,Largecap
 2026-12-15 13:45,SUNPHARMA,Healthcare,Largecap
 2026-12-15 13:45,TORNTPHARM,Healthcare,Largecap
-2026-12-15 14:00,CIPLA,Healthcare,Largecap
 2026-12-15 14:00,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:00,GLENMARK,Healthcare,Largecap
-2026-12-15 14:00,HINDALCO,Metals & Mining,Largecap
 2026-12-15 14:00,LAURUSLABS,Healthcare,Largecap
+2026-12-15 14:00,LENSKART,FMCG,Largecap
 2026-12-15 14:00,LTFOODS,FMCG,Midcap
 2026-12-15 14:00,MARICO,FMCG,Largecap
 2026-12-15 14:00,MRF,Auto,Largecap
-2026-12-15 14:00,MSUMI,Auto,Largecap
 2026-12-15 14:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-15 14:00,SCHAEFFLER,Industrials,Largecap
 2026-12-15 14:00,SUNPHARMA,Healthcare,Largecap
 2026-12-15 14:00,TORNTPHARM,Healthcare,Largecap
