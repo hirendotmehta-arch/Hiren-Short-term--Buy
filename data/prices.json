@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.81,
-"close": 10825,
+"chg": 1.55,
+"close": 10798,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "BAJAJFINSV": {
 "chg": 2.25,
@@ -570,10 +570,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 1.39,
-"close": 8443.5,
+"chg": 1.42,
+"close": 8446,
 "name": "Eicher Motors Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -750,10 +750,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 0.48,
-"close": 845.55,
+"chg": 0.45,
+"close": 845.3,
 "name": "Granules India Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "GRAPHITE": {
 "chg": 2.4,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 0.56,
-"close": 605.6,
+"chg": 0.54,
+"close": 605.45,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -990,10 +990,10 @@
 "time": "2026-12-14 10:06"
 },
 "JSWENERGY": {
-"chg": 1.29,
-"close": 500.85,
+"chg": 1.24,
+"close": 500.6,
 "name": "Jsw Energy Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "JSWSTEEL": {
 "chg": 0.34,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-14 10:41"
 },
 "LT": {
-"chg": 0.24,
-"close": 4185.7,
+"chg": 0.44,
+"close": 4194,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-15 09:46"
+"time": "2026-12-15 11:36"
 },
 "LTF": {
 "chg": 1.92,
@@ -1224,10 +1224,10 @@
 "time": "2026-12-15 09:36"
 },
 "MPHASIS": {
-"chg": 4.34,
-"close": 2525,
+"chg": 4.46,
+"close": 2528,
 "name": "Mphasis Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "MRF": {
 "chg": 0.13,
@@ -1422,10 +1422,10 @@
 "time": "2026-12-10 09:51"
 },
 "PPLPHARMA": {
-"chg": 3.33,
-"close": 274.33,
+"chg": 2.84,
+"close": 273.04,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-15 11:26"
+"time": "2026-12-15 11:36"
 },
 "PRESTIGE": {
 "chg": 2.39,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 6.41,
-"close": 4662.4,
+"chg": 6.23,
+"close": 4654.5,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1554,10 +1554,10 @@
 "time": "2026-12-08 11:41"
 },
 "SIEMENS": {
-"chg": 0.45,
-"close": 3713.2,
+"chg": 0.5,
+"close": 3715,
 "name": "Siemens Limited",
-"time": "2026-12-15 09:56"
+"time": "2026-12-15 11:36"
 },
 "SIGNATURE": {
 "chg": 3.28,
@@ -1566,10 +1566,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 10.14,
-"close": 57.23,
+"chg": 11.14,
+"close": 57.75,
 "name": "Sjvn Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "SOLARINDS": {
 "chg": 2.43,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.05,
-"close": 4480,
+"chg": 2.09,
+"close": 4481.7,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "UBL": {
 "chg": 0.36,
@@ -1728,10 +1728,10 @@
 "time": "2026-12-10 13:21"
 },
 "ULTRACEMCO": {
-"chg": 0.93,
-"close": 12334,
+"chg": 1.01,
+"close": 12344,
 "name": "Ultratech Cement Limited",
-"time": "2026-12-15 11:31"
+"time": "2026-12-15 11:36"
 },
 "UNIONBANK": {
 "chg": 2.16,
