@@ -4719,7 +4719,7 @@ candle,symbol,sector,cap
 2026-12-15 14:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-15 14:00,SUNPHARMA,Healthcare,Largecap
 2026-12-15 14:00,TORNTPHARM,Healthcare,Largecap
-2026-12-15 14:15,BIOCON,Healthcare,Largecap
+2026-12-15 14:15,AUROPHARMA,Healthcare,Largecap
 2026-12-15 14:15,CROMPTON,Consumer Discretionary,Midcap
 2026-12-15 14:15,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:15,DLF,Realty,Largecap
@@ -4732,7 +4732,7 @@ candle,symbol,sector,cap
 2026-12-15 14:15,MRF,Auto,Largecap
 2026-12-15 14:15,RUBICON,Healthcare,Largecap
 2026-12-15 14:15,SUNPHARMA,Healthcare,Largecap
-2026-12-15 14:30,BIOCON,Healthcare,Largecap
+2026-12-15 14:15,TORNTPHARM,Healthcare,Largecap
 2026-12-15 14:30,CEMPRO,Realty,Largecap
 2026-12-15 14:30,CIPLA,Healthcare,Largecap
 2026-12-15 14:30,DIVISLAB,Healthcare,Largecap
@@ -4752,13 +4752,14 @@ candle,symbol,sector,cap
 2026-12-15 14:45,LAURUSLABS,Healthcare,Largecap
 2026-12-15 14:45,LTFOODS,FMCG,Midcap
 2026-12-15 14:45,MRF,Auto,Largecap
+2026-12-15 15:00,AUROPHARMA,Healthcare,Largecap
 2026-12-15 15:00,CEMPRO,Realty,Largecap
+2026-12-15 15:00,DIVISLAB,Healthcare,Largecap
 2026-12-15 15:00,GLENMARK,Healthcare,Largecap
 2026-12-15 15:00,GODREJIND,Chemicals,Largecap
 2026-12-15 15:00,JAINREC,Metals & Mining,Midcap
 2026-12-15 15:00,LAURUSLABS,Healthcare,Largecap
 2026-12-15 15:00,LENSKART,FMCG,Largecap
-2026-12-15 15:00,LTFOODS,FMCG,Midcap
 2026-12-15 15:00,MRF,Auto,Largecap
 2026-12-15 15:00,RUBICON,Healthcare,Largecap
-2026-12-15 15:00,SWANCORP,Textiles,Midcap
+2026-12-15 15:00,SUNPHARMA,Healthcare,Largecap
