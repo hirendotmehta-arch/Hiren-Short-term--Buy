@@ -4505,6 +4505,7 @@ candle,symbol,sector,cap
 2026-12-15 09:15,ICICIAMC,Financials,Largecap
 2026-12-15 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:15,MOTHERSON,Auto,Largecap
+2026-12-15 09:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-15 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-15 09:15,PRIVISCL,Chemicals,Midcap
 2026-12-15 09:15,SHRIPISTON,Auto,Largecap
@@ -4515,6 +4516,7 @@ candle,symbol,sector,cap
 2026-12-15 09:30,HDFCBANK,Bank,Largecap
 2026-12-15 09:30,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:30,MOTHERSON,Auto,Largecap
+2026-12-15 09:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-15 09:30,POONAWALLA,Financials,Smallcap
 2026-12-15 09:30,PRIVISCL,Chemicals,Midcap
 2026-12-15 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -4543,4 +4545,5 @@ candle,symbol,sector,cap
 2026-12-15 10:15,CHOICEIN,Financials,Midcap
 2026-12-15 10:15,COROMANDEL,Chemicals,Largecap
 2026-12-15 10:15,GRANULES,Healthcare,Largecap
+2026-12-15 10:15,PRIVISCL,Chemicals,Midcap
 2026-12-15 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
