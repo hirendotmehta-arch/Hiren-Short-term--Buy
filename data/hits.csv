@@ -4501,6 +4501,7 @@ candle,symbol,sector,cap
 2026-12-15 09:15,CHOICEIN,Financials,Midcap
 2026-12-15 09:15,ELGIEQUIP,Industrials,Midcap
 2026-12-15 09:15,GRANULES,Healthcare,Largecap
+2026-12-15 09:15,HDFCBANK,Bank,Largecap
 2026-12-15 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:15,MOTHERSON,Auto,Largecap
 2026-12-15 09:15,NAVINFLUOR,Chemicals,Largecap
@@ -4511,6 +4512,7 @@ candle,symbol,sector,cap
 2026-12-15 09:30,ACMESOLAR,Realty,Largecap
 2026-12-15 09:30,CHOICEIN,Financials,Midcap
 2026-12-15 09:30,ELGIEQUIP,Industrials,Midcap
+2026-12-15 09:30,HDFCBANK,Bank,Largecap
 2026-12-15 09:30,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:30,MOTHERSON,Auto,Largecap
 2026-12-15 09:30,NAVINFLUOR,Chemicals,Largecap
@@ -4622,13 +4624,12 @@ candle,symbol,sector,cap
 2026-12-15 11:45,BOSCHLTD,Auto,Largecap
 2026-12-15 11:45,EICHERMOT,Auto,Largecap
 2026-12-15 11:45,GRANULES,Healthcare,Largecap
+2026-12-15 11:45,HDFCLIFE,Financials,Largecap
 2026-12-15 11:45,HINDPETRO,Energy,Largecap
 2026-12-15 11:45,JSWENERGY,Power & Utilities,Largecap
 2026-12-15 11:45,LT,Realty,Largecap
 2026-12-15 11:45,MPHASIS,I.T,Largecap
-2026-12-15 11:45,NAVINFLUOR,Chemicals,Largecap
 2026-12-15 11:45,SHRIPISTON,Auto,Largecap
 2026-12-15 11:45,SIEMENS,Industrials,Largecap
 2026-12-15 11:45,SJVN,Power & Utilities,Largecap
 2026-12-15 11:45,TVSMOTOR,Auto,Largecap
-2026-12-15 11:45,ULTRACEMCO,Building Materials,Largecap
