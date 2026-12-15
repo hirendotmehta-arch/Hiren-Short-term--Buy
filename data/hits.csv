@@ -4502,7 +4502,6 @@ candle,symbol,sector,cap
 2026-12-15 09:15,ELGIEQUIP,Industrials,Midcap
 2026-12-15 09:15,GRANULES,Healthcare,Largecap
 2026-12-15 09:15,HDFCBANK,Bank,Largecap
-2026-12-15 09:15,ICICIAMC,Financials,Largecap
 2026-12-15 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:15,MOTHERSON,Auto,Largecap
 2026-12-15 09:15,NAVINFLUOR,Chemicals,Largecap
@@ -4661,3 +4660,10 @@ candle,symbol,sector,cap
 2026-12-15 12:30,PGEL,Consumer Discretionary,Midcap
 2026-12-15 12:30,POLYMED,Healthcare,Midcap
 2026-12-15 12:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-15 12:45,BAJAJ-AUTO,Auto,Largecap
+2026-12-15 12:45,CIPLA,Healthcare,Largecap
+2026-12-15 12:45,HDFCLIFE,Financials,Largecap
+2026-12-15 12:45,LT,Realty,Largecap
+2026-12-15 12:45,MRF,Auto,Largecap
+2026-12-15 12:45,POLYMED,Healthcare,Midcap
+2026-12-15 12:45,SUNPHARMA,Healthcare,Largecap
