@@ -294,10 +294,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 3.45,
-"close": 1981,
+"chg": 3.56,
+"close": 1983,
 "name": "Bharat Forge Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "BIOCON": {
 "chg": 2.97,
@@ -444,10 +444,10 @@
 "time": "2026-12-15 09:26"
 },
 "CIPLA": {
-"chg": 0.89,
-"close": 1521.9,
+"chg": 0.95,
+"close": 1522.9,
 "name": "Cipla Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -618,10 +618,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 1.77,
-"close": 3434.6,
+"chg": 0.75,
+"close": 3415.4,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-10 09:56"
+"time": "2026-12-15 13:56"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 2.05,
-"close": 614.55,
+"chg": 2.02,
+"close": 614.35,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-15 11:06"
 },
 "LAURUSLABS": {
-"chg": 1.03,
-"close": 2803.6,
+"chg": 1.2,
+"close": 2808.3,
 "name": "Laurus Labs Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1122,10 +1122,10 @@
 "time": "2026-12-14 10:01"
 },
 "LTFOODS": {
-"chg": 2.53,
-"close": 425.1,
+"chg": 2.57,
+"close": 425.25,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 13:41"
+"time": "2026-12-15 13:56"
 },
 "LTM": {
 "chg": 1.22,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-15 12:11"
 },
 "MARICO": {
-"chg": 1.55,
-"close": 954.6,
+"chg": 1.43,
+"close": 953.45,
 "name": "Marico Limited",
-"time": "2026-12-15 13:46"
+"time": "2026-12-15 13:56"
 },
 "MARUTI": {
 "chg": 1.08,
@@ -1242,16 +1242,16 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.78,
-"close": 131110,
+"chg": 0.7,
+"close": 131000,
 "name": "Mrf Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "MSUMI": {
-"chg": 0.96,
-"close": 42.97,
+"chg": 0.94,
+"close": 42.96,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 5.21,
-"close": 1693.8,
+"chg": 5.3,
+"close": 1695.3,
 "name": "Poly Medicure Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-10 12:21"
 },
 "SCHAEFFLER": {
-"chg": 0.52,
-"close": 3799,
+"chg": 0.26,
+"close": 3789,
 "name": "Schaeffler India Ltd",
-"time": "2026-12-15 13:46"
+"time": "2026-12-15 13:56"
 },
 "SCHNEIDER": {
 "chg": 4.04,
@@ -1590,10 +1590,10 @@
 "time": "2026-12-10 09:51"
 },
 "SONACOMS": {
-"chg": 2.94,
-"close": 1008.85,
+"chg": 2.92,
+"close": 1008.6,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "SRF": {
 "chg": 5.4,
@@ -1614,10 +1614,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 1.11,
-"close": 2013,
+"chg": 1.13,
+"close": 2013.5,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.21,
-"close": 5103.5,
+"chg": 0.35,
+"close": 5111,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-15 13:51"
+"time": "2026-12-15 13:56"
 },
 "TRIDENT": {
 "chg": 12.35,
