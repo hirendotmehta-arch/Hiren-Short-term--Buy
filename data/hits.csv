@@ -4699,7 +4699,6 @@ candle,symbol,sector,cap
 2026-12-15 13:30,SUNPHARMA,Healthcare,Largecap
 2026-12-15 13:30,TORNTPHARM,Healthcare,Largecap
 2026-12-15 13:45,CIPLA,Healthcare,Largecap
-2026-12-15 13:45,DIVISLAB,Healthcare,Largecap
 2026-12-15 13:45,EICHERMOT,Auto,Largecap
 2026-12-15 13:45,GLENMARK,Healthcare,Largecap
 2026-12-15 13:45,LAURUSLABS,Healthcare,Largecap
@@ -4709,7 +4708,6 @@ candle,symbol,sector,cap
 2026-12-15 13:45,MSUMI,Auto,Largecap
 2026-12-15 13:45,SUNPHARMA,Healthcare,Largecap
 2026-12-15 13:45,TORNTPHARM,Healthcare,Largecap
-2026-12-15 14:00,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:00,GLENMARK,Healthcare,Largecap
 2026-12-15 14:00,LAURUSLABS,Healthcare,Largecap
 2026-12-15 14:00,LENSKART,FMCG,Largecap
@@ -4721,7 +4719,6 @@ candle,symbol,sector,cap
 2026-12-15 14:00,TORNTPHARM,Healthcare,Largecap
 2026-12-15 14:15,AUROPHARMA,Healthcare,Largecap
 2026-12-15 14:15,CROMPTON,Consumer Discretionary,Midcap
-2026-12-15 14:15,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:15,DLF,Realty,Largecap
 2026-12-15 14:15,GLENMARK,Healthcare,Largecap
 2026-12-15 14:15,GODREJIND,Chemicals,Largecap
@@ -4732,10 +4729,8 @@ candle,symbol,sector,cap
 2026-12-15 14:15,MRF,Auto,Largecap
 2026-12-15 14:15,RUBICON,Healthcare,Largecap
 2026-12-15 14:15,SUNPHARMA,Healthcare,Largecap
-2026-12-15 14:15,TORNTPHARM,Healthcare,Largecap
 2026-12-15 14:30,CEMPRO,Realty,Largecap
 2026-12-15 14:30,CIPLA,Healthcare,Largecap
-2026-12-15 14:30,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:30,GLENMARK,Healthcare,Largecap
 2026-12-15 14:30,GODREJIND,Chemicals,Largecap
 2026-12-15 14:30,LAURUSLABS,Healthcare,Largecap
@@ -4745,7 +4740,6 @@ candle,symbol,sector,cap
 2026-12-15 14:30,RUBICON,Healthcare,Largecap
 2026-12-15 14:30,SUNPHARMA,Healthcare,Largecap
 2026-12-15 14:45,CEMPRO,Realty,Largecap
-2026-12-15 14:45,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:45,GLENMARK,Healthcare,Largecap
 2026-12-15 14:45,GODREJIND,Chemicals,Largecap
 2026-12-15 14:45,JAINREC,Metals & Mining,Midcap
@@ -4759,7 +4753,6 @@ candle,symbol,sector,cap
 2026-12-15 15:00,GLENMARK,Healthcare,Largecap
 2026-12-15 15:00,GODREJIND,Chemicals,Largecap
 2026-12-15 15:00,JAINREC,Metals & Mining,Midcap
-2026-12-15 15:00,LALPATHLAB,Healthcare,Largecap
 2026-12-15 15:00,LAURUSLABS,Healthcare,Largecap
 2026-12-15 15:00,LENSKART,FMCG,Largecap
 2026-12-15 15:00,LTFOODS,FMCG,Midcap
@@ -4767,7 +4760,6 @@ candle,symbol,sector,cap
 2026-12-15 15:00,PERSISTENT,I.T,Largecap
 2026-12-15 15:00,RUBICON,Healthcare,Largecap
 2026-12-15 15:00,SUNPHARMA,Healthcare,Largecap
-2026-12-15 15:00,TORNTPHARM,Healthcare,Largecap
 2026-12-15 15:15,AUROPHARMA,Healthcare,Largecap
 2026-12-15 15:15,CEMPRO,Realty,Largecap
 2026-12-15 15:15,CHOLAHLDNG,Financials,Largecap
@@ -4776,13 +4768,10 @@ candle,symbol,sector,cap
 2026-12-15 15:15,GLENMARK,Healthcare,Largecap
 2026-12-15 15:15,GODREJIND,Chemicals,Largecap
 2026-12-15 15:15,JAINREC,Metals & Mining,Midcap
-2026-12-15 15:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 15:15,LAURUSLABS,Healthcare,Largecap
-2026-12-15 15:15,LENSKART,FMCG,Largecap
 2026-12-15 15:15,LICI,Financials,Largecap
 2026-12-15 15:15,LT,Realty,Largecap
 2026-12-15 15:15,LTFOODS,FMCG,Midcap
-2026-12-15 15:15,MRF,Auto,Largecap
 2026-12-15 15:15,PERSISTENT,I.T,Largecap
-2026-12-15 15:15,RUBICON,Healthcare,Largecap
 2026-12-15 15:15,SUNPHARMA,Healthcare,Largecap
+2026-12-15 15:15,VOLTAS,Consumer Discretionary,Largecap
