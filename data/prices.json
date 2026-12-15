@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.94,
-"close": 1917.8,
+"chg": 0.87,
+"close": 1916.5,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -402,10 +402,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 1.97,
-"close": 1311.7,
+"chg": 2.34,
+"close": 1316.5,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -432,10 +432,10 @@
 "time": "2026-12-14 10:01"
 },
 "CHOLAHLDNG": {
-"chg": 0.89,
-"close": 1434.7,
+"chg": 0.41,
+"close": 1434.6,
 "name": "Cholamandalam Financial Holdings Ltd",
-"time": "2026-12-14 15:31"
+"time": "2026-12-15 15:21"
 },
 "CIEINDIA": {
 "chg": 0.65,
@@ -552,10 +552,10 @@
 "time": "2026-12-08 12:06"
 },
 "DLF": {
-"chg": 1.08,
-"close": 808.4,
+"chg": 1.23,
+"close": 809.6,
 "name": "Dlf Limited",
-"time": "2026-12-15 14:36"
+"time": "2026-12-15 15:21"
 },
 "DMART": {
 "chg": 1.32,
@@ -729,7 +729,7 @@
 "chg": 4.61,
 "close": 3090,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -738,10 +738,10 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 3.38,
-"close": 1086.9,
+"chg": 4.24,
+"close": 1096,
 "name": "Godrej Industries Limited",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "GODREJPROP": {
 "chg": 3.31,
@@ -987,7 +987,7 @@
 "chg": 4.38,
 "close": 289.7,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-15 11:06"
 },
 "LAURUSLABS": {
-"chg": 1.87,
-"close": 2826.9,
+"chg": 1.93,
+"close": 2828.6,
 "name": "Laurus Labs Limited",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1092,10 +1092,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 2.01,
-"close": 727.3,
+"chg": 2.08,
+"close": 727.85,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "LICHSGFIN": {
 "chg": 0.1,
@@ -1128,10 +1128,10 @@
 "time": "2026-12-14 10:01"
 },
 "LTFOODS": {
-"chg": 3.94,
-"close": 430.95,
+"chg": 4.09,
+"close": 431.55,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 15:11"
+"time": "2026-12-15 15:21"
 },
 "LTM": {
 "chg": 1.22,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1,
-"close": 131400,
+"chg": 0.93,
+"close": 131310,
 "name": "Mrf Limited",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 2.56,
-"close": 2050.4,
+"chg": 2.76,
+"close": 2054.4,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 2.14,
-"close": 2033.7,
+"chg": 2.34,
+"close": 2037.6,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 15:16"
+"time": "2026-12-15 15:21"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1716,10 +1716,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.57,
-"close": 5122,
+"chg": 0.69,
+"close": 5128,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-15 14:36"
+"time": "2026-12-15 15:21"
 },
 "TRIDENT": {
 "chg": 12.35,
