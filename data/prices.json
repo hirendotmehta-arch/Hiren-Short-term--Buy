@@ -138,10 +138,10 @@
 "time": "2026-12-09 11:06"
 },
 "APOLLOHOSP": {
-"chg": 0.9,
-"close": 9524.5,
+"chg": 1.08,
+"close": 9541.5,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-15 09:36"
+"time": "2026-12-15 10:11"
 },
 "APOLLOTYRE": {
 "chg": 1.44,
@@ -168,10 +168,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 1.76,
-"close": 840.3,
+"chg": 2.11,
+"close": 843.15,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "ATHERENERG": {
 "chg": 1.95,
@@ -318,10 +318,10 @@
 "time": "2026-12-08 09:41"
 },
 "BOSCHLTD": {
-"chg": 0.61,
-"close": 58050,
+"chg": 0.67,
+"close": 58085,
 "name": "Bosch Limited",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "BPCL": {
 "chg": 3.4,
@@ -420,10 +420,10 @@
 "time": "2026-12-14 10:06"
 },
 "CHOICEIN": {
-"chg": 1.45,
-"close": 779.1,
+"chg": 1.57,
+"close": 780,
 "name": "Choice International Ltd",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "CHOLAFIN": {
 "chg": 0.8,
@@ -474,10 +474,10 @@
 "time": "2026-12-10 11:21"
 },
 "COROMANDEL": {
-"chg": 1.74,
-"close": 2028.2,
+"chg": 0.2,
+"close": 2053.6,
 "name": "Coromandel International Limited",
-"time": "2026-12-14 11:46"
+"time": "2026-12-15 10:11"
 },
 "CPPLUS": {
 "chg": 1.78,
@@ -594,10 +594,10 @@
 "time": "2026-12-10 09:51"
 },
 "ELGIEQUIP": {
-"chg": 2.62,
-"close": 582.9,
+"chg": 2.59,
+"close": 582.7,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "EMCURE": {
 "chg": 3.35,
@@ -750,10 +750,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 2.2,
-"close": 844.8,
+"chg": 0.24,
+"close": 843.5,
 "name": "Granules India Limited",
-"time": "2026-12-14 15:26"
+"time": "2026-12-15 10:11"
 },
 "GRAPHITE": {
 "chg": 2.4,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-10 10:36"
 },
 "LALPATHLAB": {
-"chg": 2.42,
-"close": 2048,
+"chg": 2.76,
+"close": 2054.8,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "LAURUSLABS": {
 "chg": 6.45,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-15 09:26"
 },
 "POONAWALLA": {
-"chg": 2.4,
-"close": 530,
+"chg": 2.37,
+"close": 529.85,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "POWERGRID": {
 "chg": 2.25,
@@ -1417,9 +1417,9 @@
 },
 "PPLPHARMA": {
 "chg": 0.58,
-"close": 267.05,
+"close": 267.03,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "PRESTIGE": {
 "chg": 2.39,
@@ -1428,10 +1428,10 @@
 "time": "2026-12-14 10:36"
 },
 "PRIVISCL": {
-"chg": 1.53,
-"close": 3978.4,
+"chg": 1.62,
+"close": 3982,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "PTCIL": {
 "chg": 3.74,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 2.25,
-"close": 873.7,
+"chg": 2.66,
+"close": 877.25,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1506,10 +1506,10 @@
 "time": "2026-12-08 12:11"
 },
 "SAMMAANCAP": {
-"chg": 0.43,
-"close": 131.3,
+"chg": 0.47,
+"close": 131.35,
 "name": "Sammaan Capital Ltd",
-"time": "2026-12-15 10:06"
+"time": "2026-12-15 10:11"
 },
 "SANSERA": {
 "chg": 4.86,
