@@ -4500,7 +4500,6 @@ candle,symbol,sector,cap
 2026-12-15 09:15,CHOICEIN,Financials,Midcap
 2026-12-15 09:15,ELGIEQUIP,Industrials,Midcap
 2026-12-15 09:15,GRANULES,Healthcare,Largecap
-2026-12-15 09:15,HDFCBANK,Bank,Largecap
 2026-12-15 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:15,MOTHERSON,Auto,Largecap
 2026-12-15 09:15,NAVINFLUOR,Chemicals,Largecap
@@ -4511,7 +4510,6 @@ candle,symbol,sector,cap
 2026-12-15 09:15,WELSPUNLIV,Textiles,Largecap
 2026-12-15 09:30,CHOICEIN,Financials,Midcap
 2026-12-15 09:30,ELGIEQUIP,Industrials,Midcap
-2026-12-15 09:30,HDFCBANK,Bank,Largecap
 2026-12-15 09:30,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:30,MOTHERSON,Auto,Largecap
 2026-12-15 09:30,NAVINFLUOR,Chemicals,Largecap
@@ -4773,7 +4771,6 @@ candle,symbol,sector,cap
 2026-12-15 15:15,DLF,Realty,Largecap
 2026-12-15 15:15,GLENMARK,Healthcare,Largecap
 2026-12-15 15:15,GODREJIND,Chemicals,Largecap
-2026-12-15 15:15,GODREJPROP,Realty,Largecap
 2026-12-15 15:15,JAINREC,Metals & Mining,Midcap
 2026-12-15 15:15,LAURUSLABS,Healthcare,Largecap
 2026-12-15 15:15,LICI,Financials,Largecap
