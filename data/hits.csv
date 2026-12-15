@@ -4505,7 +4505,9 @@ candle,symbol,sector,cap
 2026-12-15 09:15,INDUSINDBK,Bank,Largecap
 2026-12-15 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:15,MOTHERSON,Auto,Largecap
+2026-12-15 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-15 09:15,PRIVISCL,Chemicals,Midcap
+2026-12-15 09:15,SAMMAANCAP,Financials,Midcap
 2026-12-15 09:15,SHRIPISTON,Auto,Largecap
 2026-12-15 09:15,VOLTAS,Consumer Discretionary,Largecap
 2026-12-15 09:15,WELSPUNLIV,Textiles,Largecap
@@ -4519,16 +4521,20 @@ candle,symbol,sector,cap
 2026-12-15 09:30,POONAWALLA,Financials,Smallcap
 2026-12-15 09:30,PRIVISCL,Chemicals,Midcap
 2026-12-15 09:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-15 09:30,SAMMAANCAP,Financials,Midcap
 2026-12-15 09:30,SHRIPISTON,Auto,Largecap
 2026-12-15 09:30,VOLTAS,Consumer Discretionary,Largecap
 2026-12-15 09:30,WELSPUNLIV,Textiles,Largecap
 2026-12-15 09:45,ASTERDM,Healthcare,Largecap
+2026-12-15 09:45,BOSCHLTD,Auto,Largecap
 2026-12-15 09:45,CANHLIFE,Financials,Midcap
 2026-12-15 09:45,CHOICEIN,Financials,Midcap
+2026-12-15 09:45,ELGIEQUIP,Industrials,Midcap
 2026-12-15 09:45,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:45,MOTHERSON,Auto,Largecap
 2026-12-15 09:45,POONAWALLA,Financials,Smallcap
+2026-12-15 09:45,PPLPHARMA,Healthcare,Largecap
 2026-12-15 09:45,PRIVISCL,Chemicals,Midcap
 2026-12-15 09:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2026-12-15 09:45,SHRIPISTON,Auto,Largecap
+2026-12-15 09:45,SAMMAANCAP,Financials,Midcap
 2026-12-15 09:45,WELSPUNLIV,Textiles,Largecap
