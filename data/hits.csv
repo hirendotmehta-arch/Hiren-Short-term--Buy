@@ -4502,12 +4502,14 @@ candle,symbol,sector,cap
 2026-12-15 09:15,ELGIEQUIP,Industrials,Midcap
 2026-12-15 09:15,GRANULES,Healthcare,Largecap
 2026-12-15 09:15,HDFCBANK,Bank,Largecap
+2026-12-15 09:15,ICICIAMC,Financials,Largecap
 2026-12-15 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-15 09:15,MOTHERSON,Auto,Largecap
 2026-12-15 09:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-15 09:15,PPLPHARMA,Healthcare,Largecap
 2026-12-15 09:15,PRIVISCL,Chemicals,Midcap
 2026-12-15 09:15,SHRIPISTON,Auto,Largecap
+2026-12-15 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-15 09:15,WELSPUNLIV,Textiles,Largecap
 2026-12-15 09:30,ACMESOLAR,Realty,Largecap
 2026-12-15 09:30,CHOICEIN,Financials,Midcap
@@ -4674,6 +4676,7 @@ candle,symbol,sector,cap
 2026-12-15 13:00,CIPLA,Healthcare,Largecap
 2026-12-15 13:00,HDFCLIFE,Financials,Largecap
 2026-12-15 13:00,HINDALCO,Metals & Mining,Largecap
+2026-12-15 13:00,LENSKART,FMCG,Largecap
 2026-12-15 13:00,LICI,Financials,Largecap
 2026-12-15 13:00,LT,Realty,Largecap
 2026-12-15 13:00,LTFOODS,FMCG,Midcap
@@ -4695,3 +4698,16 @@ candle,symbol,sector,cap
 2026-12-15 13:15,MRF,Auto,Largecap
 2026-12-15 13:15,POLYMED,Healthcare,Midcap
 2026-12-15 13:15,UBL,FMCG,Largecap
+2026-12-15 13:30,BAJAJ-AUTO,Auto,Largecap
+2026-12-15 13:30,BELRISE,Auto,Largecap
+2026-12-15 13:30,CIPLA,Healthcare,Largecap
+2026-12-15 13:30,DLF,Realty,Largecap
+2026-12-15 13:30,HDFCLIFE,Financials,Largecap
+2026-12-15 13:30,HINDALCO,Metals & Mining,Largecap
+2026-12-15 13:30,LICI,Financials,Largecap
+2026-12-15 13:30,LT,Realty,Largecap
+2026-12-15 13:30,LTFOODS,FMCG,Midcap
+2026-12-15 13:30,MARICO,FMCG,Largecap
+2026-12-15 13:30,MRF,Auto,Largecap
+2026-12-15 13:30,POLYMED,Healthcare,Midcap
+2026-12-15 13:30,TORNTPHARM,Healthcare,Largecap

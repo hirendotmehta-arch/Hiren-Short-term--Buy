@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 2.22,
-"close": 10869,
+"chg": 2.14,
+"close": 10861,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "BAJAJFINSV": {
 "chg": 2.25,
@@ -276,10 +276,10 @@
 "time": "2026-12-14 12:46"
 },
 "BELRISE": {
-"chg": 2.38,
-"close": 241.69,
+"chg": 2.36,
+"close": 241.65,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-15 13:31"
+"time": "2026-12-15 13:41"
 },
 "BEML": {
 "chg": 4.69,
@@ -444,10 +444,10 @@
 "time": "2026-12-15 09:26"
 },
 "CIPLA": {
-"chg": 0.96,
-"close": 1523,
+"chg": 0.87,
+"close": 1521.6,
 "name": "Cipla Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -546,10 +546,10 @@
 "time": "2026-12-08 12:06"
 },
 "DLF": {
-"chg": 1.04,
-"close": 808.15,
+"chg": 1.11,
+"close": 808.65,
 "name": "Dlf Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "DMART": {
 "chg": 1.32,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 2.03,
-"close": 614.4,
+"chg": 2.24,
+"close": 615.7,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -822,10 +822,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.5,
-"close": 929.3,
+"chg": 0.54,
+"close": 929.65,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1092,10 +1092,10 @@
 "time": "2026-12-08 09:56"
 },
 "LICI": {
-"chg": 0.76,
-"close": 415.15,
+"chg": 0.75,
+"close": 415.1,
 "name": "Life Insurance Corporation of India Ltd",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "LODHA": {
 "chg": 2.91,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:41"
 },
 "LT": {
-"chg": 1.9,
-"close": 4254.9,
+"chg": 1.58,
+"close": 4241.6,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-15 13:31"
+"time": "2026-12-15 13:41"
 },
 "LTF": {
 "chg": 1.92,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-14 10:01"
 },
 "LTFOODS": {
-"chg": 2.48,
-"close": 424.9,
+"chg": 2.53,
+"close": 425.1,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 13:31"
+"time": "2026-12-15 13:41"
 },
 "LTM": {
 "chg": 1.22,
@@ -1152,10 +1152,10 @@
 "time": "2026-12-15 12:11"
 },
 "MARICO": {
-"chg": 1.41,
-"close": 953.3,
+"chg": 1.47,
+"close": 953.85,
 "name": "Marico Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "MARUTI": {
 "chg": 1.08,
@@ -1236,10 +1236,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.51,
-"close": 130760,
+"chg": 0.47,
+"close": 130705,
 "name": "Mrf Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "MSUMI": {
 "chg": 0.89,
@@ -1404,10 +1404,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 5.16,
-"close": 1693,
+"chg": 5.07,
+"close": 1691.5,
 "name": "Poly Medicure Limited",
-"time": "2026-12-15 13:36"
+"time": "2026-12-15 13:41"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.3,
-"close": 5108.5,
+"chg": 0.09,
+"close": 5097.5,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-15 09:36"
+"time": "2026-12-15 13:41"
 },
 "TRIDENT": {
 "chg": 12.35,
