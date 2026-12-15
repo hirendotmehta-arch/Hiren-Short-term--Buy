@@ -447,7 +447,7 @@
 "chg": 1.09,
 "close": 1525,
 "name": "Cipla Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -534,10 +534,10 @@
 "time": "2026-12-11 13:26"
 },
 "DIVISLAB": {
-"chg": 0.01,
-"close": 12896,
+"chg": 0.09,
+"close": 12906,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "DIXON": {
 "chg": 2.09,
@@ -720,10 +720,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.42,
-"close": 3055,
+"chg": 3.66,
+"close": 3062,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -822,10 +822,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.59,
-"close": 930.2,
+"chg": 0.54,
+"close": 929.65,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-15 11:06"
 },
 "LAURUSLABS": {
-"chg": 1.53,
-"close": 2817.5,
+"chg": 1.42,
+"close": 2814.5,
 "name": "Laurus Labs Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1125,7 +1125,7 @@
 "chg": 2.7,
 "close": 425.8,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "LTM": {
 "chg": 1.22,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-15 12:11"
 },
 "MARICO": {
-"chg": 1.43,
-"close": 953.45,
+"chg": 1.4,
+"close": 953.15,
 "name": "Marico Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "MARUTI": {
 "chg": 1.08,
@@ -1242,16 +1242,16 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.62,
-"close": 130905,
+"chg": 0.67,
+"close": 130965,
 "name": "Mrf Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "MSUMI": {
-"chg": 1.1,
-"close": 43.03,
+"chg": 1.03,
+"close": 43,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1500,10 +1500,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 6.81,
-"close": 912.7,
+"chg": 7.13,
+"close": 915.4,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1614,10 +1614,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 1.49,
-"close": 2020.7,
+"chg": 1.7,
+"close": 2024.8,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.5,
-"close": 5118.5,
+"chg": 0.64,
+"close": 5125.5,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-15 14:11"
+"time": "2026-12-15 14:16"
 },
 "TRIDENT": {
 "chg": 12.35,
