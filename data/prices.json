@@ -444,10 +444,10 @@
 "time": "2026-12-15 09:26"
 },
 "CIPLA": {
-"chg": 0.93,
-"close": 1522.5,
+"chg": 1.09,
+"close": 1525,
 "name": "Cipla Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -534,10 +534,10 @@
 "time": "2026-12-11 13:26"
 },
 "DIVISLAB": {
-"chg": 1.75,
-"close": 12903,
+"chg": 0.01,
+"close": 12896,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-04 10:36"
+"time": "2026-12-15 14:06"
 },
 "DIXON": {
 "chg": 2.09,
@@ -570,10 +570,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 1.89,
-"close": 8485,
+"chg": 2.01,
+"close": 8495,
 "name": "Eicher Motors Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 14:06"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -618,10 +618,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 0.67,
-"close": 3412.7,
+"chg": 0.74,
+"close": 3415,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-15 11:06"
 },
 "LAURUSLABS": {
-"chg": 1.33,
-"close": 2812,
+"chg": 1.55,
+"close": 2818,
 "name": "Laurus Labs Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1122,10 +1122,10 @@
 "time": "2026-12-14 10:01"
 },
 "LTFOODS": {
-"chg": 2.57,
-"close": 425.25,
+"chg": 2.53,
+"close": 425.1,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "LTM": {
 "chg": 1.22,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-15 12:11"
 },
 "MARICO": {
-"chg": 1.44,
-"close": 953.55,
+"chg": 1.45,
+"close": 953.65,
 "name": "Marico Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "MARUTI": {
 "chg": 1.08,
@@ -1242,16 +1242,16 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.73,
-"close": 131050,
+"chg": 0.63,
+"close": 130920,
 "name": "Mrf Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "MSUMI": {
-"chg": 0.96,
-"close": 42.97,
+"chg": 1.1,
+"close": 43.03,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1614,10 +1614,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 1.18,
-"close": 2014.5,
+"chg": 1.37,
+"close": 2018.3,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.37,
-"close": 5112,
+"chg": 0.51,
+"close": 5119,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-15 14:06"
 },
 "TRIDENT": {
 "chg": 12.35,
