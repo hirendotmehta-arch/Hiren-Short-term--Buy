@@ -4635,7 +4635,6 @@ candle,symbol,sector,cap
 2026-12-15 12:00,HDFCLIFE,Financials,Largecap
 2026-12-15 12:00,LT,Realty,Largecap
 2026-12-15 12:00,LTFOODS,FMCG,Midcap
-2026-12-15 12:00,MARICO,FMCG,Largecap
 2026-12-15 12:00,MPHASIS,I.T,Largecap
 2026-12-15 12:00,MSUMI,Auto,Largecap
 2026-12-15 12:00,SHRIPISTON,Auto,Largecap
@@ -4655,7 +4654,6 @@ candle,symbol,sector,cap
 2026-12-15 12:30,CIPLA,Healthcare,Largecap
 2026-12-15 12:30,GRANULES,Healthcare,Largecap
 2026-12-15 12:30,HDFCLIFE,Financials,Largecap
-2026-12-15 12:30,MARICO,FMCG,Largecap
 2026-12-15 12:30,MRF,Auto,Largecap
 2026-12-15 12:30,MSUMI,Auto,Largecap
 2026-12-15 12:30,POLYMED,Healthcare,Midcap
@@ -4664,8 +4662,9 @@ candle,symbol,sector,cap
 2026-12-15 12:45,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-15 12:45,CIPLA,Healthcare,Largecap
 2026-12-15 12:45,HDFCLIFE,Financials,Largecap
+2026-12-15 12:45,INOXINDIA,Industrials,Largecap
 2026-12-15 12:45,LT,Realty,Largecap
-2026-12-15 12:45,MARICO,FMCG,Largecap
 2026-12-15 12:45,MRF,Auto,Largecap
+2026-12-15 12:45,MSUMI,Auto,Largecap
 2026-12-15 12:45,POLYMED,Healthcare,Midcap
 2026-12-15 12:45,SUNPHARMA,Healthcare,Largecap

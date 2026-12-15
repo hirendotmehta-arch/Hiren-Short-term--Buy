@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.92,
-"close": 10837,
+"chg": 1.99,
+"close": 10845,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "BAJAJFINSV": {
 "chg": 2.25,
@@ -276,10 +276,10 @@
 "time": "2026-12-14 12:46"
 },
 "BELRISE": {
-"chg": 3.08,
-"close": 241.77,
+"chg": 2.2,
+"close": 241.27,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-14 10:46"
+"time": "2026-12-15 13:06"
 },
 "BEML": {
 "chg": 4.69,
@@ -294,10 +294,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 2.52,
-"close": 1963.2,
+"chg": 2.65,
+"close": 1965.7,
 "name": "Bharat Forge Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "BIOCON": {
 "chg": 2.97,
@@ -444,10 +444,10 @@
 "time": "2026-12-15 09:26"
 },
 "CIPLA": {
-"chg": 0.57,
-"close": 1517.1,
+"chg": 0.66,
+"close": 1518.4,
 "name": "Cipla Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -813,7 +813,7 @@
 "chg": 1.65,
 "close": 612.15,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -930,10 +930,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 2.06,
-"close": 2387.1,
+"chg": 0.89,
+"close": 2401.5,
 "name": "Inox India Ltd",
-"time": "2026-12-14 11:11"
+"time": "2026-12-15 13:06"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:41"
 },
 "LT": {
-"chg": 1.12,
-"close": 4222.2,
+"chg": 1.16,
+"close": 4224,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "LTF": {
 "chg": 1.92,
@@ -1236,16 +1236,16 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.48,
-"close": 130720,
+"chg": 0.53,
+"close": 130790,
 "name": "Mrf Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "MSUMI": {
-"chg": 0.78,
-"close": 42.89,
+"chg": 0.68,
+"close": 42.85,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 12:51"
+"time": "2026-12-15 13:06"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1404,10 +1404,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 2.18,
-"close": 1645,
+"chg": 2.91,
+"close": 1656.7,
 "name": "Poly Medicure Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1608,10 +1608,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 0.92,
-"close": 2009.4,
+"chg": 0.91,
+"close": 2009.1,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 13:01"
+"time": "2026-12-15 13:06"
 },
 "SUNTV": {
 "chg": 2.39,
