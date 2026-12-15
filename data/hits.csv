@@ -4554,7 +4554,6 @@ candle,symbol,sector,cap
 2026-12-15 10:30,JSWENERGY,Power & Utilities,Largecap
 2026-12-15 10:30,LALPATHLAB,Healthcare,Largecap
 2026-12-15 10:30,MPHASIS,I.T,Largecap
-2026-12-15 10:30,SIEMENS,Industrials,Largecap
 2026-12-15 10:30,SJVN,Power & Utilities,Largecap
 2026-12-15 10:30,TVSMOTOR,Auto,Largecap
 2026-12-15 10:45,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
@@ -4566,7 +4565,6 @@ candle,symbol,sector,cap
 2026-12-15 10:45,JSWENERGY,Power & Utilities,Largecap
 2026-12-15 10:45,LALPATHLAB,Healthcare,Largecap
 2026-12-15 10:45,MPHASIS,I.T,Largecap
-2026-12-15 10:45,SIEMENS,Industrials,Largecap
 2026-12-15 10:45,SJVN,Power & Utilities,Largecap
 2026-12-15 10:45,SUNPHARMA,Healthcare,Largecap
 2026-12-15 10:45,TVSMOTOR,Auto,Largecap
@@ -4582,7 +4580,6 @@ candle,symbol,sector,cap
 2026-12-15 11:00,PPLPHARMA,Healthcare,Largecap
 2026-12-15 11:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-15 11:00,SHRIPISTON,Auto,Largecap
-2026-12-15 11:00,SIEMENS,Industrials,Largecap
 2026-12-15 11:00,SJVN,Power & Utilities,Largecap
 2026-12-15 11:00,SUNPHARMA,Healthcare,Largecap
 2026-12-15 11:00,TVSMOTOR,Auto,Largecap
@@ -4599,7 +4596,6 @@ candle,symbol,sector,cap
 2026-12-15 11:15,MPHASIS,I.T,Largecap
 2026-12-15 11:15,PPLPHARMA,Healthcare,Largecap
 2026-12-15 11:15,SHRIPISTON,Auto,Largecap
-2026-12-15 11:15,SIEMENS,Industrials,Largecap
 2026-12-15 11:15,SJVN,Power & Utilities,Largecap
 2026-12-15 11:15,TVSMOTOR,Auto,Largecap
 2026-12-15 11:15,ULTRACEMCO,Building Materials,Largecap
@@ -4679,3 +4675,4 @@ candle,symbol,sector,cap
 2026-12-15 13:00,MSUMI,Auto,Largecap
 2026-12-15 13:00,POLYMED,Healthcare,Midcap
 2026-12-15 13:00,SUNPHARMA,Healthcare,Largecap
+2026-12-15 13:00,UBL,FMCG,Largecap
