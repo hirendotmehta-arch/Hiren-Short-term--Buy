@@ -294,10 +294,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 2.11,
-"close": 1955.3,
+"chg": 2.43,
+"close": 1961.5,
 "name": "Bharat Forge Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "BIOCON": {
 "chg": 2.97,
@@ -750,10 +750,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 1.15,
-"close": 851.2,
+"chg": 1.43,
+"close": 853.55,
 "name": "Granules India Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "GRAPHITE": {
 "chg": 2.4,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 2.09,
-"close": 614.8,
+"chg": 1.76,
+"close": 612.8,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -828,10 +828,10 @@
 "time": "2026-12-14 11:36"
 },
 "HINDPETRO": {
-"chg": 2.12,
-"close": 398.2,
+"chg": 2.21,
+"close": 398.55,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-14 10:41"
 },
 "LT": {
-"chg": 0.56,
-"close": 4199,
+"chg": 0.54,
+"close": 4198.1,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "LTF": {
 "chg": 1.92,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-09 09:26"
 },
 "MFSL": {
-"chg": 2.3,
-"close": 1444.9,
+"chg": 1.95,
+"close": 1440,
 "name": "Max Financial Services Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "MGL": {
 "chg": 3.42,
@@ -1224,10 +1224,10 @@
 "time": "2026-12-15 09:36"
 },
 "MPHASIS": {
-"chg": 4.09,
-"close": 2518.9,
+"chg": 4.08,
+"close": 2518.8,
 "name": "Mphasis Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "MRF": {
 "chg": 0.29,
@@ -1239,7 +1239,7 @@
 "chg": 0.68,
 "close": 42.85,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 6.53,
-"close": 4667.7,
+"chg": 6.56,
+"close": 4669,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:21"
 },
 "SHYAMMETL": {
 "chg": 3.29,
