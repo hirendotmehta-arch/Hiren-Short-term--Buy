@@ -4496,7 +4496,6 @@ candle,symbol,sector,cap
 2026-12-14 15:15,PPLPHARMA,Healthcare,Largecap
 2026-12-14 15:15,SAMMAANCAP,Financials,Midcap
 2026-12-14 15:15,TORNTPHARM,Healthcare,Largecap
-2026-12-15 09:15,ACMESOLAR,Realty,Largecap
 2026-12-15 09:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-15 09:15,CHOICEIN,Financials,Midcap
 2026-12-15 09:15,ELGIEQUIP,Industrials,Midcap
@@ -4510,7 +4509,6 @@ candle,symbol,sector,cap
 2026-12-15 09:15,SHRIPISTON,Auto,Largecap
 2026-12-15 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-15 09:15,WELSPUNLIV,Textiles,Largecap
-2026-12-15 09:30,ACMESOLAR,Realty,Largecap
 2026-12-15 09:30,CHOICEIN,Financials,Midcap
 2026-12-15 09:30,ELGIEQUIP,Industrials,Midcap
 2026-12-15 09:30,HDFCBANK,Bank,Largecap
@@ -4702,7 +4700,6 @@ candle,symbol,sector,cap
 2026-12-15 13:30,SUNPHARMA,Healthcare,Largecap
 2026-12-15 13:30,TORNTPHARM,Healthcare,Largecap
 2026-12-15 13:45,CIPLA,Healthcare,Largecap
-2026-12-15 13:45,DIVISLAB,Healthcare,Largecap
 2026-12-15 13:45,EICHERMOT,Auto,Largecap
 2026-12-15 13:45,GLENMARK,Healthcare,Largecap
 2026-12-15 13:45,LAURUSLABS,Healthcare,Largecap
@@ -4712,7 +4709,6 @@ candle,symbol,sector,cap
 2026-12-15 13:45,MSUMI,Auto,Largecap
 2026-12-15 13:45,SUNPHARMA,Healthcare,Largecap
 2026-12-15 13:45,TORNTPHARM,Healthcare,Largecap
-2026-12-15 14:00,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:00,GLENMARK,Healthcare,Largecap
 2026-12-15 14:00,LAURUSLABS,Healthcare,Largecap
 2026-12-15 14:00,LENSKART,FMCG,Largecap
@@ -4723,16 +4719,16 @@ candle,symbol,sector,cap
 2026-12-15 14:00,SCHAEFFLER,Industrials,Largecap
 2026-12-15 14:00,SUNPHARMA,Healthcare,Largecap
 2026-12-15 14:00,TORNTPHARM,Healthcare,Largecap
+2026-12-15 14:15,AUROPHARMA,Healthcare,Largecap
 2026-12-15 14:15,CROMPTON,Consumer Discretionary,Midcap
 2026-12-15 14:15,DELHIVERY,Transportation,Largecap
-2026-12-15 14:15,DIVISLAB,Healthcare,Largecap
 2026-12-15 14:15,DLF,Realty,Largecap
-2026-12-15 14:15,EICHERMOT,Auto,Largecap
 2026-12-15 14:15,GLENMARK,Healthcare,Largecap
 2026-12-15 14:15,LAURUSLABS,Healthcare,Largecap
 2026-12-15 14:15,LENSKART,FMCG,Largecap
+2026-12-15 14:15,LTFOODS,FMCG,Midcap
+2026-12-15 14:15,MARICO,FMCG,Largecap
 2026-12-15 14:15,MRF,Auto,Largecap
-2026-12-15 14:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-15 14:15,RUBICON,Healthcare,Largecap
 2026-12-15 14:15,SUNPHARMA,Healthcare,Largecap
 2026-12-15 14:15,TORNTPHARM,Healthcare,Largecap
