@@ -4622,6 +4622,7 @@ candle,symbol,sector,cap
 2026-12-15 11:45,BAJAJ-AUTO,Auto,Largecap
 2026-12-15 11:45,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-15 11:45,BOSCHLTD,Auto,Largecap
+2026-12-15 11:45,EICHERMOT,Auto,Largecap
 2026-12-15 11:45,GRANULES,Healthcare,Largecap
 2026-12-15 11:45,HDFCLIFE,Financials,Largecap
 2026-12-15 11:45,HINDPETRO,Energy,Largecap
@@ -4639,3 +4640,14 @@ candle,symbol,sector,cap
 2026-12-15 12:00,MPHASIS,I.T,Largecap
 2026-12-15 12:00,MSUMI,Auto,Largecap
 2026-12-15 12:00,SHRIPISTON,Auto,Largecap
+2026-12-15 12:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
+2026-12-15 12:15,GRANULES,Healthcare,Largecap
+2026-12-15 12:15,HDFCLIFE,Financials,Largecap
+2026-12-15 12:15,HINDPETRO,Energy,Largecap
+2026-12-15 12:15,LT,Realty,Largecap
+2026-12-15 12:15,MFSL,Financials,Largecap
+2026-12-15 12:15,MPHASIS,I.T,Largecap
+2026-12-15 12:15,MRF,Auto,Largecap
+2026-12-15 12:15,MSUMI,Auto,Largecap
+2026-12-15 12:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-15 12:15,SHRIPISTON,Auto,Largecap
