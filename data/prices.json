@@ -306,10 +306,10 @@
 "time": "2026-12-10 11:56"
 },
 "BLS": {
-"chg": 1.76,
-"close": 241.13,
+"chg": 0.17,
+"close": 240.9,
 "name": "Bls International Services Limited",
-"time": "2026-12-14 15:16"
+"time": "2026-12-15 09:56"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -318,10 +318,10 @@
 "time": "2026-12-08 09:41"
 },
 "BOSCHLTD": {
-"chg": 1.11,
-"close": 56925,
+"chg": 0.58,
+"close": 58035,
 "name": "Bosch Limited",
-"time": "2026-12-08 10:36"
+"time": "2026-12-15 09:56"
 },
 "BPCL": {
 "chg": 3.4,
@@ -366,10 +366,10 @@
 "time": "2026-12-10 12:21"
 },
 "CANHLIFE": {
-"chg": 5.57,
-"close": 137.99,
+"chg": 8.12,
+"close": 136.13,
 "name": "Canara HSBC Life Insurance Company Ltd",
-"time": "2026-12-04 10:06"
+"time": "2026-12-15 09:56"
 },
 "CARBORUNIV": {
 "chg": 11.77,
@@ -420,10 +420,10 @@
 "time": "2026-12-14 10:06"
 },
 "CHOICEIN": {
-"chg": 1.27,
-"close": 777.7,
+"chg": 1.2,
+"close": 777.2,
 "name": "Choice International Ltd",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "CHOLAFIN": {
 "chg": 0.8,
@@ -456,10 +456,10 @@
 "time": "2026-12-04 10:06"
 },
 "CMPDI": {
-"chg": 6.83,
-"close": 205.31,
+"chg": 6.76,
+"close": 205.18,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -594,10 +594,10 @@
 "time": "2026-12-10 09:51"
 },
 "ELGIEQUIP": {
-"chg": 2.38,
-"close": 581.5,
+"chg": 2.32,
+"close": 581.2,
 "name": "Elgi Equipments Limited",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "EMCURE": {
 "chg": 3.35,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-10 09:31"
 },
 "MOTHERSON": {
-"chg": 2.27,
-"close": 171.56,
+"chg": 2.11,
+"close": 171.29,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "MOTILALOFS": {
 "chg": 0.1,
@@ -1260,10 +1260,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 0.2,
-"close": 11750,
+"chg": 0.21,
+"close": 11751,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "NBCC": {
 "chg": 3.33,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-15 09:26"
 },
 "POONAWALLA": {
-"chg": 2.12,
-"close": 528.55,
+"chg": 2.91,
+"close": 532.65,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "POWERGRID": {
 "chg": 2.25,
@@ -1428,10 +1428,10 @@
 "time": "2026-12-14 10:36"
 },
 "PRIVISCL": {
-"chg": 1.57,
-"close": 3979.8,
+"chg": 1.42,
+"close": 3974,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "PTCIL": {
 "chg": 3.74,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 0.88,
-"close": 862,
+"chg": 1.52,
+"close": 867.45,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1548,10 +1548,10 @@
 "time": "2026-12-08 11:41"
 },
 "SIEMENS": {
-"chg": 1.43,
-"close": 3732.6,
+"chg": 0.45,
+"close": 3713.2,
 "name": "Siemens Limited",
-"time": "2026-12-10 09:41"
+"time": "2026-12-15 09:56"
 },
 "SIGNATURE": {
 "chg": 3.28,
@@ -1776,10 +1776,10 @@
 "time": "2026-12-09 09:31"
 },
 "VOLTAS": {
-"chg": 0.7,
-"close": 1244.9,
+"chg": 0.69,
+"close": 1244.8,
 "name": "Voltas Limited",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "VTL": {
 "chg": 2.94,
@@ -1794,10 +1794,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELSPUNLIV": {
-"chg": 4.39,
-"close": 297.1,
+"chg": 4.48,
+"close": 297.35,
 "name": "Welspun Living Ltd",
-"time": "2026-12-15 09:51"
+"time": "2026-12-15 09:56"
 },
 "WIPRO": {
 "chg": 1.03,
