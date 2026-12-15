@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.76,
-"close": 10820,
+"chg": 2.1,
+"close": 10856,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:41"
 },
 "BAJAJFINSV": {
 "chg": 2.25,
@@ -444,10 +444,10 @@
 "time": "2026-12-15 09:26"
 },
 "CIPLA": {
-"chg": 0.55,
-"close": 1516.8,
+"chg": 0.53,
+"close": 1516.5,
 "name": "Cipla Limited",
-"time": "2026-12-15 11:01"
+"time": "2026-12-15 12:41"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -750,10 +750,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 2.06,
-"close": 858.85,
+"chg": 2.17,
+"close": 859.8,
 "name": "Granules India Limited",
-"time": "2026-12-15 12:36"
+"time": "2026-12-15 12:41"
 },
 "GRAPHITE": {
 "chg": 2.4,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 1.61,
-"close": 611.9,
+"chg": 1.66,
+"close": 612.2,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 12:36"
+"time": "2026-12-15 12:41"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -828,10 +828,10 @@
 "time": "2026-12-14 11:36"
 },
 "HINDPETRO": {
-"chg": 2.21,
-"close": 398.55,
+"chg": 2,
+"close": 397.75,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-15 12:21"
+"time": "2026-12-15 12:41"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:41"
 },
 "LT": {
-"chg": 0.76,
-"close": 4207.2,
+"chg": 0.8,
+"close": 4208.8,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-15 12:36"
+"time": "2026-12-15 12:41"
 },
 "LTF": {
 "chg": 1.92,
@@ -1236,16 +1236,16 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.43,
-"close": 130650,
+"chg": 0.54,
+"close": 130800,
 "name": "Mrf Limited",
-"time": "2026-12-15 12:36"
+"time": "2026-12-15 12:41"
 },
 "MSUMI": {
-"chg": 0.8,
-"close": 42.9,
+"chg": 0.82,
+"close": 42.91,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 12:36"
+"time": "2026-12-15 12:41"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1404,10 +1404,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 0.88,
-"close": 1624,
+"chg": 1.21,
+"close": 1629.4,
 "name": "Poly Medicure Limited",
-"time": "2026-12-15 11:51"
+"time": "2026-12-15 12:41"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1494,10 +1494,10 @@
 "time": "2026-12-08 09:46"
 },
 "RKFORGE": {
-"chg": 5.15,
-"close": 898.5,
+"chg": 5.2,
+"close": 898.9,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-15 12:36"
+"time": "2026-12-15 12:41"
 },
 "RUBICON": {
 "chg": 1.45,
@@ -1716,10 +1716,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.67,
-"close": 4507.1,
+"chg": 2.92,
+"close": 4518,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-15 12:31"
+"time": "2026-12-15 12:41"
 },
 "UBL": {
 "chg": 0.36,
