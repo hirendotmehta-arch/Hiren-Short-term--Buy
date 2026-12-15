@@ -4556,7 +4556,6 @@ candle,symbol,sector,cap
 2026-12-15 10:30,MPHASIS,I.T,Largecap
 2026-12-15 10:30,SIEMENS,Industrials,Largecap
 2026-12-15 10:30,SJVN,Power & Utilities,Largecap
-2026-12-15 10:30,TATATECH,I.T,Largecap
 2026-12-15 10:30,TVSMOTOR,Auto,Largecap
 2026-12-15 10:45,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-15 10:45,BOSCHLTD,Auto,Largecap
@@ -4569,7 +4568,6 @@ candle,symbol,sector,cap
 2026-12-15 10:45,SIEMENS,Industrials,Largecap
 2026-12-15 10:45,SJVN,Power & Utilities,Largecap
 2026-12-15 10:45,SUNPHARMA,Healthcare,Largecap
-2026-12-15 10:45,TATATECH,I.T,Largecap
 2026-12-15 10:45,TVSMOTOR,Auto,Largecap
 2026-12-15 10:45,ULTRACEMCO,Building Materials,Largecap
 2026-12-15 11:00,BAJAJ-AUTO,Auto,Largecap
@@ -4585,7 +4583,6 @@ candle,symbol,sector,cap
 2026-12-15 11:00,SIEMENS,Industrials,Largecap
 2026-12-15 11:00,SJVN,Power & Utilities,Largecap
 2026-12-15 11:00,SUNPHARMA,Healthcare,Largecap
-2026-12-15 11:00,TATATECH,I.T,Largecap
 2026-12-15 11:00,TVSMOTOR,Auto,Largecap
 2026-12-15 11:00,ULTRACEMCO,Building Materials,Largecap
 2026-12-15 11:15,BAJAJ-AUTO,Auto,Largecap
@@ -4603,7 +4600,6 @@ candle,symbol,sector,cap
 2026-12-15 11:15,SJVN,Power & Utilities,Largecap
 2026-12-15 11:15,TVSMOTOR,Auto,Largecap
 2026-12-15 11:15,ULTRACEMCO,Building Materials,Largecap
-2026-12-15 11:30,BAJAJ-AUTO,Auto,Largecap
 2026-12-15 11:30,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-15 11:30,EICHERMOT,Auto,Largecap
 2026-12-15 11:30,GRANULES,Healthcare,Largecap
@@ -4611,9 +4607,9 @@ candle,symbol,sector,cap
 2026-12-15 11:30,JSWENERGY,Power & Utilities,Largecap
 2026-12-15 11:30,LT,Realty,Largecap
 2026-12-15 11:30,MPHASIS,I.T,Largecap
-2026-12-15 11:30,SAMMAANCAP,Financials,Midcap
+2026-12-15 11:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-15 11:30,SHRIPISTON,Auto,Largecap
-2026-12-15 11:30,SIEMENS,Industrials,Largecap
 2026-12-15 11:30,SJVN,Power & Utilities,Largecap
+2026-12-15 11:30,SUNPHARMA,Healthcare,Largecap
 2026-12-15 11:30,TVSMOTOR,Auto,Largecap
 2026-12-15 11:30,ULTRACEMCO,Building Materials,Largecap
