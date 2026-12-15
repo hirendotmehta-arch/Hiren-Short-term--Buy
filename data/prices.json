@@ -210,10 +210,10 @@
 "time": "2026-12-10 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.87,
-"close": 10832,
+"chg": 1.95,
+"close": 10840,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "BAJAJFINSV": {
 "chg": 2.25,
@@ -294,10 +294,10 @@
 "time": "2026-12-03 15:31"
 },
 "BHARATFORG": {
-"chg": 2.22,
-"close": 1957.5,
+"chg": 2.2,
+"close": 1957,
 "name": "Bharat Forge Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "BIOCON": {
 "chg": 2.97,
@@ -318,10 +318,10 @@
 "time": "2026-12-08 09:41"
 },
 "BOSCHLTD": {
-"chg": 1.24,
-"close": 58415,
+"chg": 1.14,
+"close": 58360,
 "name": "Bosch Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "BPCL": {
 "chg": 3.4,
@@ -570,10 +570,10 @@
 "time": "2026-12-10 09:41"
 },
 "EICHERMOT": {
-"chg": 1.91,
-"close": 8487,
+"chg": 1.77,
+"close": 8475.5,
 "name": "Eicher Motors Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -750,10 +750,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 1.05,
-"close": 850.3,
+"chg": 1.25,
+"close": 852,
 "name": "Granules India Limited",
-"time": "2026-12-15 12:01"
+"time": "2026-12-15 12:11"
 },
 "GRAPHITE": {
 "chg": 2.4,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 1.12,
-"close": 608.95,
+"chg": 1.56,
+"close": 611.6,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -828,10 +828,10 @@
 "time": "2026-12-14 11:36"
 },
 "HINDPETRO": {
-"chg": 2.12,
-"close": 398.2,
+"chg": 2.13,
+"close": 398.25,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-14 10:01"
 },
 "LTFOODS": {
-"chg": 2.77,
-"close": 426.1,
+"chg": 2.59,
+"close": 425.35,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 10:56"
+"time": "2026-12-15 12:11"
 },
 "LTM": {
 "chg": 1.22,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.03,
-"close": 2833.8,
+"chg": 0.94,
+"close": 2831.3,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "MARICO": {
 "chg": 0.74,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-09 09:26"
 },
 "MFSL": {
-"chg": 1.37,
-"close": 1431.7,
+"chg": 1.86,
+"close": 1438.6,
 "name": "Max Financial Services Limited",
-"time": "2026-12-15 09:36"
+"time": "2026-12-15 12:11"
 },
 "MGL": {
 "chg": 3.42,
@@ -1224,22 +1224,22 @@
 "time": "2026-12-15 09:36"
 },
 "MPHASIS": {
-"chg": 4.02,
-"close": 2517.3,
+"chg": 4.09,
+"close": 2519,
 "name": "Mphasis Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "MRF": {
-"chg": 0.13,
-"close": 130260,
+"chg": 0.3,
+"close": 130490,
 "name": "Mrf Limited",
-"time": "2026-12-15 09:41"
+"time": "2026-12-15 12:11"
 },
 "MSUMI": {
-"chg": 0.56,
-"close": 42.8,
+"chg": 0.59,
+"close": 42.81,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 6.45,
-"close": 4664,
+"chg": 6.3,
+"close": 4657.3,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-15 12:01"
+"time": "2026-12-15 12:11"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.79,
-"close": 4512.3,
+"chg": 2.49,
+"close": 4499.3,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-15 12:11"
 },
 "UBL": {
 "chg": 0.36,
