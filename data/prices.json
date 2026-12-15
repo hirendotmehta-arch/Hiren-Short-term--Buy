@@ -300,10 +300,10 @@
 "time": "2026-12-15 14:01"
 },
 "BIOCON": {
-"chg": 3.07,
-"close": 423.6,
+"chg": 3.55,
+"close": 425.6,
 "name": "Biocon Limited",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "BLS": {
 "chg": 0.17,
@@ -402,10 +402,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 1.61,
-"close": 1307.1,
+"chg": 1.6,
+"close": 1307,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -444,10 +444,10 @@
 "time": "2026-12-15 09:26"
 },
 "CIPLA": {
-"chg": 1.33,
-"close": 1528.6,
+"chg": 1.32,
+"close": 1528.4,
 "name": "Cipla Limited",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "CLEANMAX": {
 "chg": 1.55,
@@ -540,10 +540,10 @@
 "time": "2026-12-11 13:26"
 },
 "DIVISLAB": {
-"chg": 0.22,
-"close": 12924,
+"chg": 0.2,
+"close": 12921,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "DIXON": {
 "chg": 2.09,
@@ -708,10 +708,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 1.92,
-"close": 7525,
+"chg": 0.36,
+"close": 7564.5,
 "name": "Gillette India Limited",
-"time": "2026-12-14 13:16"
+"time": "2026-12-15 14:51"
 },
 "GLAND": {
 "chg": 0,
@@ -726,10 +726,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 4.78,
-"close": 3095,
+"chg": 4.84,
+"close": 3096.8,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-15 11:06"
 },
 "LAURUSLABS": {
-"chg": 1.52,
-"close": 2817.1,
+"chg": 1.7,
+"close": 2822.2,
 "name": "Laurus Labs Limited",
-"time": "2026-12-15 14:41"
+"time": "2026-12-15 14:51"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1092,10 +1092,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 2.04,
-"close": 727.55,
+"chg": 1.96,
+"close": 727,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "LICHSGFIN": {
 "chg": 0.1,
@@ -1128,10 +1128,10 @@
 "time": "2026-12-14 10:01"
 },
 "LTFOODS": {
-"chg": 3.84,
-"close": 430.5,
+"chg": 4.02,
+"close": 431.25,
 "name": "L T Foods Ltd",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "LTM": {
 "chg": 1.22,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.89,
-"close": 131250,
+"chg": 0.87,
+"close": 131230,
 "name": "Mrf Limited",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-10 09:51"
 },
 "PPLPHARMA": {
-"chg": 2.84,
-"close": 273.04,
+"chg": 3.73,
+"close": 275.4,
 "name": "Piramal Pharma Ltd",
-"time": "2026-12-15 11:36"
+"time": "2026-12-15 14:51"
 },
 "PRESTIGE": {
 "chg": 2.39,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 1.73,
-"close": 2033.7,
+"chg": 1.91,
+"close": 2037.3,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 2.11,
-"close": 2033.1,
+"chg": 2.3,
+"close": 2036.7,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 14:46"
+"time": "2026-12-15 14:51"
 },
 "SUNTV": {
 "chg": 2.39,
