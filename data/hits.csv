@@ -4547,7 +4547,7 @@ candle,symbol,sector,cap
 2026-12-15 10:15,PRIVISCL,Chemicals,Midcap
 2026-12-15 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-15 10:30,BOSCHLTD,Auto,Largecap
-2026-12-15 10:30,CIPLA,Healthcare,Largecap
+2026-12-15 10:30,CHOICEIN,Financials,Midcap
 2026-12-15 10:30,CMPDI,Miscellaneous,Midcap
 2026-12-15 10:30,COROMANDEL,Chemicals,Largecap
 2026-12-15 10:30,GRANULES,Healthcare,Largecap
@@ -4556,6 +4556,7 @@ candle,symbol,sector,cap
 2026-12-15 10:30,MPHASIS,I.T,Largecap
 2026-12-15 10:30,SJVN,Power & Utilities,Largecap
 2026-12-15 10:30,TATATECH,I.T,Largecap
+2026-12-15 10:30,TVSMOTOR,Auto,Largecap
 2026-12-15 10:45,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
 2026-12-15 10:45,BOSCHLTD,Auto,Largecap
 2026-12-15 10:45,COROMANDEL,Chemicals,Largecap
@@ -4567,8 +4568,8 @@ candle,symbol,sector,cap
 2026-12-15 10:45,SJVN,Power & Utilities,Largecap
 2026-12-15 10:45,SUNPHARMA,Healthcare,Largecap
 2026-12-15 10:45,TATATECH,I.T,Largecap
+2026-12-15 10:45,TVSMOTOR,Auto,Largecap
 2026-12-15 11:00,BAJAJ-AUTO,Auto,Largecap
-2026-12-15 11:00,CIPLA,Healthcare,Largecap
 2026-12-15 11:00,COROMANDEL,Chemicals,Largecap
 2026-12-15 11:00,EICHERMOT,Auto,Largecap
 2026-12-15 11:00,GRANULES,Healthcare,Largecap
@@ -4581,3 +4582,18 @@ candle,symbol,sector,cap
 2026-12-15 11:00,SJVN,Power & Utilities,Largecap
 2026-12-15 11:00,SUNPHARMA,Healthcare,Largecap
 2026-12-15 11:00,TATATECH,I.T,Largecap
+2026-12-15 11:00,TVSMOTOR,Auto,Largecap
+2026-12-15 11:15,BAJAJ-AUTO,Auto,Largecap
+2026-12-15 11:15,BHARATFORG,"Castings, Forgings & Fasteners",Largecap
+2026-12-15 11:15,COROMANDEL,Chemicals,Largecap
+2026-12-15 11:15,EICHERMOT,Auto,Largecap
+2026-12-15 11:15,GRANULES,Healthcare,Largecap
+2026-12-15 11:15,HDFCLIFE,Financials,Largecap
+2026-12-15 11:15,JSWENERGY,Power & Utilities,Largecap
+2026-12-15 11:15,LT,Realty,Largecap
+2026-12-15 11:15,MPHASIS,I.T,Largecap
+2026-12-15 11:15,NAVINFLUOR,Chemicals,Largecap
+2026-12-15 11:15,PPLPHARMA,Healthcare,Largecap
+2026-12-15 11:15,SHRIPISTON,Auto,Largecap
+2026-12-15 11:15,SJVN,Power & Utilities,Largecap
+2026-12-15 11:15,TVSMOTOR,Auto,Largecap
