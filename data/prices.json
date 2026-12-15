@@ -750,10 +750,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 1.46,
-"close": 853.75,
+"chg": 1.65,
+"close": 855.35,
 "name": "Granules India Limited",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "GRAPHITE": {
 "chg": 2.4,
@@ -810,10 +810,10 @@
 "time": "2026-12-15 09:51"
 },
 "HDFCLIFE": {
-"chg": 1.54,
-"close": 611.5,
+"chg": 1.58,
+"close": 611.7,
 "name": "HDFC Life Insurance Company Ltd",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-14 10:41"
 },
 "LT": {
-"chg": 0.64,
-"close": 4202.1,
+"chg": 0.53,
+"close": 4197.6,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "LTF": {
 "chg": 1.92,
@@ -1224,22 +1224,22 @@
 "time": "2026-12-15 09:36"
 },
 "MPHASIS": {
-"chg": 4.07,
-"close": 2518.6,
+"chg": 4.02,
+"close": 2517.2,
 "name": "Mphasis Limited",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "MRF": {
 "chg": 0.33,
-"close": 130530,
+"close": 130520,
 "name": "Mrf Limited",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "MSUMI": {
-"chg": 0.7,
-"close": 42.86,
+"chg": 0.89,
+"close": 42.94,
 "name": "Motherson Sumi Wiring India Ltd",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 7.18,
-"close": 4695.9,
+"chg": 7.38,
+"close": 4704.7,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-15 12:26"
+"time": "2026-12-15 12:31"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 11:21"
 },
 "TVSMOTOR": {
-"chg": 2.45,
-"close": 4497.5,
+"chg": 2.67,
+"close": 4507.1,
 "name": "Tvs Motor Company Limited",
-"time": "2026-12-15 12:16"
+"time": "2026-12-15 12:31"
 },
 "UBL": {
 "chg": 0.36,
