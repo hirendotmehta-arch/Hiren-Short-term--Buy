@@ -4779,7 +4779,6 @@ candle,symbol,sector,cap
 2026-12-15 15:15,PERSISTENT,I.T,Largecap
 2026-12-15 15:15,RUBICON,Healthcare,Largecap
 2026-12-15 15:15,SUNPHARMA,Healthcare,Largecap
-2026-12-16 09:15,ABB,Industrials,Largecap
 2026-12-16 09:15,ATHERENERG,Auto,Largecap
 2026-12-16 09:15,BELRISE,Auto,Largecap
 2026-12-16 09:15,BHEL,Industrials,Largecap
@@ -4790,16 +4789,12 @@ candle,symbol,sector,cap
 2026-12-16 09:15,GODREJIND,Chemicals,Largecap
 2026-12-16 09:15,GODREJPROP,Realty,Largecap
 2026-12-16 09:15,HAL,Aerospace & Defence,Largecap
-2026-12-16 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-16 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-16 09:15,LT,Realty,Largecap
-2026-12-16 09:15,LTFOODS,FMCG,Midcap
 2026-12-16 09:15,MAXHEALTH,Healthcare,Largecap
-2026-12-16 09:15,RHIM,Building Materials,Midcap
 2026-12-16 09:15,RUBICON,Healthcare,Largecap
 2026-12-16 09:15,SIEMENS,Industrials,Largecap
 2026-12-16 09:15,SOLARINDS,Aerospace & Defence,Largecap
-2026-12-16 09:15,SWANCORP,Textiles,Midcap
 2026-12-16 09:15,TIMKEN,Industrials,Largecap
 2026-12-16 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-16 09:15,VAML,Metals & Mining,Largecap
@@ -4807,21 +4802,14 @@ candle,symbol,sector,cap
 2026-12-16 09:30,ATHERENERG,Auto,Largecap
 2026-12-16 09:30,BELRISE,Auto,Largecap
 2026-12-16 09:30,DATAPATTNS,Aerospace & Defence,Largecap
-2026-12-16 09:30,DIVISLAB,Healthcare,Largecap
 2026-12-16 09:30,GLENMARK,Healthcare,Largecap
 2026-12-16 09:30,GODREJIND,Chemicals,Largecap
 2026-12-16 09:30,GODREJPROP,Realty,Largecap
-2026-12-16 09:30,HAL,Aerospace & Defence,Largecap
 2026-12-16 09:30,LALPATHLAB,Healthcare,Largecap
 2026-12-16 09:30,LENSKART,FMCG,Largecap
-2026-12-16 09:30,LGEINDIA,Consumer Discretionary,Largecap
-2026-12-16 09:30,LODHA,Realty,Largecap
 2026-12-16 09:30,LT,Realty,Largecap
 2026-12-16 09:30,POLYMED,Healthcare,Midcap
-2026-12-16 09:30,PVRINOX,Media,Midcap
-2026-12-16 09:30,RHIM,Building Materials,Midcap
 2026-12-16 09:30,RUBICON,Healthcare,Largecap
 2026-12-16 09:30,SOLARINDS,Aerospace & Defence,Largecap
-2026-12-16 09:30,SWANCORP,Textiles,Midcap
 2026-12-16 09:30,TIMKEN,Industrials,Largecap
 2026-12-16 09:30,TORNTPHARM,Healthcare,Largecap

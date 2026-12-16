@@ -168,16 +168,16 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 1.73,
-"close": 870.9,
+"chg": 1.51,
+"close": 869.05,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "ATHERENERG": {
-"chg": 1.09,
-"close": 2083.5,
+"chg": 0.55,
+"close": 2072.3,
 "name": "Ather Energy Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -276,10 +276,10 @@
 "time": "2026-12-14 12:46"
 },
 "BELRISE": {
-"chg": 3.64,
-"close": 250.7,
+"chg": 2.27,
+"close": 247.39,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "BEML": {
 "chg": 4.69,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:46"
 },
 "DATAPATTNS": {
-"chg": 4.16,
-"close": 4838.4,
+"chg": 5.15,
+"close": 4884,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -732,10 +732,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 1.23,
-"close": 3121.1,
+"chg": 0.97,
+"close": 3113,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -744,16 +744,16 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 1.73,
-"close": 1117.9,
+"chg": 1.41,
+"close": 1114.4,
 "name": "Godrej Industries Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "GODREJPROP": {
-"chg": 0.78,
-"close": 1923,
+"chg": 0.51,
+"close": 1917.8,
 "name": "Godrej Properties Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "GPIL": {
 "chg": 3.9,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-10 10:36"
 },
 "LALPATHLAB": {
-"chg": 0.88,
-"close": 2060.3,
+"chg": 0.87,
+"close": 2060.1,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "LAURUSLABS": {
 "chg": 1.86,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 0.21,
-"close": 729,
+"chg": 0.22,
+"close": 729.05,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "LGEINDIA": {
 "chg": 0.77,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 0.78,
-"close": 4294.1,
+"chg": 0.63,
+"close": 4287.9,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "LTF": {
 "chg": 1.92,
@@ -1434,10 +1434,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 4.18,
-"close": 1731.1,
+"chg": 5.38,
+"close": 1751,
 "name": "Poly Medicure Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 3.03,
-"close": 2113.4,
+"chg": 3.22,
+"close": 2117.3,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1614,10 +1614,10 @@
 "time": "2026-12-15 12:06"
 },
 "SOLARINDS": {
-"chg": 2.31,
-"close": 20565,
+"chg": 1.54,
+"close": 20410,
 "name": "Solar Industries India Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "SONACOMS": {
 "chg": 2.92,
@@ -1728,10 +1728,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.63,
-"close": 3055.5,
+"chg": 0.69,
+"close": 3057.4,
 "name": "Timken India Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1740,10 +1740,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.66,
-"close": 5140,
+"chg": 0.83,
+"close": 5149,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 09:46"
 },
 "TRIDENT": {
 "chg": 12.35,
