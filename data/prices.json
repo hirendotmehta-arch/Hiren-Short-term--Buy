@@ -300,10 +300,10 @@
 "time": "2026-12-15 14:01"
 },
 "BHEL": {
-"chg": 2.97,
-"close": 446.7,
+"chg": 3.17,
+"close": 447.55,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-16 15:01"
+"time": "2026-12-16 15:06"
 },
 "BIOCON": {
 "chg": 3.53,
@@ -684,10 +684,10 @@
 "time": "2026-12-09 10:11"
 },
 "FSL": {
-"chg": 2.96,
-"close": 299.25,
+"chg": 3.03,
+"close": 299.45,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-16 15:01"
+"time": "2026-12-16 15:06"
 },
 "GABRIEL": {
 "chg": 1.82,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 1.88,
-"close": 2139.6,
+"chg": 2.44,
+"close": 2151.4,
 "name": "Lupin Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 15:06"
 },
 "M&M": {
 "chg": 0.87,
@@ -1650,10 +1650,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 1.41,
-"close": 2071.3,
+"chg": 1.94,
+"close": 2082.2,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 15:06"
 },
 "SUNTV": {
 "chg": 2.39,
