@@ -4789,6 +4789,7 @@ candle,symbol,sector,cap
 2026-12-16 09:15,HAL,Aerospace & Defence,Largecap
 2026-12-16 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-16 09:15,LT,Realty,Largecap
+2026-12-16 09:15,LTFOODS,FMCG,Midcap
 2026-12-16 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-16 09:15,RUBICON,Healthcare,Largecap
 2026-12-16 09:15,SIEMENS,Industrials,Largecap
@@ -4871,3 +4872,10 @@ candle,symbol,sector,cap
 2026-12-16 11:15,LUPIN,Healthcare,Largecap
 2026-12-16 11:15,NESTLEIND,FMCG,Largecap
 2026-12-16 11:15,SUNPHARMA,Healthcare,Largecap
+2026-12-16 11:30,ASTERDM,Healthcare,Largecap
+2026-12-16 11:30,BEL,Aerospace & Defence,Largecap
+2026-12-16 11:30,BLS,I.T,Midcap
+2026-12-16 11:30,FORTIS,Healthcare,Largecap
+2026-12-16 11:30,LT,Realty,Largecap
+2026-12-16 11:30,NESTLEIND,FMCG,Largecap
+2026-12-16 11:30,SUNPHARMA,Healthcare,Largecap

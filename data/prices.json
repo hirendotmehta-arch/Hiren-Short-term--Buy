@@ -168,10 +168,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 3.05,
-"close": 882.2,
+"chg": 3.06,
+"close": 882.3,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "ATHERENERG": {
 "chg": 0.54,
@@ -270,10 +270,10 @@
 "time": "2026-12-10 10:06"
 },
 "BEL": {
-"chg": 0.22,
-"close": 427.85,
+"chg": 0.16,
+"close": 427.6,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "BELRISE": {
 "chg": 2.27,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 8.12,
-"close": 255.25,
+"chg": 8.23,
+"close": 255.51,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -672,10 +672,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.32,
-"close": 893.65,
+"chg": 1.52,
+"close": 895.4,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -840,10 +840,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.89,
-"close": 932.15,
+"chg": 0.83,
+"close": 931.65,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-16 11:06"
+"time": "2026-12-16 11:41"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 2.17,
-"close": 4353.5,
+"chg": 2.19,
+"close": 4354.2,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "LTF": {
 "chg": 1.92,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.44,
-"close": 1307.4,
+"chg": 2.05,
+"close": 1315.2,
 "name": "Nestle India Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 3.76,
-"close": 2128.4,
+"chg": 4.28,
+"close": 2139,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:41"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1650,10 +1650,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 1.37,
-"close": 2070.6,
+"chg": 1.41,
+"close": 2071.3,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-16 11:36"
+"time": "2026-12-16 11:41"
 },
 "SUNTV": {
 "chg": 2.39,
