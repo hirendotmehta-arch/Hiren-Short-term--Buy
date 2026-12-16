@@ -168,16 +168,16 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 3.15,
-"close": 851.75,
+"chg": 1.73,
+"close": 870.9,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-15 11:51"
+"time": "2026-12-16 09:41"
 },
 "ATHERENERG": {
-"chg": 0,
-"close": 2061,
+"chg": 1.09,
+"close": 2083.5,
 "name": "Ather Energy Ltd",
-"time": "2026-12-16 09:31"
+"time": "2026-12-16 09:41"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -276,10 +276,10 @@
 "time": "2026-12-14 12:46"
 },
 "BELRISE": {
-"chg": 2.43,
-"close": 247.77,
+"chg": 3.64,
+"close": 250.7,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "BEML": {
 "chg": 4.69,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:46"
 },
 "DATAPATTNS": {
-"chg": 3.5,
-"close": 4807.4,
+"chg": 4.16,
+"close": 4838.4,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -546,10 +546,10 @@
 "time": "2026-12-11 13:26"
 },
 "DIVISLAB": {
-"chg": 0.19,
-"close": 12944,
+"chg": 0.09,
+"close": 12932,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-16 09:26"
+"time": "2026-12-16 09:41"
 },
 "DIXON": {
 "chg": 2.09,
@@ -732,10 +732,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 0.96,
-"close": 3112.8,
+"chg": 1.23,
+"close": 3121.1,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -744,16 +744,16 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 1.09,
-"close": 1110.9,
+"chg": 1.73,
+"close": 1117.9,
 "name": "Godrej Industries Limited",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "GODREJPROP": {
-"chg": 0.58,
-"close": 1919.2,
+"chg": 0.78,
+"close": 1923,
 "name": "Godrej Properties Limited",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "GPIL": {
 "chg": 3.9,
@@ -804,10 +804,10 @@
 "time": "2026-12-10 09:41"
 },
 "HAL": {
-"chg": 0.54,
-"close": 5539,
+"chg": 0.41,
+"close": 5532,
 "name": "Hindustan Aeronautics Ltd",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "HCLTECH": {
 "chg": 2.55,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-10 10:36"
 },
 "LALPATHLAB": {
-"chg": 0.69,
-"close": 2056.5,
+"chg": 0.88,
+"close": 2060.3,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "LAURUSLABS": {
 "chg": 1.86,
@@ -1104,10 +1104,16 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 0.36,
-"close": 730.1,
+"chg": 0.21,
+"close": 729,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-16 09:26"
+"time": "2026-12-16 09:41"
+},
+"LGEINDIA": {
+"chg": 0.77,
+"close": 1777.9,
+"name": "LG Electronics India Ltd",
+"time": "2026-12-16 09:41"
 },
 "LICHSGFIN": {
 "chg": 0.1,
@@ -1122,16 +1128,16 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 2.91,
-"close": 1240.8,
+"chg": 1.33,
+"close": 1264.6,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-14 10:41"
+"time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 0.73,
-"close": 4292.2,
+"chg": 0.78,
+"close": 4294.1,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "LTF": {
 "chg": 1.92,
@@ -1428,10 +1434,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 5.94,
-"close": 1705.5,
+"chg": 4.18,
+"close": 1731.1,
 "name": "Poly Medicure Limited",
-"time": "2026-12-15 14:01"
+"time": "2026-12-16 09:41"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1476,10 +1482,10 @@
 "time": "2026-12-03 12:16"
 },
 "PVRINOX": {
-"chg": 2.14,
-"close": 1716.9,
+"chg": 3,
+"close": 1722.9,
 "name": "PVR Inox Ltd",
-"time": "2026-12-07 12:21"
+"time": "2026-12-16 09:41"
 },
 "PWL": {
 "chg": 8.54,
@@ -1517,6 +1523,12 @@
 "name": "REC Ltd",
 "time": "2026-12-08 09:46"
 },
+"RHIM": {
+"chg": 4.3,
+"close": 364.1,
+"name": "RHI Magnesita India Ltd",
+"time": "2026-12-16 09:41"
+},
 "RKFORGE": {
 "chg": 7.55,
 "close": 919,
@@ -1524,10 +1536,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 3.42,
-"close": 2121.3,
+"chg": 3.03,
+"close": 2113.4,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1602,10 +1614,10 @@
 "time": "2026-12-15 12:06"
 },
 "SOLARINDS": {
-"chg": 1.77,
-"close": 20455,
+"chg": 2.31,
+"close": 20565,
 "name": "Solar Industries India Limited",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "SONACOMS": {
 "chg": 2.92,
@@ -1644,10 +1656,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 0.82,
-"close": 276.16,
+"chg": 0.76,
+"close": 276,
 "name": "Swan Corp Ltd",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "SWIGGY": {
 "chg": 12.4,
@@ -1716,10 +1728,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 2.63,
-"close": 3067.5,
+"chg": 0.63,
+"close": 3055.5,
 "name": "Timken India Limited",
-"time": "2026-12-14 09:36"
+"time": "2026-12-16 09:41"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1728,10 +1740,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.69,
-"close": 5141.5,
+"chg": 0.66,
+"close": 5140,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-16 09:36"
+"time": "2026-12-16 09:41"
 },
 "TRIDENT": {
 "chg": 12.35,
