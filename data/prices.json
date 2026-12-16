@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 8.08,
-"close": 255.15,
+"chg": 8.36,
+"close": 255.8,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:06"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -672,10 +672,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.19,
-"close": 892.5,
+"chg": 1.2,
+"close": 892.6,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:06"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -840,10 +840,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 1.04,
-"close": 933.6,
+"chg": 0.89,
+"close": 932.15,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:06"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 1.98,
-"close": 4345.2,
+"chg": 1.92,
+"close": 4342.7,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:06"
 },
 "LTF": {
 "chg": 1.92,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-15 13:26"
 },
 "MAXHEALTH": {
-"chg": 2.93,
-"close": 1128.5,
+"chg": 2.75,
+"close": 1126.6,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:06"
 },
 "MAZDOCK": {
 "chg": 2.12,
@@ -1314,10 +1314,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.25,
-"close": 1304.9,
+"chg": 1.28,
+"close": 1305.3,
 "name": "Nestle India Limited",
-"time": "2026-12-16 10:56"
+"time": "2026-12-16 11:06"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1644,10 +1644,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 0.76,
-"close": 2058.1,
+"chg": 1.02,
+"close": 2063.5,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-16 11:01"
+"time": "2026-12-16 11:06"
 },
 "SUNTV": {
 "chg": 2.39,
