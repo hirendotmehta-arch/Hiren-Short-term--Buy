@@ -273,7 +273,7 @@
 "chg": 0.16,
 "close": 427.6,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 11:46"
 },
 "BELRISE": {
 "chg": 2.27,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 8.23,
-"close": 255.51,
+"chg": 8.38,
+"close": 255.86,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 11:46"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -672,10 +672,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.52,
-"close": 895.4,
+"chg": 1.24,
+"close": 892.95,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 11:46"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 2.19,
-"close": 4354.2,
+"chg": 2.11,
+"close": 4351,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 11:46"
 },
 "LTF": {
 "chg": 1.92,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 2.05,
-"close": 1315.2,
+"chg": 1.75,
+"close": 1311.4,
 "name": "Nestle India Limited",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 11:46"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 4.28,
-"close": 2139,
+"chg": 4.86,
+"close": 2150.9,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 11:46"
 },
 "SAGILITY": {
 "chg": 4.48,
