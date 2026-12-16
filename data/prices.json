@@ -168,10 +168,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 2.87,
-"close": 880.65,
+"chg": 3.05,
+"close": 882.2,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "ATHERENERG": {
 "chg": 0.54,
@@ -270,10 +270,10 @@
 "time": "2026-12-10 10:06"
 },
 "BEL": {
-"chg": 1.34,
-"close": 426.65,
+"chg": 0.22,
+"close": 427.85,
 "name": "Bharat Electronics Limited",
-"time": "2026-12-14 12:46"
+"time": "2026-12-16 11:36"
 },
 "BELRISE": {
 "chg": 2.27,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 8.48,
-"close": 256.1,
+"chg": 8.12,
+"close": 255.25,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -672,10 +672,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.31,
-"close": 893.55,
+"chg": 1.32,
+"close": 893.65,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 2.22,
-"close": 4355.6,
+"chg": 2.17,
+"close": 4353.5,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "LTF": {
 "chg": 1.92,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 1.81,
-"close": 2138.1,
+"chg": 1.88,
+"close": 2139.6,
 "name": "Lupin Limited",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "M&M": {
 "chg": 0.87,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.33,
-"close": 1306,
+"chg": 1.44,
+"close": 1307.4,
 "name": "Nestle India Limited",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1650,10 +1650,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 1.34,
-"close": 2070,
+"chg": 1.37,
+"close": 2070.6,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-16 11:31"
+"time": "2026-12-16 11:36"
 },
 "SUNTV": {
 "chg": 2.39,
