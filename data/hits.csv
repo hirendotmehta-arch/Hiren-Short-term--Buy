@@ -4786,6 +4786,7 @@ candle,symbol,sector,cap
 2026-12-16 09:15,ENRIN,Industrials,Largecap
 2026-12-16 09:15,GLENMARK,Healthcare,Largecap
 2026-12-16 09:15,GODREJIND,Chemicals,Largecap
+2026-12-16 09:15,LALPATHLAB,Healthcare,Largecap
 2026-12-16 09:15,LT,Realty,Largecap
 2026-12-16 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-16 09:15,RUBICON,Healthcare,Largecap
@@ -4797,6 +4798,7 @@ candle,symbol,sector,cap
 2026-12-16 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 09:30,GLENMARK,Healthcare,Largecap
 2026-12-16 09:30,GODREJIND,Chemicals,Largecap
+2026-12-16 09:30,LALPATHLAB,Healthcare,Largecap
 2026-12-16 09:30,POLYMED,Healthcare,Midcap
 2026-12-16 09:30,PVRINOX,Media,Midcap
 2026-12-16 09:30,RUBICON,Healthcare,Largecap
@@ -4806,6 +4808,7 @@ candle,symbol,sector,cap
 2026-12-16 09:45,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 09:45,GLENMARK,Healthcare,Largecap
 2026-12-16 09:45,GODREJIND,Chemicals,Largecap
+2026-12-16 09:45,LALPATHLAB,Healthcare,Largecap
 2026-12-16 09:45,LT,Realty,Largecap
 2026-12-16 09:45,POLYMED,Healthcare,Midcap
 2026-12-16 09:45,PVRINOX,Media,Midcap
@@ -4816,6 +4819,7 @@ candle,symbol,sector,cap
 2026-12-16 10:00,BLS,I.T,Midcap
 2026-12-16 10:00,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 10:00,GLENMARK,Healthcare,Largecap
+2026-12-16 10:00,LALPATHLAB,Healthcare,Largecap
 2026-12-16 10:00,LT,Realty,Largecap
 2026-12-16 10:00,MAXHEALTH,Healthcare,Largecap
 2026-12-16 10:00,PVRINOX,Media,Midcap
@@ -4825,6 +4829,7 @@ candle,symbol,sector,cap
 2026-12-16 10:15,BLS,I.T,Midcap
 2026-12-16 10:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 10:15,GLENMARK,Healthcare,Largecap
+2026-12-16 10:15,LALPATHLAB,Healthcare,Largecap
 2026-12-16 10:15,LT,Realty,Largecap
 2026-12-16 10:15,MAXHEALTH,Healthcare,Largecap
 2026-12-16 10:15,PVRINOX,Media,Midcap
@@ -4871,6 +4876,7 @@ candle,symbol,sector,cap
 2026-12-16 11:30,NESTLEIND,FMCG,Largecap
 2026-12-16 11:30,RUBICON,Healthcare,Largecap
 2026-12-16 11:45,ASTERDM,Healthcare,Largecap
-2026-12-16 11:45,FORTIS,Healthcare,Largecap
 2026-12-16 11:45,HINDPETRO,Energy,Largecap
+2026-12-16 11:45,LT,Realty,Largecap
 2026-12-16 11:45,NESTLEIND,FMCG,Largecap
+2026-12-16 11:45,RUBICON,Healthcare,Largecap
