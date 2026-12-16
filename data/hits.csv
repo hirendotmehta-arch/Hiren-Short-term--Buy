@@ -4797,7 +4797,6 @@ candle,symbol,sector,cap
 2026-12-16 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 09:30,GLENMARK,Healthcare,Largecap
 2026-12-16 09:30,GODREJIND,Chemicals,Largecap
-2026-12-16 09:30,POLYMED,Healthcare,Midcap
 2026-12-16 09:30,PVRINOX,Media,Midcap
 2026-12-16 09:30,RUBICON,Healthcare,Largecap
 2026-12-16 09:30,TIMKEN,Industrials,Largecap
@@ -4807,7 +4806,6 @@ candle,symbol,sector,cap
 2026-12-16 09:45,GLENMARK,Healthcare,Largecap
 2026-12-16 09:45,GODREJIND,Chemicals,Largecap
 2026-12-16 09:45,LT,Realty,Largecap
-2026-12-16 09:45,POLYMED,Healthcare,Midcap
 2026-12-16 09:45,PVRINOX,Media,Midcap
 2026-12-16 09:45,RUBICON,Healthcare,Largecap
 2026-12-16 09:45,TIMKEN,Industrials,Largecap
@@ -4868,12 +4866,13 @@ candle,symbol,sector,cap
 2026-12-16 11:30,LT,Realty,Largecap
 2026-12-16 11:30,NESTLEIND,FMCG,Largecap
 2026-12-16 11:30,RUBICON,Healthcare,Largecap
-2026-12-16 11:45,ASTERDM,Healthcare,Largecap
-2026-12-16 11:45,LT,Realty,Largecap
 2026-12-16 11:45,NESTLEIND,FMCG,Largecap
+2026-12-16 11:45,RUBICON,Healthcare,Largecap
 2026-12-16 12:00,LGEINDIA,Consumer Discretionary,Largecap
 2026-12-16 12:00,NESTLEIND,FMCG,Largecap
 2026-12-16 12:00,SWANCORP,Textiles,Midcap
 2026-12-16 12:15,LGEINDIA,Consumer Discretionary,Largecap
 2026-12-16 12:15,TIMKEN,Industrials,Largecap
 2026-12-16 12:30,LGEINDIA,Consumer Discretionary,Largecap
+2026-12-16 12:45,LGEINDIA,Consumer Discretionary,Largecap
+2026-12-16 12:45,TIMKEN,Industrials,Largecap
