@@ -168,10 +168,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 3.06,
-"close": 882.3,
+"chg": 3.31,
+"close": 884.45,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-16 11:41"
+"time": "2026-12-16 12:01"
 },
 "ATHERENERG": {
 "chg": 0.54,
@@ -673,9 +673,9 @@
 },
 "FORTIS": {
 "chg": 1.17,
-"close": 892.3,
+"close": 892.35,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 11:51"
+"time": "2026-12-16 12:01"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -846,10 +846,10 @@
 "time": "2026-12-16 11:41"
 },
 "HINDPETRO": {
-"chg": 2,
-"close": 397.75,
+"chg": 1.1,
+"close": 398.8,
 "name": "Hindustan Petroleum Corporation Limited",
-"time": "2026-12-15 12:41"
+"time": "2026-12-16 12:01"
 },
 "HINDUNILVR": {
 "chg": 1.79,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.95,
-"close": 1313.9,
+"chg": 1.97,
+"close": 1314.2,
 "name": "Nestle India Limited",
-"time": "2026-12-16 11:56"
+"time": "2026-12-16 12:01"
 },
 "NETWEB": {
 "chg": 1.01,
