@@ -4780,12 +4780,14 @@ candle,symbol,sector,cap
 2026-12-15 15:15,RUBICON,Healthcare,Largecap
 2026-12-15 15:15,SUNPHARMA,Healthcare,Largecap
 2026-12-16 09:15,ABB,Industrials,Largecap
-2026-12-16 09:15,ATHERENERG,Auto,Largecap
 2026-12-16 09:15,BELRISE,Auto,Largecap
 2026-12-16 09:15,BHEL,Industrials,Largecap
+2026-12-16 09:15,CEMPRO,Realty,Largecap
+2026-12-16 09:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 09:15,ENRIN,Industrials,Largecap
 2026-12-16 09:15,GLENMARK,Healthcare,Largecap
 2026-12-16 09:15,GODREJIND,Chemicals,Largecap
+2026-12-16 09:15,GODREJPROP,Realty,Largecap
 2026-12-16 09:15,HAL,Aerospace & Defence,Largecap
 2026-12-16 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-16 09:15,LALPATHLAB,Healthcare,Largecap
@@ -4794,6 +4796,7 @@ candle,symbol,sector,cap
 2026-12-16 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-16 09:15,RUBICON,Healthcare,Largecap
 2026-12-16 09:15,SIEMENS,Industrials,Largecap
+2026-12-16 09:15,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-16 09:15,SWANCORP,Textiles,Midcap
 2026-12-16 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-16 09:15,VAML,Metals & Mining,Largecap
