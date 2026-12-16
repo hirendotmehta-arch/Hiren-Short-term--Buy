@@ -303,7 +303,7 @@
 "chg": 3.05,
 "close": 447.05,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-16 15:46"
+"time": "2026-12-16 19:23"
 },
 "BIOCON": {
 "chg": 3.53,
@@ -684,10 +684,10 @@
 "time": "2026-12-09 10:11"
 },
 "FSL": {
-"chg": 2.87,
-"close": 299,
+"chg": 3.06,
+"close": 299.55,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-16 15:46"
+"time": "2026-12-16 19:23"
 },
 "GABRIEL": {
 "chg": 1.82,
@@ -1278,10 +1278,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.47,
-"close": 131900,
+"chg": 0.26,
+"close": 131625,
 "name": "Mrf Limited",
-"time": "2026-12-16 15:46"
+"time": "2026-12-16 19:23"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1494,10 +1494,10 @@
 "time": "2026-12-16 10:36"
 },
 "PVRINOX": {
-"chg": 2.82,
-"close": 1720,
+"chg": 2.94,
+"close": 1721.9,
 "name": "PVR Inox Ltd",
-"time": "2026-12-16 15:46"
+"time": "2026-12-16 19:23"
 },
 "PWL": {
 "chg": 8.54,
