@@ -300,10 +300,10 @@
 "time": "2026-12-15 14:01"
 },
 "BHEL": {
-"chg": 3.27,
-"close": 448,
+"chg": 3.28,
+"close": 448.05,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-16 15:26"
+"time": "2026-12-16 15:31"
 },
 "BIOCON": {
 "chg": 3.53,
@@ -684,10 +684,10 @@
 "time": "2026-12-09 10:11"
 },
 "FSL": {
-"chg": 3.15,
-"close": 299.8,
+"chg": 2.94,
+"close": 299.2,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-16 15:26"
+"time": "2026-12-16 15:31"
 },
 "GABRIEL": {
 "chg": 1.82,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 2.74,
-"close": 2157.6,
+"chg": 2.75,
+"close": 2157.9,
 "name": "Lupin Limited",
-"time": "2026-12-16 15:26"
+"time": "2026-12-16 15:31"
 },
 "M&M": {
 "chg": 0.87,
@@ -1278,10 +1278,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.39,
-"close": 131790,
+"chg": 0.4,
+"close": 131810,
 "name": "Mrf Limited",
-"time": "2026-12-16 15:26"
+"time": "2026-12-16 15:31"
 },
 "MSUMI": {
 "chg": 1.03,
