@@ -4787,6 +4787,7 @@ candle,symbol,sector,cap
 2026-12-16 09:15,GLENMARK,Healthcare,Largecap
 2026-12-16 09:15,GODREJIND,Chemicals,Largecap
 2026-12-16 09:15,LT,Realty,Largecap
+2026-12-16 09:15,LTFOODS,FMCG,Midcap
 2026-12-16 09:15,MAXHEALTH,Healthcare,Largecap
 2026-12-16 09:15,RUBICON,Healthcare,Largecap
 2026-12-16 09:15,SIEMENS,Industrials,Largecap
@@ -4835,7 +4836,6 @@ candle,symbol,sector,cap
 2026-12-16 10:30,CHOICEIN,Financials,Midcap
 2026-12-16 10:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 10:30,FORTIS,Healthcare,Largecap
-2026-12-16 10:30,HINDALCO,Metals & Mining,Largecap
 2026-12-16 10:30,LT,Realty,Largecap
 2026-12-16 10:30,LUPIN,Healthcare,Largecap
 2026-12-16 10:30,MAXHEALTH,Healthcare,Largecap
@@ -4844,7 +4844,6 @@ candle,symbol,sector,cap
 2026-12-16 10:45,BLS,I.T,Midcap
 2026-12-16 10:45,CHOICEIN,Financials,Midcap
 2026-12-16 10:45,FORTIS,Healthcare,Largecap
-2026-12-16 10:45,HINDALCO,Metals & Mining,Largecap
 2026-12-16 10:45,LT,Realty,Largecap
 2026-12-16 10:45,LUPIN,Healthcare,Largecap
 2026-12-16 10:45,MAXHEALTH,Healthcare,Largecap
@@ -4912,9 +4911,7 @@ candle,symbol,sector,cap
 2026-12-16 14:45,J&KBANK,Bank,Midcap
 2026-12-16 14:45,LUPIN,Healthcare,Largecap
 2026-12-16 14:45,SUNPHARMA,Healthcare,Largecap
-2026-12-16 15:00,BHEL,Industrials,Largecap
-2026-12-16 15:00,DEEPAKNTR,Chemicals,Largecap
 2026-12-16 15:00,FSL,I.T,Largecap
 2026-12-16 15:00,J&KBANK,Bank,Midcap
 2026-12-16 15:00,LUPIN,Healthcare,Largecap
-2026-12-16 15:00,PVRINOX,Media,Midcap
+2026-12-16 15:00,MRF,Auto,Largecap
