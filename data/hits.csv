@@ -4808,7 +4808,6 @@ candle,symbol,sector,cap
 2026-12-16 09:30,TORNTPHARM,Healthcare,Largecap
 2026-12-16 09:45,ASTERDM,Healthcare,Largecap
 2026-12-16 09:45,DATAPATTNS,Aerospace & Defence,Largecap
-2026-12-16 09:45,DIVISLAB,Healthcare,Largecap
 2026-12-16 09:45,FORCEMOT,Auto,Largecap
 2026-12-16 09:45,GLENMARK,Healthcare,Largecap
 2026-12-16 09:45,GODREJIND,Chemicals,Largecap
@@ -4822,7 +4821,6 @@ candle,symbol,sector,cap
 2026-12-16 10:00,ASTERDM,Healthcare,Largecap
 2026-12-16 10:00,BLS,I.T,Midcap
 2026-12-16 10:00,DATAPATTNS,Aerospace & Defence,Largecap
-2026-12-16 10:00,DIVISLAB,Healthcare,Largecap
 2026-12-16 10:00,FORCEMOT,Auto,Largecap
 2026-12-16 10:00,GLENMARK,Healthcare,Largecap
 2026-12-16 10:00,LALPATHLAB,Healthcare,Largecap
@@ -4834,7 +4832,6 @@ candle,symbol,sector,cap
 2026-12-16 10:00,TORNTPHARM,Healthcare,Largecap
 2026-12-16 10:15,BLS,I.T,Midcap
 2026-12-16 10:15,DATAPATTNS,Aerospace & Defence,Largecap
-2026-12-16 10:15,DIVISLAB,Healthcare,Largecap
 2026-12-16 10:15,GLENMARK,Healthcare,Largecap
 2026-12-16 10:15,LALPATHLAB,Healthcare,Largecap
 2026-12-16 10:15,LT,Realty,Largecap
@@ -4845,11 +4842,12 @@ candle,symbol,sector,cap
 2026-12-16 10:15,TORNTPHARM,Healthcare,Largecap
 2026-12-16 10:30,APOLLOHOSP,Healthcare,Largecap
 2026-12-16 10:30,BLS,I.T,Midcap
+2026-12-16 10:30,CHOICEIN,Financials,Midcap
 2026-12-16 10:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 10:30,FORTIS,Healthcare,Largecap
-2026-12-16 10:30,LALPATHLAB,Healthcare,Largecap
+2026-12-16 10:30,HINDALCO,Metals & Mining,Largecap
 2026-12-16 10:30,LT,Realty,Largecap
 2026-12-16 10:30,MAXHEALTH,Healthcare,Largecap
-2026-12-16 10:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
+2026-12-16 10:30,NESTLEIND,FMCG,Largecap
+2026-12-16 10:30,SWANCORP,Textiles,Midcap
 2026-12-16 10:30,TIMKEN,Industrials,Largecap
-2026-12-16 10:30,TORNTPHARM,Healthcare,Largecap

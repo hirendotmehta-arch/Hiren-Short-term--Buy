@@ -138,10 +138,10 @@
 "time": "2026-12-09 11:06"
 },
 "APOLLOHOSP": {
-"chg": 0.55,
-"close": 9629,
+"chg": 0.7,
+"close": 9644,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-16 10:26"
+"time": "2026-12-16 10:46"
 },
 "APOLLOTYRE": {
 "chg": 1.44,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 7.61,
-"close": 254.04,
+"chg": 7.86,
+"close": 254.62,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 10:41"
+"time": "2026-12-16 10:46"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -426,10 +426,10 @@
 "time": "2026-12-14 10:06"
 },
 "CHOICEIN": {
-"chg": 1.71,
-"close": 781.1,
+"chg": 0.89,
+"close": 785,
 "name": "Choice International Ltd",
-"time": "2026-12-15 11:01"
+"time": "2026-12-16 10:46"
 },
 "CHOLAFIN": {
 "chg": 0.8,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:46"
 },
 "DATAPATTNS": {
-"chg": 6.35,
-"close": 4939.8,
+"chg": 7.47,
+"close": 4992.2,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-16 10:41"
+"time": "2026-12-16 10:46"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -672,10 +672,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.09,
-"close": 891.6,
+"chg": 1.07,
+"close": 891.45,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 10:41"
+"time": "2026-12-16 10:46"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -840,10 +840,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.65,
-"close": 930,
+"chg": 0.69,
+"close": 930.3,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-16 10:16"
+"time": "2026-12-16 10:46"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 1.8,
-"close": 4337.6,
+"chg": 1.92,
+"close": 4343,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 10:41"
+"time": "2026-12-16 10:46"
 },
 "LTF": {
 "chg": 1.92,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-15 13:26"
 },
 "MAXHEALTH": {
-"chg": 2.42,
-"close": 1122.9,
+"chg": 2.94,
+"close": 1128.6,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-16 10:41"
+"time": "2026-12-16 10:46"
 },
 "MAZDOCK": {
 "chg": 2.12,
@@ -1314,10 +1314,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.9,
-"close": 1334.9,
+"chg": 1.25,
+"close": 1304.9,
 "name": "Nestle India Limited",
-"time": "2026-12-08 11:56"
+"time": "2026-12-16 10:46"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1656,10 +1656,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 0.76,
-"close": 276,
+"chg": 0.97,
+"close": 276.56,
 "name": "Swan Corp Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-16 10:46"
 },
 "SWIGGY": {
 "chg": 12.4,
@@ -1728,10 +1728,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 1.24,
-"close": 3074.2,
+"chg": 1.18,
+"close": 3072.1,
 "name": "Timken India Limited",
-"time": "2026-12-16 10:41"
+"time": "2026-12-16 10:46"
 },
 "TITAN": {
 "chg": 2.17,
