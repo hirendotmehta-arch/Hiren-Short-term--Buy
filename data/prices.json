@@ -276,10 +276,10 @@
 "time": "2026-12-16 11:51"
 },
 "BELRISE": {
-"chg": 2.27,
-"close": 247.39,
+"chg": 1.32,
+"close": 245.1,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 13:26"
 },
 "BEML": {
 "chg": 4.69,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-16 11:01"
 },
 "LGEINDIA": {
-"chg": 1.76,
-"close": 1795.4,
+"chg": 1.75,
+"close": 1795.1,
 "name": "LG Electronics India Ltd",
-"time": "2026-12-16 13:21"
+"time": "2026-12-16 13:26"
 },
 "LICHSGFIN": {
 "chg": 0.1,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-15 12:11"
 },
 "MARICO": {
-"chg": 0.4,
-"close": 958.85,
+"chg": 0.46,
+"close": 959.35,
 "name": "Marico Limited",
-"time": "2026-12-16 13:21"
+"time": "2026-12-16 13:26"
 },
 "MARUTI": {
 "chg": 1.08,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-09 09:26"
 },
 "MFSL": {
-"chg": 1.88,
-"close": 1438.9,
+"chg": 2.13,
+"close": 1442.5,
 "name": "Max Financial Services Limited",
-"time": "2026-12-16 13:21"
+"time": "2026-12-16 13:26"
 },
 "MGL": {
 "chg": 3.42,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 2.64,
-"close": 1322.8,
+"chg": 2.66,
+"close": 1323.1,
 "name": "Nestle India Limited",
-"time": "2026-12-16 13:21"
+"time": "2026-12-16 13:26"
 },
 "NETWEB": {
 "chg": 1.01,
