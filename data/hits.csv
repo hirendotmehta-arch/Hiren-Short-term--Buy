@@ -4779,6 +4779,8 @@ candle,symbol,sector,cap
 2026-12-15 15:15,PERSISTENT,I.T,Largecap
 2026-12-15 15:15,RUBICON,Healthcare,Largecap
 2026-12-15 15:15,SUNPHARMA,Healthcare,Largecap
+2026-12-16 09:15,ATHERENERG,Auto,Largecap
+2026-12-16 09:15,BELRISE,Auto,Largecap
 2026-12-16 09:15,BHEL,Industrials,Largecap
 2026-12-16 09:15,CEMPRO,Realty,Largecap
 2026-12-16 09:15,DATAPATTNS,Aerospace & Defence,Largecap
@@ -4796,6 +4798,7 @@ candle,symbol,sector,cap
 2026-12-16 09:15,TIMKEN,Industrials,Largecap
 2026-12-16 09:15,TORNTPHARM,Healthcare,Largecap
 2026-12-16 09:30,ASTERDM,Healthcare,Largecap
+2026-12-16 09:30,ATHERENERG,Auto,Largecap
 2026-12-16 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 09:30,GLENMARK,Healthcare,Largecap
 2026-12-16 09:30,GODREJIND,Chemicals,Largecap
@@ -4842,11 +4845,11 @@ candle,symbol,sector,cap
 2026-12-16 10:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 10:30,FORTIS,Healthcare,Largecap
 2026-12-16 10:30,HINDALCO,Metals & Mining,Largecap
-2026-12-16 10:30,LENSKART,FMCG,Largecap
 2026-12-16 10:30,LT,Realty,Largecap
 2026-12-16 10:30,LUPIN,Healthcare,Largecap
 2026-12-16 10:30,MAXHEALTH,Healthcare,Largecap
 2026-12-16 10:30,NESTLEIND,FMCG,Largecap
+2026-12-16 10:30,PVRINOX,Media,Midcap
 2026-12-16 10:30,RUBICON,Healthcare,Largecap
 2026-12-16 10:30,SWANCORP,Textiles,Midcap
 2026-12-16 10:45,BLS,I.T,Midcap
@@ -4857,6 +4860,7 @@ candle,symbol,sector,cap
 2026-12-16 10:45,LUPIN,Healthcare,Largecap
 2026-12-16 10:45,MAXHEALTH,Healthcare,Largecap
 2026-12-16 10:45,NESTLEIND,FMCG,Largecap
+2026-12-16 10:45,PVRINOX,Media,Midcap
 2026-12-16 10:45,SUNPHARMA,Healthcare,Largecap
 2026-12-16 11:00,ASTERDM,Healthcare,Largecap
 2026-12-16 11:00,BLS,I.T,Midcap
@@ -4864,4 +4868,15 @@ candle,symbol,sector,cap
 2026-12-16 11:00,LT,Realty,Largecap
 2026-12-16 11:00,LUPIN,Healthcare,Largecap
 2026-12-16 11:00,NESTLEIND,FMCG,Largecap
+2026-12-16 11:00,PVRINOX,Media,Midcap
 2026-12-16 11:00,SUNPHARMA,Healthcare,Largecap
+2026-12-16 11:15,ASTERDM,Healthcare,Largecap
+2026-12-16 11:15,BLS,I.T,Midcap
+2026-12-16 11:15,CIPLA,Healthcare,Largecap
+2026-12-16 11:15,FORTIS,Healthcare,Largecap
+2026-12-16 11:15,LT,Realty,Largecap
+2026-12-16 11:15,LUPIN,Healthcare,Largecap
+2026-12-16 11:15,NESTLEIND,FMCG,Largecap
+2026-12-16 11:15,PVRINOX,Media,Midcap
+2026-12-16 11:15,SUNPHARMA,Healthcare,Largecap
+2026-12-16 11:15,SWANCORP,Textiles,Midcap
