@@ -1110,10 +1110,10 @@
 "time": "2026-12-16 11:01"
 },
 "LGEINDIA": {
-"chg": 0.75,
-"close": 1777.6,
+"chg": 0.82,
+"close": 1778.8,
 "name": "LG Electronics India Ltd",
-"time": "2026-12-16 12:16"
+"time": "2026-12-16 12:21"
 },
 "LICHSGFIN": {
 "chg": 0.1,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 2.44,
-"close": 1320.3,
+"chg": 2.29,
+"close": 1318.3,
 "name": "Nestle India Limited",
-"time": "2026-12-16 12:16"
+"time": "2026-12-16 12:21"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1662,10 +1662,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 1.86,
-"close": 279,
+"chg": 2.14,
+"close": 279.76,
 "name": "Swan Corp Ltd",
-"time": "2026-12-16 12:16"
+"time": "2026-12-16 12:21"
 },
 "SWIGGY": {
 "chg": 12.4,
