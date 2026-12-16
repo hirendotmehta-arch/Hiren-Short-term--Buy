@@ -4835,6 +4835,7 @@ candle,symbol,sector,cap
 2026-12-16 10:30,CHOICEIN,Financials,Midcap
 2026-12-16 10:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-16 10:30,FORTIS,Healthcare,Largecap
+2026-12-16 10:30,HINDALCO,Metals & Mining,Largecap
 2026-12-16 10:30,LT,Realty,Largecap
 2026-12-16 10:30,LUPIN,Healthcare,Largecap
 2026-12-16 10:30,MAXHEALTH,Healthcare,Largecap
@@ -4843,6 +4844,7 @@ candle,symbol,sector,cap
 2026-12-16 10:45,BLS,I.T,Midcap
 2026-12-16 10:45,CHOICEIN,Financials,Midcap
 2026-12-16 10:45,FORTIS,Healthcare,Largecap
+2026-12-16 10:45,HINDALCO,Metals & Mining,Largecap
 2026-12-16 10:45,LT,Realty,Largecap
 2026-12-16 10:45,LUPIN,Healthcare,Largecap
 2026-12-16 10:45,MAXHEALTH,Healthcare,Largecap
@@ -4899,3 +4901,7 @@ candle,symbol,sector,cap
 2026-12-16 14:00,FSL,I.T,Largecap
 2026-12-16 14:00,MFSL,Financials,Largecap
 2026-12-16 14:00,MOTHERSON,Auto,Largecap
+2026-12-16 14:15,DEEPAKNTR,Chemicals,Largecap
+2026-12-16 14:15,FSL,I.T,Largecap
+2026-12-16 14:15,MFSL,Financials,Largecap
+2026-12-16 14:15,MOTHERSON,Auto,Largecap
