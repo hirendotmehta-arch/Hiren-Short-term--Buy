@@ -528,10 +528,10 @@
 "time": "2026-12-16 10:56"
 },
 "DEEPAKNTR": {
-"chg": 0.88,
-"close": 1634.4,
+"chg": 0.9,
+"close": 1634.7,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-16 14:06"
+"time": "2026-12-16 14:11"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -684,10 +684,10 @@
 "time": "2026-12-09 10:11"
 },
 "FSL": {
-"chg": 2.72,
-"close": 298.55,
+"chg": 2.61,
+"close": 298.25,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-16 14:06"
+"time": "2026-12-16 14:11"
 },
 "GABRIEL": {
 "chg": 1.82,
@@ -750,10 +750,10 @@
 "time": "2026-12-16 10:11"
 },
 "GODREJPROP": {
-"chg": 0.95,
-"close": 1926.2,
+"chg": 1.1,
+"close": 1929,
 "name": "Godrej Properties Limited",
-"time": "2026-12-16 14:06"
+"time": "2026-12-16 14:11"
 },
 "GPIL": {
 "chg": 3.9,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-09 09:26"
 },
 "MFSL": {
-"chg": 2.28,
-"close": 1444.6,
+"chg": 2.4,
+"close": 1446.3,
 "name": "Max Financial Services Limited",
-"time": "2026-12-16 14:06"
+"time": "2026-12-16 14:11"
 },
 "MGL": {
 "chg": 3.42,
@@ -1255,9 +1255,9 @@
 },
 "MOTHERSON": {
 "chg": 1.51,
-"close": 171.55,
+"close": 171.56,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-16 14:06"
+"time": "2026-12-16 14:11"
 },
 "MOTILALOFS": {
 "chg": 0.1,
