@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 7.86,
-"close": 254.62,
+"chg": 8.23,
+"close": 255.5,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -426,10 +426,10 @@
 "time": "2026-12-14 10:06"
 },
 "CHOICEIN": {
-"chg": 0.89,
-"close": 785,
+"chg": 2.08,
+"close": 794.25,
 "name": "Choice International Ltd",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "CHOLAFIN": {
 "chg": 0.8,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:46"
 },
 "DATAPATTNS": {
-"chg": 7.47,
-"close": 4992.2,
+"chg": 6.98,
+"close": 4969.4,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -714,10 +714,10 @@
 "time": "2026-12-08 10:01"
 },
 "GILLETTE": {
-"chg": 0.36,
-"close": 7564.5,
+"chg": 1.16,
+"close": 7592,
 "name": "Gillette India Limited",
-"time": "2026-12-15 14:51"
+"time": "2026-12-16 10:51"
 },
 "GLAND": {
 "chg": 0,
@@ -840,10 +840,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.69,
-"close": 930.3,
+"chg": 0.96,
+"close": 932.8,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 0.22,
-"close": 729.05,
+"chg": 0.43,
+"close": 730.55,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 10:51"
 },
 "LGEINDIA": {
 "chg": 0.77,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 1.92,
-"close": 4343,
+"chg": 1.94,
+"close": 4343.8,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "LTF": {
 "chg": 1.92,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-15 13:26"
 },
 "MAXHEALTH": {
-"chg": 2.94,
-"close": 1128.6,
+"chg": 2.72,
+"close": 1126.2,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "MAZDOCK": {
 "chg": 2.12,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 4.04,
-"close": 2134,
+"chg": 3.75,
+"close": 2128.2,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-16 10:31"
+"time": "2026-12-16 10:51"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1656,10 +1656,10 @@
 "time": "2026-12-07 10:51"
 },
 "SWANCORP": {
-"chg": 0.97,
-"close": 276.56,
+"chg": 1.41,
+"close": 277.76,
 "name": "Swan Corp Ltd",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:51"
 },
 "SWIGGY": {
 "chg": 12.4,
