@@ -528,10 +528,10 @@
 "time": "2026-12-16 10:56"
 },
 "DEEPAKNTR": {
-"chg": 1,
-"close": 1636.4,
+"chg": 1.17,
+"close": 1639.2,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-16 13:51"
+"time": "2026-12-16 13:56"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -684,10 +684,10 @@
 "time": "2026-12-09 10:11"
 },
 "FSL": {
-"chg": 2.8,
-"close": 298.8,
+"chg": 2.87,
+"close": 299,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-16 13:51"
+"time": "2026-12-16 13:56"
 },
 "GABRIEL": {
 "chg": 1.82,
@@ -751,9 +751,9 @@
 },
 "GODREJPROP": {
 "chg": 0.9,
-"close": 1925.3,
+"close": 1925.2,
 "name": "Godrej Properties Limited",
-"time": "2026-12-16 13:51"
+"time": "2026-12-16 13:56"
 },
 "GPIL": {
 "chg": 3.9,
@@ -1230,10 +1230,10 @@
 "time": "2026-12-09 09:26"
 },
 "MFSL": {
-"chg": 2.36,
-"close": 1445.7,
+"chg": 2.39,
+"close": 1446.1,
 "name": "Max Financial Services Limited",
-"time": "2026-12-16 13:51"
+"time": "2026-12-16 13:56"
 },
 "MGL": {
 "chg": 3.42,
@@ -1488,10 +1488,10 @@
 "time": "2026-12-16 10:36"
 },
 "PVRINOX": {
-"chg": 2.81,
-"close": 1719.8,
+"chg": 2.75,
+"close": 1718.8,
 "name": "PVR Inox Ltd",
-"time": "2026-12-16 13:51"
+"time": "2026-12-16 13:56"
 },
 "PWL": {
 "chg": 8.54,
