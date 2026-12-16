@@ -120,10 +120,10 @@
 "time": "2026-12-14 10:11"
 },
 "ANTHEM": {
-"chg": 4.9,
-"close": 1093.5,
+"chg": 0.9,
+"close": 1046,
 "name": "Anthem Biosciences Ltd",
-"time": "2026-12-07 12:31"
+"time": "2026-12-16 10:56"
 },
 "ANURAS": {
 "chg": 1.1,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 8.23,
-"close": 255.5,
+"chg": 7.63,
+"close": 254.09,
 "name": "Bls International Services Limited",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -426,10 +426,10 @@
 "time": "2026-12-14 10:06"
 },
 "CHOICEIN": {
-"chg": 2.08,
-"close": 794.25,
+"chg": 2.91,
+"close": 800.75,
 "name": "Choice International Ltd",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "CHOLAFIN": {
 "chg": 0.8,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:46"
 },
 "DATAPATTNS": {
-"chg": 6.98,
-"close": 4969.4,
+"chg": 6.71,
+"close": 4956.6,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -672,10 +672,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.07,
-"close": 891.45,
+"chg": 1.06,
+"close": 891.35,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:56"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -840,10 +840,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 0.96,
-"close": 932.8,
+"chg": 0.93,
+"close": 932.5,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "HINDPETRO": {
 "chg": 2,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 0.43,
-"close": 730.55,
+"chg": 0.41,
+"close": 730.45,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "LGEINDIA": {
 "chg": 0.77,
@@ -1134,10 +1134,10 @@
 "time": "2026-12-16 09:41"
 },
 "LT": {
-"chg": 1.94,
-"close": 4343.8,
+"chg": 1.95,
+"close": 4344,
 "name": "Larsen & Toubro Limited",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "LTF": {
 "chg": 1.92,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-15 13:26"
 },
 "MAXHEALTH": {
-"chg": 2.72,
-"close": 1126.2,
+"chg": 2.8,
+"close": 1127.1,
 "name": "Max Healthcare Institute Ltd",
-"time": "2026-12-16 10:51"
+"time": "2026-12-16 10:56"
 },
 "MAZDOCK": {
 "chg": 2.12,
@@ -1317,7 +1317,7 @@
 "chg": 1.25,
 "close": 1304.9,
 "name": "Nestle India Limited",
-"time": "2026-12-16 10:46"
+"time": "2026-12-16 10:56"
 },
 "NETWEB": {
 "chg": 1.01,
@@ -1644,10 +1644,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 2.59,
-"close": 2042.6,
+"chg": 0.75,
+"close": 2058,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-15 15:46"
+"time": "2026-12-16 10:56"
 },
 "SUNTV": {
 "chg": 2.39,
