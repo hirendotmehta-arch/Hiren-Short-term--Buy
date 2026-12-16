@@ -168,16 +168,16 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 1.51,
-"close": 869.05,
+"chg": 1.68,
+"close": 870.5,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "ATHERENERG": {
-"chg": 0.55,
-"close": 2072.3,
+"chg": 0.54,
+"close": 2072.2,
 "name": "Ather Energy Ltd",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -522,10 +522,10 @@
 "time": "2026-12-08 11:46"
 },
 "DATAPATTNS": {
-"chg": 5.15,
-"close": 4884,
+"chg": 5.8,
+"close": 4914.2,
 "name": "Data Patterns (India) Ltd",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "DEEPAKNTR": {
 "chg": 1.21,
@@ -732,10 +732,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 0.97,
-"close": 3113,
+"chg": 0.71,
+"close": 3104.9,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -744,10 +744,10 @@
 "time": "2026-12-04 11:26"
 },
 "GODREJIND": {
-"chg": 1.41,
-"close": 1114.4,
+"chg": 1.13,
+"close": 1111.3,
 "name": "Godrej Industries Limited",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "GODREJPROP": {
 "chg": 0.51,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-10 10:36"
 },
 "LALPATHLAB": {
-"chg": 0.87,
-"close": 2060.1,
+"chg": 0.86,
+"close": 2060,
 "name": "Dr. Lal Path Labs Ltd.",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "LAURUSLABS": {
 "chg": 1.86,
@@ -1434,10 +1434,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 5.38,
-"close": 1751,
+"chg": 5.29,
+"close": 1749.5,
 "name": "Poly Medicure Limited",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 3.22,
-"close": 2117.3,
+"chg": 3.43,
+"close": 2121.6,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1728,10 +1728,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.69,
-"close": 3057.4,
+"chg": 0.87,
+"close": 3062.8,
 "name": "Timken India Limited",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "TITAN": {
 "chg": 2.17,
@@ -1740,10 +1740,10 @@
 "time": "2026-12-10 09:36"
 },
 "TORNTPHARM": {
-"chg": 0.83,
-"close": 5149,
+"chg": 0.82,
+"close": 5148.5,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-16 09:46"
+"time": "2026-12-16 09:51"
 },
 "TRIDENT": {
 "chg": 12.35,
