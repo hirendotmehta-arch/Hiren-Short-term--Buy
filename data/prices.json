@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.19,
-"close": 1983.6,
+"chg": 3.39,
+"close": 1987.3,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 4.6,
-"close": 2144.5,
+"chg": 4.7,
+"close": 2146.4,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -462,10 +462,10 @@
 "time": "2026-12-16 11:26"
 },
 "CLEANMAX": {
-"chg": 1.89,
-"close": 1287.2,
+"chg": 1.98,
+"close": 1288.3,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "CMPDI": {
 "chg": 3.78,
@@ -978,10 +978,10 @@
 "time": "2026-12-10 09:26"
 },
 "IRCON": {
-"chg": 8.42,
-"close": 113.21,
+"chg": 8.51,
+"close": 113.31,
 "name": "Ircon International Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "ITC": {
 "chg": 0.61,
@@ -1122,10 +1122,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 1.33,
-"close": 730.1,
+"chg": 1.36,
+"close": 730.35,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1182,10 +1182,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 0.81,
-"close": 2168.5,
+"chg": 0.86,
+"close": 2169.6,
 "name": "Lupin Limited",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "M&M": {
 "chg": 0.87,
@@ -1281,7 +1281,7 @@
 "chg": 4.38,
 "close": 1312.2,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1380,10 +1380,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.69,
-"close": 382.45,
+"chg": 1.38,
+"close": 381.3,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1578,10 +1578,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 3.85,
-"close": 2148.4,
+"chg": 3.9,
+"close": 2149.5,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1716,10 +1716,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.03,
-"close": 1659.3,
+"chg": 4.44,
+"close": 1665.8,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 },
 "TATACAP": {
 "chg": 1.35,
@@ -1944,9 +1944,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 7.87,
-"close": 1351.8,
+"chg": 7.43,
+"close": 1346.3,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 13:36"
+"time": "2026-12-17 13:41"
 }
 }
