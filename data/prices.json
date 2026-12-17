@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.67,
-"close": 1258.6,
+"chg": 1.54,
+"close": 1257,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.49,
-"close": 1989.2,
+"chg": 3.39,
+"close": 1987.4,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -138,10 +138,10 @@
 "time": "2026-12-09 11:06"
 },
 "APOLLOHOSP": {
-"chg": 0.98,
-"close": 9659.5,
+"chg": 0.93,
+"close": 9655,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "APOLLOTYRE": {
 "chg": 1.44,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 5.49,
-"close": 2162.7,
+"chg": 5.51,
+"close": 2163.1,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 7.75,
-"close": 267.63,
+"chg": 8.04,
+"close": 268.34,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -419,6 +419,12 @@
 "name": "Central Bank Of India Ltd",
 "time": "2026-12-10 13:21"
 },
+"CESC": {
+"chg": 1.4,
+"close": 130.04,
+"name": "Cesc Limited",
+"time": "2026-12-17 14:31"
+},
 "CGCL": {
 "chg": 1.23,
 "close": 250.3,
@@ -462,10 +468,10 @@
 "time": "2026-12-16 11:26"
 },
 "CLEANMAX": {
-"chg": 2.07,
-"close": 1289.4,
+"chg": 2.08,
+"close": 1289.6,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "CMPDI": {
 "chg": 3.78,
@@ -696,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.27,
-"close": 1496.8,
+"chg": 1.33,
+"close": 1497.7,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1122,10 +1128,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 1.69,
-"close": 732.75,
+"chg": 1.64,
+"close": 732.35,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1182,10 +1188,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 2.12,
-"close": 2196.5,
+"chg": 2.16,
+"close": 2197.5,
 "name": "Lupin Limited",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "M&M": {
 "chg": 0.87,
@@ -1716,10 +1722,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 5.33,
-"close": 1680,
+"chg": 5.02,
+"close": 1675,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 14:26"
+"time": "2026-12-17 14:31"
 },
 "TATACAP": {
 "chg": 1.35,
