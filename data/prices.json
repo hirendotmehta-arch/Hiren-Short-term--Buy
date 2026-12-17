@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 1.69,
-"close": 1954.6,
+"chg": 1.6,
+"close": 1953,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 0.29,
-"close": 5225,
+"chg": 0.41,
+"close": 5231.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "AMBER": {
 "chg": 4.16,
@@ -108,10 +108,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 3.81,
-"close": 2499.7,
+"chg": 3.68,
+"close": 2496.5,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "ANGELONE": {
 "chg": 4.76,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 2.53,
-"close": 2102,
+"chg": 3.24,
+"close": 2116.6,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 11:11"
+"time": "2026-12-17 12:01"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -537,7 +537,7 @@
 "chg": 0.63,
 "close": 1643.8,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.51,
-"close": 3234.9,
+"chg": 3.48,
+"close": 3234,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -954,10 +954,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 12.07,
-"close": 2672,
+"chg": 12.11,
+"close": 2673,
 "name": "Inox India Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.01,
-"close": 379.9,
+"chg": 1.36,
+"close": 381.2,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1461,7 +1461,7 @@
 "chg": 1.86,
 "close": 1734,
 "name": "Poly Medicure Limited",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1590,10 +1590,10 @@
 "time": "2026-12-09 12:16"
 },
 "SBILIFE": {
-"chg": 1.19,
-"close": 1825.5,
+"chg": 1.4,
+"close": 1829.4,
 "name": "SBI Life Insurance Company Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 },
 "SBIN": {
 "chg": 0.79,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-16 09:36"
 },
 "VBL": {
-"chg": 2.49,
-"close": 446.25,
+"chg": 4.49,
+"close": 435.5,
 "name": "Varun Beverages Limited",
-"time": "2026-12-08 11:01"
+"time": "2026-12-17 12:01"
 },
 "VEDPOWER": {
 "chg": 4.43,
@@ -1926,9 +1926,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 3.87,
-"close": 1301.7,
+"chg": 4.48,
+"close": 1309.3,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:01"
 }
 }
