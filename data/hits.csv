@@ -5098,6 +5098,7 @@ candle,symbol,sector,cap
 2026-12-17 14:15,GABRIEL,Auto,Largecap
 2026-12-17 14:15,LUPIN,Healthcare,Largecap
 2026-12-17 14:15,SYRMA,Consumer Discretionary,Largecap
+2026-12-17 14:15,WELSPUNLIV,Textiles,Largecap
 2026-12-17 14:30,ABREL,Realty,Midcap
 2026-12-17 14:30,AETHER,Chemicals,Largecap
 2026-12-17 14:30,ATHERENERG,Auto,Largecap
@@ -5117,6 +5118,7 @@ candle,symbol,sector,cap
 2026-12-17 15:00,ABREL,Realty,Midcap
 2026-12-17 15:00,AETHER,Chemicals,Largecap
 2026-12-17 15:00,ATHERENERG,Auto,Largecap
+2026-12-17 15:00,AZAD,Aerospace & Defence,Midcap
 2026-12-17 15:00,BLS,I.T,Midcap
 2026-12-17 15:00,CESC,Power & Utilities,Midcap
 2026-12-17 15:00,CLEANMAX,Power & Utilities,Midcap
@@ -5126,12 +5128,12 @@ candle,symbol,sector,cap
 2026-12-17 15:00,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:00,LUPIN,Healthcare,Largecap
 2026-12-17 15:15,ABREL,Realty,Midcap
+2026-12-17 15:15,AETHER,Chemicals,Largecap
 2026-12-17 15:15,ATHERENERG,Auto,Largecap
+2026-12-17 15:15,AZAD,Aerospace & Defence,Midcap
 2026-12-17 15:15,BLS,I.T,Midcap
-2026-12-17 15:15,CESC,Power & Utilities,Midcap
 2026-12-17 15:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-17 15:15,CMPDI,Miscellaneous,Midcap
 2026-12-17 15:15,GABRIEL,Auto,Largecap
 2026-12-17 15:15,GVT&D,Industrials,Largecap
-2026-12-17 15:15,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:15,LUPIN,Healthcare,Largecap
