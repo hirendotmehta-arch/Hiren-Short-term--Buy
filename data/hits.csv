@@ -4919,6 +4919,7 @@ candle,symbol,sector,cap
 2026-12-17 09:15,ATHERENERG,Auto,Largecap
 2026-12-17 09:15,BHEL,Industrials,Largecap
 2026-12-17 09:15,CMPDI,Miscellaneous,Midcap
+2026-12-17 09:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:15,HONASA,Services,Midcap
 2026-12-17 09:15,INOXINDIA,Industrials,Largecap
 2026-12-17 09:15,POWERINDIA,Industrials,Largecap
@@ -4927,6 +4928,7 @@ candle,symbol,sector,cap
 2026-12-17 09:30,BHEL,Industrials,Largecap
 2026-12-17 09:30,BLS,I.T,Midcap
 2026-12-17 09:30,CMPDI,Miscellaneous,Midcap
+2026-12-17 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:30,HONASA,Services,Midcap
 2026-12-17 09:30,INOXINDIA,Industrials,Largecap
 2026-12-17 09:30,POWERINDIA,Industrials,Largecap
@@ -4968,7 +4970,6 @@ candle,symbol,sector,cap
 2026-12-17 11:15,SAILIFE,Healthcare,Largecap
 2026-12-17 11:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 11:30,ANANDRATHI,Financials,Largecap
-2026-12-17 11:30,DEEPAKNTR,Chemicals,Largecap
 2026-12-17 11:30,GLENMARK,Healthcare,Largecap
 2026-12-17 11:30,INOXINDIA,Industrials,Largecap
 2026-12-17 11:30,NYKAA,I.T,Largecap
@@ -4977,13 +4978,20 @@ candle,symbol,sector,cap
 2026-12-17 11:30,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 11:45,ANANDRATHI,Financials,Largecap
 2026-12-17 11:45,ATHERENERG,Auto,Largecap
-2026-12-17 11:45,DEEPAKNTR,Chemicals,Largecap
 2026-12-17 11:45,FORTIS,Healthcare,Largecap
 2026-12-17 11:45,GLENMARK,Healthcare,Largecap
 2026-12-17 11:45,NYKAA,I.T,Largecap
 2026-12-17 11:45,POLYMED,Healthcare,Midcap
-2026-12-17 11:45,SAILIFE,Healthcare,Largecap
 2026-12-17 11:45,SBILIFE,Financials,Largecap
 2026-12-17 11:45,TATACAP,Financials,Largecap
 2026-12-17 11:45,VBL,FMCG,Largecap
 2026-12-17 11:45,ZYDUSLIFE,Healthcare,Largecap
+2026-12-17 12:00,ANANDRATHI,Financials,Largecap
+2026-12-17 12:00,FORTIS,Healthcare,Largecap
+2026-12-17 12:00,GLENMARK,Healthcare,Largecap
+2026-12-17 12:00,NYKAA,I.T,Largecap
+2026-12-17 12:00,POLYMED,Healthcare,Midcap
+2026-12-17 12:00,SBILIFE,Financials,Largecap
+2026-12-17 12:00,TATACAP,Financials,Largecap
+2026-12-17 12:00,VBL,FMCG,Largecap
+2026-12-17 12:00,ZYDUSLIFE,Healthcare,Largecap

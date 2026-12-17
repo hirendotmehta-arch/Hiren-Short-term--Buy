@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 0.41,
-"close": 5231.5,
+"chg": 0.19,
+"close": 5220,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:11"
 },
 "AMBER": {
 "chg": 4.16,
@@ -306,10 +306,10 @@
 "time": "2026-12-17 09:56"
 },
 "BIOCON": {
-"chg": 3.53,
-"close": 425.5,
+"chg": 1.44,
+"close": 428.35,
 "name": "Biocon Limited",
-"time": "2026-12-15 14:56"
+"time": "2026-12-17 12:11"
 },
 "BLS": {
 "chg": 6.86,
@@ -678,10 +678,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 0.81,
-"close": 895.4,
+"chg": 1.02,
+"close": 897.35,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.53,
-"close": 3235.4,
+"chg": 3.57,
+"close": 3236.8,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.2,
-"close": 380.6,
+"chg": 1.44,
+"close": 381.5,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1458,10 +1458,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 1.79,
-"close": 1732.8,
+"chg": 1.81,
+"close": 1733.1,
 "name": "Poly Medicure Limited",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1590,10 +1590,10 @@
 "time": "2026-12-09 12:16"
 },
 "SBILIFE": {
-"chg": 1.57,
-"close": 1832.4,
+"chg": 1.72,
+"close": 1835.1,
 "name": "SBI Life Insurance Company Ltd",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "SBIN": {
 "chg": 0.79,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-10 09:36"
 },
 "TATACAP": {
-"chg": 1.41,
-"close": 341.25,
+"chg": 1.35,
+"close": 341.05,
 "name": "Tata Capital Ltd",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "TATACHEM": {
 "chg": 2.62,
@@ -1854,10 +1854,10 @@
 "time": "2026-12-16 09:36"
 },
 "VBL": {
-"chg": 5.06,
-"close": 437.9,
+"chg": 4.75,
+"close": 436.6,
 "name": "Varun Beverages Limited",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 },
 "VEDPOWER": {
 "chg": 4.43,
@@ -1932,9 +1932,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 4.53,
-"close": 1310,
+"chg": 5.21,
+"close": 1318.5,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 12:06"
+"time": "2026-12-17 12:11"
 }
 }
