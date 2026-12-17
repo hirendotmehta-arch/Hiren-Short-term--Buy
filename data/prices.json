@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.66,
-"close": 1258.4,
+"chg": 1.71,
+"close": 1259.1,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.54,
-"close": 1990.3,
+"chg": 3.59,
+"close": 1991.2,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 5.79,
-"close": 2168.7,
+"chg": 5.84,
+"close": 2169.8,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 10.32,
-"close": 274,
+"chg": 10.45,
+"close": 274.33,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -420,10 +420,10 @@
 "time": "2026-12-10 13:21"
 },
 "CESC": {
-"chg": 2.78,
-"close": 131.81,
+"chg": 3.62,
+"close": 132.89,
 "name": "Cesc Limited",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "CGCL": {
 "chg": 1.23,
@@ -471,7 +471,7 @@
 "chg": 2.11,
 "close": 1290,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "CMPDI": {
 "chg": 5.15,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.69,
-"close": 1503,
+"chg": 1.72,
+"close": 1503.4,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1191,7 +1191,7 @@
 "chg": 2.09,
 "close": 2196,
 "name": "Lupin Limited",
-"time": "2026-12-17 14:51"
+"time": "2026-12-17 14:56"
 },
 "M&M": {
 "chg": 0.87,
