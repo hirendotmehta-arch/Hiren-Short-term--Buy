@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.11,
-"close": 1982,
+"chg": 3.09,
+"close": 1981.5,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 4.74,
-"close": 2147.2,
+"chg": 4.68,
+"close": 2146.1,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.23,
-"close": 1921.6,
+"chg": 2.17,
+"close": 1922.8,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-16 09:21"
+"time": "2026-12-17 13:11"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -462,10 +462,10 @@
 "time": "2026-12-16 11:26"
 },
 "CLEANMAX": {
-"chg": 1.72,
-"close": 1285,
+"chg": 1.75,
+"close": 1285.4,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "CMPDI": {
 "chg": 3.78,
@@ -678,10 +678,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.29,
-"close": 899.7,
+"chg": 1.4,
+"close": 900.65,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-17 13:01"
+"time": "2026-12-17 13:11"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 5.63,
-"close": 3301,
+"chg": 5.31,
+"close": 3291.1,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 1.38,
-"close": 730.5,
+"chg": 1.47,
+"close": 731.15,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1179,7 +1179,7 @@
 "chg": 0.64,
 "close": 2164.7,
 "name": "Lupin Limited",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "M&M": {
 "chg": 0.87,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-16 14:21"
 },
 "MOTILALOFS": {
-"chg": 4.53,
-"close": 1314,
+"chg": 4.58,
+"close": 1314.7,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.22,
-"close": 380.7,
+"chg": 1.09,
+"close": 380.2,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1506,10 +1506,10 @@
 "time": "2026-12-16 10:36"
 },
 "PVRINOX": {
-"chg": 1.2,
-"close": 1742.5,
+"chg": 1.19,
+"close": 1742.4,
 "name": "PVR Inox Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "PWL": {
 "chg": 8.54,
@@ -1572,10 +1572,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 3.07,
-"close": 2132.4,
+"chg": 3.21,
+"close": 2135.3,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.11,
-"close": 1660.6,
+"chg": 4.18,
+"close": 1661.6,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 },
 "TATACAP": {
 "chg": 1.35,
@@ -1938,9 +1938,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 6.6,
-"close": 1335.9,
+"chg": 6.4,
+"close": 1333.4,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 13:11"
 }
 }
