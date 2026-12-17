@@ -108,10 +108,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 3.68,
-"close": 2496.5,
+"chg": 3.78,
+"close": 2499,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "ANGELONE": {
 "chg": 4.76,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 3.24,
-"close": 2116.6,
+"chg": 3.25,
+"close": 2116.8,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -534,10 +534,10 @@
 "time": "2026-12-17 09:56"
 },
 "DEEPAKNTR": {
-"chg": 0.63,
-"close": 1643.8,
+"chg": 0.57,
+"close": 1642.8,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -678,10 +678,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 0.77,
-"close": 895.1,
+"chg": 0.81,
+"close": 895.4,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:06"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.48,
-"close": 3234,
+"chg": 3.53,
+"close": 3235.4,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.36,
-"close": 381.2,
+"chg": 1.2,
+"close": 380.6,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1458,10 +1458,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 1.86,
-"close": 1734,
+"chg": 1.79,
+"close": 1732.8,
 "name": "Poly Medicure Limited",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1572,10 +1572,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.79,
-"close": 2126.5,
+"chg": 2.39,
+"close": 2118.3,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 11:56"
+"time": "2026-12-17 12:06"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1590,10 +1590,10 @@
 "time": "2026-12-09 12:16"
 },
 "SBILIFE": {
-"chg": 1.4,
-"close": 1829.4,
+"chg": 1.57,
+"close": 1832.4,
 "name": "SBI Life Insurance Company Ltd",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "SBIN": {
 "chg": 0.79,
@@ -1708,6 +1708,12 @@
 "close": 1727.6,
 "name": "Syrma SGS Technology Ltd",
 "time": "2026-12-10 09:36"
+},
+"TATACAP": {
+"chg": 1.41,
+"close": 341.25,
+"name": "Tata Capital Ltd",
+"time": "2026-12-17 12:06"
 },
 "TATACHEM": {
 "chg": 2.62,
@@ -1848,10 +1854,10 @@
 "time": "2026-12-16 09:36"
 },
 "VBL": {
-"chg": 4.49,
-"close": 435.5,
+"chg": 5.06,
+"close": 437.9,
 "name": "Varun Beverages Limited",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 },
 "VEDPOWER": {
 "chg": 4.43,
@@ -1926,9 +1932,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 4.48,
-"close": 1309.3,
+"chg": 4.53,
+"close": 1310,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 12:01"
+"time": "2026-12-17 12:06"
 }
 }
