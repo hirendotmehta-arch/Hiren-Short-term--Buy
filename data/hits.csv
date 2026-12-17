@@ -4922,7 +4922,6 @@ candle,symbol,sector,cap
 2026-12-17 09:15,CMPDI,Miscellaneous,Midcap
 2026-12-17 09:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:15,ENRIN,Industrials,Largecap
-2026-12-17 09:15,GVT&D,Industrials,Largecap
 2026-12-17 09:15,HONASA,Services,Midcap
 2026-12-17 09:15,INOXINDIA,Industrials,Largecap
 2026-12-17 09:15,POWERINDIA,Industrials,Largecap
@@ -4934,7 +4933,6 @@ candle,symbol,sector,cap
 2026-12-17 09:30,CMPDI,Miscellaneous,Midcap
 2026-12-17 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:30,ENRIN,Industrials,Largecap
-2026-12-17 09:30,GVT&D,Industrials,Largecap
 2026-12-17 09:30,HONASA,Services,Midcap
 2026-12-17 09:30,INOXINDIA,Industrials,Largecap
 2026-12-17 09:30,POWERINDIA,Industrials,Largecap
@@ -4943,5 +4941,4 @@ candle,symbol,sector,cap
 2026-12-17 09:45,CGPOWER,Industrials,Largecap
 2026-12-17 09:45,HONASA,Services,Midcap
 2026-12-17 09:45,INOXINDIA,Industrials,Largecap
-2026-12-17 09:45,POWERINDIA,Industrials,Largecap
 2026-12-17 09:45,SIEMENS,Industrials,Largecap
