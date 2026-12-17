@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 1.31,
-"close": 1947.3,
+"chg": 1.55,
+"close": 1951.9,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 11:21"
+"time": "2026-12-17 11:26"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -108,10 +108,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 2.67,
-"close": 2472.4,
+"chg": 2.75,
+"close": 2474.3,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-17 11:21"
+"time": "2026-12-17 11:26"
 },
 "ANGELONE": {
 "chg": 4.76,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 2.85,
-"close": 3214.2,
+"chg": 3.61,
+"close": 3238,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 11:21"
+"time": "2026-12-17 11:26"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -954,10 +954,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 10.6,
-"close": 2637,
+"chg": 11.12,
+"close": 2649.5,
 "name": "Inox India Ltd",
-"time": "2026-12-17 11:21"
+"time": "2026-12-17 11:26"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1295,6 +1295,12 @@
 "name": "Motherson Sumi Wiring India Ltd",
 "time": "2026-12-15 14:16"
 },
+"MTARTECH": {
+"chg": 2.97,
+"close": 7101,
+"name": "MTAR Technologies Ltd",
+"time": "2026-12-17 11:26"
+},
 "NAM-INDIA": {
 "chg": 4.18,
 "close": 1057.4,
@@ -1566,10 +1572,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 1.75,
-"close": 2105.1,
+"chg": 2.22,
+"close": 2114.8,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 11:21"
+"time": "2026-12-17 11:26"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
