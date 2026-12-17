@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 2.2,
-"close": 1964.4,
+"chg": 2.25,
+"close": 1965.5,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 4.19,
-"close": 2136,
+"chg": 4.15,
+"close": 2135.2,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -678,10 +678,10 @@
 "time": "2026-12-16 10:11"
 },
 "FORTIS": {
-"chg": 1.47,
-"close": 901.3,
+"chg": 1.24,
+"close": 899.25,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "FRACTAL": {
 "chg": 1.98,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.66,
-"close": 3239.5,
+"chg": 3.96,
+"close": 3248.9,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.38,
-"close": 381.3,
+"chg": 1.21,
+"close": 380.65,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1590,10 +1590,10 @@
 "time": "2026-12-09 12:16"
 },
 "SBILIFE": {
-"chg": 1.87,
-"close": 1837.9,
+"chg": 1.67,
+"close": 1834.2,
 "name": "SBI Life Insurance Company Ltd",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "SBIN": {
 "chg": 0.79,
@@ -1710,10 +1710,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.17,
-"close": 1661.5,
+"chg": 4.13,
+"close": 1660.9,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 },
 "TATACAP": {
 "chg": 1.35,
@@ -1938,9 +1938,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 4.93,
-"close": 1315,
+"chg": 4.84,
+"close": 1313.8,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 12:36"
+"time": "2026-12-17 12:41"
 }
 }

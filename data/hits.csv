@@ -4982,10 +4982,8 @@ candle,symbol,sector,cap
 2026-12-17 11:45,FORTIS,Healthcare,Largecap
 2026-12-17 11:45,GLENMARK,Healthcare,Largecap
 2026-12-17 11:45,NYKAA,I.T,Largecap
-2026-12-17 11:45,POLYMED,Healthcare,Midcap
 2026-12-17 11:45,SBILIFE,Financials,Largecap
 2026-12-17 11:45,SYRMA,Consumer Discretionary,Largecap
-2026-12-17 11:45,TATACAP,Financials,Largecap
 2026-12-17 11:45,VBL,FMCG,Largecap
 2026-12-17 11:45,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 12:00,AETHER,Chemicals,Largecap
@@ -5005,7 +5003,16 @@ candle,symbol,sector,cap
 2026-12-17 12:15,NYKAA,I.T,Largecap
 2026-12-17 12:15,PVRINOX,Media,Midcap
 2026-12-17 12:15,SBILIFE,Financials,Largecap
-2026-12-17 12:15,SOBHA,Realty,Midcap
 2026-12-17 12:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 12:15,VBL,FMCG,Largecap
 2026-12-17 12:15,ZYDUSLIFE,Healthcare,Largecap
+2026-12-17 12:30,AETHER,Chemicals,Largecap
+2026-12-17 12:30,ALKEM,Healthcare,Largecap
+2026-12-17 12:30,ATHERENERG,Auto,Largecap
+2026-12-17 12:30,FORTIS,Healthcare,Largecap
+2026-12-17 12:30,GLENMARK,Healthcare,Largecap
+2026-12-17 12:30,LUPIN,Healthcare,Largecap
+2026-12-17 12:30,NYKAA,I.T,Largecap
+2026-12-17 12:30,SBILIFE,Financials,Largecap
+2026-12-17 12:30,SYRMA,Consumer Discretionary,Largecap
+2026-12-17 12:30,ZYDUSLIFE,Healthcare,Largecap
