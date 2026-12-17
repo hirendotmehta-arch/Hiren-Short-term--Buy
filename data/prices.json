@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 2.11,
-"close": 1264,
+"chg": 1.97,
+"close": 1262.3,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.79,
-"close": 1995.1,
+"chg": 3.64,
+"close": 1992.1,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 5.67,
-"close": 2166.3,
+"chg": 5.9,
+"close": 2171,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 12.6,
-"close": 279.67,
+"chg": 13.33,
+"close": 281.49,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -420,10 +420,10 @@
 "time": "2026-12-10 13:21"
 },
 "CESC": {
-"chg": 3.19,
-"close": 132.34,
+"chg": 3.35,
+"close": 132.55,
 "name": "Cesc Limited",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "CGCL": {
 "chg": 1.23,
@@ -471,13 +471,13 @@
 "chg": 2.11,
 "close": 1290,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "CMPDI": {
-"chg": 5.81,
-"close": 218.38,
+"chg": 5.63,
+"close": 218,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.89,
-"close": 1505.9,
+"chg": 1.91,
+"close": 1506.2,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-03 11:11"
 },
 "KIRLOSBROS": {
-"chg": 4.92,
-"close": 1668.3,
+"chg": 7.95,
+"close": 1716.5,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-17 13:16"
+"time": "2026-12-17 15:21"
 },
 "KOTAKBANK": {
 "chg": 3.04,
@@ -1189,9 +1189,9 @@
 },
 "LUPIN": {
 "chg": 2.49,
-"close": 2204.5,
+"close": 2204.6,
 "name": "Lupin Limited",
-"time": "2026-12-17 15:16"
+"time": "2026-12-17 15:21"
 },
 "M&M": {
 "chg": 0.87,
