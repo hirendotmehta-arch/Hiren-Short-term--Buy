@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.46,
-"close": 1256,
+"chg": 1.91,
+"close": 1261.5,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.35,
-"close": 1986.6,
+"chg": 3.32,
+"close": 1986,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 5.56,
-"close": 2164,
+"chg": 5.23,
+"close": 2157.3,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -462,10 +462,10 @@
 "time": "2026-12-16 11:26"
 },
 "CLEANMAX": {
-"chg": 1.97,
-"close": 1288.2,
+"chg": 1.95,
+"close": 1287.9,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "CMPDI": {
 "chg": 3.78,
@@ -699,7 +699,7 @@
 "chg": 1.15,
 "close": 1495,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "GAIL": {
 "chg": 1.78,
@@ -978,10 +978,10 @@
 "time": "2026-12-10 09:26"
 },
 "IRCON": {
-"chg": 10.01,
-"close": 114.87,
+"chg": 9.24,
+"close": 114.07,
 "name": "Ircon International Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "ITC": {
 "chg": 0.61,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 1.24,
-"close": 1257.2,
+"chg": 1.6,
+"close": 1261.7,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-17 13:06"
+"time": "2026-12-17 14:06"
 },
 "LALPATHLAB": {
 "chg": 1.17,
@@ -1578,10 +1578,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 3.89,
-"close": 2149.2,
+"chg": 3.86,
+"close": 2148.6,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1716,10 +1716,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.78,
-"close": 1671.2,
+"chg": 4.76,
+"close": 1670.9,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 14:01"
+"time": "2026-12-17 14:06"
 },
 "TATACAP": {
 "chg": 1.35,
