@@ -3935,6 +3935,7 @@ candle,symbol,sector,cap
 2026-12-10 10:15,APOLLOTYRE,Auto,Largecap
 2026-12-10 10:15,BIOCON,Healthcare,Largecap
 2026-12-10 10:15,GODREJIND,Chemicals,Largecap
+2026-12-10 10:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-10 10:15,NH,Healthcare,Largecap
 2026-12-10 10:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-10 10:15,TENNIND,Auto,Largecap
@@ -4948,23 +4949,31 @@ candle,symbol,sector,cap
 2026-12-17 10:30,ATHERENERG,Auto,Largecap
 2026-12-17 10:30,GLENMARK,Healthcare,Largecap
 2026-12-17 10:30,INOXINDIA,Industrials,Largecap
+2026-12-17 10:30,POLYMED,Healthcare,Midcap
 2026-12-17 10:30,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 10:45,ANANDRATHI,Financials,Largecap
 2026-12-17 10:45,ATHERENERG,Auto,Largecap
 2026-12-17 10:45,GLENMARK,Healthcare,Largecap
 2026-12-17 10:45,INOXINDIA,Industrials,Largecap
+2026-12-17 10:45,POLYMED,Healthcare,Midcap
 2026-12-17 10:45,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 11:00,AETHER,Chemicals,Largecap
 2026-12-17 11:00,ANANDRATHI,Financials,Largecap
 2026-12-17 11:00,GLENMARK,Healthcare,Largecap
 2026-12-17 11:00,INOXINDIA,Industrials,Largecap
-2026-12-17 11:00,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-17 11:00,POLYMED,Healthcare,Midcap
 2026-12-17 11:00,SAILIFE,Healthcare,Largecap
 2026-12-17 11:00,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 11:15,AETHER,Chemicals,Largecap
 2026-12-17 11:15,ANANDRATHI,Financials,Largecap
 2026-12-17 11:15,GLENMARK,Healthcare,Largecap
 2026-12-17 11:15,INOXINDIA,Industrials,Largecap
-2026-12-17 11:15,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-17 11:15,POLYMED,Healthcare,Midcap
 2026-12-17 11:15,SAILIFE,Healthcare,Largecap
 2026-12-17 11:15,ZYDUSLIFE,Healthcare,Largecap
+2026-12-17 11:30,ANANDRATHI,Financials,Largecap
+2026-12-17 11:30,GLENMARK,Healthcare,Largecap
+2026-12-17 11:30,INOXINDIA,Industrials,Largecap
+2026-12-17 11:30,POLYMED,Healthcare,Midcap
+2026-12-17 11:30,SAILIFE,Healthcare,Largecap
+2026-12-17 11:30,ZYDUSLIFE,Healthcare,Largecap
