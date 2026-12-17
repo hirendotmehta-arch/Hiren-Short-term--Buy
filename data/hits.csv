@@ -4919,6 +4919,7 @@ candle,symbol,sector,cap
 2026-12-17 09:15,ATHERENERG,Auto,Largecap
 2026-12-17 09:15,BHEL,Industrials,Largecap
 2026-12-17 09:15,CMPDI,Miscellaneous,Midcap
+2026-12-17 09:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:15,ENRIN,Industrials,Largecap
 2026-12-17 09:15,HONASA,Services,Midcap
 2026-12-17 09:15,INOXINDIA,Industrials,Largecap
@@ -4928,6 +4929,7 @@ candle,symbol,sector,cap
 2026-12-17 09:30,BHEL,Industrials,Largecap
 2026-12-17 09:30,BLS,I.T,Midcap
 2026-12-17 09:30,CMPDI,Miscellaneous,Midcap
+2026-12-17 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:30,ENRIN,Industrials,Largecap
 2026-12-17 09:30,HONASA,Services,Midcap
 2026-12-17 09:30,INOXINDIA,Industrials,Largecap
@@ -5052,7 +5054,6 @@ candle,symbol,sector,cap
 2026-12-17 13:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-17 13:15,GABRIEL,Auto,Largecap
 2026-12-17 13:15,IRCON,Realty,Midcap
-2026-12-17 13:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-17 13:15,LUPIN,Healthcare,Largecap
 2026-12-17 13:15,MOTILALOFS,Financials,Largecap
 2026-12-17 13:15,NYKAA,I.T,Largecap
@@ -5076,6 +5077,13 @@ candle,symbol,sector,cap
 2026-12-17 13:45,CLEANMAX,Power & Utilities,Midcap
 2026-12-17 13:45,GABRIEL,Auto,Largecap
 2026-12-17 13:45,IRCON,Realty,Midcap
-2026-12-17 13:45,KPRMILL,Readymade Garments/Apparels,Largecap
 2026-12-17 13:45,SAILIFE,Healthcare,Largecap
 2026-12-17 13:45,SYRMA,Consumer Discretionary,Largecap
+2026-12-17 14:00,ABREL,Realty,Midcap
+2026-12-17 14:00,AETHER,Chemicals,Largecap
+2026-12-17 14:00,ATHERENERG,Auto,Largecap
+2026-12-17 14:00,CLEANMAX,Power & Utilities,Midcap
+2026-12-17 14:00,GABRIEL,Auto,Largecap
+2026-12-17 14:00,IRCON,Realty,Midcap
+2026-12-17 14:00,SAILIFE,Healthcare,Largecap
+2026-12-17 14:00,SYRMA,Consumer Discretionary,Largecap
