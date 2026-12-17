@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 1.55,
-"close": 1951.9,
+"chg": 1.57,
+"close": 1952.4,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 11:26"
+"time": "2026-12-17 11:31"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -108,10 +108,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 2.75,
-"close": 2474.3,
+"chg": 3.39,
+"close": 2489.7,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-17 11:26"
+"time": "2026-12-17 11:31"
 },
 "ANGELONE": {
 "chg": 4.76,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.61,
-"close": 3238,
+"chg": 3.8,
+"close": 3244.1,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 11:26"
+"time": "2026-12-17 11:31"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -954,10 +954,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 11.12,
-"close": 2649.5,
+"chg": 11.61,
+"close": 2661.1,
 "name": "Inox India Ltd",
-"time": "2026-12-17 11:26"
+"time": "2026-12-17 11:31"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1296,10 +1296,10 @@
 "time": "2026-12-15 14:16"
 },
 "MTARTECH": {
-"chg": 2.97,
-"close": 7101,
+"chg": 2.94,
+"close": 7099.5,
 "name": "MTAR Technologies Ltd",
-"time": "2026-12-17 11:26"
+"time": "2026-12-17 11:31"
 },
 "NAM-INDIA": {
 "chg": 4.18,
@@ -1572,10 +1572,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.22,
-"close": 2114.8,
+"chg": 2.5,
+"close": 2120.5,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 11:26"
+"time": "2026-12-17 11:31"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1920,9 +1920,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 0.65,
-"close": 1263.1,
+"chg": 2.51,
+"close": 1284.6,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-14 12:56"
+"time": "2026-12-17 11:31"
 }
 }
