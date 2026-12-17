@@ -4919,6 +4919,7 @@ candle,symbol,sector,cap
 2026-12-17 09:15,ATHERENERG,Auto,Largecap
 2026-12-17 09:15,BHEL,Industrials,Largecap
 2026-12-17 09:15,CMPDI,Miscellaneous,Midcap
+2026-12-17 09:15,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:15,ENRIN,Industrials,Largecap
 2026-12-17 09:15,HONASA,Services,Midcap
 2026-12-17 09:15,INOXINDIA,Industrials,Largecap
@@ -4928,6 +4929,7 @@ candle,symbol,sector,cap
 2026-12-17 09:30,BHEL,Industrials,Largecap
 2026-12-17 09:30,BLS,I.T,Midcap
 2026-12-17 09:30,CMPDI,Miscellaneous,Midcap
+2026-12-17 09:30,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-17 09:30,ENRIN,Industrials,Largecap
 2026-12-17 09:30,HONASA,Services,Midcap
 2026-12-17 09:30,INOXINDIA,Industrials,Largecap
@@ -5039,7 +5041,6 @@ candle,symbol,sector,cap
 2026-12-17 13:00,CLEANMAX,Power & Utilities,Midcap
 2026-12-17 13:00,FORTIS,Healthcare,Largecap
 2026-12-17 13:00,IRCON,Realty,Midcap
-2026-12-17 13:00,LENSKART,FMCG,Largecap
 2026-12-17 13:00,LUPIN,Healthcare,Largecap
 2026-12-17 13:00,MOTILALOFS,Financials,Largecap
 2026-12-17 13:00,NYKAA,I.T,Largecap
@@ -5051,11 +5052,9 @@ candle,symbol,sector,cap
 2026-12-17 13:15,ATHERENERG,Auto,Largecap
 2026-12-17 13:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-17 13:15,IRCON,Realty,Midcap
-2026-12-17 13:15,LENSKART,FMCG,Largecap
 2026-12-17 13:15,LUPIN,Healthcare,Largecap
 2026-12-17 13:15,MOTILALOFS,Financials,Largecap
 2026-12-17 13:15,NYKAA,I.T,Largecap
-2026-12-17 13:15,PARADEEP,Chemicals,Midcap
 2026-12-17 13:15,SAILIFE,Healthcare,Largecap
 2026-12-17 13:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 13:15,ZYDUSLIFE,Healthcare,Largecap
@@ -5063,11 +5062,8 @@ candle,symbol,sector,cap
 2026-12-17 13:30,ATHERENERG,Auto,Largecap
 2026-12-17 13:30,CLEANMAX,Power & Utilities,Midcap
 2026-12-17 13:30,IRCON,Realty,Midcap
-2026-12-17 13:30,LENSKART,FMCG,Largecap
 2026-12-17 13:30,LUPIN,Healthcare,Largecap
 2026-12-17 13:30,MOTILALOFS,Financials,Largecap
-2026-12-17 13:30,NYKAA,I.T,Largecap
-2026-12-17 13:30,PARADEEP,Chemicals,Midcap
 2026-12-17 13:30,SAILIFE,Healthcare,Largecap
 2026-12-17 13:30,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 13:30,ZYDUSLIFE,Healthcare,Largecap
