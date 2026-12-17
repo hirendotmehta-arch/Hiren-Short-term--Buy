@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.76,
-"close": 1259.7,
+"chg": 2.02,
+"close": 1262.9,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.79,
-"close": 1995,
+"chg": 3.73,
+"close": 1993.9,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 13.18,
-"close": 281.1,
+"chg": 12.94,
+"close": 280.5,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -474,10 +474,10 @@
 "time": "2026-12-17 15:31"
 },
 "CMPDI": {
-"chg": 5.63,
-"close": 218,
+"chg": 5.72,
+"close": 218.18,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 2.15,
-"close": 1509.8,
+"chg": 1.94,
+"close": 1506.7,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "GAIL": {
 "chg": 1.78,
@@ -813,7 +813,7 @@
 "chg": 2.25,
 "close": 4267,
 "name": "GE Vernova T&D India Ltd",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "HAL": {
 "chg": 0.41,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-03 11:11"
 },
 "KIRLOSBROS": {
-"chg": 8.2,
-"close": 1720.5,
+"chg": 7.33,
+"close": 1706.7,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "KOTAKBANK": {
 "chg": 3.04,
@@ -1191,7 +1191,7 @@
 "chg": 2.38,
 "close": 2202.1,
 "name": "Lupin Limited",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "M&M": {
 "chg": 0.87,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.65,
-"close": 837.3,
+"chg": 1.4,
+"close": 835.25,
 "name": "Natco Pharma Limited",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1731,7 +1731,7 @@
 "chg": 5.33,
 "close": 1680,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 15:46"
+"time": "2026-12-17 21:16"
 },
 "TATACAP": {
 "chg": 1.35,
