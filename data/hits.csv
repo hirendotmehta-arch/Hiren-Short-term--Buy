@@ -4987,6 +4987,7 @@ candle,symbol,sector,cap
 2026-12-17 11:45,NYKAA,I.T,Largecap
 2026-12-17 11:45,SAILIFE,Healthcare,Largecap
 2026-12-17 11:45,SBILIFE,Financials,Largecap
+2026-12-17 11:45,SUMICHEM,Chemicals,Midcap
 2026-12-17 11:45,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 11:45,TATACAP,Financials,Largecap
 2026-12-17 11:45,VBL,FMCG,Largecap
@@ -5000,6 +5001,7 @@ candle,symbol,sector,cap
 2026-12-17 12:00,NYKAA,I.T,Largecap
 2026-12-17 12:00,SAILIFE,Healthcare,Largecap
 2026-12-17 12:00,SBILIFE,Financials,Largecap
+2026-12-17 12:00,SUMICHEM,Chemicals,Midcap
 2026-12-17 12:00,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 12:00,VBL,FMCG,Largecap
 2026-12-17 12:00,ZYDUSLIFE,Healthcare,Largecap
@@ -5011,6 +5013,7 @@ candle,symbol,sector,cap
 2026-12-17 12:15,PVRINOX,Media,Midcap
 2026-12-17 12:15,SAILIFE,Healthcare,Largecap
 2026-12-17 12:15,SBILIFE,Financials,Largecap
+2026-12-17 12:15,SUMICHEM,Chemicals,Midcap
 2026-12-17 12:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 12:15,VBL,FMCG,Largecap
 2026-12-17 12:15,ZYDUSLIFE,Healthcare,Largecap
@@ -5021,6 +5024,7 @@ candle,symbol,sector,cap
 2026-12-17 12:30,NYKAA,I.T,Largecap
 2026-12-17 12:30,SAILIFE,Healthcare,Largecap
 2026-12-17 12:30,SBILIFE,Financials,Largecap
+2026-12-17 12:30,SUMICHEM,Chemicals,Midcap
 2026-12-17 12:30,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 12:30,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 12:45,AETHER,Chemicals,Largecap
@@ -5047,6 +5051,7 @@ candle,symbol,sector,cap
 2026-12-17 13:00,NYKAA,I.T,Largecap
 2026-12-17 13:00,PVRINOX,Media,Midcap
 2026-12-17 13:00,SAILIFE,Healthcare,Largecap
+2026-12-17 13:00,SUMICHEM,Chemicals,Midcap
 2026-12-17 13:00,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 13:00,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 13:15,AETHER,Chemicals,Largecap
@@ -5058,6 +5063,7 @@ candle,symbol,sector,cap
 2026-12-17 13:15,LUPIN,Healthcare,Largecap
 2026-12-17 13:15,NYKAA,I.T,Largecap
 2026-12-17 13:15,SAILIFE,Healthcare,Largecap
+2026-12-17 13:15,SUMICHEM,Chemicals,Midcap
 2026-12-17 13:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 13:15,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 13:30,ABREL,Realty,Midcap
@@ -5069,6 +5075,7 @@ candle,symbol,sector,cap
 2026-12-17 13:30,IRCON,Realty,Midcap
 2026-12-17 13:30,LUPIN,Healthcare,Largecap
 2026-12-17 13:30,SAILIFE,Healthcare,Largecap
+2026-12-17 13:30,SUMICHEM,Chemicals,Midcap
 2026-12-17 13:30,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 13:30,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 13:45,ABREL,Realty,Midcap
@@ -5078,6 +5085,7 @@ candle,symbol,sector,cap
 2026-12-17 13:45,GABRIEL,Auto,Largecap
 2026-12-17 13:45,IRCON,Realty,Midcap
 2026-12-17 13:45,SAILIFE,Healthcare,Largecap
+2026-12-17 13:45,SUMICHEM,Chemicals,Midcap
 2026-12-17 13:45,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 14:00,ABREL,Realty,Midcap
 2026-12-17 14:00,AETHER,Chemicals,Largecap
@@ -5087,6 +5095,7 @@ candle,symbol,sector,cap
 2026-12-17 14:00,GABRIEL,Auto,Largecap
 2026-12-17 14:00,LENSKART,FMCG,Largecap
 2026-12-17 14:00,LUPIN,Healthcare,Largecap
+2026-12-17 14:00,SUMICHEM,Chemicals,Midcap
 2026-12-17 14:00,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 14:15,ABREL,Realty,Midcap
 2026-12-17 14:15,AETHER,Chemicals,Largecap
@@ -5098,4 +5107,5 @@ candle,symbol,sector,cap
 2026-12-17 14:15,GABRIEL,Auto,Largecap
 2026-12-17 14:15,LENSKART,FMCG,Largecap
 2026-12-17 14:15,LUPIN,Healthcare,Largecap
+2026-12-17 14:15,SUMICHEM,Chemicals,Midcap
 2026-12-17 14:15,SYRMA,Consumer Discretionary,Largecap
