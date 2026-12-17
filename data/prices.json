@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.83,
-"close": 1260.6,
+"chg": 1.76,
+"close": 1259.7,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.68,
-"close": 1993,
+"chg": 3.79,
+"close": 1995,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 14.62,
-"close": 284.68,
+"chg": 13.18,
+"close": 281.1,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -474,10 +474,10 @@
 "time": "2026-12-17 15:31"
 },
 "CMPDI": {
-"chg": 5.82,
-"close": 218.4,
+"chg": 5.63,
+"close": 218,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.89,
-"close": 1506,
+"chg": 2.15,
+"close": 1509.8,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "GAIL": {
 "chg": 1.78,
@@ -810,10 +810,10 @@
 "time": "2026-12-10 09:51"
 },
 "GVT&D": {
-"chg": 2.6,
-"close": 4281.6,
+"chg": 2.56,
+"close": 4280,
 "name": "GE Vernova T&D India Ltd",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "HAL": {
 "chg": 0.41,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-03 11:11"
 },
 "KIRLOSBROS": {
-"chg": 8.59,
-"close": 1726.7,
+"chg": 8.2,
+"close": 1720.5,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-17 15:26"
+"time": "2026-12-17 15:36"
 },
 "KOTAKBANK": {
 "chg": 3.04,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 2.54,
-"close": 2205.6,
+"chg": 2.51,
+"close": 2205,
 "name": "Lupin Limited",
-"time": "2026-12-17 15:31"
+"time": "2026-12-17 15:36"
 },
 "M&M": {
 "chg": 0.87,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 5.09,
-"close": 850.05,
+"chg": 1.65,
+"close": 837.3,
 "name": "Natco Pharma Limited",
-"time": "2026-12-14 10:21"
+"time": "2026-12-17 15:36"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1728,10 +1728,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 5,
-"close": 1674.7,
+"chg": 5.58,
+"close": 1684,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 14:36"
+"time": "2026-12-17 15:36"
 },
 "TATACAP": {
 "chg": 1.35,
