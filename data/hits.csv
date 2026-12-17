@@ -4920,7 +4920,6 @@ candle,symbol,sector,cap
 2026-12-17 09:15,BHEL,Industrials,Largecap
 2026-12-17 09:15,CMPDI,Miscellaneous,Midcap
 2026-12-17 09:15,DATAPATTNS,Aerospace & Defence,Largecap
-2026-12-17 09:15,ENRIN,Industrials,Largecap
 2026-12-17 09:15,HONASA,Services,Midcap
 2026-12-17 09:15,INOXINDIA,Industrials,Largecap
 2026-12-17 09:15,POWERINDIA,Industrials,Largecap
@@ -4930,7 +4929,6 @@ candle,symbol,sector,cap
 2026-12-17 09:30,BLS,I.T,Midcap
 2026-12-17 09:30,CMPDI,Miscellaneous,Midcap
 2026-12-17 09:30,DATAPATTNS,Aerospace & Defence,Largecap
-2026-12-17 09:30,ENRIN,Industrials,Largecap
 2026-12-17 09:30,HONASA,Services,Midcap
 2026-12-17 09:30,INOXINDIA,Industrials,Largecap
 2026-12-17 09:30,POWERINDIA,Industrials,Largecap
@@ -4981,31 +4979,33 @@ candle,symbol,sector,cap
 2026-12-17 11:45,ALKEM,Healthcare,Largecap
 2026-12-17 11:45,ANANDRATHI,Financials,Largecap
 2026-12-17 11:45,ATHERENERG,Auto,Largecap
-2026-12-17 11:45,BIOCON,Healthcare,Largecap
 2026-12-17 11:45,FORTIS,Healthcare,Largecap
 2026-12-17 11:45,GLENMARK,Healthcare,Largecap
 2026-12-17 11:45,NYKAA,I.T,Largecap
+2026-12-17 11:45,POLYMED,Healthcare,Midcap
 2026-12-17 11:45,SBILIFE,Financials,Largecap
+2026-12-17 11:45,SYRMA,Consumer Discretionary,Largecap
+2026-12-17 11:45,TATACAP,Financials,Largecap
 2026-12-17 11:45,VBL,FMCG,Largecap
 2026-12-17 11:45,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 12:00,AETHER,Chemicals,Largecap
 2026-12-17 12:00,ALKEM,Healthcare,Largecap
-2026-12-17 12:00,BIOCON,Healthcare,Largecap
 2026-12-17 12:00,FORTIS,Healthcare,Largecap
 2026-12-17 12:00,GLENMARK,Healthcare,Largecap
 2026-12-17 12:00,INOXINDIA,Industrials,Largecap
 2026-12-17 12:00,NYKAA,I.T,Largecap
 2026-12-17 12:00,SBILIFE,Financials,Largecap
+2026-12-17 12:00,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 12:00,VBL,FMCG,Largecap
 2026-12-17 12:00,ZYDUSLIFE,Healthcare,Largecap
 2026-12-17 12:15,AETHER,Chemicals,Largecap
 2026-12-17 12:15,ALKEM,Healthcare,Largecap
 2026-12-17 12:15,ATHERENERG,Auto,Largecap
 2026-12-17 12:15,FORTIS,Healthcare,Largecap
-2026-12-17 12:15,GLENMARK,Healthcare,Largecap
-2026-12-17 12:15,INOXINDIA,Industrials,Largecap
 2026-12-17 12:15,NYKAA,I.T,Largecap
 2026-12-17 12:15,PVRINOX,Media,Midcap
 2026-12-17 12:15,SBILIFE,Financials,Largecap
+2026-12-17 12:15,SOBHA,Realty,Midcap
+2026-12-17 12:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-17 12:15,VBL,FMCG,Largecap
 2026-12-17 12:15,ZYDUSLIFE,Healthcare,Largecap
