@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.12,
-"close": 1982.1,
+"chg": 3.1,
+"close": 1981.7,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 4.58,
-"close": 2144,
+"chg": 4.51,
+"close": 2142.5,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -462,10 +462,10 @@
 "time": "2026-12-16 11:26"
 },
 "CLEANMAX": {
-"chg": 2.02,
-"close": 1288.8,
+"chg": 1.96,
+"close": 1288,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "CMPDI": {
 "chg": 3.78,
@@ -1185,7 +1185,7 @@
 "chg": 0.46,
 "close": 2161,
 "name": "Lupin Limited",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "M&M": {
 "chg": 0.87,
@@ -1278,10 +1278,10 @@
 "time": "2026-12-16 14:21"
 },
 "MOTILALOFS": {
-"chg": 4.32,
-"close": 1311.4,
+"chg": 4.54,
+"close": 1314.2,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1380,10 +1380,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.28,
-"close": 380.9,
+"chg": 1.46,
+"close": 381.6,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1578,10 +1578,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 3.84,
-"close": 2148.3,
+"chg": 3.93,
+"close": 2150,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1716,10 +1716,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 4.23,
-"close": 1662.4,
+"chg": 4.15,
+"close": 1661.2,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 },
 "TATACAP": {
 "chg": 1.35,
@@ -1944,9 +1944,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 7.2,
-"close": 1343.4,
+"chg": 7.16,
+"close": 1342.9,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 13:21"
+"time": "2026-12-17 13:26"
 }
 }
