@@ -108,10 +108,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 3.57,
-"close": 2494,
+"chg": 3.66,
+"close": 2496.2,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "ANGELONE": {
 "chg": 4.76,
@@ -534,10 +534,10 @@
 "time": "2026-12-17 09:56"
 },
 "DEEPAKNTR": {
-"chg": 0.58,
-"close": 1642.9,
+"chg": 0.56,
+"close": 1642.7,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.53,
-"close": 3235.4,
+"chg": 3.44,
+"close": 3232.7,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -954,10 +954,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 11.87,
-"close": 2667.2,
+"chg": 11.81,
+"close": 2665.9,
 "name": "Inox India Ltd",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 0.82,
-"close": 379.2,
+"chg": 0.89,
+"close": 379.45,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1458,10 +1458,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 1.82,
-"close": 1733.2,
+"chg": 1.8,
+"close": 1733,
 "name": "Poly Medicure Limited",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1572,10 +1572,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.52,
-"close": 2120.9,
+"chg": 2.56,
+"close": 2121.7,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1920,9 +1920,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 3.12,
-"close": 1292.3,
+"chg": 3.3,
+"close": 1294.5,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 11:46"
+"time": "2026-12-17 11:51"
 }
 }

@@ -530,3 +530,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 529,ANANDRATHI,Financials,Largecap,2026-12-17 11:21:05,2026-12-17 11:00,2026-12-17 11:26:05,2474.30,20,,,,OPEN,,
 530,SAILIFE,Healthcare,Largecap,2026-12-17 11:36:05,2026-12-17 11:15,2026-12-17 11:41:05,2114.50,23,,,,OPEN,,
 531,AETHER,Chemicals,Largecap,2026-12-17 11:36:05,2026-12-17 11:15,2026-12-17 11:41:05,1949.00,25,,,,OPEN,,
+532,ZYDUSLIFE,Healthcare,Largecap,2026-12-17 11:51:05,2026-12-17 11:30,,,,,,,PENDING_BUY,,
