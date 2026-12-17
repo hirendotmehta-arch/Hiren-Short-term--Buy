@@ -6,10 +6,10 @@
 "time": "2026-12-09 09:51"
 },
 "ABB": {
-"chg": 1.9,
-"close": 7589.5,
+"chg": 2.31,
+"close": 7620,
 "name": "Abb India Limited",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "ABBOTINDIA": {
 "chg": 4.2,
@@ -300,10 +300,10 @@
 "time": "2026-12-15 14:01"
 },
 "BHEL": {
-"chg": 1.44,
-"close": 453.5,
+"chg": 1.48,
+"close": 453.65,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "BIOCON": {
 "chg": 3.53,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:56"
 },
 "BLS": {
-"chg": 5.63,
-"close": 262.35,
+"chg": 5.58,
+"close": 262.23,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 09:26"
+"time": "2026-12-17 09:41"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -462,10 +462,10 @@
 "time": "2026-12-04 10:06"
 },
 "CMPDI": {
-"chg": 3.46,
-"close": 213.53,
+"chg": 5.12,
+"close": 216.95,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -528,10 +528,10 @@
 "time": "2026-12-17 09:36"
 },
 "DEEPAKNTR": {
-"chg": 0.9,
-"close": 1634.8,
+"chg": 0.58,
+"close": 1643,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-16 15:16"
+"time": "2026-12-17 09:41"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -630,10 +630,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 2.15,
-"close": 3478.1,
+"chg": 1.93,
+"close": 3470.8,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -798,10 +798,10 @@
 "time": "2026-12-10 09:51"
 },
 "GVT&D": {
-"chg": 2.12,
-"close": 4261.5,
+"chg": 2.16,
+"close": 4263.1,
 "name": "GE Vernova T&D India Ltd",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "HAL": {
 "chg": 0.41,
@@ -864,10 +864,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 5.14,
-"close": 555,
+"chg": 5.35,
+"close": 556.1,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "HSCL": {
 "chg": 12.71,
@@ -948,10 +948,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 3.05,
-"close": 2457,
+"chg": 3.53,
+"close": 2468.4,
 "name": "Inox India Ltd",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1464,10 +1464,10 @@
 "time": "2026-12-09 09:51"
 },
 "POWERINDIA": {
-"chg": 3.86,
-"close": 32310,
+"chg": 3.57,
+"close": 32220,
 "name": "Hitachi Energy India Ltd",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "PPLPHARMA": {
 "chg": 3.73,
@@ -1608,10 +1608,10 @@
 "time": "2026-12-08 11:41"
 },
 "SIEMENS": {
-"chg": 4.05,
-"close": 3917.6,
+"chg": 4.65,
+"close": 3940.1,
 "name": "Siemens Limited",
-"time": "2026-12-17 09:36"
+"time": "2026-12-17 09:41"
 },
 "SIGNATURE": {
 "chg": 3.28,
