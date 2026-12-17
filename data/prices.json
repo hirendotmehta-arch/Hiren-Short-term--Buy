@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.72,
-"close": 1993.8,
+"chg": 3.76,
+"close": 1994.4,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 15:06"
+"time": "2026-12-17 15:11"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 10.25,
-"close": 273.84,
+"chg": 11.5,
+"close": 276.93,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 15:06"
+"time": "2026-12-17 15:11"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -420,10 +420,10 @@
 "time": "2026-12-10 13:21"
 },
 "CESC": {
-"chg": 2.8,
-"close": 131.84,
+"chg": 2.73,
+"close": 131.75,
 "name": "Cesc Limited",
-"time": "2026-12-17 15:06"
+"time": "2026-12-17 15:11"
 },
 "CGCL": {
 "chg": 1.23,
@@ -468,16 +468,16 @@
 "time": "2026-12-16 11:26"
 },
 "CLEANMAX": {
-"chg": 2.06,
-"close": 1289.3,
+"chg": 2.11,
+"close": 1290,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-17 15:06"
+"time": "2026-12-17 15:11"
 },
 "CMPDI": {
-"chg": 5.15,
-"close": 217,
+"chg": 5.93,
+"close": 218.62,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-17 14:41"
+"time": "2026-12-17 15:11"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.58,
-"close": 1501.3,
+"chg": 1.77,
+"close": 1504.1,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 15:06"
+"time": "2026-12-17 15:11"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 2.33,
-"close": 2201.2,
+"chg": 2.32,
+"close": 2201,
 "name": "Lupin Limited",
-"time": "2026-12-17 15:06"
+"time": "2026-12-17 15:11"
 },
 "M&M": {
 "chg": 0.87,
