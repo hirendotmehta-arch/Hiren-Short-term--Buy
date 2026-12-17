@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 0.27,
-"close": 5224,
+"chg": 0.5,
+"close": 5236,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-17 12:21"
+"time": "2026-12-17 12:26"
 },
 "AMBER": {
 "chg": 4.16,
@@ -480,10 +480,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 1.38,
-"close": 580.05,
+"chg": 4.38,
+"close": 564.5,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-10 11:21"
+"time": "2026-12-17 12:26"
 },
 "COROMANDEL": {
 "chg": 0.46,
@@ -738,10 +738,10 @@
 "time": "2026-12-03 15:31"
 },
 "GLENMARK": {
-"chg": 3.64,
-"close": 3238.9,
+"chg": 3.66,
+"close": 3239.6,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-17 12:21"
+"time": "2026-12-17 12:26"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -1377,7 +1377,7 @@
 "chg": 1.13,
 "close": 380.35,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 12:21"
+"time": "2026-12-17 12:26"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1590,10 +1590,10 @@
 "time": "2026-12-09 12:16"
 },
 "SBILIFE": {
-"chg": 1.64,
-"close": 1833.7,
+"chg": 1.46,
+"close": 1830.5,
 "name": "SBI Life Insurance Company Ltd",
-"time": "2026-12-17 12:21"
+"time": "2026-12-17 12:26"
 },
 "SBIN": {
 "chg": 0.79,
@@ -1854,10 +1854,10 @@
 "time": "2026-12-16 09:36"
 },
 "VBL": {
-"chg": 4.91,
-"close": 437.25,
+"chg": 5.41,
+"close": 439.35,
 "name": "Varun Beverages Limited",
-"time": "2026-12-17 12:21"
+"time": "2026-12-17 12:26"
 },
 "VEDPOWER": {
 "chg": 4.43,
@@ -1932,9 +1932,9 @@
 "time": "2026-12-09 11:36"
 },
 "ZYDUSLIFE": {
-"chg": 5.01,
-"close": 1316,
+"chg": 4.63,
+"close": 1311.2,
 "name": "Zydus Lifesciences Ltd",
-"time": "2026-12-17 12:21"
+"time": "2026-12-17 12:26"
 }
 }

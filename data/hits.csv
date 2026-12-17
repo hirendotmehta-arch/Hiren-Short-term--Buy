@@ -4982,6 +4982,7 @@ candle,symbol,sector,cap
 2026-12-17 11:45,ANANDRATHI,Financials,Largecap
 2026-12-17 11:45,ATHERENERG,Auto,Largecap
 2026-12-17 11:45,BIOCON,Healthcare,Largecap
+2026-12-17 11:45,COHANCE,Healthcare,Largecap
 2026-12-17 11:45,FORTIS,Healthcare,Largecap
 2026-12-17 11:45,GLENMARK,Healthcare,Largecap
 2026-12-17 11:45,NYKAA,I.T,Largecap
@@ -4991,6 +4992,7 @@ candle,symbol,sector,cap
 2026-12-17 12:00,AETHER,Chemicals,Largecap
 2026-12-17 12:00,ALKEM,Healthcare,Largecap
 2026-12-17 12:00,BIOCON,Healthcare,Largecap
+2026-12-17 12:00,COHANCE,Healthcare,Largecap
 2026-12-17 12:00,FORTIS,Healthcare,Largecap
 2026-12-17 12:00,GLENMARK,Healthcare,Largecap
 2026-12-17 12:00,INOXINDIA,Industrials,Largecap
@@ -4998,3 +5000,10 @@ candle,symbol,sector,cap
 2026-12-17 12:00,SBILIFE,Financials,Largecap
 2026-12-17 12:00,VBL,FMCG,Largecap
 2026-12-17 12:00,ZYDUSLIFE,Healthcare,Largecap
+2026-12-17 12:15,ALKEM,Healthcare,Largecap
+2026-12-17 12:15,COHANCE,Healthcare,Largecap
+2026-12-17 12:15,GLENMARK,Healthcare,Largecap
+2026-12-17 12:15,NYKAA,I.T,Largecap
+2026-12-17 12:15,SBILIFE,Financials,Largecap
+2026-12-17 12:15,VBL,FMCG,Largecap
+2026-12-17 12:15,ZYDUSLIFE,Healthcare,Largecap
