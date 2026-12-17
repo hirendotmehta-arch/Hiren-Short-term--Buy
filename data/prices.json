@@ -300,10 +300,10 @@
 "time": "2026-12-15 14:01"
 },
 "BHEL": {
-"chg": 3.05,
-"close": 447.05,
+"chg": 0.55,
+"close": 449.5,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-17 09:16"
+"time": "2026-12-17 09:21"
 },
 "BIOCON": {
 "chg": 3.53,
@@ -684,10 +684,10 @@
 "time": "2026-12-09 10:11"
 },
 "FSL": {
-"chg": 3.06,
-"close": 299.55,
+"chg": 0.15,
+"close": 300,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-17 09:16"
+"time": "2026-12-17 09:21"
 },
 "GABRIEL": {
 "chg": 1.82,
