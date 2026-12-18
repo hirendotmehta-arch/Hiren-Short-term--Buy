@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 3.49,
-"close": 1445.1,
+"chg": 3.14,
+"close": 1440.2,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.84,
-"close": 5420,
+"chg": 3.6,
+"close": 5407.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "AMBER": {
 "chg": 4.16,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 2.56,
-"close": 1559.4,
+"chg": 2.71,
+"close": 1561.7,
 "name": "Cipla Limited",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 1.43,
-"close": 213,
+"chg": 1.77,
+"close": 213.72,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "CUPID": {
 "chg": 5.69,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 1.74,
-"close": 2240.5,
+"chg": 1.81,
+"close": 2242,
 "name": "Lupin Limited",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "M&M": {
 "chg": 0.87,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.19,
-"close": 1551.7,
+"chg": 2.15,
+"close": 1566.4,
 "name": "Global Health Ltd",
-"time": "2026-12-18 09:56"
+"time": "2026-12-18 12:41"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1686,16 +1686,16 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.37,
-"close": 631.8,
+"chg": 2.43,
+"close": 632.2,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "SUMICHEM": {
-"chg": 1.05,
-"close": 365.95,
+"chg": 1.02,
+"close": 365.85,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 4.4,
-"close": 2166.4,
+"chg": 4.41,
+"close": 2166.6,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1830,10 +1830,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 0.61,
-"close": 484.1,
+"chg": 0.6,
+"close": 484.05,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-18 12:36"
+"time": "2026-12-18 12:41"
 },
 "TVSMOTOR": {
 "chg": 2.87,
