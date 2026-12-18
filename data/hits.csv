@@ -5291,6 +5291,7 @@ candle,symbol,sector,cap
 2026-12-18 11:45,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 11:45,EMCURE,Healthcare,Largecap
 2026-12-18 11:45,GRANULES,Healthcare,Largecap
+2026-12-18 11:45,INDUSINDBK,Bank,Largecap
 2026-12-18 11:45,LUPIN,Healthcare,Largecap
 2026-12-18 11:45,STARHEALTH,Financials,Largecap
 2026-12-18 11:45,SUNPHARMA,Healthcare,Largecap
@@ -5328,11 +5329,11 @@ candle,symbol,sector,cap
 2026-12-18 12:30,SUNPHARMA,Healthcare,Largecap
 2026-12-18 12:30,TRITURBINE,Industrials,Midcap
 2026-12-18 12:45,ALKEM,Healthcare,Largecap
-2026-12-18 12:45,BIOCON,Healthcare,Largecap
 2026-12-18 12:45,CIPLA,Healthcare,Largecap
 2026-12-18 12:45,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 12:45,EMCURE,Healthcare,Largecap
 2026-12-18 12:45,KOTAKBANK,Bank,Largecap
+2026-12-18 12:45,LUPIN,Healthcare,Largecap
 2026-12-18 12:45,MEDANTA,Healthcare,Largecap
 2026-12-18 12:45,STARHEALTH,Financials,Largecap
 2026-12-18 12:45,SUNPHARMA,Healthcare,Largecap
