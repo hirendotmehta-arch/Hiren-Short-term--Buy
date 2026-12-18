@@ -5406,17 +5406,15 @@ candle,symbol,sector,cap
 2026-12-18 14:00,MEDANTA,Healthcare,Largecap
 2026-12-18 14:00,NH,Healthcare,Largecap
 2026-12-18 14:00,NYKAA,I.T,Largecap
-2026-12-18 14:00,RBLBANK,Bank,Largecap
 2026-12-18 14:00,SUMICHEM,Chemicals,Midcap
-2026-12-18 14:00,TATACAP,Financials,Largecap
 2026-12-18 14:00,TATACONSUM,FMCG,Largecap
 2026-12-18 14:15,AEGISLOG,Services,Largecap
+2026-12-18 14:15,ANGELONE,Financials,Largecap
 2026-12-18 14:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-18 14:15,BALKRISIND,Auto,Largecap
 2026-12-18 14:15,CYIENT,I.T,Midcap
 2026-12-18 14:15,HDFCBANK,Bank,Largecap
 2026-12-18 14:15,HINDALCO,Metals & Mining,Largecap
-2026-12-18 14:15,INDUSINDBK,Bank,Largecap
 2026-12-18 14:15,MEDANTA,Healthcare,Largecap
 2026-12-18 14:15,NESTLEIND,FMCG,Largecap
 2026-12-18 14:15,NH,Healthcare,Largecap
@@ -5425,6 +5423,7 @@ candle,symbol,sector,cap
 2026-12-18 14:15,TATACONSUM,FMCG,Largecap
 2026-12-18 14:15,TORNTPHARM,Healthcare,Largecap
 2026-12-18 14:30,AEGISLOG,Services,Largecap
+2026-12-18 14:30,ANGELONE,Financials,Largecap
 2026-12-18 14:30,APOLLOHOSP,Healthcare,Largecap
 2026-12-18 14:30,BALKRISIND,Auto,Largecap
 2026-12-18 14:30,BOSCHLTD,Auto,Largecap
@@ -5439,3 +5438,14 @@ candle,symbol,sector,cap
 2026-12-18 14:30,TATACONSUM,FMCG,Largecap
 2026-12-18 14:30,TORNTPHARM,Healthcare,Largecap
 2026-12-18 14:30,URBANCO,I.T,Largecap
+2026-12-18 14:45,ANGELONE,Financials,Largecap
+2026-12-18 14:45,APOLLOHOSP,Healthcare,Largecap
+2026-12-18 14:45,HDFCBANK,Bank,Largecap
+2026-12-18 14:45,MAXHEALTH,Healthcare,Largecap
+2026-12-18 14:45,MEDANTA,Healthcare,Largecap
+2026-12-18 14:45,NESTLEIND,FMCG,Largecap
+2026-12-18 14:45,NH,Healthcare,Largecap
+2026-12-18 14:45,NYKAA,I.T,Largecap
+2026-12-18 14:45,SUMICHEM,Chemicals,Midcap
+2026-12-18 14:45,TATACONSUM,FMCG,Largecap
+2026-12-18 14:45,TORNTPHARM,Healthcare,Largecap
