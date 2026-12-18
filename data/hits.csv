@@ -5134,7 +5134,6 @@ candle,symbol,sector,cap
 2026-12-17 15:15,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,ACE,Industrials,Midcap
-2026-12-18 09:15,ACUTAAS,Healthcare,Largecap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
 2026-12-18 09:15,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:15,BBOX,I.T,Midcap
@@ -5149,23 +5148,20 @@ candle,symbol,sector,cap
 2026-12-18 09:15,GRAPHITE,Industrials,Midcap
 2026-12-18 09:15,GROWW,Financials,Largecap
 2026-12-18 09:15,GVT&D,Industrials,Largecap
-2026-12-18 09:15,HEGAM,Power & Utilities,Midcap
 2026-12-18 09:15,HONASA,Services,Midcap
 2026-12-18 09:15,MEDANTA,Healthcare,Largecap
-2026-12-18 09:15,MEESHO,Transportation,Largecap
 2026-12-18 09:15,MTARTECH,Aerospace & Defence,Largecap
 2026-12-18 09:15,NATCOPHARM,Healthcare,Midcap
+2026-12-18 09:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-18 09:15,NETWEB,I.T,Largecap
 2026-12-18 09:15,PARADEEP,Chemicals,Midcap
 2026-12-18 09:15,POLYMED,Healthcare,Midcap
-2026-12-18 09:15,POWERINDIA,Industrials,Largecap
 2026-12-18 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 09:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,TATACAP,Financials,Largecap
 2026-12-18 09:15,URBANCO,I.T,Largecap
 2026-12-18 09:15,YESBANK,Bank,Largecap
 2026-12-18 09:30,ACE,Industrials,Midcap
-2026-12-18 09:30,ACUTAAS,Healthcare,Largecap
 2026-12-18 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:30,BBOX,I.T,Midcap
 2026-12-18 09:30,BSE,Financials,Largecap
@@ -5180,14 +5176,13 @@ candle,symbol,sector,cap
 2026-12-18 09:30,GROWW,Financials,Largecap
 2026-12-18 09:30,HONASA,Services,Midcap
 2026-12-18 09:30,MEDANTA,Healthcare,Largecap
-2026-12-18 09:30,MEESHO,Transportation,Largecap
 2026-12-18 09:30,NATCOPHARM,Healthcare,Midcap
+2026-12-18 09:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-18 09:30,NETWEB,I.T,Largecap
 2026-12-18 09:30,POLYMED,Healthcare,Midcap
 2026-12-18 09:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 09:30,STARHEALTH,Financials,Largecap
 2026-12-18 09:30,URBANCO,I.T,Largecap
-2026-12-18 09:45,ACUTAAS,Healthcare,Largecap
 2026-12-18 09:45,AUROPHARMA,Healthcare,Largecap
 2026-12-18 09:45,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:45,BBOX,I.T,Midcap
@@ -5197,8 +5192,7 @@ candle,symbol,sector,cap
 2026-12-18 09:45,EMCURE,Healthcare,Largecap
 2026-12-18 09:45,GRAPHITE,Industrials,Midcap
 2026-12-18 09:45,GROWW,Financials,Largecap
-2026-12-18 09:45,HEGAM,Power & Utilities,Midcap
-2026-12-18 09:45,MEESHO,Transportation,Largecap
+2026-12-18 09:45,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-18 09:45,NATCOPHARM,Healthcare,Midcap
 2026-12-18 09:45,POLYMED,Healthcare,Midcap
 2026-12-18 09:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
@@ -5214,20 +5208,18 @@ candle,symbol,sector,cap
 2026-12-18 10:00,GRAPHITE,Industrials,Midcap
 2026-12-18 10:00,GROWW,Financials,Largecap
 2026-12-18 10:00,GVT&D,Industrials,Largecap
-2026-12-18 10:00,HEGAM,Power & Utilities,Midcap
 2026-12-18 10:00,NATCOPHARM,Healthcare,Midcap
 2026-12-18 10:00,POLYMED,Healthcare,Midcap
 2026-12-18 10:00,STARHEALTH,Financials,Largecap
 2026-12-18 10:00,URBANCO,I.T,Largecap
-2026-12-18 10:15,ALKEM,Healthcare,Largecap
-2026-12-18 10:15,AUROPHARMA,Healthcare,Largecap
 2026-12-18 10:15,BBOX,I.T,Midcap
 2026-12-18 10:15,BSE,Financials,Largecap
-2026-12-18 10:15,ENRIN,Industrials,Largecap
+2026-12-18 10:15,CMPDI,Miscellaneous,Midcap
 2026-12-18 10:15,GRAPHITE,Industrials,Midcap
 2026-12-18 10:15,GROWW,Financials,Largecap
 2026-12-18 10:15,GVT&D,Industrials,Largecap
-2026-12-18 10:15,HEGAM,Power & Utilities,Midcap
+2026-12-18 10:15,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-18 10:15,LUPIN,Healthcare,Largecap
 2026-12-18 10:15,NATCOPHARM,Healthcare,Midcap
 2026-12-18 10:15,STARHEALTH,Financials,Largecap
 2026-12-18 10:15,URBANCO,I.T,Largecap
