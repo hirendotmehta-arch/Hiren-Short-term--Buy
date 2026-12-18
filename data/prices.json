@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.82,
-"close": 1931.8,
+"chg": 0.88,
+"close": 1932.9,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -258,10 +258,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 10.11,
-"close": 1129.15,
+"chg": 10.48,
+"close": 1132.9,
 "name": "Black Box Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "BDL": {
 "chg": 3.93,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 6.86,
-"close": 4224.3,
+"chg": 6.96,
+"close": 4228,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -660,10 +660,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 3.66,
-"close": 813.3,
+"chg": 3.47,
+"close": 811.75,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -780,10 +780,10 @@
 "time": "2026-12-15 12:51"
 },
 "GRAPHITE": {
-"chg": 7.6,
-"close": 863.05,
+"chg": 7.35,
+"close": 861.05,
 "name": "Graphite India Limited",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "GRASIM": {
 "chg": 2.73,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 1.08,
-"close": 714.6,
+"chg": 2.35,
+"close": 723.6,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "KFINTECH": {
 "chg": 3.61,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 1.64,
-"close": 627.3,
+"chg": 1.58,
+"close": 626.95,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1878,10 +1878,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 6.65,
-"close": 204.07,
+"chg": 5.85,
+"close": 202.55,
 "name": "Urban Company Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 10:46"
 },
 "UTIAMC": {
 "chg": 0.46,
