@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 2.02,
-"close": 1262.9,
+"chg": 0.56,
+"close": 1270,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "ACE": {
 "chg": 1.38,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 3.73,
+"chg": 0,
 "close": 1993.9,
 "name": "Aether Industries Ltd",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 12.94,
-"close": 280.5,
+"chg": 0.32,
+"close": 281.4,
 "name": "Bls International Services Limited",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.94,
-"close": 1506.7,
+"chg": 0.55,
+"close": 1515,
 "name": "Gabriel India Limited",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "GAIL": {
 "chg": 1.78,
@@ -810,10 +810,10 @@
 "time": "2026-12-10 09:51"
 },
 "GVT&D": {
-"chg": 2.25,
-"close": 4267,
+"chg": 0.96,
+"close": 4308,
 "name": "GE Vernova T&D India Ltd",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "HAL": {
 "chg": 0.41,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 2.38,
-"close": 2202.1,
+"chg": 0.36,
+"close": 2210,
 "name": "Lupin Limited",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "M&M": {
 "chg": 0.87,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.4,
-"close": 835.25,
+"chg": 0.09,
+"close": 836,
 "name": "Natco Pharma Limited",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1728,10 +1728,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 5.33,
-"close": 1680,
+"chg": 0.3,
+"close": 1685,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-17 21:16"
+"time": "2026-12-18 09:16"
 },
 "TATACAP": {
 "chg": 1.35,
