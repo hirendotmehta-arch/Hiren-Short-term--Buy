@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.38,
-"close": 1457.5,
+"chg": 4.8,
+"close": 1463.3,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -99,7 +99,7 @@
 "chg": 3.69,
 "close": 5412,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "AMBER": {
 "chg": 4.16,
@@ -426,10 +426,10 @@
 "time": "2026-12-18 09:51"
 },
 "CGCL": {
-"chg": 5.16,
-"close": 257.73,
+"chg": 5.15,
+"close": 257.71,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-18 13:26"
+"time": "2026-12-18 13:36"
 },
 "CGPOWER": {
 "chg": 4.23,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 4.39,
-"close": 1587.2,
+"chg": 4.26,
+"close": 1585.2,
 "name": "Cipla Limited",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 2.33,
-"close": 214.9,
+"chg": 2.38,
+"close": 215,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "CUPID": {
 "chg": 5.69,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 5.8,
-"close": 2335.6,
+"chg": 5.71,
+"close": 2333.6,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -948,10 +948,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 0.82,
-"close": 993.8,
+"chg": 0.9,
+"close": 994.6,
 "name": "Indusind Bank Limited",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-09 11:41"
 },
 "JUBLFOOD": {
-"chg": 1.5,
-"close": 433.4,
+"chg": 1.44,
+"close": 433.15,
 "name": "Jubilant Foodworks Limited",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-18 13:21"
 },
 "KIMS": {
-"chg": 1.82,
-"close": 765.95,
+"chg": 1.93,
+"close": 766.75,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "KIRLOSBROS": {
 "chg": 1.9,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 2.43,
-"close": 1570.8,
+"chg": 2.45,
+"close": 1571,
 "name": "Global Health Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.51,
-"close": 1321.7,
+"chg": 1.38,
+"close": 1320,
 "name": "Nestle India Limited",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1692,10 +1692,10 @@
 "time": "2026-12-18 13:26"
 },
 "SUMICHEM": {
-"chg": 1.13,
-"close": 366.25,
+"chg": 1.23,
+"close": 366.6,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 1.61,
-"close": 1167.5,
+"chg": 1.53,
+"close": 1166.6,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-18 13:36"
 },
 "TATAELXSI": {
 "chg": 7.7,
