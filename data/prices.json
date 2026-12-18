@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.88,
-"close": 1932.9,
+"chg": 0.83,
+"close": 1932,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -258,10 +258,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 10.48,
-"close": 1132.9,
+"chg": 10.1,
+"close": 1129,
 "name": "Black Box Ltd",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "BDL": {
 "chg": 3.93,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 6.96,
-"close": 4228,
+"chg": 7.41,
+"close": 4246,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -660,10 +660,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 3.47,
-"close": 811.75,
+"chg": 3.28,
+"close": 810.3,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 2.35,
-"close": 723.6,
+"chg": 3.33,
+"close": 730.55,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "KFINTECH": {
 "chg": 3.61,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-09 10:26"
 },
 "MCX": {
-"chg": 1.05,
-"close": 4112.9,
+"chg": 1.69,
+"close": 4121.4,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2026-12-04 14:16"
+"time": "2026-12-18 10:51"
 },
 "MEDANTA": {
 "chg": 1.19,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 1.58,
-"close": 626.95,
+"chg": 1.7,
+"close": 627.7,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1881,7 +1881,7 @@
 "chg": 5.85,
 "close": 202.55,
 "name": "Urban Company Ltd",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:51"
 },
 "UTIAMC": {
 "chg": 0.46,
