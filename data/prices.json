@@ -55,9 +55,9 @@
 },
 "AEGISLOG": {
 "chg": 5.21,
-"close": 1469.1,
+"close": 1469,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -234,10 +234,10 @@
 "time": "2026-12-15 09:36"
 },
 "BALKRISIND": {
-"chg": 1.91,
-"close": 2414.7,
+"chg": 1.92,
+"close": 2414.8,
 "name": "Balkrishna Industries Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "BALRAMCHIN": {
 "chg": 0.31,
@@ -426,10 +426,10 @@
 "time": "2026-12-18 09:51"
 },
 "CGCL": {
-"chg": 5.88,
-"close": 259.5,
+"chg": 5.78,
+"close": 259.25,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "CGPOWER": {
 "chg": 4.23,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 4.44,
-"close": 1588,
+"chg": 4.41,
+"close": 1587.6,
 "name": "Cipla Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -513,7 +513,7 @@
 "chg": 3.05,
 "close": 216.4,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "CUPID": {
 "chg": 5.69,
@@ -834,10 +834,10 @@
 "time": "2026-12-14 10:21"
 },
 "HDFCBANK": {
-"chg": 0.38,
-"close": 880.85,
+"chg": 0.42,
+"close": 881.2,
 "name": "Hdfc Bank Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "HDFCLIFE": {
 "chg": 2.01,
@@ -948,10 +948,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 1.26,
-"close": 998.1,
+"chg": 1.62,
+"close": 1001.7,
 "name": "Indusind Bank Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 3.66,
-"close": 1589.6,
+"chg": 4.08,
+"close": 1596,
 "name": "Global Health Ltd",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.54,
-"close": 1322,
+"chg": 1.66,
+"close": 1323.6,
 "name": "Nestle India Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-15 13:26"
 },
 "NH": {
-"chg": 1.44,
-"close": 2106.5,
+"chg": 1.56,
+"close": 2109,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "NHPC": {
 "chg": 0,
@@ -1692,10 +1692,10 @@
 "time": "2026-12-18 13:26"
 },
 "SUMICHEM": {
-"chg": 1.42,
-"close": 367.3,
+"chg": 1.39,
+"close": 367.2,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 1.46,
-"close": 1165.8,
+"chg": 1.48,
+"close": 1166,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1956,10 +1956,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 5.13,
-"close": 18.64,
+"chg": 4.85,
+"close": 18.59,
 "name": "Yes Bank Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:01"
 },
 "ZEEL": {
 "chg": 3.53,
