@@ -5229,7 +5229,6 @@ candle,symbol,sector,cap
 2026-12-18 10:30,FACT,Chemicals,Largecap
 2026-12-18 10:30,HINDALCO,Metals & Mining,Largecap
 2026-12-18 10:30,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-18 10:30,KOTAKBANK,Bank,Largecap
 2026-12-18 10:30,MCX,Financials,Largecap
 2026-12-18 10:30,STARHEALTH,Financials,Largecap
 2026-12-18 10:45,ALKEM,Healthcare,Largecap
@@ -5241,21 +5240,25 @@ candle,symbol,sector,cap
 2026-12-18 10:45,FACT,Chemicals,Largecap
 2026-12-18 10:45,HINDALCO,Metals & Mining,Largecap
 2026-12-18 10:45,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-18 10:45,KOTAKBANK,Bank,Largecap
 2026-12-18 10:45,LUPIN,Healthcare,Largecap
 2026-12-18 10:45,MCX,Financials,Largecap
 2026-12-18 10:45,STARHEALTH,Financials,Largecap
 2026-12-18 11:00,ALKEM,Healthcare,Largecap
 2026-12-18 11:00,ATHERENERG,Auto,Largecap
-2026-12-18 11:00,BEML,Aerospace & Defence,Midcap
+2026-12-18 11:00,AUROPHARMA,Healthcare,Largecap
+2026-12-18 11:00,BIOCON,Healthcare,Largecap
 2026-12-18 11:00,BSE,Financials,Largecap
 2026-12-18 11:00,CIPLA,Healthcare,Largecap
+2026-12-18 11:00,ENRIN,Industrials,Largecap
 2026-12-18 11:00,FACT,Chemicals,Largecap
+2026-12-18 11:00,GRAPHITE,Industrials,Midcap
 2026-12-18 11:00,HEGAM,Power & Utilities,Midcap
 2026-12-18 11:00,HINDALCO,Metals & Mining,Largecap
 2026-12-18 11:00,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-18 11:00,KOTAKBANK,Bank,Largecap
 2026-12-18 11:00,LUPIN,Healthcare,Largecap
+2026-12-18 11:00,MANKIND,Healthcare,Largecap
 2026-12-18 11:00,MCX,Financials,Largecap
+2026-12-18 11:00,NATCOPHARM,Healthcare,Midcap
+2026-12-18 11:00,POWERGRID,Power & Utilities,Largecap
 2026-12-18 11:00,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 11:00,STARHEALTH,Financials,Largecap
