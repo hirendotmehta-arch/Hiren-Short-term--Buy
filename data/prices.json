@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 5.92,
-"close": 2171.4,
+"chg": 1.47,
+"close": 2207,
 "name": "Ather Energy Ltd",
-"time": "2026-12-17 15:31"
+"time": "2026-12-18 10:56"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.83,
-"close": 1932,
+"chg": 0.99,
+"close": 1935,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-18 10:51"
+"time": "2026-12-18 10:56"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.41,
-"close": 4246,
+"chg": 7.61,
+"close": 4253.7,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 10:51"
+"time": "2026-12-18 10:56"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -660,10 +660,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 3.28,
-"close": 810.3,
+"chg": 3.14,
+"close": 809.2,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-18 10:51"
+"time": "2026-12-18 10:56"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -780,10 +780,10 @@
 "time": "2026-12-15 12:51"
 },
 "GRAPHITE": {
-"chg": 7.35,
-"close": 861.05,
+"chg": 7.06,
+"close": 858.7,
 "name": "Graphite India Limited",
-"time": "2026-12-18 10:46"
+"time": "2026-12-18 10:56"
 },
 "GRASIM": {
 "chg": 2.73,
@@ -810,10 +810,10 @@
 "time": "2026-12-10 09:51"
 },
 "GVT&D": {
-"chg": 0.46,
-"close": 4286.7,
+"chg": 0.64,
+"close": 4294.4,
 "name": "GE Vernova T&D India Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:56"
 },
 "HAL": {
 "chg": 0.41,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.33,
-"close": 730.55,
+"chg": 3.25,
+"close": 730,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-18 10:51"
+"time": "2026-12-18 10:56"
 },
 "KFINTECH": {
 "chg": 3.61,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-09 10:26"
 },
 "MCX": {
-"chg": 1.69,
-"close": 4121.4,
+"chg": 2.94,
+"close": 4172.3,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2026-12-18 10:51"
+"time": "2026-12-18 10:56"
 },
 "MEDANTA": {
 "chg": 1.19,
@@ -1392,10 +1392,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.38,
-"close": 381.3,
+"chg": 1.15,
+"close": 383.45,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-17 13:41"
+"time": "2026-12-18 10:56"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 1.7,
-"close": 627.7,
+"chg": 1.72,
+"close": 627.8,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 10:51"
+"time": "2026-12-18 10:56"
 },
 "SUMICHEM": {
 "chg": 5.91,

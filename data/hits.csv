@@ -5155,6 +5155,7 @@ candle,symbol,sector,cap
 2026-12-18 09:15,NETWEB,I.T,Largecap
 2026-12-18 09:15,PARADEEP,Chemicals,Midcap
 2026-12-18 09:15,POLYMED,Healthcare,Midcap
+2026-12-18 09:15,POWERINDIA,Industrials,Largecap
 2026-12-18 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 09:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,URBANCO,I.T,Largecap
@@ -5224,4 +5225,13 @@ candle,symbol,sector,cap
 2026-12-18 10:30,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-18 10:30,MCX,Financials,Largecap
 2026-12-18 10:30,STARHEALTH,Financials,Largecap
-2026-12-18 10:30,URBANCO,I.T,Largecap
+2026-12-18 10:45,ATHERENERG,Auto,Largecap
+2026-12-18 10:45,AUROPHARMA,Healthcare,Largecap
+2026-12-18 10:45,BSE,Financials,Largecap
+2026-12-18 10:45,FACT,Chemicals,Largecap
+2026-12-18 10:45,GVT&D,Industrials,Largecap
+2026-12-18 10:45,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-18 10:45,MCX,Financials,Largecap
+2026-12-18 10:45,NYKAA,I.T,Largecap
+2026-12-18 10:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
+2026-12-18 10:45,STARHEALTH,Financials,Largecap
