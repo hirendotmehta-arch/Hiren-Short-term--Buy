@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 1.77,
-"close": 1421,
+"chg": 1.78,
+"close": 1421.1,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.26,
-"close": 5389.5,
+"chg": 3.29,
+"close": 5391,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "AMBER": {
 "chg": 4.16,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 13:31"
 },
 "BEML": {
-"chg": 5.09,
-"close": 2430.3,
+"chg": 5.15,
+"close": 2431.9,
 "name": "Beml Limited",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -349,9 +349,9 @@
 },
 "BSE": {
 "chg": 7.37,
-"close": 4244.2,
+"close": 4244.5,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 2.07,
-"close": 1552,
+"chg": 1.97,
+"close": 1550.4,
 "name": "Cipla Limited",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 5,
-"close": 2317.8,
+"chg": 4.69,
+"close": 2311,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 09:26"
 },
 "KOTAKBANK": {
-"chg": 0.82,
-"close": 523.15,
+"chg": 0.95,
+"close": 523.85,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-18 11:26"
+"time": "2026-12-18 12:21"
 },
 "KPITTECH": {
 "chg": 6.28,
@@ -1290,10 +1290,10 @@
 "time": "2026-12-16 14:21"
 },
 "MOTILALOFS": {
-"chg": 2.28,
-"close": 1316.1,
+"chg": 2.32,
+"close": 1316.5,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1689,7 +1689,7 @@
 "chg": 2.32,
 "close": 631.5,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 3.86,
-"close": 2155,
+"chg": 3.83,
+"close": 2154.4,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:21"
 },
 "SUNTV": {
 "chg": 2.39,
