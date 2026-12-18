@@ -5344,6 +5344,7 @@ candle,symbol,sector,cap
 2026-12-18 13:00,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 13:00,EMCURE,Healthcare,Largecap
 2026-12-18 13:00,FRACTAL,I.T,Midcap
+2026-12-18 13:00,HDFCBANK,Bank,Largecap
 2026-12-18 13:00,INDUSINDBK,Bank,Largecap
 2026-12-18 13:00,JUBLFOOD,Consumer Discretionary,Largecap
 2026-12-18 13:00,KFINTECH,Financials,Midcap
@@ -5370,7 +5371,9 @@ candle,symbol,sector,cap
 2026-12-18 13:30,AEGISLOG,Services,Largecap
 2026-12-18 13:30,BALKRISIND,Auto,Largecap
 2026-12-18 13:30,CGCL,Financials,Largecap
+2026-12-18 13:30,CIPLA,Healthcare,Largecap
 2026-12-18 13:30,CROMPTON,Consumer Discretionary,Midcap
+2026-12-18 13:30,HDFCBANK,Bank,Largecap
 2026-12-18 13:30,INDUSINDBK,Bank,Largecap
 2026-12-18 13:30,JUBLFOOD,Consumer Discretionary,Largecap
 2026-12-18 13:30,KFINTECH,Financials,Midcap
