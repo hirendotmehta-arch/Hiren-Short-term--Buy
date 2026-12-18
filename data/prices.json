@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.49,
-"close": 5401.5,
+"chg": 3.75,
+"close": 5415,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "AMBER": {
 "chg": 4.16,
@@ -306,10 +306,10 @@
 "time": "2026-12-17 13:36"
 },
 "BIOCON": {
-"chg": 1.29,
-"close": 435.55,
+"chg": 1.28,
+"close": 435.5,
 "name": "Biocon Limited",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "BLS": {
 "chg": 1.62,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 3.46,
-"close": 1573.1,
+"chg": 3.72,
+"close": 1577.1,
 "name": "Cipla Limited",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 1.71,
-"close": 213.59,
+"chg": 1.62,
+"close": 213.4,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "CUPID": {
 "chg": 5.69,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 5.21,
-"close": 2322.5,
+"chg": 5.46,
+"close": 2328,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 09:26"
 },
 "KOTAKBANK": {
-"chg": 1.11,
-"close": 524.65,
+"chg": 1.18,
+"close": 525,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "KPITTECH": {
 "chg": 6.28,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 2.15,
-"close": 1566.4,
+"chg": 2.35,
+"close": 1569.6,
 "name": "Global Health Ltd",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 13:01"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.64,
-"close": 633.5,
+"chg": 2.68,
+"close": 633.75,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "SUMICHEM": {
 "chg": 0.88,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 4.34,
-"close": 2165,
+"chg": 4.31,
+"close": 2164.5,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 13:01"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 0.99,
-"close": 1160.4,
+"chg": 0.89,
+"close": 1159.2,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 12:56"
+"time": "2026-12-18 13:01"
 },
 "TATAELXSI": {
 "chg": 7.7,
