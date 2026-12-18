@@ -234,10 +234,10 @@
 "time": "2026-12-15 09:36"
 },
 "BALKRISIND": {
-"chg": 1.88,
-"close": 2414,
+"chg": 1.75,
+"close": 2410.9,
 "name": "Balkrishna Industries Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "BALRAMCHIN": {
 "chg": 0.31,
@@ -426,10 +426,10 @@
 "time": "2026-12-18 09:51"
 },
 "CGCL": {
-"chg": 5.01,
-"close": 257.36,
+"chg": 5.22,
+"close": 257.89,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "CGPOWER": {
 "chg": 4.23,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 3.98,
-"close": 1581,
+"chg": 4.46,
+"close": 1588.3,
 "name": "Cipla Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 2.18,
-"close": 214.58,
+"chg": 2.45,
+"close": 215.15,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "CUPID": {
 "chg": 5.69,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 5.88,
-"close": 2337.3,
+"chg": 5.65,
+"close": 2332.3,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 13:11"
+"time": "2026-12-18 13:21"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -690,10 +690,10 @@
 "time": "2026-12-17 14:01"
 },
 "FRACTAL": {
-"chg": 2.39,
-"close": 861.05,
+"chg": 2.36,
+"close": 860.8,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "FSL": {
 "chg": 0.15,
@@ -948,10 +948,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 0.66,
-"close": 992.25,
+"chg": 0.95,
+"close": 995.05,
 "name": "Indusind Bank Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-09 11:41"
 },
 "JUBLFOOD": {
-"chg": 1.48,
-"close": 433.3,
+"chg": 1.42,
+"close": 433.05,
 "name": "Jubilant Foodworks Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -1080,16 +1080,16 @@
 "time": "2026-12-18 11:11"
 },
 "KFINTECH": {
-"chg": 1.12,
-"close": 1006.55,
+"chg": 0.98,
+"close": 1005.25,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "KIMS": {
-"chg": 1.76,
-"close": 765.5,
+"chg": 1.84,
+"close": 766.1,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "KIRLOSBROS": {
 "chg": 1.9,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 2.33,
-"close": 1569.3,
+"chg": 2.37,
+"close": 1569.9,
 "name": "Global Health Ltd",
-"time": "2026-12-18 13:11"
+"time": "2026-12-18 13:21"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.24,
-"close": 1318.2,
+"chg": 1.29,
+"close": 1318.8,
 "name": "Nestle India Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 4.33,
-"close": 2164.9,
+"chg": 4.32,
+"close": 2164.6,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 1.36,
-"close": 1164.6,
+"chg": 1.23,
+"close": 1163.1,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 13:16"
+"time": "2026-12-18 13:21"
 },
 "TATAELXSI": {
 "chg": 7.7,
