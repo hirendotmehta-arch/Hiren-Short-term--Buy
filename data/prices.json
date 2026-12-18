@@ -30,10 +30,10 @@
 "time": "2026-12-18 09:36"
 },
 "ACE": {
-"chg": 3.28,
-"close": 1386.7,
+"chg": 4.17,
+"close": 1398.6,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-18 10:01"
+"time": "2026-12-18 10:16"
 },
 "ACMESOLAR": {
 "chg": 0.96,
@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 2,
-"close": 1399.8,
+"chg": 0.99,
+"close": 1410.1,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-04 11:51"
+"time": "2026-12-18 10:16"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 1.06,
-"close": 5275,
+"chg": 0.78,
+"close": 5260,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "AMBER": {
 "chg": 4.16,
@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.62,
-"close": 1927.9,
+"chg": 0.69,
+"close": 1929.4,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -258,10 +258,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 10.39,
-"close": 1132,
+"chg": 10.2,
+"close": 1130,
 "name": "Black Box Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "BDL": {
 "chg": 3.93,
@@ -312,10 +312,10 @@
 "time": "2026-12-17 12:21"
 },
 "BLS": {
-"chg": 2.32,
-"close": 287,
+"chg": 2.27,
+"close": 286.87,
 "name": "Bls International Services Limited",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 5.52,
-"close": 4171.1,
+"chg": 5.72,
+"close": 4179.2,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -474,10 +474,10 @@
 "time": "2026-12-17 15:31"
 },
 "CMPDI": {
-"chg": 2.1,
-"close": 222.76,
+"chg": 2.13,
+"close": 222.82,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-18 10:06"
+"time": "2026-12-18 10:16"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -642,10 +642,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 0.21,
-"close": 3451.4,
+"chg": 0.57,
+"close": 3463.6,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -780,10 +780,10 @@
 "time": "2026-12-15 12:51"
 },
 "GRAPHITE": {
-"chg": 5.42,
-"close": 845.6,
+"chg": 4.97,
+"close": 841.95,
 "name": "Graphite India Limited",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "GRASIM": {
 "chg": 2.73,
@@ -798,10 +798,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 2.22,
-"close": 241.25,
+"chg": 2.43,
+"close": 241.76,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "GRSE": {
 "chg": 1.91,
@@ -810,10 +810,10 @@
 "time": "2026-12-10 09:51"
 },
 "GVT&D": {
-"chg": 0.55,
-"close": 4290.5,
+"chg": 0.69,
+"close": 4296.4,
 "name": "GE Vernova T&D India Ltd",
-"time": "2026-12-18 09:56"
+"time": "2026-12-18 10:16"
 },
 "HAL": {
 "chg": 0.41,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 0.36,
-"close": 2210,
+"chg": 0.4,
+"close": 2211,
 "name": "Lupin Limited",
-"time": "2026-12-18 09:21"
+"time": "2026-12-18 10:16"
 },
 "M&M": {
 "chg": 0.87,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.53,
-"close": 848,
+"chg": 1.64,
+"close": 848.95,
 "name": "Natco Pharma Limited",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1470,10 +1470,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 4.04,
-"close": 1803.6,
+"chg": 5.18,
+"close": 1823.3,
 "name": "Poly Medicure Limited",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-15 10:26"
 },
 "PTCIL": {
-"chg": 2.43,
-"close": 26095,
+"chg": 2.32,
+"close": 26065,
 "name": "PTC Industries Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "PVRINOX": {
 "chg": 1.26,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 0.75,
-"close": 621.85,
+"chg": 0.92,
+"close": 622.9,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 3.79,
-"close": 198.61,
+"chg": 4.36,
+"close": 199.7,
 "name": "Urban Company Ltd",
-"time": "2026-12-18 10:11"
+"time": "2026-12-18 10:16"
 },
 "UTIAMC": {
 "chg": 0.46,
