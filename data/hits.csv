@@ -5231,6 +5231,7 @@ candle,symbol,sector,cap
 2026-12-18 10:30,STARHEALTH,Financials,Largecap
 2026-12-18 10:30,SUNPHARMA,Healthcare,Largecap
 2026-12-18 10:45,ALKEM,Healthcare,Largecap
+2026-12-18 10:45,ATHERENERG,Auto,Largecap
 2026-12-18 10:45,AUROPHARMA,Healthcare,Largecap
 2026-12-18 10:45,BEML,Aerospace & Defence,Midcap
 2026-12-18 10:45,BSE,Financials,Largecap
@@ -5243,6 +5244,7 @@ candle,symbol,sector,cap
 2026-12-18 10:45,STARHEALTH,Financials,Largecap
 2026-12-18 10:45,SUNPHARMA,Healthcare,Largecap
 2026-12-18 11:00,ALKEM,Healthcare,Largecap
+2026-12-18 11:00,ATHERENERG,Auto,Largecap
 2026-12-18 11:00,AUROPHARMA,Healthcare,Largecap
 2026-12-18 11:00,BIOCON,Healthcare,Largecap
 2026-12-18 11:00,BSE,Financials,Largecap
@@ -5465,23 +5467,30 @@ candle,symbol,sector,cap
 2026-12-18 14:45,NYKAA,I.T,Largecap
 2026-12-18 14:45,TMCV,Auto,Largecap
 2026-12-18 14:45,TORNTPHARM,Healthcare,Largecap
+2026-12-18 15:00,ABREL,Realty,Midcap
 2026-12-18 15:00,AETHER,Chemicals,Largecap
 2026-12-18 15:00,ANTHEM,Healthcare,Largecap
 2026-12-18 15:00,APARINDS,Industrials,Largecap
 2026-12-18 15:00,BALKRISIND,Auto,Largecap
 2026-12-18 15:00,BANKBARODA,Bank,Largecap
+2026-12-18 15:00,CEMPRO,Realty,Largecap
 2026-12-18 15:00,CHOLAHLDNG,Financials,Largecap
 2026-12-18 15:00,CYIENT,I.T,Midcap
 2026-12-18 15:00,DOMS,Miscellaneous,Midcap
 2026-12-18 15:00,EXIDEIND,Auto,Largecap
+2026-12-18 15:00,HAL,Aerospace & Defence,Largecap
 2026-12-18 15:00,HDFCBANK,Bank,Largecap
 2026-12-18 15:00,INDUSINDBK,Bank,Largecap
+2026-12-18 15:00,LTTS,I.T,Largecap
 2026-12-18 15:00,MAXHEALTH,Healthcare,Largecap
 2026-12-18 15:00,MEESHO,Transportation,Largecap
 2026-12-18 15:00,NESTLEIND,FMCG,Largecap
 2026-12-18 15:00,NH,Healthcare,Largecap
 2026-12-18 15:00,NYKAA,I.T,Largecap
+2026-12-18 15:00,POONAWALLA,Financials,Smallcap
+2026-12-18 15:00,PWL,Services,Largecap
 2026-12-18 15:00,SUMICHEM,Chemicals,Midcap
+2026-12-18 15:00,TATACAP,Financials,Largecap
 2026-12-18 15:00,TMCV,Auto,Largecap
 2026-12-18 15:00,TORNTPHARM,Healthcare,Largecap
 2026-12-18 15:00,TRITURBINE,Industrials,Midcap
