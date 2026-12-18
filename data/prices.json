@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 5.03,
-"close": 1466.6,
+"chg": 5.05,
+"close": 1466.8,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -324,10 +324,10 @@
 "time": "2026-12-08 09:41"
 },
 "BOSCHLTD": {
-"chg": 1.14,
-"close": 58360,
+"chg": 1.54,
+"close": 58840,
 "name": "Bosch Limited",
-"time": "2026-12-15 12:11"
+"time": "2026-12-18 14:16"
 },
 "BPCL": {
 "chg": 3.4,
@@ -426,10 +426,10 @@
 "time": "2026-12-18 09:51"
 },
 "CGCL": {
-"chg": 6.29,
-"close": 260.5,
+"chg": 5.91,
+"close": 259.58,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "CGPOWER": {
 "chg": 4.23,
@@ -774,10 +774,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 3,
-"close": 875.25,
+"chg": 5.33,
+"close": 895,
 "name": "Granules India Limited",
-"time": "2026-12-18 12:11"
+"time": "2026-12-18 14:16"
 },
 "GRAPHITE": {
 "chg": 8.35,
@@ -816,10 +816,10 @@
 "time": "2026-12-18 10:56"
 },
 "HAL": {
-"chg": 0.41,
-"close": 5532,
+"chg": 1.86,
+"close": 5527,
 "name": "Hindustan Aeronautics Ltd",
-"time": "2026-12-16 09:41"
+"time": "2026-12-18 14:16"
 },
 "HCLTECH": {
 "chg": 2.55,
@@ -834,10 +834,10 @@
 "time": "2026-12-14 10:21"
 },
 "HDFCBANK": {
-"chg": 0.41,
-"close": 881.1,
+"chg": 0.42,
+"close": 881.15,
 "name": "Hdfc Bank Limited",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "HDFCLIFE": {
 "chg": 2.01,
@@ -948,10 +948,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 1.88,
-"close": 1004.25,
+"chg": 1.56,
+"close": 1001.1,
 "name": "Indusind Bank Limited",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-09 11:41"
 },
 "JUBLFOOD": {
-"chg": 1.8,
-"close": 434.7,
+"chg": 2.07,
+"close": 435.85,
 "name": "Jubilant Foodworks Limited",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 4.34,
-"close": 1600.1,
+"chg": 4.43,
+"close": 1601.5,
 "name": "Global Health Ltd",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.67,
-"close": 1323.7,
+"chg": 1.66,
+"close": 1323.6,
 "name": "Nestle India Limited",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-15 13:26"
 },
 "NH": {
-"chg": 1.53,
-"close": 2108.3,
+"chg": 1.56,
+"close": 2109,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "NHPC": {
 "chg": 0,
@@ -1392,10 +1392,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.33,
-"close": 384.15,
+"chg": 1.4,
+"close": 384.4,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1554,10 +1554,10 @@
 "time": "2026-12-10 09:46"
 },
 "RBLBANK": {
-"chg": 3.96,
-"close": 425.1,
+"chg": 0.7,
+"close": 418.2,
 "name": "Rbl Bank Limited",
-"time": "2026-12-07 09:51"
+"time": "2026-12-18 14:16"
 },
 "RECLTD": {
 "chg": 2.26,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 1.47,
-"close": 1165.9,
+"chg": 1.53,
+"close": 1166.6,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1956,10 +1956,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 5.7,
-"close": 18.74,
+"chg": 5.08,
+"close": 18.63,
 "name": "Yes Bank Limited",
-"time": "2026-12-18 14:11"
+"time": "2026-12-18 14:16"
 },
 "ZEEL": {
 "chg": 3.53,
