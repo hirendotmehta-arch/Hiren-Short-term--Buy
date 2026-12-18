@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 1.06,
-"close": 5275,
+"chg": 0.88,
+"close": 5265.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "AMBER": {
 "chg": 4.16,
@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 2.41,
-"close": 2227.5,
+"chg": 2.2,
+"close": 2222.8,
 "name": "Ather Energy Ltd",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 13:31"
 },
 "BEML": {
-"chg": 4.64,
-"close": 2420,
+"chg": 3.97,
+"close": 2404.6,
 "name": "Beml Limited",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.01,
-"close": 4230,
+"chg": 7.51,
+"close": 4250,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 0.81,
-"close": 1535.3,
+"chg": 1.32,
+"close": 1540.6,
 "name": "Cipla Limited",
-"time": "2026-12-16 11:26"
+"time": "2026-12-18 11:11"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -660,10 +660,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 3.19,
-"close": 809.6,
+"chg": 3.24,
+"close": 809.95,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -846,10 +846,10 @@
 "time": "2026-12-15 14:01"
 },
 "HEGAM": {
-"chg": 4.29,
-"close": 361.9,
+"chg": 4.77,
+"close": 363.55,
 "name": "HEG Advanced Materials Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 11:11"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -858,10 +858,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 1.94,
-"close": 931.9,
+"chg": 2,
+"close": 932.45,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "HINDPETRO": {
 "chg": 1.1,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.08,
-"close": 728.8,
+"chg": 3.13,
+"close": 729.15,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "KFINTECH": {
 "chg": 3.61,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 09:26"
 },
 "KOTAKBANK": {
-"chg": 0.79,
-"close": 523,
+"chg": 0.77,
+"close": 522.9,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "KPITTECH": {
 "chg": 6.28,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-09 10:26"
 },
 "MCX": {
-"chg": 1.95,
-"close": 4132.2,
+"chg": 1.88,
+"close": 4129.3,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "MEDANTA": {
 "chg": 1.19,
@@ -1518,10 +1518,10 @@
 "time": "2026-12-15 10:26"
 },
 "PTCIL": {
-"chg": 2.51,
-"close": 26115,
+"chg": 3.43,
+"close": 26350,
 "name": "PTC Industries Ltd",
-"time": "2026-12-18 10:41"
+"time": "2026-12-18 11:11"
 },
 "PVRINOX": {
 "chg": 1.26,
@@ -1689,7 +1689,7 @@
 "chg": 1.81,
 "close": 628.4,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 11:06"
+"time": "2026-12-18 11:11"
 },
 "SUMICHEM": {
 "chg": 5.91,
