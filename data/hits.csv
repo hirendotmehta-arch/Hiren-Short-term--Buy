@@ -5342,7 +5342,6 @@ candle,symbol,sector,cap
 2026-12-18 13:00,CIPLA,Healthcare,Largecap
 2026-12-18 13:00,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 13:00,EMCURE,Healthcare,Largecap
-2026-12-18 13:00,FRACTAL,I.T,Midcap
 2026-12-18 13:00,HDFCBANK,Bank,Largecap
 2026-12-18 13:00,INDUSINDBK,Bank,Largecap
 2026-12-18 13:00,JUBLFOOD,Consumer Discretionary,Largecap
@@ -5398,7 +5397,6 @@ candle,symbol,sector,cap
 2026-12-18 13:45,TATACONSUM,FMCG,Largecap
 2026-12-18 13:45,YESBANK,Bank,Largecap
 2026-12-18 14:00,AEGISLOG,Services,Largecap
-2026-12-18 14:00,BOSCHLTD,Auto,Largecap
 2026-12-18 14:00,CGCL,Financials,Largecap
 2026-12-18 14:00,GRANULES,Healthcare,Largecap
 2026-12-18 14:00,HAL,Aerospace & Defence,Largecap
@@ -5406,9 +5404,9 @@ candle,symbol,sector,cap
 2026-12-18 14:00,INDUSINDBK,Bank,Largecap
 2026-12-18 14:00,JUBLFOOD,Consumer Discretionary,Largecap
 2026-12-18 14:00,MEDANTA,Healthcare,Largecap
-2026-12-18 14:00,NESTLEIND,FMCG,Largecap
 2026-12-18 14:00,NH,Healthcare,Largecap
 2026-12-18 14:00,NYKAA,I.T,Largecap
 2026-12-18 14:00,RBLBANK,Bank,Largecap
+2026-12-18 14:00,SUMICHEM,Chemicals,Midcap
+2026-12-18 14:00,TATACAP,Financials,Largecap
 2026-12-18 14:00,TATACONSUM,FMCG,Largecap
-2026-12-18 14:00,YESBANK,Bank,Largecap
