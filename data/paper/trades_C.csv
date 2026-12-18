@@ -612,4 +612,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 611,BALKRISIND,Auto,Largecap,2026-12-18 14:06:05,2026-12-18 13:45,2026-12-18 14:11:05,2411.50,20,,,,OPEN,,
 612,HDFCBANK,Bank,Largecap,2026-12-18 14:06:05,2026-12-18 13:45,2026-12-18 14:11:05,881.00,56,,,,OPEN,,
 613,YESBANK,Bank,Largecap,2026-12-18 14:06:05,2026-12-18 13:45,2026-12-18 14:11:05,18.74,2668,,,,OPEN,,
-614,NH,Healthcare,Largecap,2026-12-18 14:21:05,2026-12-18 14:00,,,,,,,PENDING_BUY,,
+614,NH,Healthcare,Largecap,2026-12-18 14:21:05,2026-12-18 14:00,2026-12-18 14:26:05,2111.30,23,,,,OPEN,,
