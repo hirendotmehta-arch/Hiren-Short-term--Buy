@@ -5142,6 +5142,7 @@ candle,symbol,sector,cap
 2026-12-18 09:15,CMPDI,Miscellaneous,Midcap
 2026-12-18 09:15,DOMS,Miscellaneous,Midcap
 2026-12-18 09:15,EMCURE,Healthcare,Largecap
+2026-12-18 09:15,ENRIN,Industrials,Largecap
 2026-12-18 09:15,FRACTAL,I.T,Midcap
 2026-12-18 09:15,GABRIEL,Auto,Largecap
 2026-12-18 09:15,GRAPHITE,Industrials,Midcap
@@ -5201,6 +5202,7 @@ candle,symbol,sector,cap
 2026-12-18 10:00,AUROPHARMA,Healthcare,Largecap
 2026-12-18 10:00,BBOX,I.T,Midcap
 2026-12-18 10:00,BSE,Financials,Largecap
+2026-12-18 10:00,ENRIN,Industrials,Largecap
 2026-12-18 10:00,GRAPHITE,Industrials,Midcap
 2026-12-18 10:00,GROWW,Financials,Largecap
 2026-12-18 10:00,GVT&D,Industrials,Largecap
@@ -5248,6 +5250,7 @@ candle,symbol,sector,cap
 2026-12-18 11:00,BIOCON,Healthcare,Largecap
 2026-12-18 11:00,BSE,Financials,Largecap
 2026-12-18 11:00,CIPLA,Healthcare,Largecap
+2026-12-18 11:00,ENRIN,Industrials,Largecap
 2026-12-18 11:00,FACT,Chemicals,Largecap
 2026-12-18 11:00,GRANULES,Healthcare,Largecap
 2026-12-18 11:00,GRAPHITE,Industrials,Midcap
@@ -5298,3 +5301,14 @@ candle,symbol,sector,cap
 2026-12-18 11:45,STARHEALTH,Financials,Largecap
 2026-12-18 11:45,SUNPHARMA,Healthcare,Largecap
 2026-12-18 11:45,TATACONSUM,FMCG,Largecap
+2026-12-18 12:00,AEGISLOG,Services,Largecap
+2026-12-18 12:00,ALKEM,Healthcare,Largecap
+2026-12-18 12:00,BEML,Aerospace & Defence,Midcap
+2026-12-18 12:00,BSE,Financials,Largecap
+2026-12-18 12:00,CIPLA,Healthcare,Largecap
+2026-12-18 12:00,EMCURE,Healthcare,Largecap
+2026-12-18 12:00,GRANULES,Healthcare,Largecap
+2026-12-18 12:00,LUPIN,Healthcare,Largecap
+2026-12-18 12:00,STARHEALTH,Financials,Largecap
+2026-12-18 12:00,SUNPHARMA,Healthcare,Largecap
+2026-12-18 12:00,TATACONSUM,FMCG,Largecap
