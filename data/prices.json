@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 1.78,
-"close": 1421.1,
+"chg": 2.92,
+"close": 1437.1,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.29,
-"close": 5391,
+"chg": 3.6,
+"close": 5407.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "AMBER": {
 "chg": 4.16,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 13:31"
 },
 "BEML": {
-"chg": 5.15,
-"close": 2431.9,
+"chg": 5.13,
+"close": 2431.4,
 "name": "Beml Limited",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.37,
-"close": 4244.5,
+"chg": 7.46,
+"close": 4247.9,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 1.97,
-"close": 1550.4,
+"chg": 2.17,
+"close": 1553.5,
 "name": "Cipla Limited",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 1.1,
-"close": 212.32,
+"chg": 1.4,
+"close": 212.94,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 11:31"
+"time": "2026-12-18 12:26"
 },
 "CUPID": {
 "chg": 5.69,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 4.69,
-"close": 2311,
+"chg": 4.67,
+"close": 2310.6,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -1062,10 +1062,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 2.23,
-"close": 1209.9,
+"chg": 1.91,
+"close": 1186.2,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-09 11:56"
+"time": "2026-12-18 12:26"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 09:26"
 },
 "KOTAKBANK": {
-"chg": 0.95,
-"close": 523.85,
+"chg": 1,
+"close": 524.1,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "KPITTECH": {
 "chg": 6.28,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 1.46,
-"close": 2234.2,
+"chg": 1.55,
+"close": 2236.2,
 "name": "Lupin Limited",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:26"
 },
 "M&M": {
 "chg": 0.87,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.32,
-"close": 631.5,
+"chg": 2.36,
+"close": 631.75,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 3.83,
-"close": 2154.4,
+"chg": 4.49,
+"close": 2168.2,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 12:21"
+"time": "2026-12-18 12:26"
 },
 "SUNTV": {
 "chg": 2.39,
