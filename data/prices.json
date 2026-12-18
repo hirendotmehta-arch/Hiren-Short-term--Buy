@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.83,
-"close": 1932,
+"chg": 0.87,
+"close": 1932.8,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-18 10:26"
+"time": "2026-12-18 10:36"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -258,10 +258,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 10.2,
-"close": 1130,
+"chg": 10.11,
+"close": 1129.15,
 "name": "Black Box Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "BDL": {
 "chg": 3.93,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7,
-"close": 4229.9,
+"chg": 6.84,
+"close": 4223.5,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -780,10 +780,10 @@
 "time": "2026-12-15 12:51"
 },
 "GRAPHITE": {
-"chg": 7.54,
-"close": 862.55,
+"chg": 7.51,
+"close": 862.35,
 "name": "Graphite India Limited",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "GRASIM": {
 "chg": 2.73,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 0.61,
-"close": 711.3,
+"chg": 1.32,
+"close": 716.35,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "KFINTECH": {
 "chg": 3.61,
@@ -1188,10 +1188,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 0.39,
-"close": 2210.6,
+"chg": 0.54,
+"close": 2213.9,
 "name": "Lupin Limited",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "M&M": {
 "chg": 0.87,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 3.9,
-"close": 867.85,
+"chg": 3.95,
+"close": 868.25,
 "name": "Natco Pharma Limited",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 1.36,
-"close": 625.6,
+"chg": 1.64,
+"close": 627.3,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 5.47,
-"close": 201.82,
+"chg": 6.3,
+"close": 203.41,
 "name": "Urban Company Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 10:36"
 },
 "UTIAMC": {
 "chg": 0.46,
