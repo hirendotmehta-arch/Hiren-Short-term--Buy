@@ -5138,6 +5138,7 @@ candle,symbol,sector,cap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
 2026-12-18 09:15,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:15,BBOX,I.T,Midcap
+2026-12-18 09:15,BSE,Financials,Largecap
 2026-12-18 09:15,CEMPRO,Realty,Largecap
 2026-12-18 09:15,CMPDI,Miscellaneous,Midcap
 2026-12-18 09:15,COHANCE,Healthcare,Largecap
@@ -5147,6 +5148,7 @@ candle,symbol,sector,cap
 2026-12-18 09:15,GABRIEL,Auto,Largecap
 2026-12-18 09:15,GRAPHITE,Industrials,Midcap
 2026-12-18 09:15,GROWW,Financials,Largecap
+2026-12-18 09:15,GVT&D,Industrials,Largecap
 2026-12-18 09:15,HONASA,Services,Midcap
 2026-12-18 09:15,MEDANTA,Healthcare,Largecap
 2026-12-18 09:15,MEESHO,Transportation,Largecap
@@ -5160,12 +5162,14 @@ candle,symbol,sector,cap
 2026-12-18 09:15,RUBICON,Healthcare,Largecap
 2026-12-18 09:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,TATACAP,Financials,Largecap
+2026-12-18 09:15,TMCV,Auto,Largecap
 2026-12-18 09:15,YESBANK,Bank,Largecap
 2026-12-18 09:30,ACE,Industrials,Midcap
 2026-12-18 09:30,ACUTAAS,Healthcare,Largecap
 2026-12-18 09:30,AETHER,Chemicals,Largecap
 2026-12-18 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:30,BBOX,I.T,Midcap
+2026-12-18 09:30,BSE,Financials,Largecap
 2026-12-18 09:30,CEMPRO,Realty,Largecap
 2026-12-18 09:30,CESC,Power & Utilities,Midcap
 2026-12-18 09:30,CMPDI,Miscellaneous,Midcap
@@ -5185,3 +5189,26 @@ candle,symbol,sector,cap
 2026-12-18 09:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 09:30,RUBICON,Healthcare,Largecap
 2026-12-18 09:30,STARHEALTH,Financials,Largecap
+2026-12-18 09:30,TMCV,Auto,Largecap
+2026-12-18 09:45,ACE,Industrials,Midcap
+2026-12-18 09:45,ACUTAAS,Healthcare,Largecap
+2026-12-18 09:45,AETHER,Chemicals,Largecap
+2026-12-18 09:45,BBOX,I.T,Midcap
+2026-12-18 09:45,BSE,Financials,Largecap
+2026-12-18 09:45,CEMPRO,Realty,Largecap
+2026-12-18 09:45,CMPDI,Miscellaneous,Midcap
+2026-12-18 09:45,DOMS,Miscellaneous,Midcap
+2026-12-18 09:45,EMCURE,Healthcare,Largecap
+2026-12-18 09:45,GABRIEL,Auto,Largecap
+2026-12-18 09:45,GRAPHITE,Industrials,Midcap
+2026-12-18 09:45,GROWW,Financials,Largecap
+2026-12-18 09:45,GVT&D,Industrials,Largecap
+2026-12-18 09:45,MEDANTA,Healthcare,Largecap
+2026-12-18 09:45,MEESHO,Transportation,Largecap
+2026-12-18 09:45,NATCOPHARM,Healthcare,Midcap
+2026-12-18 09:45,NAVINFLUOR,Chemicals,Largecap
+2026-12-18 09:45,NETWEB,I.T,Largecap
+2026-12-18 09:45,PTCIL,"Castings, Forgings & Fasteners",Largecap
+2026-12-18 09:45,RUBICON,Healthcare,Largecap
+2026-12-18 09:45,STARHEALTH,Financials,Largecap
+2026-12-18 09:45,TMCV,Auto,Largecap
