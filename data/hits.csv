@@ -5136,6 +5136,7 @@ candle,symbol,sector,cap
 2026-12-18 09:15,ACE,Industrials,Midcap
 2026-12-18 09:15,ACUTAAS,Healthcare,Largecap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
+2026-12-18 09:15,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:15,BBOX,I.T,Midcap
 2026-12-18 09:15,CEMPRO,Realty,Largecap
 2026-12-18 09:15,CMPDI,Miscellaneous,Midcap
@@ -5143,11 +5144,11 @@ candle,symbol,sector,cap
 2026-12-18 09:15,DOMS,Miscellaneous,Midcap
 2026-12-18 09:15,EMCURE,Healthcare,Largecap
 2026-12-18 09:15,ENRIN,Industrials,Largecap
+2026-12-18 09:15,FACT,Chemicals,Largecap
 2026-12-18 09:15,FRACTAL,I.T,Midcap
 2026-12-18 09:15,GABRIEL,Auto,Largecap
 2026-12-18 09:15,GRAPHITE,Industrials,Midcap
 2026-12-18 09:15,GROWW,Financials,Largecap
-2026-12-18 09:15,GVT&D,Industrials,Largecap
 2026-12-18 09:15,HONASA,Services,Midcap
 2026-12-18 09:15,MEDANTA,Healthcare,Largecap
 2026-12-18 09:15,MEESHO,Transportation,Largecap
@@ -5160,10 +5161,10 @@ candle,symbol,sector,cap
 2026-12-18 09:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 09:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,TATACAP,Financials,Largecap
-2026-12-18 09:15,TMCV,Auto,Largecap
 2026-12-18 09:15,YESBANK,Bank,Largecap
-2026-12-18 09:30,ACE,Industrials,Midcap
 2026-12-18 09:30,ACUTAAS,Healthcare,Largecap
+2026-12-18 09:30,AETHER,Chemicals,Largecap
+2026-12-18 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-18 09:30,BBOX,I.T,Midcap
 2026-12-18 09:30,CEMPRO,Realty,Largecap
 2026-12-18 09:30,CMPDI,Miscellaneous,Midcap
@@ -5171,6 +5172,7 @@ candle,symbol,sector,cap
 2026-12-18 09:30,DOMS,Miscellaneous,Midcap
 2026-12-18 09:30,EMCURE,Healthcare,Largecap
 2026-12-18 09:30,ENRIN,Industrials,Largecap
+2026-12-18 09:30,FACT,Chemicals,Largecap
 2026-12-18 09:30,FRACTAL,I.T,Midcap
 2026-12-18 09:30,GABRIEL,Auto,Largecap
 2026-12-18 09:30,GRAPHITE,Industrials,Midcap
@@ -5181,9 +5183,5 @@ candle,symbol,sector,cap
 2026-12-18 09:30,NATCOPHARM,Healthcare,Midcap
 2026-12-18 09:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-18 09:30,NETWEB,I.T,Largecap
-2026-12-18 09:30,PARADEEP,Chemicals,Midcap
 2026-12-18 09:30,POLYMED,Healthcare,Midcap
 2026-12-18 09:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
-2026-12-18 09:30,SYRMA,Consumer Discretionary,Largecap
-2026-12-18 09:30,TATACAP,Financials,Largecap
-2026-12-18 09:30,TMCV,Auto,Largecap

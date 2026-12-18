@@ -42,10 +42,10 @@
 "time": "2026-12-15 09:51"
 },
 "ACUTAAS": {
-"chg": 2.5,
-"close": 4313.3,
+"chg": 2.29,
+"close": 4304.2,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "ADANIPORTS": {
 "chg": 0.12,
@@ -66,10 +66,10 @@
 "time": "2026-12-16 09:26"
 },
 "AETHER": {
-"chg": 0,
-"close": 1993.9,
+"chg": 1.37,
+"close": 2021.2,
 "name": "Aether Industries Ltd",
-"time": "2026-12-18 09:21"
+"time": "2026-12-18 09:46"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -204,10 +204,10 @@
 "time": "2026-12-15 09:41"
 },
 "AZAD": {
-"chg": 0.4,
-"close": 2732.1,
+"chg": 0.48,
+"close": 2734.2,
 "name": "Azad Engineering Ltd",
-"time": "2026-12-18 09:36"
+"time": "2026-12-18 09:46"
 },
 "BAJAJ-AUTO": {
 "chg": 2.19,
@@ -258,10 +258,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 7.82,
-"close": 1105.65,
+"chg": 8.15,
+"close": 1109,
 "name": "Black Box Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "BDL": {
 "chg": 3.93,
@@ -408,10 +408,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 4.78,
-"close": 1372.8,
+"chg": 4.79,
+"close": 1373,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -474,10 +474,10 @@
 "time": "2026-12-17 15:31"
 },
 "CMPDI": {
-"chg": 1.38,
-"close": 221.19,
+"chg": 1.31,
+"close": 221.04,
 "name": "Central Mine Planning & Design Institute Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "COFORGE": {
 "chg": 1.08,
@@ -486,10 +486,10 @@
 "time": "2026-12-08 12:01"
 },
 "COHANCE": {
-"chg": 1.11,
-"close": 571.65,
+"chg": 0.98,
+"close": 570.95,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "COROMANDEL": {
 "chg": 0.46,
@@ -582,10 +582,10 @@
 "time": "2026-12-14 09:46"
 },
 "DOMS": {
-"chg": 2.82,
-"close": 2446.9,
+"chg": 2.53,
+"close": 2439.9,
 "name": "Doms Industries Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "DRREDDY": {
 "chg": 0.4,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 2.7,
-"close": 2267,
+"chg": 2.33,
+"close": 2259,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -642,10 +642,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 0.28,
-"close": 3453.5,
+"chg": 0.2,
+"close": 3450.8,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -660,10 +660,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 3.8,
-"close": 814.35,
+"chg": 3.79,
+"close": 814.25,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-18 09:31"
+"time": "2026-12-18 09:46"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -690,10 +690,10 @@
 "time": "2026-12-17 14:01"
 },
 "FRACTAL": {
-"chg": 1.35,
-"close": 852.3,
+"chg": 1.29,
+"close": 851.8,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "FSL": {
 "chg": 0.15,
@@ -702,10 +702,10 @@
 "time": "2026-12-17 09:21"
 },
 "GABRIEL": {
-"chg": 1.85,
-"close": 1534.6,
+"chg": 1.92,
+"close": 1535.6,
 "name": "Gabriel India Limited",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "GAIL": {
 "chg": 1.78,
@@ -780,10 +780,10 @@
 "time": "2026-12-15 12:51"
 },
 "GRAPHITE": {
-"chg": 3.23,
-"close": 828,
+"chg": 4,
+"close": 834.15,
 "name": "Graphite India Limited",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "GRASIM": {
 "chg": 2.73,
@@ -798,10 +798,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 1.75,
-"close": 240.14,
+"chg": 1.81,
+"close": 240.29,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "GRSE": {
 "chg": 1.91,
@@ -876,10 +876,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 2.56,
-"close": 573.15,
+"chg": 2.76,
+"close": 574.3,
 "name": "Honasa Consumer Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "HSCL": {
 "chg": 12.71,
@@ -1242,16 +1242,16 @@
 "time": "2026-12-04 14:16"
 },
 "MEDANTA": {
-"chg": 1.63,
-"close": 1558.5,
+"chg": 1.39,
+"close": 1554.8,
 "name": "Global Health Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "MEESHO": {
-"chg": 1.67,
-"close": 268.15,
+"chg": 1.54,
+"close": 267.8,
 "name": "Meesho Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "MFSL": {
 "chg": 2.74,
@@ -1320,10 +1320,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.6,
-"close": 848.6,
+"chg": 1.28,
+"close": 845.9,
 "name": "Natco Pharma Limited",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 0.17,
-"close": 11979,
+"chg": 0.49,
+"close": 12018,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "NBCC": {
 "chg": 3.33,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-16 13:31"
 },
 "NETWEB": {
-"chg": 3.26,
-"close": 4538.6,
+"chg": 4.2,
+"close": 4580,
 "name": "Netweb Technologies India Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "NEULANDLAB": {
 "chg": 1.54,
@@ -1470,10 +1470,10 @@
 "time": "2026-12-14 11:51"
 },
 "POLYMED": {
-"chg": 3.32,
-"close": 1791.1,
+"chg": 4.21,
+"close": 1806.4,
 "name": "Poly Medicure Limited",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "POONAWALLA": {
 "chg": 2.4,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-15 10:26"
 },
 "PTCIL": {
-"chg": 2.81,
-"close": 26190,
+"chg": 2.98,
+"close": 26235,
 "name": "PTC Industries Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-18 09:46"
 },
 "PVRINOX": {
 "chg": 1.26,
