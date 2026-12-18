@@ -5352,6 +5352,7 @@ candle,symbol,sector,cap
 2026-12-18 13:00,STARHEALTH,Financials,Largecap
 2026-12-18 13:00,SUNPHARMA,Healthcare,Largecap
 2026-12-18 13:00,TATACONSUM,FMCG,Largecap
+2026-12-18 13:15,AEGISLOG,Services,Largecap
 2026-12-18 13:15,BALKRISIND,Auto,Largecap
 2026-12-18 13:15,CGCL,Financials,Largecap
 2026-12-18 13:15,CIPLA,Healthcare,Largecap
@@ -5364,4 +5365,5 @@ candle,symbol,sector,cap
 2026-12-18 13:15,NESTLEIND,FMCG,Largecap
 2026-12-18 13:15,STARHEALTH,Financials,Largecap
 2026-12-18 13:15,SUMICHEM,Chemicals,Midcap
+2026-12-18 13:15,SUNPHARMA,Healthcare,Largecap
 2026-12-18 13:15,TATACONSUM,FMCG,Largecap
