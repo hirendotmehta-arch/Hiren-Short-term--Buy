@@ -5342,10 +5342,9 @@ candle,symbol,sector,cap
 2026-12-18 13:00,CIPLA,Healthcare,Largecap
 2026-12-18 13:00,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 13:00,EMCURE,Healthcare,Largecap
-2026-12-18 13:00,FRACTAL,I.T,Midcap
+2026-12-18 13:00,HDFCBANK,Bank,Largecap
 2026-12-18 13:00,INDUSINDBK,Bank,Largecap
 2026-12-18 13:00,JUBLFOOD,Consumer Discretionary,Largecap
-2026-12-18 13:00,KFINTECH,Financials,Midcap
 2026-12-18 13:00,KIMS,Healthcare,Largecap
 2026-12-18 13:00,LUPIN,Healthcare,Largecap
 2026-12-18 13:00,MEDANTA,Healthcare,Largecap
@@ -5353,3 +5352,16 @@ candle,symbol,sector,cap
 2026-12-18 13:00,STARHEALTH,Financials,Largecap
 2026-12-18 13:00,SUNPHARMA,Healthcare,Largecap
 2026-12-18 13:00,TATACONSUM,FMCG,Largecap
+2026-12-18 13:15,BALKRISIND,Auto,Largecap
+2026-12-18 13:15,CGCL,Financials,Largecap
+2026-12-18 13:15,CIPLA,Healthcare,Largecap
+2026-12-18 13:15,CROMPTON,Consumer Discretionary,Midcap
+2026-12-18 13:15,EMCURE,Healthcare,Largecap
+2026-12-18 13:15,HDFCBANK,Bank,Largecap
+2026-12-18 13:15,JUBLFOOD,Consumer Discretionary,Largecap
+2026-12-18 13:15,KIMS,Healthcare,Largecap
+2026-12-18 13:15,MEDANTA,Healthcare,Largecap
+2026-12-18 13:15,NESTLEIND,FMCG,Largecap
+2026-12-18 13:15,STARHEALTH,Financials,Largecap
+2026-12-18 13:15,SUMICHEM,Chemicals,Midcap
+2026-12-18 13:15,TATACONSUM,FMCG,Largecap
