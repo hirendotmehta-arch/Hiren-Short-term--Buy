@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 5.21,
-"close": 1469,
+"chg": 5.01,
+"close": 1466.3,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -234,10 +234,10 @@
 "time": "2026-12-15 09:36"
 },
 "BALKRISIND": {
-"chg": 1.92,
-"close": 2414.8,
+"chg": 1.87,
+"close": 2413.6,
 "name": "Balkrishna Industries Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "BALRAMCHIN": {
 "chg": 0.31,
@@ -426,10 +426,10 @@
 "time": "2026-12-18 09:51"
 },
 "CGCL": {
-"chg": 5.78,
-"close": 259.25,
+"chg": 6,
+"close": 259.79,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "CGPOWER": {
 "chg": 4.23,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 4.41,
-"close": 1587.6,
+"chg": 4.31,
+"close": 1586,
 "name": "Cipla Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 3.05,
-"close": 216.4,
+"chg": 3.44,
+"close": 217.23,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "CUPID": {
 "chg": 5.69,
@@ -834,10 +834,10 @@
 "time": "2026-12-14 10:21"
 },
 "HDFCBANK": {
-"chg": 0.42,
-"close": 881.2,
+"chg": 0.38,
+"close": 880.8,
 "name": "Hdfc Bank Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "HDFCLIFE": {
 "chg": 2.01,
@@ -948,10 +948,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 1.62,
-"close": 1001.7,
+"chg": 1.67,
+"close": 1002.15,
 "name": "Indusind Bank Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-09 11:41"
 },
 "JUBLFOOD": {
-"chg": 1.19,
-"close": 432.1,
+"chg": 1.23,
+"close": 432.25,
 "name": "Jubilant Foodworks Limited",
-"time": "2026-12-18 13:56"
+"time": "2026-12-18 14:06"
 },
 "JUBLINGREA": {
 "chg": 0.54,
@@ -1248,10 +1248,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 4.08,
-"close": 1596,
+"chg": 4.06,
+"close": 1595.8,
 "name": "Global Health Ltd",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "MEESHO": {
 "chg": 1.69,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.66,
-"close": 1323.6,
+"chg": 1.54,
+"close": 1322.1,
 "name": "Nestle India Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-15 13:26"
 },
 "NH": {
-"chg": 1.56,
-"close": 2109,
+"chg": 1.54,
+"close": 2108.6,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "NHPC": {
 "chg": 0,
@@ -1392,10 +1392,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.15,
-"close": 383.45,
+"chg": 1.12,
+"close": 383.35,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 14:06"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1692,10 +1692,10 @@
 "time": "2026-12-18 13:26"
 },
 "SUMICHEM": {
-"chg": 1.39,
-"close": 367.2,
+"chg": 1.45,
+"close": 367.4,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 1.48,
-"close": 1166,
+"chg": 1.47,
+"close": 1165.9,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1956,10 +1956,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 4.85,
-"close": 18.59,
+"chg": 5.36,
+"close": 18.68,
 "name": "Yes Bank Limited",
-"time": "2026-12-18 14:01"
+"time": "2026-12-18 14:06"
 },
 "ZEEL": {
 "chg": 3.53,

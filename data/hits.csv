@@ -5352,7 +5352,6 @@ candle,symbol,sector,cap
 2026-12-18 13:00,MEDANTA,Healthcare,Largecap
 2026-12-18 13:00,NESTLEIND,FMCG,Largecap
 2026-12-18 13:00,NH,Healthcare,Largecap
-2026-12-18 13:00,STARHEALTH,Financials,Largecap
 2026-12-18 13:00,SUNPHARMA,Healthcare,Largecap
 2026-12-18 13:00,TATACONSUM,FMCG,Largecap
 2026-12-18 13:15,AEGISLOG,Services,Largecap
@@ -5390,6 +5389,7 @@ candle,symbol,sector,cap
 2026-12-18 13:45,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 13:45,HDFCBANK,Bank,Largecap
 2026-12-18 13:45,INDUSINDBK,Bank,Largecap
+2026-12-18 13:45,JUBLFOOD,Consumer Discretionary,Largecap
 2026-12-18 13:45,MEDANTA,Healthcare,Largecap
 2026-12-18 13:45,NESTLEIND,FMCG,Largecap
 2026-12-18 13:45,NH,Healthcare,Largecap
