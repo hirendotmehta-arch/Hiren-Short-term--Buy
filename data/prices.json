@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.13,
-"close": 5383,
+"chg": 2.99,
+"close": 5375.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 11:36"
+"time": "2026-12-18 11:46"
 },
 "AMBER": {
 "chg": 4.16,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 13:31"
 },
 "BEML": {
-"chg": 4.24,
-"close": 2410.7,
+"chg": 4.12,
+"close": 2408,
 "name": "Beml Limited",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -306,10 +306,10 @@
 "time": "2026-12-17 13:36"
 },
 "BIOCON": {
-"chg": 1.05,
-"close": 434.5,
+"chg": 1.17,
+"close": 435.05,
 "name": "Biocon Limited",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "BLS": {
 "chg": 1.62,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.64,
-"close": 4255,
+"chg": 7.62,
+"close": 4254.2,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -774,10 +774,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 2.98,
-"close": 875.05,
+"chg": 2.91,
+"close": 874.5,
 "name": "Granules India Limited",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "GRAPHITE": {
 "chg": 8.35,
@@ -798,10 +798,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 2.49,
-"close": 241.89,
+"chg": 3.29,
+"close": 243.79,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-18 10:31"
+"time": "2026-12-18 11:46"
 },
 "GRSE": {
 "chg": 1.91,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-09 10:26"
 },
 "MCX": {
-"chg": 2.2,
-"close": 4142.3,
+"chg": 2.1,
+"close": 4138,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "MEDANTA": {
 "chg": 1.19,
@@ -1326,10 +1326,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 6.91,
-"close": 892.95,
+"chg": 6.66,
+"close": 890.9,
 "name": "Natco Pharma Limited",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1578,10 +1578,10 @@
 "time": "2026-12-15 14:31"
 },
 "RUBICON": {
-"chg": 2.98,
-"close": 2222.3,
+"chg": 3.2,
+"close": 2227,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.13,
-"close": 630.35,
+"chg": 1.94,
+"close": 629.15,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 11:36"
+"time": "2026-12-18 11:46"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 3.6,
-"close": 2149.6,
+"chg": 3.68,
+"close": 2151.4,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 11:41"
+"time": "2026-12-18 11:46"
 },
 "SUNTV": {
 "chg": 2.39,
