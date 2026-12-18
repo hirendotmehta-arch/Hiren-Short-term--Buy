@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.6,
-"close": 5407.5,
+"chg": 3.61,
+"close": 5408,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "AMBER": {
 "chg": 4.16,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 2.71,
-"close": 1561.7,
+"chg": 3.1,
+"close": 1567.7,
 "name": "Cipla Limited",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -510,10 +510,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 1.77,
-"close": 213.72,
+"chg": 1.73,
+"close": 213.64,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "CUPID": {
 "chg": 5.69,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 1.81,
-"close": 2242,
+"chg": 1.84,
+"close": 2242.6,
 "name": "Lupin Limited",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "M&M": {
 "chg": 0.87,
@@ -1686,16 +1686,16 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.43,
-"close": 632.2,
+"chg": 2.46,
+"close": 632.4,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "SUMICHEM": {
-"chg": 1.02,
-"close": 365.85,
+"chg": 0.97,
+"close": 365.65,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 4.41,
-"close": 2166.6,
+"chg": 4.34,
+"close": 2165,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "SUNTV": {
 "chg": 2.39,
@@ -1830,10 +1830,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 0.6,
-"close": 484.05,
+"chg": 0.7,
+"close": 484.5,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-18 12:41"
+"time": "2026-12-18 12:46"
 },
 "TVSMOTOR": {
 "chg": 2.87,
