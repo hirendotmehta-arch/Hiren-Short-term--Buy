@@ -54,10 +54,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 5.46,
-"close": 1472.6,
+"chg": 5.37,
+"close": 1471.3,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "AEGISVOPAK": {
 "chg": 0.38,
@@ -132,10 +132,10 @@
 "time": "2026-12-09 10:31"
 },
 "APARINDS": {
-"chg": 0.62,
-"close": 15588,
+"chg": 0.8,
+"close": 15616,
 "name": "Apar Industries Limited",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "APOLLOHOSP": {
 "chg": 1.17,
@@ -249,7 +249,7 @@
 "chg": 2.7,
 "close": 299,
 "name": "Bank Of Baroda Ltd",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "BANKINDIA": {
 "chg": 4.13,
@@ -522,10 +522,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.22,
-"close": 1462.9,
+"chg": 1.2,
+"close": 1462.6,
 "name": "Cyient Limited",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "DABUR": {
 "chg": 1.75,
@@ -816,10 +816,10 @@
 "time": "2026-12-18 10:56"
 },
 "HAL": {
-"chg": 1.89,
-"close": 5528.5,
+"chg": 1.9,
+"close": 5529,
 "name": "Hindustan Aeronautics Ltd",
-"time": "2026-12-18 14:41"
+"time": "2026-12-18 15:06"
 },
 "HCLTECH": {
 "chg": 2.55,
@@ -834,10 +834,10 @@
 "time": "2026-12-14 10:21"
 },
 "HDFCBANK": {
-"chg": 0.49,
-"close": 881.8,
+"chg": 0.44,
+"close": 881.35,
 "name": "Hdfc Bank Limited",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "HDFCLIFE": {
 "chg": 2.01,
@@ -948,10 +948,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 1.59,
-"close": 1001.4,
+"chg": 1.71,
+"close": 1002.55,
 "name": "Indusind Bank Limited",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1356,10 +1356,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.85,
-"close": 1326.1,
+"chg": 1.8,
+"close": 1325.4,
 "name": "Nestle India Limited",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-15 13:26"
 },
 "NH": {
-"chg": 1.7,
-"close": 2111.8,
+"chg": 1.63,
+"close": 2110.4,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "NHPC": {
 "chg": 0,
@@ -1392,10 +1392,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.52,
-"close": 384.85,
+"chg": 1.5,
+"close": 384.8,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1812,16 +1812,16 @@
 "time": "2026-12-10 09:36"
 },
 "TMCV": {
-"chg": 0.76,
-"close": 422.85,
+"chg": 1.11,
+"close": 424.3,
 "name": "Tata Motors Commercial Vehicles Ltd",
-"time": "2026-12-18 09:56"
+"time": "2026-12-18 15:06"
 },
 "TORNTPHARM": {
-"chg": 1.55,
-"close": 5256.5,
+"chg": 1.58,
+"close": 5258.5,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-18 15:01"
+"time": "2026-12-18 15:06"
 },
 "TRIDENT": {
 "chg": 12.35,
