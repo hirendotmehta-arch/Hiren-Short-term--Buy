@@ -5414,7 +5414,6 @@ candle,symbol,sector,cap
 2026-12-18 14:00,TATACAP,Financials,Largecap
 2026-12-18 14:00,TATACONSUM,FMCG,Largecap
 2026-12-18 14:15,AEGISLOG,Services,Largecap
-2026-12-18 14:15,ANGELONE,Financials,Largecap
 2026-12-18 14:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-18 14:15,BALKRISIND,Auto,Largecap
 2026-12-18 14:15,BHEL,Industrials,Largecap
@@ -5432,3 +5431,4 @@ candle,symbol,sector,cap
 2026-12-18 14:15,SUMICHEM,Chemicals,Midcap
 2026-12-18 14:15,TATACAP,Financials,Largecap
 2026-12-18 14:15,TATACONSUM,FMCG,Largecap
+2026-12-18 14:15,TORNTPHARM,Healthcare,Largecap
