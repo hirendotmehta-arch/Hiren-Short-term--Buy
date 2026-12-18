@@ -5195,7 +5195,6 @@ candle,symbol,sector,cap
 2026-12-18 10:00,ALKEM,Healthcare,Largecap
 2026-12-18 10:00,AUROPHARMA,Healthcare,Largecap
 2026-12-18 10:00,BBOX,I.T,Midcap
-2026-12-18 10:00,BLS,I.T,Midcap
 2026-12-18 10:00,BSE,Financials,Largecap
 2026-12-18 10:00,GRAPHITE,Industrials,Midcap
 2026-12-18 10:00,GROWW,Financials,Largecap
@@ -5225,7 +5224,6 @@ candle,symbol,sector,cap
 2026-12-18 10:30,STARHEALTH,Financials,Largecap
 2026-12-18 10:30,SUNPHARMA,Healthcare,Largecap
 2026-12-18 10:45,ALKEM,Healthcare,Largecap
-2026-12-18 10:45,ATHERENERG,Auto,Largecap
 2026-12-18 10:45,AUROPHARMA,Healthcare,Largecap
 2026-12-18 10:45,BEML,Aerospace & Defence,Midcap
 2026-12-18 10:45,BSE,Financials,Largecap
@@ -5238,7 +5236,6 @@ candle,symbol,sector,cap
 2026-12-18 10:45,STARHEALTH,Financials,Largecap
 2026-12-18 10:45,SUNPHARMA,Healthcare,Largecap
 2026-12-18 11:00,ALKEM,Healthcare,Largecap
-2026-12-18 11:00,ATHERENERG,Auto,Largecap
 2026-12-18 11:00,AUROPHARMA,Healthcare,Largecap
 2026-12-18 11:00,BIOCON,Healthcare,Largecap
 2026-12-18 11:00,BSE,Financials,Largecap
@@ -5352,6 +5349,7 @@ candle,symbol,sector,cap
 2026-12-18 13:00,MEDANTA,Healthcare,Largecap
 2026-12-18 13:00,NESTLEIND,FMCG,Largecap
 2026-12-18 13:00,NH,Healthcare,Largecap
+2026-12-18 13:00,STARHEALTH,Financials,Largecap
 2026-12-18 13:00,SUNPHARMA,Healthcare,Largecap
 2026-12-18 13:00,TATACONSUM,FMCG,Largecap
 2026-12-18 13:15,AEGISLOG,Services,Largecap
@@ -5396,3 +5394,16 @@ candle,symbol,sector,cap
 2026-12-18 13:45,SUMICHEM,Chemicals,Midcap
 2026-12-18 13:45,TATACONSUM,FMCG,Largecap
 2026-12-18 13:45,YESBANK,Bank,Largecap
+2026-12-18 14:00,AEGISLOG,Services,Largecap
+2026-12-18 14:00,CGCL,Financials,Largecap
+2026-12-18 14:00,CIPLA,Healthcare,Largecap
+2026-12-18 14:00,HDFCBANK,Bank,Largecap
+2026-12-18 14:00,INDUSINDBK,Bank,Largecap
+2026-12-18 14:00,JUBLFOOD,Consumer Discretionary,Largecap
+2026-12-18 14:00,MEDANTA,Healthcare,Largecap
+2026-12-18 14:00,NESTLEIND,FMCG,Largecap
+2026-12-18 14:00,NH,Healthcare,Largecap
+2026-12-18 14:00,NYKAA,I.T,Largecap
+2026-12-18 14:00,SUMICHEM,Chemicals,Midcap
+2026-12-18 14:00,TATACONSUM,FMCG,Largecap
+2026-12-18 14:00,YESBANK,Bank,Largecap
