@@ -5201,7 +5201,6 @@ candle,symbol,sector,cap
 2026-12-18 10:00,ALKEM,Healthcare,Largecap
 2026-12-18 10:00,AUROPHARMA,Healthcare,Largecap
 2026-12-18 10:00,BBOX,I.T,Midcap
-2026-12-18 10:00,BLS,I.T,Midcap
 2026-12-18 10:00,BSE,Financials,Largecap
 2026-12-18 10:00,ENRIN,Industrials,Largecap
 2026-12-18 10:00,GRAPHITE,Industrials,Midcap
@@ -5230,9 +5229,9 @@ candle,symbol,sector,cap
 2026-12-18 10:30,GRANULES,Healthcare,Largecap
 2026-12-18 10:30,HINDALCO,Metals & Mining,Largecap
 2026-12-18 10:30,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-18 10:30,KOTAKBANK,Bank,Largecap
 2026-12-18 10:30,MCX,Financials,Largecap
 2026-12-18 10:30,STARHEALTH,Financials,Largecap
+2026-12-18 10:30,SUNPHARMA,Healthcare,Largecap
 2026-12-18 10:45,ALKEM,Healthcare,Largecap
 2026-12-18 10:45,ATHERENERG,Auto,Largecap
 2026-12-18 10:45,AUROPHARMA,Healthcare,Largecap
@@ -5243,47 +5242,46 @@ candle,symbol,sector,cap
 2026-12-18 10:45,GRANULES,Healthcare,Largecap
 2026-12-18 10:45,HINDALCO,Metals & Mining,Largecap
 2026-12-18 10:45,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-18 10:45,KOTAKBANK,Bank,Largecap
 2026-12-18 10:45,LUPIN,Healthcare,Largecap
 2026-12-18 10:45,MCX,Financials,Largecap
 2026-12-18 10:45,STARHEALTH,Financials,Largecap
+2026-12-18 10:45,SUNPHARMA,Healthcare,Largecap
 2026-12-18 11:00,ALKEM,Healthcare,Largecap
 2026-12-18 11:00,ATHERENERG,Auto,Largecap
 2026-12-18 11:00,AUROPHARMA,Healthcare,Largecap
 2026-12-18 11:00,BIOCON,Healthcare,Largecap
 2026-12-18 11:00,BSE,Financials,Largecap
 2026-12-18 11:00,CIPLA,Healthcare,Largecap
+2026-12-18 11:00,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 11:00,ENRIN,Industrials,Largecap
 2026-12-18 11:00,FACT,Chemicals,Largecap
 2026-12-18 11:00,GRANULES,Healthcare,Largecap
 2026-12-18 11:00,GRAPHITE,Industrials,Midcap
 2026-12-18 11:00,HEGAM,Power & Utilities,Midcap
 2026-12-18 11:00,HINDALCO,Metals & Mining,Largecap
-2026-12-18 11:00,KOTAKBANK,Bank,Largecap
 2026-12-18 11:00,LUPIN,Healthcare,Largecap
 2026-12-18 11:00,MANKIND,Healthcare,Largecap
 2026-12-18 11:00,MCX,Financials,Largecap
 2026-12-18 11:00,POWERGRID,Power & Utilities,Largecap
 2026-12-18 11:00,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 11:00,STARHEALTH,Financials,Largecap
+2026-12-18 11:00,SUNPHARMA,Healthcare,Largecap
 2026-12-18 11:15,AEGISLOG,Services,Largecap
 2026-12-18 11:15,ALKEM,Healthcare,Largecap
-2026-12-18 11:15,ATHERENERG,Auto,Largecap
 2026-12-18 11:15,AUROPHARMA,Healthcare,Largecap
+2026-12-18 11:15,BEML,Aerospace & Defence,Midcap
 2026-12-18 11:15,BIOCON,Healthcare,Largecap
 2026-12-18 11:15,BSE,Financials,Largecap
 2026-12-18 11:15,CIPLA,Healthcare,Largecap
+2026-12-18 11:15,CROMPTON,Consumer Discretionary,Midcap
 2026-12-18 11:15,EMCURE,Healthcare,Largecap
 2026-12-18 11:15,FACT,Chemicals,Largecap
 2026-12-18 11:15,GRANULES,Healthcare,Largecap
-2026-12-18 11:15,GRAPHITE,Industrials,Midcap
-2026-12-18 11:15,HEGAM,Power & Utilities,Midcap
 2026-12-18 11:15,HINDALCO,Metals & Mining,Largecap
-2026-12-18 11:15,KOTAKBANK,Bank,Largecap
 2026-12-18 11:15,LUPIN,Healthcare,Largecap
 2026-12-18 11:15,MANKIND,Healthcare,Largecap
 2026-12-18 11:15,MCX,Financials,Largecap
 2026-12-18 11:15,NATCOPHARM,Healthcare,Midcap
 2026-12-18 11:15,POWERGRID,Power & Utilities,Largecap
-2026-12-18 11:15,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-18 11:15,STARHEALTH,Financials,Largecap
+2026-12-18 11:15,SUNPHARMA,Healthcare,Largecap
