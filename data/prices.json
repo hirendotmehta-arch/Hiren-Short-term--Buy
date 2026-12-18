@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.37,
-"close": 5395.5,
+"chg": 3.3,
+"close": 5391.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "AMBER": {
 "chg": 4.16,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 13:31"
 },
 "BEML": {
-"chg": 4.5,
-"close": 2416.7,
+"chg": 4.99,
+"close": 2428,
 "name": "Beml Limited",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.77,
-"close": 4260,
+"chg": 7.68,
+"close": 4256.4,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 4.42,
-"close": 2305.1,
+"chg": 4.27,
+"close": 2301.7,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -774,10 +774,10 @@
 "time": "2026-12-11 13:51"
 },
 "GRANULES": {
-"chg": 2.87,
-"close": 874.1,
+"chg": 3,
+"close": 875.2,
 "name": "Granules India Limited",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "GRAPHITE": {
 "chg": 8.35,
@@ -858,10 +858,10 @@
 "time": "2026-12-08 11:51"
 },
 "HINDALCO": {
-"chg": 2.03,
-"close": 932.75,
+"chg": 1.95,
+"close": 932,
 "name": "Hindalco Industries Limited",
-"time": "2026-12-18 11:31"
+"time": "2026-12-18 12:01"
 },
 "HINDPETRO": {
 "chg": 1.1,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 1.49,
-"close": 2235,
+"chg": 1.4,
+"close": 2232.9,
 "name": "Lupin Limited",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "M&M": {
 "chg": 0.87,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.1,
-"close": 630.15,
+"chg": 2.34,
+"close": 631.65,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 11:56"
+"time": "2026-12-18 12:01"
 },
 "SUMICHEM": {
 "chg": 5.91,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-10 23:06"
 },
 "SUNPHARMA": {
-"chg": 3.82,
-"close": 2154.3,
+"chg": 3.87,
+"close": 2155.4,
 "name": "Sun Pharmaceuticals Industries Limited",
-"time": "2026-12-18 11:51"
+"time": "2026-12-18 12:01"
 },
 "SUNTV": {
 "chg": 2.39,
