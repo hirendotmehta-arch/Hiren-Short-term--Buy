@@ -174,10 +174,10 @@
 "time": "2026-12-16 12:06"
 },
 "ATHERENERG": {
-"chg": 1.47,
-"close": 2207,
+"chg": 1.79,
+"close": 2214,
 "name": "Ather Energy Ltd",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "AUBANK": {
 "chg": 1.13,
@@ -186,10 +186,10 @@
 "time": "2026-12-15 09:46"
 },
 "AUROPHARMA": {
-"chg": 0.99,
-"close": 1935,
+"chg": 0.98,
+"close": 1934.8,
 "name": "Aurobindo Pharma Limited",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "AVANTIFEED": {
 "chg": 13.32,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 13:31"
 },
 "BEML": {
-"chg": 4.69,
-"close": 2549.6,
+"chg": 3.83,
+"close": 2401.2,
 "name": "Beml Limited",
-"time": "2026-12-08 11:06"
+"time": "2026-12-18 11:01"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -348,10 +348,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.61,
-"close": 4253.7,
+"chg": 7.1,
+"close": 4233.5,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -660,10 +660,10 @@
 "time": "2026-12-14 10:36"
 },
 "FACT": {
-"chg": 3.14,
-"close": 809.2,
+"chg": 3.24,
+"close": 809.95,
 "name": "Fertilizers And Chemicals Travancore Limited",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "FIRSTCRY": {
 "chg": 6.53,
@@ -1074,10 +1074,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.25,
-"close": 730,
+"chg": 2.96,
+"close": 727.9,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "KFINTECH": {
 "chg": 3.61,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 09:26"
 },
 "KOTAKBANK": {
-"chg": 3.04,
-"close": 533.1,
+"chg": 0.82,
+"close": 523.15,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-04 11:46"
+"time": "2026-12-18 11:01"
 },
 "KPITTECH": {
 "chg": 6.28,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-08 14:06"
 },
 "LUPIN": {
-"chg": 0.54,
-"close": 2213.9,
+"chg": 0.6,
+"close": 2215.3,
 "name": "Lupin Limited",
-"time": "2026-12-18 10:36"
+"time": "2026-12-18 11:01"
 },
 "M&M": {
 "chg": 0.87,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-09 10:26"
 },
 "MCX": {
-"chg": 2.94,
-"close": 4172.3,
+"chg": 1.85,
+"close": 4128,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "MEDANTA": {
 "chg": 1.19,
@@ -1689,7 +1689,7 @@
 "chg": 1.72,
 "close": 627.8,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 10:56"
+"time": "2026-12-18 11:01"
 },
 "SUMICHEM": {
 "chg": 5.91,
