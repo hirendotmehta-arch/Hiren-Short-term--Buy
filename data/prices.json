@@ -96,10 +96,10 @@
 "time": "2026-12-15 10:36"
 },
 "ALKEM": {
-"chg": 3.54,
-"close": 5404.5,
+"chg": 3.49,
+"close": 5401.5,
 "name": "Alkem Laboratories Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "AMBER": {
 "chg": 4.16,
@@ -306,10 +306,10 @@
 "time": "2026-12-17 13:36"
 },
 "BIOCON": {
-"chg": 1.28,
-"close": 435.5,
+"chg": 1.29,
+"close": 435.55,
 "name": "Biocon Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "BLS": {
 "chg": 1.62,
@@ -462,10 +462,10 @@
 "time": "2026-12-18 10:06"
 },
 "CIPLA": {
-"chg": 3.51,
-"close": 1573.8,
+"chg": 3.46,
+"close": 1573.1,
 "name": "Cipla Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "CLEANMAX": {
 "chg": 2.09,
@@ -511,9 +511,9 @@
 },
 "CROMPTON": {
 "chg": 1.71,
-"close": 213.6,
+"close": 213.59,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "CUPID": {
 "chg": 5.69,
@@ -624,10 +624,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 4.72,
-"close": 2311.8,
+"chg": 5.21,
+"close": 2322.5,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -690,10 +690,10 @@
 "time": "2026-12-17 14:01"
 },
 "FRACTAL": {
-"chg": 1.29,
-"close": 851.8,
+"chg": 2.59,
+"close": 862.75,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-18 09:46"
+"time": "2026-12-18 12:56"
 },
 "FSL": {
 "chg": 0.15,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 09:26"
 },
 "KOTAKBANK": {
-"chg": 0.97,
-"close": 523.95,
+"chg": 1.11,
+"close": 524.65,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "KPITTECH": {
 "chg": 6.28,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.54,
-"close": 632.85,
+"chg": 2.64,
+"close": 633.5,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "SUMICHEM": {
 "chg": 0.88,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-14 15:21"
 },
 "TATACONSUM": {
-"chg": 1.04,
-"close": 1160.9,
+"chg": 0.99,
+"close": 1160.4,
 "name": "TATA Consumer Products Ltd",
-"time": "2026-12-18 12:16"
+"time": "2026-12-18 12:56"
 },
 "TATAELXSI": {
 "chg": 7.7,
@@ -1830,10 +1830,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 0.79,
-"close": 484.95,
+"chg": 0.68,
+"close": 484.4,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-18 12:51"
+"time": "2026-12-18 12:56"
 },
 "TVSMOTOR": {
 "chg": 2.87,
