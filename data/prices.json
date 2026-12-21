@@ -30,10 +30,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.85,
-"close": 1287,
+"chg": 1.58,
+"close": 1283.6,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-21 12:46"
+"time": "2026-12-21 12:56"
 },
 "ACE": {
 "chg": 4.57,
@@ -120,10 +120,10 @@
 "time": "2026-12-18 11:51"
 },
 "ANGELONE": {
-"chg": 0.38,
-"close": 404.25,
+"chg": 0.32,
+"close": 404,
 "name": "Angel One Ltd",
-"time": "2026-12-21 12:51"
+"time": "2026-12-21 12:56"
 },
 "ANTHEM": {
 "chg": 0.47,
@@ -516,10 +516,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 3.93,
-"close": 225.85,
+"chg": 4.1,
+"close": 226.22,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-21 12:36"
+"time": "2026-12-21 12:56"
 },
 "CUPID": {
 "chg": 5.69,
