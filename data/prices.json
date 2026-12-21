@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 0.68,
-"close": 1272.2,
+"chg": 0.15,
+"close": 1265.5,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-21 09:31"
+"time": "2026-12-21 09:41"
 },
 "ACE": {
 "chg": 4.57,
@@ -60,16 +60,16 @@
 "time": "2026-12-18 15:06"
 },
 "AEGISVOPAK": {
-"chg": 1.46,
-"close": 316.9,
+"chg": 3.35,
+"close": 322.8,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "AETHER": {
-"chg": 0.61,
-"close": 2027.9,
+"chg": 0.43,
+"close": 2024.3,
 "name": "Aether Industries Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -204,10 +204,10 @@
 "time": "2026-12-15 09:41"
 },
 "AZAD": {
-"chg": 5.33,
-"close": 2864.9,
+"chg": 6.4,
+"close": 2894,
 "name": "Azad Engineering Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "BAJAJ-AUTO": {
 "chg": 2.19,
@@ -276,10 +276,10 @@
 "time": "2026-12-16 11:51"
 },
 "BELRISE": {
-"chg": 4.45,
-"close": 253,
+"chg": 5.68,
+"close": 255.99,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "BEML": {
 "chg": 5.07,
@@ -408,10 +408,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 0.68,
-"close": 1402.3,
+"chg": 1.04,
+"close": 1407.3,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-21 09:31"
+"time": "2026-12-21 09:41"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -468,10 +468,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 0.65,
-"close": 1294.2,
+"chg": 0.64,
+"close": 1294,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -576,10 +576,10 @@
 "time": "2026-12-15 15:46"
 },
 "DMART": {
-"chg": 1.32,
-"close": 3581.7,
+"chg": 0.23,
+"close": 3561.3,
 "name": "Avenue Supermarts Ltd",
-"time": "2026-12-14 09:46"
+"time": "2026-12-21 09:41"
 },
 "DOMS": {
 "chg": 0.02,
@@ -642,10 +642,10 @@
 "time": "2026-12-09 15:16"
 },
 "ENRIN": {
-"chg": 1.67,
-"close": 3486.4,
+"chg": 1.4,
+"close": 3477,
 "name": "Siemens Energy India Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "ETERNAL": {
 "chg": 6.55,
@@ -816,10 +816,10 @@
 "time": "2026-12-21 09:36"
 },
 "HAL": {
-"chg": 6.8,
-"close": 5939.5,
+"chg": 6.39,
+"close": 5917,
 "name": "Hindustan Aeronautics Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "HCLTECH": {
 "chg": 2.55,
@@ -894,10 +894,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 0.44,
-"close": 2926.4,
+"chg": 0.45,
+"close": 2910,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-15 09:36"
+"time": "2026-12-21 09:41"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -1518,10 +1518,10 @@
 "time": "2026-12-14 10:36"
 },
 "PRIVISCL": {
-"chg": 1.24,
-"close": 4032.8,
+"chg": 1.16,
+"close": 4029.7,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "PTCIL": {
 "chg": 3.14,
@@ -1794,10 +1794,10 @@
 "time": "2026-12-09 13:56"
 },
 "TECHNOE": {
-"chg": 1.34,
-"close": 963.55,
+"chg": 1.6,
+"close": 966,
 "name": "Techno Electric & Engineering Company Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "TENNIND": {
 "chg": 4.44,
@@ -1842,10 +1842,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 0.7,
-"close": 488.8,
+"chg": 0.93,
+"close": 489.9,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:41"
 },
 "TVSMOTOR": {
 "chg": 2.87,
