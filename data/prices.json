@@ -30,10 +30,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 2.03,
-"close": 1289.3,
+"chg": 1.85,
+"close": 1287,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-21 12:36"
+"time": "2026-12-21 12:41"
 },
 "ACE": {
 "chg": 4.57,
@@ -120,10 +120,10 @@
 "time": "2026-12-18 11:51"
 },
 "ANGELONE": {
-"chg": 0.27,
-"close": 403.8,
+"chg": 0.56,
+"close": 404.95,
 "name": "Angel One Ltd",
-"time": "2026-12-21 12:21"
+"time": "2026-12-21 12:41"
 },
 "ANTHEM": {
 "chg": 0.47,
@@ -642,10 +642,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 3.89,
-"close": 315.2,
+"chg": 3.97,
+"close": 315.45,
 "name": "Engineers India Limited",
-"time": "2026-12-21 12:36"
+"time": "2026-12-21 12:41"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -1524,10 +1524,10 @@
 "time": "2026-12-14 10:36"
 },
 "PRIVISCL": {
-"chg": 3.56,
-"close": 4125,
+"chg": 3.86,
+"close": 4137,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-21 12:36"
+"time": "2026-12-21 12:41"
 },
 "PTCIL": {
 "chg": 3.14,
