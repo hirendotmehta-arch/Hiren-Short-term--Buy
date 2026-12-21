@@ -72,10 +72,10 @@
 "time": "2026-12-21 10:01"
 },
 "AETHER": {
-"chg": 3.54,
-"close": 2087,
+"chg": 3.16,
+"close": 2079.3,
 "name": "Aether Industries Ltd",
-"time": "2026-12-21 12:01"
+"time": "2026-12-21 12:06"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -414,10 +414,10 @@
 "time": "2026-12-14 10:56"
 },
 "CEMPRO": {
-"chg": 0.78,
-"close": 1403.7,
+"chg": 1.95,
+"close": 1420,
 "name": "Cemindia Projects Ltd",
-"time": "2026-12-21 09:51"
+"time": "2026-12-21 12:06"
 },
 "CENTRALBK": {
 "chg": 6.56,
@@ -516,10 +516,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 4.02,
-"close": 226.05,
+"chg": 3.68,
+"close": 225.31,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-21 11:56"
+"time": "2026-12-21 12:06"
 },
 "CUPID": {
 "chg": 5.69,
@@ -642,10 +642,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 3.92,
-"close": 315.3,
+"chg": 3.99,
+"close": 315.5,
 "name": "Engineers India Limited",
-"time": "2026-12-21 12:01"
+"time": "2026-12-21 12:06"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -972,10 +972,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 3.16,
-"close": 2760,
+"chg": 3.45,
+"close": 2767.7,
 "name": "Inox India Ltd",
-"time": "2026-12-21 12:01"
+"time": "2026-12-21 12:06"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1524,10 +1524,10 @@
 "time": "2026-12-14 10:36"
 },
 "PRIVISCL": {
-"chg": 1.88,
-"close": 4058.1,
+"chg": 1.93,
+"close": 4060.1,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-21 12:01"
+"time": "2026-12-21 12:06"
 },
 "PTCIL": {
 "chg": 3.14,
