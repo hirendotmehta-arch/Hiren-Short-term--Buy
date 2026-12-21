@@ -377,6 +377,12 @@
 "name": "Canara Bank Ltd",
 "time": "2026-12-10 12:21"
 },
+"CANFINHOME": {
+"chg": 4.89,
+"close": 776.6,
+"name": "Can Fin Homes Limited",
+"time": "2026-12-21 15:11"
+},
 "CANHLIFE": {
 "chg": 5.85,
 "close": 133.27,
@@ -1266,10 +1272,10 @@
 "time": "2026-12-18 14:56"
 },
 "MEESHO": {
-"chg": 0,
-"close": 269.65,
+"chg": 0.45,
+"close": 270.85,
 "name": "Meesho Ltd",
-"time": "2026-12-21 09:21"
+"time": "2026-12-21 15:11"
 },
 "MFSL": {
 "chg": 2.74,
@@ -1822,6 +1828,12 @@
 "close": 3117.7,
 "name": "Timken India Limited",
 "time": "2026-12-16 13:16"
+},
+"TITAGARH": {
+"chg": 3.99,
+"close": 731,
+"name": "Titagarh Rail Systems Ltd",
+"time": "2026-12-21 15:11"
 },
 "TITAN": {
 "chg": 2.17,
