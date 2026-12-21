@@ -5519,12 +5519,12 @@ candle,symbol,sector,cap
 2026-12-21 09:15,ENRIN,Industrials,Largecap
 2026-12-21 09:15,GVT&D,Industrials,Largecap
 2026-12-21 09:15,HAL,Aerospace & Defence,Largecap
-2026-12-21 09:15,ITI,Aerospace & Defence,Largecap
 2026-12-21 09:15,POLYMED,Healthcare,Midcap
 2026-12-21 09:15,PRIVISCL,Chemicals,Midcap
 2026-12-21 09:15,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-21 09:15,TECHNOE,Realty,Midcap
 2026-12-21 09:15,TRITURBINE,Industrials,Midcap
+2026-12-21 09:15,ZENTEC,Aerospace & Defence,Midcap
 2026-12-21 09:30,AEGISVOPAK,Transportation,Largecap
 2026-12-21 09:30,AFFLE,I.T,Largecap
 2026-12-21 09:30,AZAD,Aerospace & Defence,Midcap
@@ -5539,6 +5539,7 @@ candle,symbol,sector,cap
 2026-12-21 09:30,PRIVISCL,Chemicals,Midcap
 2026-12-21 09:30,TECHNOE,Realty,Midcap
 2026-12-21 09:30,TRITURBINE,Industrials,Midcap
+2026-12-21 09:30,ZENTEC,Aerospace & Defence,Midcap
 2026-12-21 09:45,AFFLE,I.T,Largecap
 2026-12-21 09:45,AUROPHARMA,Healthcare,Largecap
 2026-12-21 09:45,AZAD,Aerospace & Defence,Midcap
@@ -5553,16 +5554,18 @@ candle,symbol,sector,cap
 2026-12-21 09:45,PRIVISCL,Chemicals,Midcap
 2026-12-21 09:45,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-21 09:45,TECHNOE,Realty,Midcap
+2026-12-21 09:45,ZENTEC,Aerospace & Defence,Midcap
+2026-12-21 10:00,ANURAS,Chemicals,Midcap
 2026-12-21 10:00,AUROPHARMA,Healthcare,Largecap
 2026-12-21 10:00,AZAD,Aerospace & Defence,Midcap
 2026-12-21 10:00,BELRISE,Auto,Largecap
 2026-12-21 10:00,CLEANMAX,Power & Utilities,Midcap
+2026-12-21 10:00,DATAPATTNS,Aerospace & Defence,Largecap
 2026-12-21 10:00,ENGINERSIN,Realty,Midcap
 2026-12-21 10:00,HDFCAMC,Financials,Largecap
 2026-12-21 10:00,ICICIAMC,Financials,Largecap
 2026-12-21 10:00,INOXINDIA,Industrials,Largecap
-2026-12-21 10:00,ITI,Aerospace & Defence,Largecap
 2026-12-21 10:00,POLYMED,Healthcare,Midcap
-2026-12-21 10:00,PRIVISCL,Chemicals,Midcap
 2026-12-21 10:00,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-21 10:00,TECHNOE,Realty,Midcap
+2026-12-21 10:00,ZENTEC,Aerospace & Defence,Midcap
