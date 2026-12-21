@@ -6,10 +6,10 @@
 "time": "2026-12-09 09:51"
 },
 "AARTIIND": {
-"chg": 0.74,
-"close": 457.7,
+"chg": 1.36,
+"close": 460.55,
 "name": "Aarti Industries Limited",
-"time": "2026-12-21 11:41"
+"time": "2026-12-21 15:16"
 },
 "ABB": {
 "chg": 3.3,
@@ -378,10 +378,10 @@
 "time": "2026-12-10 12:21"
 },
 "CANFINHOME": {
-"chg": 4.89,
-"close": 776.6,
+"chg": 4.91,
+"close": 776.75,
 "name": "Can Fin Homes Limited",
-"time": "2026-12-21 15:11"
+"time": "2026-12-21 15:16"
 },
 "CANHLIFE": {
 "chg": 5.85,
@@ -648,10 +648,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 3.94,
-"close": 315.35,
+"chg": 7.23,
+"close": 325.35,
 "name": "Engineers India Limited",
-"time": "2026-12-21 12:46"
+"time": "2026-12-21 15:16"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -708,10 +708,10 @@
 "time": "2026-12-18 13:21"
 },
 "FSL": {
-"chg": 0.54,
-"close": 297.55,
+"chg": 1.23,
+"close": 299.6,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-21 11:21"
+"time": "2026-12-21 15:16"
 },
 "GABRIEL": {
 "chg": 2.08,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 15:31"
 },
 "KIMS": {
-"chg": 1.93,
-"close": 766.75,
+"chg": 0.39,
+"close": 765.95,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-18 13:36"
+"time": "2026-12-21 15:16"
 },
 "KIRLOSBROS": {
 "chg": 1.9,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-18 14:56"
 },
 "MEESHO": {
-"chg": 0.45,
-"close": 270.85,
+"chg": 0.83,
+"close": 271.9,
 "name": "Meesho Ltd",
-"time": "2026-12-21 15:11"
+"time": "2026-12-21 15:16"
 },
 "MFSL": {
 "chg": 2.74,
@@ -1824,16 +1824,16 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 2.68,
-"close": 3117.7,
+"chg": 1.3,
+"close": 3100,
 "name": "Timken India Limited",
-"time": "2026-12-16 13:16"
+"time": "2026-12-21 15:16"
 },
 "TITAGARH": {
-"chg": 3.99,
-"close": 731,
+"chg": 3.98,
+"close": 730.9,
 "name": "Titagarh Rail Systems Ltd",
-"time": "2026-12-21 15:11"
+"time": "2026-12-21 15:16"
 },
 "TITAN": {
 "chg": 2.17,
