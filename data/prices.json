@@ -5,6 +5,12 @@
 "name": "360 ONE WAM Ltd",
 "time": "2026-12-09 09:51"
 },
+"AARTIIND": {
+"chg": 0.79,
+"close": 457.95,
+"name": "Aarti Industries Limited",
+"time": "2026-12-21 11:31"
+},
 "ABB": {
 "chg": 3.3,
 "close": 7693.5,
@@ -468,10 +474,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 1.94,
-"close": 1310.8,
+"chg": 2.01,
+"close": 1311.6,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-21 11:26"
+"time": "2026-12-21 11:31"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -510,10 +516,10 @@
 "time": "2026-12-11 10:06"
 },
 "CROMPTON": {
-"chg": 3.88,
-"close": 225.75,
+"chg": 4.02,
+"close": 226.05,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-21 11:26"
+"time": "2026-12-21 11:31"
 },
 "CUPID": {
 "chg": 5.69,
@@ -636,10 +642,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 3.59,
-"close": 314.3,
+"chg": 4,
+"close": 315.55,
 "name": "Engineers India Limited",
-"time": "2026-12-21 11:26"
+"time": "2026-12-21 11:31"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -966,10 +972,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 3.01,
-"close": 2755.8,
+"chg": 3.16,
+"close": 2759.9,
 "name": "Inox India Ltd",
-"time": "2026-12-21 11:26"
+"time": "2026-12-21 11:31"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1482,10 +1488,10 @@
 "time": "2026-12-21 10:46"
 },
 "POLYMED": {
-"chg": 5.54,
-"close": 1935.8,
+"chg": 5.78,
+"close": 1940.3,
 "name": "Poly Medicure Limited",
-"time": "2026-12-21 11:26"
+"time": "2026-12-21 11:31"
 },
 "POONAWALLA": {
 "chg": 1.13,
@@ -1518,10 +1524,10 @@
 "time": "2026-12-14 10:36"
 },
 "PRIVISCL": {
-"chg": 1.6,
-"close": 4046.9,
+"chg": 1.62,
+"close": 4048,
 "name": "Privi Speciality Chemicals Ltd",
-"time": "2026-12-21 11:26"
+"time": "2026-12-21 11:31"
 },
 "PTCIL": {
 "chg": 3.14,
@@ -1612,6 +1618,12 @@
 "close": 5439.8,
 "name": "Sansera Engineering Ltd",
 "time": "2026-12-09 12:16"
+},
+"SARDAEN": {
+"chg": 0.76,
+"close": 464.7,
+"name": "Sarda Energy & Minerals Limited",
+"time": "2026-12-21 11:31"
 },
 "SBILIFE": {
 "chg": 1.68,
