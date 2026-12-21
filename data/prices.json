@@ -60,10 +60,10 @@
 "time": "2026-12-18 15:06"
 },
 "AEGISVOPAK": {
-"chg": 3.35,
-"close": 322.8,
+"chg": 2.1,
+"close": 318.9,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "AETHER": {
 "chg": 0.43,
@@ -204,10 +204,10 @@
 "time": "2026-12-15 09:41"
 },
 "AZAD": {
-"chg": 6.4,
-"close": 2894,
+"chg": 7.28,
+"close": 2918,
 "name": "Azad Engineering Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "BAJAJ-AUTO": {
 "chg": 2.19,
@@ -276,10 +276,10 @@
 "time": "2026-12-16 11:51"
 },
 "BELRISE": {
-"chg": 5.68,
-"close": 255.99,
+"chg": 4.44,
+"close": 252.99,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "BEML": {
 "chg": 5.07,
@@ -468,10 +468,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 0.64,
-"close": 1294,
+"chg": 0.65,
+"close": 1294.1,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -576,10 +576,10 @@
 "time": "2026-12-15 15:46"
 },
 "DMART": {
-"chg": 0.23,
-"close": 3561.3,
+"chg": 0.42,
+"close": 3568,
 "name": "Avenue Supermarts Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "DOMS": {
 "chg": 0.02,
@@ -696,10 +696,10 @@
 "time": "2026-12-18 13:21"
 },
 "FSL": {
-"chg": 0.15,
-"close": 300,
+"chg": 0.69,
+"close": 298,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-17 09:21"
+"time": "2026-12-21 09:46"
 },
 "GABRIEL": {
 "chg": 2.08,
@@ -816,10 +816,10 @@
 "time": "2026-12-21 09:36"
 },
 "HAL": {
-"chg": 6.39,
-"close": 5917,
+"chg": 5.96,
+"close": 5893,
 "name": "Hindustan Aeronautics Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "HCLTECH": {
 "chg": 2.55,
@@ -894,10 +894,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 0.45,
-"close": 2910,
+"chg": 0.56,
+"close": 2913.3,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -966,10 +966,10 @@
 "time": "2026-12-08 11:56"
 },
 "INOXINDIA": {
-"chg": 1,
-"close": 2713.3,
+"chg": 2.03,
+"close": 2729.7,
 "name": "Inox India Ltd",
-"time": "2026-12-18 13:31"
+"time": "2026-12-21 09:46"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1479,7 +1479,7 @@
 "chg": 1.16,
 "close": 1250.3,
 "name": "PB Fintech Ltd",
-"time": "2026-12-21 09:36"
+"time": "2026-12-21 09:46"
 },
 "POLYMED": {
 "chg": 1.56,
@@ -1794,10 +1794,10 @@
 "time": "2026-12-09 13:56"
 },
 "TECHNOE": {
-"chg": 1.6,
-"close": 966,
+"chg": 2.33,
+"close": 973,
 "name": "Techno Electric & Engineering Company Ltd",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "TENNIND": {
 "chg": 4.44,
@@ -1842,10 +1842,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 0.93,
-"close": 489.9,
+"chg": 1.05,
+"close": 490.5,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-21 09:41"
+"time": "2026-12-21 09:46"
 },
 "TVSMOTOR": {
 "chg": 2.87,
