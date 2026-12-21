@@ -5585,6 +5585,7 @@ candle,symbol,sector,cap
 2026-12-21 10:15,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-21 10:15,TECHNOE,Realty,Midcap
 2026-12-21 10:15,ZENTEC,Aerospace & Defence,Midcap
+2026-12-21 10:30,ABREL,Realty,Midcap
 2026-12-21 10:30,AETHER,Chemicals,Largecap
 2026-12-21 10:30,ANURAS,Chemicals,Midcap
 2026-12-21 10:30,CLEANMAX,Power & Utilities,Midcap
@@ -5619,11 +5620,9 @@ candle,symbol,sector,cap
 2026-12-21 11:00,MAZDOCK,Aerospace & Defence,Largecap
 2026-12-21 11:00,POLYMED,Healthcare,Midcap
 2026-12-21 11:00,PRIVISCL,Chemicals,Midcap
-2026-12-21 11:15,AARTIIND,Chemicals,Midcap
 2026-12-21 11:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-21 11:15,CROMPTON,Consumer Discretionary,Midcap
 2026-12-21 11:15,ENGINERSIN,Realty,Midcap
 2026-12-21 11:15,INOXINDIA,Industrials,Largecap
 2026-12-21 11:15,POLYMED,Healthcare,Midcap
 2026-12-21 11:15,PRIVISCL,Chemicals,Midcap
-2026-12-21 11:15,SARDAEN,Metals & Mining,Midcap
