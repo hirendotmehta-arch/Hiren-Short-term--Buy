@@ -24,10 +24,10 @@
 "time": "2026-12-04 09:36"
 },
 "ABREL": {
-"chg": 1.35,
-"close": 1280.6,
+"chg": 0.99,
+"close": 1276.1,
 "name": "Aditya Birla Real Estate Ltd",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "ACE": {
 "chg": 4.57,
@@ -66,10 +66,10 @@
 "time": "2026-12-21 10:01"
 },
 "AETHER": {
-"chg": 1.76,
-"close": 2051,
+"chg": 2.12,
+"close": 2058.3,
 "name": "Aether Industries Ltd",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -78,10 +78,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 7.18,
-"close": 1548.7,
+"chg": 7.52,
+"close": 1553.6,
 "name": "Affle India Ltd",
-"time": "2026-12-21 10:46"
+"time": "2026-12-21 11:01"
 },
 "AIIL": {
 "chg": 1.97,
@@ -126,10 +126,10 @@
 "time": "2026-12-21 09:21"
 },
 "ANURAS": {
-"chg": 0.82,
-"close": 1443.7,
+"chg": 0.83,
+"close": 1443.8,
 "name": "Anupam Rasayan India Ltd",
-"time": "2026-12-21 10:51"
+"time": "2026-12-21 11:01"
 },
 "APARINDS": {
 "chg": 4.01,
@@ -276,10 +276,10 @@
 "time": "2026-12-16 11:51"
 },
 "BELRISE": {
-"chg": 13.07,
-"close": 273.89,
+"chg": 12.91,
+"close": 273.51,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "BEML": {
 "chg": 5.07,
@@ -468,10 +468,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 2.02,
-"close": 1311.8,
+"chg": 1.59,
+"close": 1306.3,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-21 10:51"
+"time": "2026-12-21 11:01"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -636,10 +636,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 3.36,
-"close": 313.6,
+"chg": 3.91,
+"close": 315.25,
 "name": "Engineers India Limited",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -828,10 +828,10 @@
 "time": "2026-12-09 13:41"
 },
 "HDFCAMC": {
-"chg": 1.74,
-"close": 2747.1,
+"chg": 1.78,
+"close": 2748,
 "name": "HDFC Asset Management Company Ltd",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "HDFCBANK": {
 "chg": 0.54,
@@ -967,9 +967,9 @@
 },
 "INOXINDIA": {
 "chg": 3.06,
-"close": 2757.2,
+"close": 2757.3,
 "name": "Inox India Ltd",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "INTELLECT": {
 "chg": 12.77,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-21 09:16"
 },
 "MAZDOCK": {
-"chg": 4.31,
-"close": 1929.8,
+"chg": 4.05,
+"close": 1924.9,
 "name": "Mazagon Dock Shipbuilders Ltd",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "MCX": {
 "chg": 2.05,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-21 10:46"
 },
 "POLYMED": {
-"chg": 5.55,
-"close": 1936,
+"chg": 5.52,
+"close": 1935.4,
 "name": "Poly Medicure Limited",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "POONAWALLA": {
 "chg": 1.13,
@@ -1842,10 +1842,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 2.29,
-"close": 496.5,
+"chg": 2.25,
+"close": 496.3,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-21 10:56"
+"time": "2026-12-21 11:01"
 },
 "TVSMOTOR": {
 "chg": 2.87,
