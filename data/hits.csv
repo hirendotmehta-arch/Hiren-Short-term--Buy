@@ -5122,7 +5122,6 @@ candle,symbol,sector,cap
 2026-12-17 15:00,GVT&D,Industrials,Largecap
 2026-12-17 15:00,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:00,LUPIN,Healthcare,Largecap
-2026-12-17 15:00,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,ABREL,Realty,Midcap
 2026-12-17 15:15,AETHER,Chemicals,Largecap
 2026-12-17 15:15,BLS,I.T,Midcap
@@ -5131,7 +5130,6 @@ candle,symbol,sector,cap
 2026-12-17 15:15,GVT&D,Industrials,Largecap
 2026-12-17 15:15,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:15,LUPIN,Healthcare,Largecap
-2026-12-17 15:15,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,ACE,Industrials,Midcap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
@@ -5510,7 +5508,6 @@ candle,symbol,sector,cap
 2026-12-18 15:15,SOBHA,Realty,Midcap
 2026-12-18 15:15,TORNTPHARM,Healthcare,Largecap
 2026-12-18 15:15,URBANCO,I.T,Largecap
-2026-12-21 09:15,AEGISVOPAK,Transportation,Largecap
 2026-12-21 09:15,AETHER,Chemicals,Largecap
 2026-12-21 09:15,AFFLE,I.T,Largecap
 2026-12-21 09:15,AZAD,Aerospace & Defence,Midcap
@@ -5526,7 +5523,6 @@ candle,symbol,sector,cap
 2026-12-21 09:15,TECHNOE,Realty,Midcap
 2026-12-21 09:15,TRITURBINE,Industrials,Midcap
 2026-12-21 09:15,ZENTEC,Aerospace & Defence,Midcap
-2026-12-21 09:30,AEGISVOPAK,Transportation,Largecap
 2026-12-21 09:30,AFFLE,I.T,Largecap
 2026-12-21 09:30,AZAD,Aerospace & Defence,Midcap
 2026-12-21 09:30,BELRISE,Auto,Largecap
@@ -5666,3 +5662,10 @@ candle,symbol,sector,cap
 2026-12-21 15:00,ENGINERSIN,Realty,Midcap
 2026-12-21 15:00,MEESHO,Transportation,Largecap
 2026-12-21 15:00,TIMKEN,Industrials,Largecap
+2026-12-21 15:15,AARTIIND,Chemicals,Midcap
+2026-12-21 15:15,AEGISLOG,Services,Largecap
+2026-12-21 15:15,CANFINHOME,Financials,Midcap
+2026-12-21 15:15,ENGINERSIN,Realty,Midcap
+2026-12-21 15:15,FSL,I.T,Largecap
+2026-12-21 15:15,MEESHO,Transportation,Largecap
+2026-12-21 15:15,TIMKEN,Industrials,Largecap
