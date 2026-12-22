@@ -288,10 +288,10 @@
 "time": "2026-12-21 11:21"
 },
 "BEML": {
-"chg": 5.07,
-"close": 2430,
+"chg": 1.84,
+"close": 2437.2,
 "name": "Beml Limited",
-"time": "2026-12-18 12:31"
+"time": "2026-12-22 09:26"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -690,10 +690,10 @@
 "time": "2026-12-18 12:06"
 },
 "FORCEMOT": {
-"chg": 2.08,
-"close": 26280,
+"chg": 0.96,
+"close": 26220,
 "name": "Force Motors Ltd",
-"time": "2026-12-16 10:11"
+"time": "2026-12-22 09:26"
 },
 "FORTIS": {
 "chg": 1.66,
@@ -906,10 +906,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 1.21,
-"close": 2932.2,
+"chg": 0.14,
+"close": 2944.3,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-21 10:46"
+"time": "2026-12-22 09:26"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 0.69,
-"close": 2845.9,
+"chg": 4.06,
+"close": 2799.9,
 "name": "Laurus Labs Limited",
-"time": "2026-12-16 10:31"
+"time": "2026-12-22 09:26"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1176,10 +1176,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 1.63,
-"close": 1250,
+"chg": 0.67,
+"close": 1258.4,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-22 09:16"
+"time": "2026-12-22 09:26"
 },
 "LT": {
 "chg": 2.1,
