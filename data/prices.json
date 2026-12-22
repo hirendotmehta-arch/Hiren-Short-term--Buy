@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 0.71,
+"chg": 0,
 "close": 1479,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-22 09:16"
+"time": "2026-12-22 09:21"
 },
 "AEGISVOPAK": {
 "chg": 2.67,
@@ -648,10 +648,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 7.33,
-"close": 325.65,
+"chg": 1.34,
+"close": 330,
 "name": "Engineers India Limited",
-"time": "2026-12-22 09:16"
+"time": "2026-12-22 09:21"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-18 14:56"
 },
 "MEESHO": {
-"chg": 0.35,
-"close": 270.6,
+"chg": 0.15,
+"close": 271,
 "name": "Meesho Ltd",
-"time": "2026-12-22 09:16"
+"time": "2026-12-22 09:21"
 },
 "MFSL": {
 "chg": 2.74,
