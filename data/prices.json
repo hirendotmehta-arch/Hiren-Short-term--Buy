@@ -264,10 +264,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 1.9,
-"close": 1122.5,
+"chg": 1.32,
+"close": 1137.4,
 "name": "Black Box Ltd",
-"time": "2026-12-21 11:06"
+"time": "2026-12-22 10:41"
 },
 "BDL": {
 "chg": 3.93,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.6,
-"close": 1488.3,
+"chg": 1.47,
+"close": 1486.3,
 "name": "Cyient Limited",
-"time": "2026-12-22 10:36"
+"time": "2026-12-22 10:41"
 },
 "DABUR": {
 "chg": 1.75,
@@ -906,10 +906,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 0.69,
-"close": 2960.3,
+"chg": 0.74,
+"close": 2962,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-22 10:36"
+"time": "2026-12-22 10:41"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.6,
-"close": 2814.5,
+"chg": 4.13,
+"close": 2801.8,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 10:36"
+"time": "2026-12-22 10:41"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1207,9 +1207,9 @@
 },
 "LTTS": {
 "chg": 0.89,
-"close": 4548.8,
+"close": 4548.7,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-22 10:36"
+"time": "2026-12-22 10:41"
 },
 "LUPIN": {
 "chg": 1.88,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 5.23,
-"close": 55.97,
+"chg": 4.98,
+"close": 55.84,
 "name": "Sjvn Limited",
-"time": "2026-12-22 10:36"
+"time": "2026-12-22 10:41"
 },
 "SOBHA": {
 "chg": 0.87,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.62,
-"close": 4771.5,
+"chg": 0.63,
+"close": 4772,
 "name": "Titan Company Limited",
-"time": "2026-12-22 09:51"
+"time": "2026-12-22 10:41"
 },
 "TMCV": {
 "chg": 1.81,
