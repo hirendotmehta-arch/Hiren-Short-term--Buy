@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.99,
-"close": 1494,
+"chg": 1.93,
+"close": 1493.1,
 "name": "Cyient Limited",
-"time": "2026-12-22 11:56"
+"time": "2026-12-22 12:01"
 },
 "DABUR": {
 "chg": 1.75,
@@ -708,10 +708,10 @@
 "time": "2026-12-18 13:21"
 },
 "FSL": {
-"chg": 0.95,
-"close": 301.85,
+"chg": 0.87,
+"close": 301.6,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-22 11:56"
+"time": "2026-12-22 12:01"
 },
 "GABRIEL": {
 "chg": 2.08,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.78,
-"close": 2819.3,
+"chg": 4.87,
+"close": 2821.5,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 11:56"
+"time": "2026-12-22 12:01"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -2010,10 +2010,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 1.84,
-"close": 1952,
+"chg": 1.96,
+"close": 1954.3,
 "name": "Zen Technologies Limited",
-"time": "2026-12-22 11:51"
+"time": "2026-12-22 12:01"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
