@@ -66,10 +66,10 @@
 "time": "2026-12-22 09:21"
 },
 "AEGISVOPAK": {
-"chg": 1.62,
-"close": 317.7,
+"chg": 1.39,
+"close": 317,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-22 09:36"
+"time": "2026-12-22 09:46"
 },
 "AETHER": {
 "chg": 4.39,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.18,
-"close": 2803.2,
+"chg": 3.95,
+"close": 2796.8,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 09:41"
+"time": "2026-12-22 09:46"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 2.17,
-"close": 4869,
+"chg": 0.95,
+"close": 4787.2,
 "name": "Titan Company Limited",
-"time": "2026-12-10 09:36"
+"time": "2026-12-22 09:46"
 },
 "TMCV": {
 "chg": 1.81,

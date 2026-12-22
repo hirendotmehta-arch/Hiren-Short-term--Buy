@@ -5122,7 +5122,6 @@ candle,symbol,sector,cap
 2026-12-17 15:00,GVT&D,Industrials,Largecap
 2026-12-17 15:00,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:00,LUPIN,Healthcare,Largecap
-2026-12-17 15:00,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,ABREL,Realty,Midcap
 2026-12-17 15:15,AETHER,Chemicals,Largecap
 2026-12-17 15:15,BLS,I.T,Midcap
@@ -5131,7 +5130,6 @@ candle,symbol,sector,cap
 2026-12-17 15:15,GVT&D,Industrials,Largecap
 2026-12-17 15:15,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:15,LUPIN,Healthcare,Largecap
-2026-12-17 15:15,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,ACE,Industrials,Midcap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
@@ -5675,8 +5673,10 @@ candle,symbol,sector,cap
 2026-12-21 15:15,MEESHO,Transportation,Largecap
 2026-12-21 15:15,TIMKEN,Industrials,Largecap
 2026-12-22 09:15,AEGISVOPAK,Transportation,Largecap
+2026-12-22 09:15,ENGINERSIN,Realty,Midcap
 2026-12-22 09:15,ICICIAMC,Financials,Largecap
 2026-12-22 09:15,LAURUSLABS,Healthcare,Largecap
-2026-12-22 09:30,BSE,Financials,Largecap
-2026-12-22 09:30,ICICIAMC,Financials,Largecap
+2026-12-22 09:15,TITAN,Consumer Discretionary,Largecap
+2026-12-22 09:30,AEGISVOPAK,Transportation,Largecap
 2026-12-22 09:30,LAURUSLABS,Healthcare,Largecap
+2026-12-22 09:30,TITAN,Consumer Discretionary,Largecap
