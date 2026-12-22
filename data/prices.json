@@ -354,10 +354,10 @@
 "time": "2026-12-08 11:46"
 },
 "BSE": {
-"chg": 7.48,
-"close": 4248.6,
+"chg": 0.55,
+"close": 4311.4,
 "name": "BSE (Bombay stock exchange) Ltd",
-"time": "2026-12-18 12:31"
+"time": "2026-12-22 09:41"
 },
 "BSOFT": {
 "chg": 4.45,
@@ -906,10 +906,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 0.21,
-"close": 2946.3,
+"chg": 0.17,
+"close": 2945.1,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-22 09:36"
+"time": "2026-12-22 09:41"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 3.98,
-"close": 2797.7,
+"chg": 4.18,
+"close": 2803.2,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 09:36"
+"time": "2026-12-22 09:41"
 },
 "LEMONTREE": {
 "chg": 0.9,
