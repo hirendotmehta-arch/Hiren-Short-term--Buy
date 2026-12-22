@@ -6,10 +6,10 @@
 "time": "2026-12-09 09:51"
 },
 "AARTIIND": {
-"chg": 1.72,
-"close": 462.15,
+"chg": 1.36,
+"close": 460.55,
 "name": "Aarti Industries Limited",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "ABB": {
 "chg": 3.3,
@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 0.91,
-"close": 1482,
+"chg": 0.71,
+"close": 1479,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "AEGISVOPAK": {
 "chg": 2.67,
@@ -378,10 +378,10 @@
 "time": "2026-12-10 12:21"
 },
 "CANFINHOME": {
-"chg": 5.62,
-"close": 782,
+"chg": 5.37,
+"close": 780.15,
 "name": "Can Fin Homes Limited",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "CANHLIFE": {
 "chg": 5.85,
@@ -648,10 +648,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 9.23,
-"close": 331.4,
+"chg": 7.33,
+"close": 325.65,
 "name": "Engineers India Limited",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -1179,7 +1179,7 @@
 "chg": 1.63,
 "close": 1250,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "LT": {
 "chg": 2.1,
@@ -1272,10 +1272,10 @@
 "time": "2026-12-18 14:56"
 },
 "MEESHO": {
-"chg": 0.76,
-"close": 271.7,
+"chg": 0.35,
+"close": 270.6,
 "name": "Meesho Ltd",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "MFSL": {
 "chg": 2.74,
@@ -1824,10 +1824,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 1.95,
-"close": 3120,
+"chg": 1.55,
+"close": 3107.6,
 "name": "Timken India Limited",
-"time": "2026-12-21 15:46"
+"time": "2026-12-22 09:16"
 },
 "TITAGARH": {
 "chg": 3.84,
