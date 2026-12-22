@@ -648,10 +648,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 1.8,
-"close": 331.5,
+"chg": 2.1,
+"close": 332.5,
 "name": "Engineers India Limited",
-"time": "2026-12-22 09:36"
+"time": "2026-12-22 09:51"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 3.95,
-"close": 2796.8,
+"chg": 3.88,
+"close": 2795,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 09:46"
+"time": "2026-12-22 09:51"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 11.35,
-"close": 57.86,
+"chg": 3.63,
+"close": 55.12,
 "name": "Sjvn Limited",
-"time": "2026-12-15 12:06"
+"time": "2026-12-22 09:51"
 },
 "SOBHA": {
 "chg": 0.87,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.95,
-"close": 4787.2,
+"chg": 0.62,
+"close": 4771.5,
 "name": "Titan Company Limited",
-"time": "2026-12-22 09:46"
+"time": "2026-12-22 09:51"
 },
 "TMCV": {
 "chg": 1.81,
