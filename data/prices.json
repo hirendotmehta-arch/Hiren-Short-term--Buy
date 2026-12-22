@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 0,
-"close": 1479,
+"chg": 0.48,
+"close": 1486.1,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-22 09:21"
+"time": "2026-12-22 10:36"
 },
 "AEGISVOPAK": {
 "chg": 1.68,
@@ -480,10 +480,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 2.74,
-"close": 1321,
+"chg": 1.38,
+"close": 1330.2,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-21 15:06"
+"time": "2026-12-22 10:36"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.91,
-"close": 1492.8,
+"chg": 1.6,
+"close": 1488.3,
 "name": "Cyient Limited",
-"time": "2026-12-22 10:31"
+"time": "2026-12-22 10:36"
 },
 "DABUR": {
 "chg": 1.75,
@@ -906,10 +906,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 0.68,
-"close": 2960,
+"chg": 0.69,
+"close": 2960.3,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-22 10:31"
+"time": "2026-12-22 10:36"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.4,
-"close": 2808.9,
+"chg": 4.6,
+"close": 2814.5,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 10:31"
+"time": "2026-12-22 10:36"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-09 10:11"
 },
 "LTTS": {
-"chg": 0.65,
-"close": 4537.9,
+"chg": 0.89,
+"close": 4548.8,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-22 10:31"
+"time": "2026-12-22 10:36"
 },
 "LUPIN": {
 "chg": 1.88,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 4.93,
-"close": 55.81,
+"chg": 5.23,
+"close": 55.97,
 "name": "Sjvn Limited",
-"time": "2026-12-22 10:26"
+"time": "2026-12-22 10:36"
 },
 "SOBHA": {
 "chg": 0.87,
