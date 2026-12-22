@@ -264,10 +264,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 0.66,
-"close": 1130,
+"chg": 0.35,
+"close": 1126.55,
 "name": "Black Box Ltd",
-"time": "2026-12-22 10:46"
+"time": "2026-12-22 10:51"
 },
 "BDL": {
 "chg": 3.93,
@@ -480,10 +480,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 1.38,
-"close": 1330.2,
+"chg": 1.68,
+"close": 1334.2,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-22 10:36"
+"time": "2026-12-22 10:51"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.47,
-"close": 1486.3,
+"chg": 1.46,
+"close": 1486.2,
 "name": "Cyient Limited",
-"time": "2026-12-22 10:41"
+"time": "2026-12-22 10:51"
 },
 "DABUR": {
 "chg": 1.75,
@@ -930,10 +930,10 @@
 "time": "2026-12-10 09:51"
 },
 "IGIL": {
-"chg": 0.37,
-"close": 502,
+"chg": 2.19,
+"close": 470.95,
 "name": "International Gemmological Institute (India) Ltd",
-"time": "2026-12-04 09:21"
+"time": "2026-12-22 10:51"
 },
 "IGL": {
 "chg": 2.41,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.31,
-"close": 2806.6,
+"chg": 4.09,
+"close": 2800.6,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 10:46"
+"time": "2026-12-22 10:51"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-09 10:11"
 },
 "LTTS": {
-"chg": 1.9,
-"close": 4594.2,
+"chg": 2.33,
+"close": 4613.8,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-22 10:46"
+"time": "2026-12-22 10:51"
 },
 "LUPIN": {
 "chg": 1.88,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-21 13:31"
 },
 "PTCIL": {
-"chg": 3.14,
-"close": 26275,
+"chg": 2.15,
+"close": 26880,
 "name": "PTC Industries Ltd",
-"time": "2026-12-18 11:31"
+"time": "2026-12-22 10:51"
 },
 "PVRINOX": {
 "chg": 1.26,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 4.98,
-"close": 55.84,
+"chg": 4.94,
+"close": 55.82,
 "name": "Sjvn Limited",
-"time": "2026-12-22 10:41"
+"time": "2026-12-22 10:51"
 },
 "SOBHA": {
 "chg": 0.87,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.67,
-"close": 4773.6,
+"chg": 0.7,
+"close": 4775.2,
 "name": "Titan Company Limited",
-"time": "2026-12-22 10:46"
+"time": "2026-12-22 10:51"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2010,10 +2010,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 3.91,
-"close": 1932.9,
+"chg": 1.87,
+"close": 1952.5,
 "name": "Zen Technologies Limited",
-"time": "2026-12-21 10:46"
+"time": "2026-12-22 10:51"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
