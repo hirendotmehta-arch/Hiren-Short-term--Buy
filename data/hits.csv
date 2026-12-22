@@ -5696,6 +5696,7 @@ candle,symbol,sector,cap
 2026-12-22 10:30,LTTS,I.T,Largecap
 2026-12-22 10:30,PTCIL,"Castings, Forgings & Fasteners",Largecap
 2026-12-22 10:30,SJVN,Power & Utilities,Largecap
+2026-12-22 10:30,ZENTEC,Aerospace & Defence,Midcap
 2026-12-22 10:45,FSL,I.T,Largecap
 2026-12-22 10:45,LAURUSLABS,Healthcare,Largecap
 2026-12-22 10:45,LTTS,I.T,Largecap
@@ -5711,6 +5712,7 @@ candle,symbol,sector,cap
 2026-12-22 11:30,FSL,I.T,Largecap
 2026-12-22 11:30,LAURUSLABS,Healthcare,Largecap
 2026-12-22 11:30,SJVN,Power & Utilities,Largecap
+2026-12-22 11:30,ZENTEC,Aerospace & Defence,Midcap
 2026-12-22 11:45,CYIENT,I.T,Midcap
 2026-12-22 11:45,LAURUSLABS,Healthcare,Largecap
 2026-12-22 12:00,LAURUSLABS,Healthcare,Largecap
@@ -5722,4 +5724,3 @@ candle,symbol,sector,cap
 2026-12-22 13:15,FSL,I.T,Largecap
 2026-12-22 13:30,DIVISLAB,Healthcare,Largecap
 2026-12-22 13:30,FORCEMOT,Auto,Largecap
-2026-12-22 13:30,LAURUSLABS,Healthcare,Largecap
