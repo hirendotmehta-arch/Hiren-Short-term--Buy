@@ -66,10 +66,10 @@
 "time": "2026-12-22 09:21"
 },
 "AEGISVOPAK": {
-"chg": 2.67,
-"close": 320.7,
+"chg": 1.62,
+"close": 317.7,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-21 10:01"
+"time": "2026-12-22 09:36"
 },
 "AETHER": {
 "chg": 4.39,
@@ -648,10 +648,10 @@
 "time": "2026-12-14 09:36"
 },
 "ENGINERSIN": {
-"chg": 1.81,
-"close": 331.55,
+"chg": 1.8,
+"close": 331.5,
 "name": "Engineers India Limited",
-"time": "2026-12-22 09:31"
+"time": "2026-12-22 09:36"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -906,10 +906,10 @@
 "time": "2026-12-08 12:16"
 },
 "ICICIAMC": {
-"chg": 0.15,
-"close": 2944.5,
+"chg": 0.21,
+"close": 2946.3,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-22 09:31"
+"time": "2026-12-22 09:36"
 },
 "ICICIBANK": {
 "chg": 0.2,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.06,
-"close": 2799.9,
+"chg": 3.98,
+"close": 2797.7,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 09:26"
+"time": "2026-12-22 09:36"
 },
 "LEMONTREE": {
 "chg": 0.9,
