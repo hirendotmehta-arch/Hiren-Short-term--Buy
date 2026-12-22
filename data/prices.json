@@ -708,10 +708,10 @@
 "time": "2026-12-18 13:21"
 },
 "FSL": {
-"chg": 0.33,
-"close": 300,
+"chg": 0.4,
+"close": 300.2,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-22 11:16"
+"time": "2026-12-22 11:21"
 },
 "GABRIEL": {
 "chg": 2.08,
@@ -930,10 +930,10 @@
 "time": "2026-12-10 09:51"
 },
 "IGIL": {
-"chg": 2.34,
-"close": 471.65,
+"chg": 2.29,
+"close": 471.4,
 "name": "International Gemmological Institute (India) Ltd",
-"time": "2026-12-22 11:11"
+"time": "2026-12-22 11:21"
 },
 "IGL": {
 "chg": 2.41,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.32,
-"close": 2806.9,
+"chg": 4.18,
+"close": 2803.1,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 11:16"
+"time": "2026-12-22 11:21"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 10.55,
-"close": 58.8,
+"chg": 11.3,
+"close": 59.2,
 "name": "Sjvn Limited",
-"time": "2026-12-22 11:16"
+"time": "2026-12-22 11:21"
 },
 "SOBHA": {
 "chg": 0.87,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 1.12,
-"close": 4795,
+"chg": 1.05,
+"close": 4791.7,
 "name": "Titan Company Limited",
-"time": "2026-12-22 11:16"
+"time": "2026-12-22 11:21"
 },
 "TMCV": {
 "chg": 1.81,
