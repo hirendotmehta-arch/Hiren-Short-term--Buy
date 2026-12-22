@@ -684,3 +684,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 683,CYIENT,I.T,Midcap,2026-12-22 13:21:05,2026-12-22 13:00,2026-12-22 13:26:05,1495.00,33,,,,OPEN,,
 684,FSL,I.T,Largecap,2026-12-22 13:36:05,2026-12-22 13:15,2026-12-22 13:41:05,303.60,164,,,,OPEN,,
 685,DIVISLAB,Healthcare,Largecap,2026-12-22 13:51:05,2026-12-22 13:30,2026-12-22 13:56:05,12875.00,3,,,,OPEN,,
+686,FORCEMOT,Auto,Largecap,2026-12-22 14:06:05,2026-12-22 13:45,,,,,,,PENDING_BUY,,
