@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.93,
-"close": 1493.1,
+"chg": 2.06,
+"close": 1495,
 "name": "Cyient Limited",
-"time": "2026-12-22 11:41"
+"time": "2026-12-22 11:46"
 },
 "DABUR": {
 "chg": 1.75,
@@ -708,10 +708,10 @@
 "time": "2026-12-18 13:21"
 },
 "FSL": {
-"chg": 1.35,
-"close": 303.05,
+"chg": 1.24,
+"close": 302.7,
 "name": "Firstsource Solutions Limited",
-"time": "2026-12-22 11:41"
+"time": "2026-12-22 11:46"
 },
 "GABRIEL": {
 "chg": 2.08,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 4.39,
-"close": 2808.8,
+"chg": 4.55,
+"close": 2812.9,
 "name": "Laurus Labs Limited",
-"time": "2026-12-22 11:41"
+"time": "2026-12-22 11:46"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 13.74,
-"close": 60.5,
+"chg": 13.86,
+"close": 60.56,
 "name": "Sjvn Limited",
-"time": "2026-12-22 11:41"
+"time": "2026-12-22 11:46"
 },
 "SOBHA": {
 "chg": 0.87,
