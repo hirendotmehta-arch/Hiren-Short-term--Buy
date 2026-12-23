@@ -24,10 +24,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 3.73,
-"close": 836.1,
+"chg": 3.6,
+"close": 835,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-23 12:36"
+"time": "2026-12-23 12:41"
 },
 "ABREL": {
 "chg": 2.45,
@@ -60,16 +60,16 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.14,
-"close": 1543.3,
+"chg": 4.91,
+"close": 1554.6,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 12:36"
+"time": "2026-12-23 12:41"
 },
 "AEGISVOPAK": {
-"chg": 1.68,
-"close": 317.9,
+"chg": 4.45,
+"close": 324.75,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-22 09:56"
+"time": "2026-12-23 12:41"
 },
 "AETHER": {
 "chg": 4.39,
@@ -669,7 +669,7 @@
 "chg": 1.66,
 "close": 404,
 "name": "Exide Industries Limited",
-"time": "2026-12-23 12:31"
+"time": "2026-12-23 12:41"
 },
 "FACT": {
 "chg": 1.36,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 1.64,
-"close": 1193,
+"chg": 1.62,
+"close": 1192.8,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-23 12:36"
+"time": "2026-12-23 12:41"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1554,10 +1554,10 @@
 "time": "2026-12-17 13:56"
 },
 "PWL": {
-"chg": 3.32,
-"close": 147.47,
+"chg": 3.26,
+"close": 147.39,
 "name": "Physicswallah Ltd",
-"time": "2026-12-23 12:36"
+"time": "2026-12-23 12:41"
 },
 "RADICO": {
 "chg": 2.28,

@@ -5122,7 +5122,6 @@ candle,symbol,sector,cap
 2026-12-17 15:00,GVT&D,Industrials,Largecap
 2026-12-17 15:00,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:00,LUPIN,Healthcare,Largecap
-2026-12-17 15:00,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,ABREL,Realty,Midcap
 2026-12-17 15:15,AETHER,Chemicals,Largecap
 2026-12-17 15:15,BLS,I.T,Midcap
@@ -5131,7 +5130,6 @@ candle,symbol,sector,cap
 2026-12-17 15:15,GVT&D,Industrials,Largecap
 2026-12-17 15:15,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:15,LUPIN,Healthcare,Largecap
-2026-12-17 15:15,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,ACE,Industrials,Midcap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
@@ -5778,12 +5776,10 @@ candle,symbol,sector,cap
 2026-12-23 09:45,COHANCE,Healthcare,Largecap
 2026-12-23 09:45,CYIENT,I.T,Midcap
 2026-12-23 09:45,FIRSTCRY,Consumer Discretionary,Midcap
-2026-12-23 09:45,LAURUSLABS,Healthcare,Largecap
 2026-12-23 10:00,AEGISLOG,Services,Largecap
 2026-12-23 10:00,COHANCE,Healthcare,Largecap
 2026-12-23 10:00,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:00,GESHIP,Transportation,Smallcap
-2026-12-23 10:00,LAURUSLABS,Healthcare,Largecap
 2026-12-23 10:00,LTTS,I.T,Largecap
 2026-12-23 10:15,AEGISLOG,Services,Largecap
 2026-12-23 10:15,CYIENT,I.T,Midcap
@@ -5809,5 +5805,11 @@ candle,symbol,sector,cap
 2026-12-23 12:00,PWL,Services,Largecap
 2026-12-23 12:15,ABDL,FMCG,Largecap
 2026-12-23 12:15,AEGISLOG,Services,Largecap
+2026-12-23 12:15,AEGISVOPAK,Transportation,Largecap
 2026-12-23 12:15,JYOTICNC,Industrials,Largecap
 2026-12-23 12:15,PWL,Services,Largecap
+2026-12-23 12:30,ABDL,FMCG,Largecap
+2026-12-23 12:30,AEGISLOG,Services,Largecap
+2026-12-23 12:30,AEGISVOPAK,Transportation,Largecap
+2026-12-23 12:30,JYOTICNC,Industrials,Largecap
+2026-12-23 12:30,PWL,Services,Largecap
