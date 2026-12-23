@@ -66,10 +66,10 @@
 "time": "2026-12-23 14:51"
 },
 "AEGISVOPAK": {
-"chg": 1.99,
-"close": 317.1,
+"chg": 2.89,
+"close": 319.9,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 15:01"
 },
 "AETHER": {
 "chg": 4.39,
@@ -669,7 +669,7 @@
 "chg": 2.91,
 "close": 409.55,
 "name": "Eternal Ltd",
-"time": "2026-12-23 14:46"
+"time": "2026-12-23 15:01"
 },
 "EXIDEIND": {
 "chg": 1.69,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 4.04,
-"close": 2203.7,
+"chg": 3.77,
+"close": 2198,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 14:56"
+"time": "2026-12-23 15:01"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 1.15,
-"close": 3138,
+"chg": 1.09,
+"close": 3135.9,
 "name": "Timken India Limited",
-"time": "2026-12-23 14:56"
+"time": "2026-12-23 15:01"
 },
 "TITAGARH": {
 "chg": 3.84,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 1.01,
-"close": 4848.4,
+"chg": 0.98,
+"close": 4846.9,
 "name": "Titan Company Limited",
-"time": "2026-12-23 14:56"
+"time": "2026-12-23 15:01"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 0.87,
-"close": 1964.9,
+"chg": 1.13,
+"close": 1970,
 "name": "Zen Technologies Limited",
-"time": "2026-12-23 14:21"
+"time": "2026-12-23 15:01"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
