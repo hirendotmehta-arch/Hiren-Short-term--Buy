@@ -24,10 +24,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 4.39,
-"close": 841.35,
+"chg": 4.47,
+"close": 842,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 13:56"
 },
 "ABREL": {
 "chg": 2.45,
@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.97,
-"close": 1555.5,
+"chg": 5.41,
+"close": 1562,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 13:56"
 },
 "AEGISVOPAK": {
 "chg": 1.99,
@@ -606,10 +606,10 @@
 "time": "2026-12-10 09:41"
 },
 "ECLERX": {
-"chg": 4.21,
-"close": 1673.2,
+"chg": 4.68,
+"close": 1680.8,
 "name": "Eclerx Services Limited",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 13:56"
 },
 "EICHERMOT": {
 "chg": 0.95,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.77,
-"close": 2176.8,
+"chg": 2.67,
+"close": 2174.6,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 13:56"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.72,
-"close": 4834.5,
+"chg": 0.8,
+"close": 4838.3,
 "name": "Titan Company Limited",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 13:56"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2025,7 +2025,7 @@
 "chg": 0.52,
 "close": 1958,
 "name": "Zen Technologies Limited",
-"time": "2026-12-23 13:51"
+"time": "2026-12-23 13:56"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,

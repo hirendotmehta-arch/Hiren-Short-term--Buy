@@ -5823,21 +5823,24 @@ candle,symbol,sector,cap
 2026-12-23 12:45,FORTIS,Healthcare,Largecap
 2026-12-23 12:45,JYOTICNC,Industrials,Largecap
 2026-12-23 12:45,TITAN,Consumer Discretionary,Largecap
-2026-12-23 13:00,AEGISVOPAK,Transportation,Largecap
 2026-12-23 13:00,ECLERX,I.T,Midcap
 2026-12-23 13:00,FORTIS,Healthcare,Largecap
 2026-12-23 13:00,JYOTICNC,Industrials,Largecap
 2026-12-23 13:00,SAILIFE,Healthcare,Largecap
 2026-12-23 13:00,TITAN,Consumer Discretionary,Largecap
 2026-12-23 13:15,AEGISLOG,Services,Largecap
-2026-12-23 13:15,AEGISVOPAK,Transportation,Largecap
 2026-12-23 13:15,ECLERX,I.T,Midcap
 2026-12-23 13:15,SAILIFE,Healthcare,Largecap
 2026-12-23 13:15,TITAN,Consumer Discretionary,Largecap
 2026-12-23 13:30,ABDL,FMCG,Largecap
 2026-12-23 13:30,AEGISLOG,Services,Largecap
-2026-12-23 13:30,AEGISVOPAK,Transportation,Largecap
 2026-12-23 13:30,ECLERX,I.T,Midcap
 2026-12-23 13:30,SAILIFE,Healthcare,Largecap
 2026-12-23 13:30,TITAN,Consumer Discretionary,Largecap
 2026-12-23 13:30,ZENTEC,Aerospace & Defence,Midcap
+2026-12-23 13:45,ABDL,FMCG,Largecap
+2026-12-23 13:45,AEGISLOG,Services,Largecap
+2026-12-23 13:45,ECLERX,I.T,Midcap
+2026-12-23 13:45,SAILIFE,Healthcare,Largecap
+2026-12-23 13:45,TITAN,Consumer Discretionary,Largecap
+2026-12-23 13:45,ZENTEC,Aerospace & Defence,Midcap
