@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 5.46,
-"close": 1562.8,
+"chg": 5.41,
+"close": 1562,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 14:16"
+"time": "2026-12-23 14:21"
 },
 "AEGISVOPAK": {
 "chg": 1.99,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-18 09:56"
 },
 "NEULANDLAB": {
-"chg": 4.86,
-"close": 23830,
+"chg": 4.91,
+"close": 23840,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-23 14:16"
+"time": "2026-12-23 14:21"
 },
 "NH": {
 "chg": 1.89,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.92,
-"close": 2180,
+"chg": 2.78,
+"close": 2176.9,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 14:16"
+"time": "2026-12-23 14:21"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.85,
-"close": 4840.9,
+"chg": 0.95,
+"close": 4845.6,
 "name": "Titan Company Limited",
-"time": "2026-12-23 14:16"
+"time": "2026-12-23 14:21"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 0.83,
-"close": 1964,
+"chg": 0.87,
+"close": 1964.9,
 "name": "Zen Technologies Limited",
-"time": "2026-12-23 14:16"
+"time": "2026-12-23 14:21"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
