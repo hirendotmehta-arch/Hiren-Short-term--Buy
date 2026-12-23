@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 0.48,
-"close": 1486.1,
+"chg": 2.29,
+"close": 1515.9,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-22 10:36"
+"time": "2026-12-23 10:26"
 },
 "AEGISVOPAK": {
 "chg": 1.68,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.6,
-"close": 1518.7,
+"chg": 1.94,
+"close": 1523.8,
 "name": "Cyient Limited",
-"time": "2026-12-23 10:16"
+"time": "2026-12-23 10:26"
 },
 "DABUR": {
 "chg": 1.75,
@@ -570,10 +570,10 @@
 "time": "2026-12-18 15:26"
 },
 "DIVISLAB": {
-"chg": 0.59,
-"close": 13000,
+"chg": 0.83,
+"close": 13031,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-23 10:21"
+"time": "2026-12-23 10:26"
 },
 "DIXON": {
 "chg": 2.09,
@@ -666,10 +666,10 @@
 "time": "2026-12-09 11:51"
 },
 "EXIDEIND": {
-"chg": 2.01,
-"close": 401.8,
+"chg": 1.54,
+"close": 403.5,
 "name": "Exide Industries Limited",
-"time": "2026-12-21 09:16"
+"time": "2026-12-23 10:26"
 },
 "FACT": {
 "chg": 1.36,
@@ -678,10 +678,10 @@
 "time": "2026-12-21 14:51"
 },
 "FIRSTCRY": {
-"chg": 3.82,
-"close": 171.03,
+"chg": 4.01,
+"close": 171.33,
 "name": "Brainbees Solutions Ltd",
-"time": "2026-12-23 10:21"
+"time": "2026-12-23 10:26"
 },
 "FLUOROCHEM": {
 "chg": 1.8,
@@ -732,10 +732,10 @@
 "time": "2026-12-08 13:11"
 },
 "GESHIP": {
-"chg": 1.66,
-"close": 1610.6,
+"chg": 1.98,
+"close": 1615.7,
 "name": "The Great Eastern Shipping Company Limited",
-"time": "2026-12-23 10:21"
+"time": "2026-12-23 10:26"
 },
 "GILLETTE": {
 "chg": 1.16,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-21 09:16"
 },
 "NHPC": {
-"chg": 1.17,
-"close": 78,
+"chg": 1.23,
+"close": 78.05,
 "name": "Nhpc Limited",
-"time": "2026-12-23 10:21"
+"time": "2026-12-23 10:26"
 },
 "NUVOCO": {
 "chg": 0.33,
