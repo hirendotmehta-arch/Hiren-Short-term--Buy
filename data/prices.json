@@ -126,10 +126,10 @@
 "time": "2026-12-21 12:56"
 },
 "ANTHEM": {
-"chg": 0.47,
-"close": 1058.9,
+"chg": 1.21,
+"close": 1054,
 "name": "Anthem Biosciences Ltd",
-"time": "2026-12-21 09:21"
+"time": "2026-12-23 09:26"
 },
 "ANURAS": {
 "chg": 0.88,
@@ -498,10 +498,10 @@
 "time": "2026-12-23 09:21"
 },
 "COHANCE": {
-"chg": 3.57,
-"close": 575.2,
+"chg": 0.35,
+"close": 577.45,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-22 15:31"
+"time": "2026-12-23 09:26"
 },
 "COROMANDEL": {
 "chg": 0.46,
@@ -678,10 +678,10 @@
 "time": "2026-12-21 14:51"
 },
 "FIRSTCRY": {
-"chg": 3.42,
-"close": 169.88,
+"chg": 4.13,
+"close": 171.54,
 "name": "Brainbees Solutions Ltd",
-"time": "2026-12-22 11:51"
+"time": "2026-12-23 09:26"
 },
 "FLUOROCHEM": {
 "chg": 1.8,
@@ -1098,10 +1098,10 @@
 "time": "2026-12-18 15:31"
 },
 "KIMS": {
-"chg": 0.76,
-"close": 769.3,
+"chg": 0.87,
+"close": 775,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-22 15:21"
+"time": "2026-12-23 09:26"
 },
 "KIRLOSBROS": {
 "chg": 1.9,
@@ -1506,10 +1506,10 @@
 "time": "2026-12-21 09:16"
 },
 "POWERGRID": {
-"chg": 0.56,
-"close": 268.55,
+"chg": 0.47,
+"close": 269.7,
 "name": "Power Grid Corporation Of India Limited",
-"time": "2026-12-18 11:31"
+"time": "2026-12-23 09:26"
 },
 "POWERINDIA": {
 "chg": 0.45,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 16.94,
-"close": 62.2,
+"chg": 6.16,
+"close": 67.75,
 "name": "Sjvn Limited",
-"time": "2026-12-22 11:56"
+"time": "2026-12-23 09:26"
 },
 "SOBHA": {
 "chg": 0.87,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 1.83,
-"close": 1710.8,
+"chg": 2.3,
+"close": 1729,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-18 09:41"
+"time": "2026-12-23 09:26"
 },
 "TATACAP": {
 "chg": 1.32,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 1.05,
-"close": 4791.7,
+"chg": 0.1,
+"close": 4804.9,
 "name": "Titan Company Limited",
-"time": "2026-12-22 11:21"
+"time": "2026-12-23 09:26"
 },
 "TMCV": {
 "chg": 1.81,
