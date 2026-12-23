@@ -60,16 +60,16 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.9,
-"close": 1554.5,
+"chg": 4.71,
+"close": 1551.7,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 13:31"
+"time": "2026-12-23 13:36"
 },
 "AEGISVOPAK": {
 "chg": 1.96,
 "close": 317,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 13:31"
+"time": "2026-12-23 13:36"
 },
 "AETHER": {
 "chg": 4.39,
@@ -604,6 +604,12 @@
 "close": 1449.8,
 "name": "Dr. Reddy's Laboratories Limited",
 "time": "2026-12-10 09:41"
+},
+"ECLERX": {
+"chg": 3.76,
+"close": 1666,
+"name": "Eclerx Services Limited",
+"time": "2026-12-23 13:36"
 },
 "EICHERMOT": {
 "chg": 0.95,
@@ -1614,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.58,
-"close": 2172.7,
+"chg": 2.64,
+"close": 2174,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 13:31"
+"time": "2026-12-23 13:36"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1842,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.67,
-"close": 4832,
+"chg": 0.65,
+"close": 4831.2,
 "name": "Titan Company Limited",
-"time": "2026-12-23 13:26"
+"time": "2026-12-23 13:36"
 },
 "TMCV": {
 "chg": 1.81,

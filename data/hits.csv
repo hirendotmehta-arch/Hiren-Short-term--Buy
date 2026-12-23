@@ -5776,12 +5776,10 @@ candle,symbol,sector,cap
 2026-12-23 09:45,COHANCE,Healthcare,Largecap
 2026-12-23 09:45,CYIENT,I.T,Midcap
 2026-12-23 09:45,FIRSTCRY,Consumer Discretionary,Midcap
-2026-12-23 09:45,LAURUSLABS,Healthcare,Largecap
 2026-12-23 10:00,AEGISLOG,Services,Largecap
 2026-12-23 10:00,COHANCE,Healthcare,Largecap
 2026-12-23 10:00,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:00,GESHIP,Transportation,Smallcap
-2026-12-23 10:00,LAURUSLABS,Healthcare,Largecap
 2026-12-23 10:00,LTTS,I.T,Largecap
 2026-12-23 10:15,AEGISLOG,Services,Largecap
 2026-12-23 10:15,CYIENT,I.T,Midcap
@@ -5802,6 +5800,7 @@ candle,symbol,sector,cap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
+2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
 2026-12-23 12:00,PWL,Services,Largecap
@@ -5814,6 +5813,7 @@ candle,symbol,sector,cap
 2026-12-23 12:30,ABDL,FMCG,Largecap
 2026-12-23 12:30,AEGISLOG,Services,Largecap
 2026-12-23 12:30,AEGISVOPAK,Transportation,Largecap
+2026-12-23 12:30,ECLERX,I.T,Midcap
 2026-12-23 12:30,EXIDEIND,Auto,Largecap
 2026-12-23 12:30,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:30,JYOTICNC,Industrials,Largecap
@@ -5821,15 +5821,19 @@ candle,symbol,sector,cap
 2026-12-23 12:45,ABDL,FMCG,Largecap
 2026-12-23 12:45,AEGISLOG,Services,Largecap
 2026-12-23 12:45,AEGISVOPAK,Transportation,Largecap
+2026-12-23 12:45,ECLERX,I.T,Midcap
 2026-12-23 12:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:45,FORTIS,Healthcare,Largecap
 2026-12-23 12:45,JYOTICNC,Industrials,Largecap
 2026-12-23 12:45,TITAN,Consumer Discretionary,Largecap
 2026-12-23 13:00,AEGISVOPAK,Transportation,Largecap
+2026-12-23 13:00,ECLERX,I.T,Midcap
 2026-12-23 13:00,FORTIS,Healthcare,Largecap
 2026-12-23 13:00,JYOTICNC,Industrials,Largecap
 2026-12-23 13:00,SAILIFE,Healthcare,Largecap
 2026-12-23 13:00,TITAN,Consumer Discretionary,Largecap
 2026-12-23 13:15,AEGISLOG,Services,Largecap
 2026-12-23 13:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 13:15,ECLERX,I.T,Midcap
 2026-12-23 13:15,SAILIFE,Healthcare,Largecap
+2026-12-23 13:15,TITAN,Consumer Discretionary,Largecap
