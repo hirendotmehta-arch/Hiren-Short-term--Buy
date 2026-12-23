@@ -702,4 +702,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 701,LAURUSLABS,Healthcare,Largecap,2026-12-23 10:21:05,2026-12-23 10:00,2026-12-23 10:26:05,2886.00,17,,,,OPEN,,
 702,NHPC,Power & Utilities,Largecap,2026-12-23 10:21:05,2026-12-23 10:00,2026-12-23 10:26:05,77.99,641,,,,OPEN,,
 703,FIRSTCRY,Consumer Discretionary,Midcap,2026-12-23 10:21:05,2026-12-23 10:00,2026-12-23 10:26:05,171.32,291,,,,OPEN,,
-704,GESHIP,Transportation,Smallcap,2026-12-23 10:36:05,2026-12-23 10:15,,,,,,,PENDING_BUY,,
+704,GESHIP,Transportation,Smallcap,2026-12-23 10:36:05,2026-12-23 10:15,2026-12-23 10:41:05,1611.80,31,,,,OPEN,,
