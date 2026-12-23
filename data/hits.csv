@@ -5765,28 +5765,23 @@ candle,symbol,sector,cap
 2026-12-23 09:15,LTTS,I.T,Largecap
 2026-12-23 09:15,SJVN,Power & Utilities,Largecap
 2026-12-23 09:15,SYRMA,Consumer Discretionary,Largecap
-2026-12-23 09:15,TITAN,Consumer Discretionary,Largecap
 2026-12-23 09:30,ACUTAAS,Healthcare,Largecap
 2026-12-23 09:30,ANTHEM,Healthcare,Largecap
 2026-12-23 09:30,COHANCE,Healthcare,Largecap
 2026-12-23 09:30,CYIENT,I.T,Midcap
-2026-12-23 09:30,EXIDEIND,Auto,Largecap
 2026-12-23 09:30,LTTS,I.T,Largecap
 2026-12-23 09:30,NHPC,Power & Utilities,Largecap
 2026-12-23 09:30,SJVN,Power & Utilities,Largecap
 2026-12-23 09:30,SYRMA,Consumer Discretionary,Largecap
-2026-12-23 09:30,TITAN,Consumer Discretionary,Largecap
 2026-12-23 09:45,AEGISLOG,Services,Largecap
 2026-12-23 09:45,COHANCE,Healthcare,Largecap
 2026-12-23 09:45,CYIENT,I.T,Midcap
-2026-12-23 09:45,EXIDEIND,Auto,Largecap
 2026-12-23 09:45,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 09:45,LAURUSLABS,Healthcare,Largecap
 2026-12-23 09:45,NHPC,Power & Utilities,Largecap
 2026-12-23 10:00,AEGISLOG,Services,Largecap
 2026-12-23 10:00,COHANCE,Healthcare,Largecap
 2026-12-23 10:00,DIVISLAB,Healthcare,Largecap
-2026-12-23 10:00,EXIDEIND,Auto,Largecap
 2026-12-23 10:00,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:00,GESHIP,Transportation,Smallcap
 2026-12-23 10:00,LAURUSLABS,Healthcare,Largecap
@@ -5794,8 +5789,7 @@ candle,symbol,sector,cap
 2026-12-23 10:00,NHPC,Power & Utilities,Largecap
 2026-12-23 10:15,AEGISLOG,Services,Largecap
 2026-12-23 10:15,CYIENT,I.T,Midcap
-2026-12-23 10:15,DIVISLAB,Healthcare,Largecap
-2026-12-23 10:15,EXIDEIND,Auto,Largecap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
+2026-12-23 10:15,LTTS,I.T,Largecap
 2026-12-23 10:15,NHPC,Power & Utilities,Largecap
