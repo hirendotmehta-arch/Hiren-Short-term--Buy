@@ -66,10 +66,10 @@
 "time": "2026-12-23 14:51"
 },
 "AEGISVOPAK": {
-"chg": 2.93,
-"close": 320,
+"chg": 2.77,
+"close": 319.5,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "AETHER": {
 "chg": 4.39,
@@ -642,10 +642,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMCURE": {
-"chg": 5.71,
-"close": 2333.6,
+"chg": 3.24,
+"close": 2288.1,
 "name": "Emcure Pharmaceuticals Ltd",
-"time": "2026-12-18 13:36"
+"time": "2026-12-23 15:16"
 },
 "ENDURANCE": {
 "chg": 10.36,
@@ -666,10 +666,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 3.18,
-"close": 410.6,
+"chg": 3.03,
+"close": 410,
 "name": "Eternal Ltd",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "EXIDEIND": {
 "chg": 1.69,
@@ -1278,10 +1278,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.58,
-"close": 1578.7,
+"chg": 1.63,
+"close": 1579.5,
 "name": "Global Health Ltd",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "MEESHO": {
 "chg": 0.15,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 4.5,
-"close": 2213.4,
+"chg": 5.04,
+"close": 2224.9,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 1.09,
-"close": 3135.9,
+"chg": 1.07,
+"close": 3135.5,
 "name": "Timken India Limited",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "TITAGARH": {
 "chg": 3.84,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.99,
-"close": 4847.3,
+"chg": 0.97,
+"close": 4846.5,
 "name": "Titan Company Limited",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 1.1,
-"close": 1969.3,
+"chg": 1.42,
+"close": 1975.5,
 "name": "Zen Technologies Limited",
-"time": "2026-12-23 15:11"
+"time": "2026-12-23 15:16"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
