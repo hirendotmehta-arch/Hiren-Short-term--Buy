@@ -5777,13 +5777,11 @@ candle,symbol,sector,cap
 2026-12-23 09:45,COHANCE,Healthcare,Largecap
 2026-12-23 09:45,CYIENT,I.T,Midcap
 2026-12-23 09:45,FIRSTCRY,Consumer Discretionary,Midcap
-2026-12-23 09:45,LAURUSLABS,Healthcare,Largecap
 2026-12-23 09:45,NHPC,Power & Utilities,Largecap
 2026-12-23 10:00,AEGISLOG,Services,Largecap
 2026-12-23 10:00,COHANCE,Healthcare,Largecap
 2026-12-23 10:00,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:00,GESHIP,Transportation,Smallcap
-2026-12-23 10:00,LAURUSLABS,Healthcare,Largecap
 2026-12-23 10:00,LTTS,I.T,Largecap
 2026-12-23 10:00,NHPC,Power & Utilities,Largecap
 2026-12-23 10:15,AEGISLOG,Services,Largecap
@@ -5792,14 +5790,11 @@ candle,symbol,sector,cap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:15,NHPC,Power & Utilities,Largecap
 2026-12-23 10:30,ABDL,FMCG,Largecap
-2026-12-23 10:30,AEGISLOG,Services,Largecap
 2026-12-23 10:30,CYIENT,I.T,Midcap
-2026-12-23 10:30,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,IREDA,Financials,Largecap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:30,PHOENIXLTD,Realty,Largecap
-2026-12-23 10:45,AEGISLOG,Services,Largecap
+2026-12-23 10:45,ABDL,FMCG,Largecap
 2026-12-23 10:45,CYIENT,I.T,Midcap
-2026-12-23 10:45,GESHIP,Transportation,Smallcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,PHOENIXLTD,Realty,Largecap
