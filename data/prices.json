@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 5.98,
-"close": 1570.5,
+"chg": 5.88,
+"close": 1569.1,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 14:41"
+"time": "2026-12-23 14:46"
 },
 "AEGISVOPAK": {
 "chg": 1.99,
@@ -282,10 +282,10 @@
 "time": "2026-12-16 11:51"
 },
 "BELRISE": {
-"chg": 12.62,
-"close": 272.81,
+"chg": 2.57,
+"close": 286,
 "name": "Belrise Industries Ltd",
-"time": "2026-12-21 11:21"
+"time": "2026-12-23 14:46"
 },
 "BEML": {
 "chg": 0.54,
@@ -666,10 +666,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 2.85,
-"close": 409.3,
+"chg": 2.91,
+"close": 409.55,
 "name": "Eternal Ltd",
-"time": "2026-12-23 14:41"
+"time": "2026-12-23 14:46"
 },
 "EXIDEIND": {
 "chg": 1.69,
@@ -1086,10 +1086,10 @@
 "time": "2026-12-07 09:56"
 },
 "JYOTICNC": {
-"chg": 1.93,
-"close": 1196.5,
+"chg": 2.55,
+"close": 1203.7,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-23 13:26"
+"time": "2026-12-23 14:46"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.57,
-"close": 2835.6,
+"chg": 1.56,
+"close": 2835.4,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-23 14:41"
+"time": "2026-12-23 14:46"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 3.03,
-"close": 2182.2,
+"chg": 3.27,
+"close": 2187.3,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 14:41"
+"time": "2026-12-23 14:46"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
