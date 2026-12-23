@@ -24,10 +24,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 3.64,
-"close": 835.35,
+"chg": 3.61,
+"close": 835.1,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-23 13:01"
+"time": "2026-12-23 13:06"
 },
 "ABREL": {
 "chg": 2.45,
@@ -60,16 +60,16 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.6,
-"close": 1550,
+"chg": 4.66,
+"close": 1551,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 12:51"
+"time": "2026-12-23 13:06"
 },
 "AEGISVOPAK": {
-"chg": 2.67,
-"close": 319.2,
+"chg": 2.19,
+"close": 317.7,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 13:01"
+"time": "2026-12-23 13:06"
 },
 "AETHER": {
 "chg": 4.39,
@@ -696,10 +696,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 1.66,
-"close": 909.55,
+"chg": 2.95,
+"close": 906.95,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-21 09:16"
+"time": "2026-12-23 13:06"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -1083,7 +1083,7 @@
 "chg": 2.13,
 "close": 1198.8,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-23 13:01"
+"time": "2026-12-23 13:06"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1092,10 +1092,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 3.31,
-"close": 724.2,
+"chg": 2.31,
+"close": 717.2,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-23 09:41"
+"time": "2026-12-23 13:06"
 },
 "KFINTECH": {
 "chg": 1.3,
@@ -1614,10 +1614,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 3.93,
-"close": 2150,
+"chg": 2.51,
+"close": 2171.2,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-17 14:11"
+"time": "2026-12-23 13:06"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1842,10 +1842,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.55,
-"close": 4826.5,
+"chg": 0.64,
+"close": 4830.5,
 "name": "Titan Company Limited",
-"time": "2026-12-23 13:01"
+"time": "2026-12-23 13:06"
 },
 "TMCV": {
 "chg": 1.81,

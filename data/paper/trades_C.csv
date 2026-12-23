@@ -713,3 +713,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 712,JYOTICNC,Industrials,Largecap,2026-12-23 12:36:05,2026-12-23 12:15,2026-12-23 12:41:05,1192.80,41,,,,OPEN,,
 713,AEGISLOG,Services,Largecap,2026-12-23 12:51:05,2026-12-23 12:30,2026-12-23 12:56:05,1544.50,32,,,,OPEN,,
 714,ABDL,FMCG,Largecap,2026-12-23 12:51:05,2026-12-23 12:30,2026-12-23 12:56:05,835.00,59,,,,OPEN,,
+715,AEGISVOPAK,Transportation,Largecap,2026-12-23 13:06:05,2026-12-23 12:45,,,,,,,PENDING_BUY,,
