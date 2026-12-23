@@ -5763,7 +5763,6 @@ candle,symbol,sector,cap
 2026-12-23 09:15,COHANCE,Healthcare,Largecap
 2026-12-23 09:15,GESHIP,Transportation,Smallcap
 2026-12-23 09:15,LTTS,I.T,Largecap
-2026-12-23 09:15,POWERGRID,Power & Utilities,Largecap
 2026-12-23 09:15,SJVN,Power & Utilities,Largecap
 2026-12-23 09:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-23 09:30,ACUTAAS,Healthcare,Largecap
@@ -5779,7 +5778,6 @@ candle,symbol,sector,cap
 2026-12-23 09:45,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 09:45,LAURUSLABS,Healthcare,Largecap
 2026-12-23 09:45,NHPC,Power & Utilities,Largecap
-2026-12-23 09:45,POWERGRID,Power & Utilities,Largecap
 2026-12-23 10:00,COHANCE,Healthcare,Largecap
 2026-12-23 10:00,CYIENT,I.T,Midcap
 2026-12-23 10:00,DIVISLAB,Healthcare,Largecap
@@ -5787,5 +5785,3 @@ candle,symbol,sector,cap
 2026-12-23 10:00,GESHIP,Transportation,Smallcap
 2026-12-23 10:00,LAURUSLABS,Healthcare,Largecap
 2026-12-23 10:00,LTTS,I.T,Largecap
-2026-12-23 10:00,NHPC,Power & Utilities,Largecap
-2026-12-23 10:00,POWERGRID,Power & Utilities,Largecap
