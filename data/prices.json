@@ -60,16 +60,16 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.71,
-"close": 1551.7,
+"chg": 4.85,
+"close": 1553.8,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 13:36"
+"time": "2026-12-23 13:41"
 },
 "AEGISVOPAK": {
-"chg": 1.96,
-"close": 317,
+"chg": 2.03,
+"close": 317.2,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 13:36"
+"time": "2026-12-23 13:41"
 },
 "AETHER": {
 "chg": 4.39,
@@ -606,10 +606,10 @@
 "time": "2026-12-10 09:41"
 },
 "ECLERX": {
-"chg": 3.76,
-"close": 1666,
+"chg": 4.32,
+"close": 1675,
 "name": "Eclerx Services Limited",
-"time": "2026-12-23 13:36"
+"time": "2026-12-23 13:41"
 },
 "EICHERMOT": {
 "chg": 0.95,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.65,
-"close": 4831.2,
+"chg": 0.63,
+"close": 4830,
 "name": "Titan Company Limited",
-"time": "2026-12-23 13:36"
+"time": "2026-12-23 13:41"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 2.12,
-"close": 1957.4,
+"chg": 0.47,
+"close": 1957,
 "name": "Zen Technologies Limited",
-"time": "2026-12-22 14:51"
+"time": "2026-12-23 13:41"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
