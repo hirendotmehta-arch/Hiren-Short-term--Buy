@@ -24,10 +24,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 2.72,
-"close": 827.95,
+"chg": 2.69,
+"close": 827.65,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-23 10:51"
+"time": "2026-12-23 10:56"
 },
 "ABREL": {
 "chg": 2.45,
@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 3.09,
-"close": 1527.7,
+"chg": 3,
+"close": 1526.4,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 10:51"
+"time": "2026-12-23 10:56"
 },
 "AEGISVOPAK": {
 "chg": 1.68,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 2.58,
-"close": 1533.3,
+"chg": 2.46,
+"close": 1531.6,
 "name": "Cyient Limited",
-"time": "2026-12-23 10:51"
+"time": "2026-12-23 10:56"
 },
 "DABUR": {
 "chg": 1.75,
@@ -669,7 +669,7 @@
 "chg": 1.54,
 "close": 403.5,
 "name": "Exide Industries Limited",
-"time": "2026-12-23 10:26"
+"time": "2026-12-23 10:56"
 },
 "FACT": {
 "chg": 1.36,
@@ -732,10 +732,10 @@
 "time": "2026-12-08 13:11"
 },
 "GESHIP": {
-"chg": 1.72,
-"close": 1611.6,
+"chg": 1.73,
+"close": 1611.7,
 "name": "The Great Eastern Shipping Company Limited",
-"time": "2026-12-23 10:51"
+"time": "2026-12-23 10:56"
 },
 "GILLETTE": {
 "chg": 1.16,
@@ -1392,10 +1392,10 @@
 "time": "2026-12-18 09:56"
 },
 "NEULANDLAB": {
-"chg": 2.97,
-"close": 23400,
+"chg": 3.12,
+"close": 23435,
 "name": "Neuland Laboratories Limited",
-"time": "2026-12-23 10:51"
+"time": "2026-12-23 10:56"
 },
 "NH": {
 "chg": 1.89,
@@ -1464,10 +1464,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 3.55,
-"close": 2306,
+"chg": 3.57,
+"close": 2306.4,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-23 10:51"
+"time": "2026-12-23 10:56"
 },
 "PIDILITIND": {
 "chg": 0.61,
