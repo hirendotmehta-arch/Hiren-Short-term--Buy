@@ -24,10 +24,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 3.64,
-"close": 835.35,
+"chg": 4.35,
+"close": 841.1,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-23 13:11"
+"time": "2026-12-23 13:46"
 },
 "ABREL": {
 "chg": 2.45,
@@ -60,16 +60,16 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 4.85,
-"close": 1553.8,
+"chg": 4.74,
+"close": 1552.1,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 13:41"
+"time": "2026-12-23 13:46"
 },
 "AEGISVOPAK": {
-"chg": 2.03,
-"close": 317.2,
+"chg": 1.91,
+"close": 316.85,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 13:41"
+"time": "2026-12-23 13:46"
 },
 "AETHER": {
 "chg": 4.39,
@@ -606,10 +606,10 @@
 "time": "2026-12-10 09:41"
 },
 "ECLERX": {
-"chg": 4.32,
-"close": 1675,
+"chg": 4.37,
+"close": 1675.7,
 "name": "Eclerx Services Limited",
-"time": "2026-12-23 13:41"
+"time": "2026-12-23 13:46"
 },
 "EICHERMOT": {
 "chg": 0.95,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.63,
-"close": 4830,
+"chg": 0.71,
+"close": 4834.1,
 "name": "Titan Company Limited",
-"time": "2026-12-23 13:41"
+"time": "2026-12-23 13:46"
 },
 "TMCV": {
 "chg": 1.81,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-09 11:31"
 },
 "ZENTEC": {
-"chg": 0.47,
-"close": 1957,
+"chg": 0.42,
+"close": 1956,
 "name": "Zen Technologies Limited",
-"time": "2026-12-23 13:41"
+"time": "2026-12-23 13:46"
 },
 "ZYDUSLIFE": {
 "chg": 7.36,
