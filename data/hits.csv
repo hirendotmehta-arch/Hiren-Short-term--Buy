@@ -5795,9 +5795,7 @@ candle,symbol,sector,cap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
 2026-12-23 11:15,CYIENT,I.T,Midcap
-2026-12-23 11:15,IGIL,Miscellaneous,Largecap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-23 11:30,IGIL,Miscellaneous,Largecap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
@@ -5861,6 +5859,7 @@ candle,symbol,sector,cap
 2026-12-23 14:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 14:15,AEGISLOG,Services,Largecap
 2026-12-23 14:15,ETERNAL,I.T,Largecap
+2026-12-23 14:15,MANKIND,Healthcare,Largecap
 2026-12-23 14:15,MEDANTA,Healthcare,Largecap
 2026-12-23 14:15,NEULANDLAB,Healthcare,Largecap
 2026-12-23 14:15,PWL,Services,Largecap
@@ -5869,6 +5868,7 @@ candle,symbol,sector,cap
 2026-12-23 14:15,TITAN,Consumer Discretionary,Largecap
 2026-12-23 14:15,URBANCO,I.T,Largecap
 2026-12-23 14:30,AEGISLOG,Services,Largecap
+2026-12-23 14:30,MANKIND,Healthcare,Largecap
 2026-12-23 14:30,MEDANTA,Healthcare,Largecap
 2026-12-23 14:30,SAILIFE,Healthcare,Largecap
 2026-12-23 14:30,TIMKEN,Industrials,Largecap
@@ -5889,3 +5889,10 @@ candle,symbol,sector,cap
 2026-12-23 15:00,SAILIFE,Healthcare,Largecap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
+2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,EMCURE,Healthcare,Largecap
+2026-12-23 15:15,ETERNAL,I.T,Largecap
+2026-12-23 15:15,MEDANTA,Healthcare,Largecap
+2026-12-23 15:15,SAILIFE,Healthcare,Largecap
+2026-12-23 15:15,TIMKEN,Industrials,Largecap
+2026-12-23 15:15,ZENTEC,Aerospace & Defence,Midcap
