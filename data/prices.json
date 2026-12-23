@@ -48,10 +48,10 @@
 "time": "2026-12-15 09:51"
 },
 "ACUTAAS": {
-"chg": 2.53,
-"close": 4556,
+"chg": 1.87,
+"close": 4526.6,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-23 09:56"
+"time": "2026-12-23 10:01"
 },
 "ADANIPORTS": {
 "chg": 0.12,
@@ -498,10 +498,10 @@
 "time": "2026-12-23 09:46"
 },
 "COHANCE": {
-"chg": 2.88,
-"close": 592.05,
+"chg": 3.29,
+"close": 594.4,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-23 09:56"
+"time": "2026-12-23 10:01"
 },
 "COROMANDEL": {
 "chg": 0.46,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 1.82,
-"close": 1522,
+"chg": 1.77,
+"close": 1521.3,
 "name": "Cyient Limited",
-"time": "2026-12-23 09:56"
+"time": "2026-12-23 10:01"
 },
 "DABUR": {
 "chg": 1.75,
@@ -1398,10 +1398,10 @@
 "time": "2026-12-21 09:16"
 },
 "NHPC": {
-"chg": 0,
-"close": 79.6,
+"chg": 1.18,
+"close": 78.01,
 "name": "Nhpc Limited",
-"time": "2026-12-09 09:51"
+"time": "2026-12-23 10:01"
 },
 "NUVOCO": {
 "chg": 0.33,
@@ -1506,10 +1506,10 @@
 "time": "2026-12-21 09:16"
 },
 "POWERGRID": {
-"chg": 0.43,
-"close": 269.6,
+"chg": 0.54,
+"close": 269.9,
 "name": "Power Grid Corporation Of India Limited",
-"time": "2026-12-23 09:36"
+"time": "2026-12-23 10:01"
 },
 "POWERINDIA": {
 "chg": 0.45,
