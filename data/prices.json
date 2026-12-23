@@ -48,10 +48,10 @@
 "time": "2026-12-15 09:51"
 },
 "ACUTAAS": {
-"chg": 1.91,
-"close": 4528.2,
+"chg": 1.88,
+"close": 4527,
 "name": "Acutaas Chemicals Ltd",
-"time": "2026-12-23 09:46"
+"time": "2026-12-23 09:51"
 },
 "ADANIPORTS": {
 "chg": 0.12,
@@ -126,10 +126,10 @@
 "time": "2026-12-21 12:56"
 },
 "ANTHEM": {
-"chg": 2.52,
-"close": 1067.6,
+"chg": 4.28,
+"close": 1086,
 "name": "Anthem Biosciences Ltd",
-"time": "2026-12-23 09:46"
+"time": "2026-12-23 09:51"
 },
 "ANURAS": {
 "chg": 0.88,
@@ -498,10 +498,10 @@
 "time": "2026-12-23 09:46"
 },
 "COHANCE": {
-"chg": 1.41,
-"close": 583.55,
+"chg": 2.9,
+"close": 592.15,
 "name": "Cohance Lifesciences Ltd",
-"time": "2026-12-23 09:46"
+"time": "2026-12-23 09:51"
 },
 "COROMANDEL": {
 "chg": 0.46,
@@ -534,10 +534,10 @@
 "time": "2026-12-09 13:01"
 },
 "CYIENT": {
-"chg": 2.95,
-"close": 1508,
+"chg": 1.7,
+"close": 1520.2,
 "name": "Cyient Limited",
-"time": "2026-12-22 14:21"
+"time": "2026-12-23 09:51"
 },
 "DABUR": {
 "chg": 1.75,
@@ -996,10 +996,10 @@
 "time": "2026-12-10 13:06"
 },
 "IOC": {
-"chg": 0.17,
-"close": 149.01,
+"chg": 1.01,
+"close": 146.55,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-10 09:26"
+"time": "2026-12-23 09:51"
 },
 "IRCON": {
 "chg": 9.19,
@@ -1207,9 +1207,9 @@
 },
 "LTTS": {
 "chg": 0.11,
-"close": 4715.1,
+"close": 4714.8,
 "name": "L&t Technology Services Limited",
-"time": "2026-12-23 09:46"
+"time": "2026-12-23 09:51"
 },
 "LUPIN": {
 "chg": 1.88,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-10 13:56"
 },
 "SJVN": {
-"chg": 4.61,
-"close": 66.76,
+"chg": 5.42,
+"close": 67.28,
 "name": "Sjvn Limited",
-"time": "2026-12-23 09:46"
+"time": "2026-12-23 09:51"
 },
 "SOBHA": {
 "chg": 0.87,
@@ -1758,10 +1758,10 @@
 "time": "2026-12-07 12:46"
 },
 "SYRMA": {
-"chg": 1.51,
-"close": 1715.8,
+"chg": 1.76,
+"close": 1720,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-23 09:41"
+"time": "2026-12-23 09:51"
 },
 "TATACAP": {
 "chg": 1.32,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-21 15:46"
 },
 "TITAN": {
-"chg": 0.18,
-"close": 4808.4,
+"chg": 0.17,
+"close": 4808.1,
 "name": "Titan Company Limited",
-"time": "2026-12-23 09:46"
+"time": "2026-12-23 09:51"
 },
 "TMCV": {
 "chg": 1.81,
