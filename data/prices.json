@@ -60,10 +60,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 5.86,
-"close": 1568.7,
+"chg": 5.98,
+"close": 1570.5,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-23 14:36"
+"time": "2026-12-23 14:41"
 },
 "AEGISVOPAK": {
 "chg": 1.99,
@@ -666,10 +666,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 2.93,
-"close": 409.6,
+"chg": 2.85,
+"close": 409.3,
 "name": "Eternal Ltd",
-"time": "2026-12-23 14:36"
+"time": "2026-12-23 14:41"
 },
 "EXIDEIND": {
 "chg": 1.69,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.46,
-"close": 2832.6,
+"chg": 1.57,
+"close": 2835.6,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-23 14:36"
+"time": "2026-12-23 14:41"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-07 13:46"
 },
 "SAILIFE": {
-"chg": 2.87,
-"close": 2178.8,
+"chg": 3.03,
+"close": 2182.2,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-23 14:36"
+"time": "2026-12-23 14:41"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1839,7 +1839,7 @@
 "chg": 1.06,
 "close": 3135,
 "name": "Timken India Limited",
-"time": "2026-12-23 14:36"
+"time": "2026-12-23 14:41"
 },
 "TITAGARH": {
 "chg": 3.84,
