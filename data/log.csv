@@ -1201,3 +1201,4 @@ run_time,candle,status,count,message
 2026-12-24 09:51:05,2026-12-24 09:30,ERROR,0,"HTTP 429: {
     ""message"": ""Too Many Attempts.""
 }"
+2026-12-24 09:56:05,2026-12-24 09:45,OK,6,160 candles synced
