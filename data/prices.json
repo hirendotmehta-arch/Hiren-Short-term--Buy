@@ -24,10 +24,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 0.87,
-"close": 848.6,
+"chg": 0.85,
+"close": 848.45,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-24 15:16"
+"time": "2026-12-24 15:21"
 },
 "ABREL": {
 "chg": 2.45,
@@ -672,10 +672,10 @@
 "time": "2026-12-23 15:26"
 },
 "EXIDEIND": {
-"chg": 1.5,
-"close": 410.2,
+"chg": 1.53,
+"close": 410.35,
 "name": "Exide Industries Limited",
-"time": "2026-12-24 15:11"
+"time": "2026-12-24 15:21"
 },
 "FACT": {
 "chg": 1.36,
@@ -1050,10 +1050,10 @@
 "time": "2026-12-16 15:26"
 },
 "JAINREC": {
-"chg": 2.78,
-"close": 288.25,
+"chg": 4.12,
+"close": 292,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-24 15:16"
+"time": "2026-12-24 15:21"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1968,10 +1968,10 @@
 "time": "2026-12-07 09:36"
 },
 "VIJAYA": {
-"chg": 2.3,
-"close": 1600,
+"chg": 2.67,
+"close": 1605.9,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-24 15:16"
+"time": "2026-12-24 15:21"
 },
 "VOLTAS": {
 "chg": 0.42,
