@@ -5122,7 +5122,6 @@ candle,symbol,sector,cap
 2026-12-17 15:00,GVT&D,Industrials,Largecap
 2026-12-17 15:00,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:00,LUPIN,Healthcare,Largecap
-2026-12-17 15:00,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,ABREL,Realty,Midcap
 2026-12-17 15:15,AETHER,Chemicals,Largecap
 2026-12-17 15:15,BLS,I.T,Midcap
@@ -5131,7 +5130,6 @@ candle,symbol,sector,cap
 2026-12-17 15:15,GVT&D,Industrials,Largecap
 2026-12-17 15:15,KIRLOSBROS,Industrials,Midcap
 2026-12-17 15:15,LUPIN,Healthcare,Largecap
-2026-12-17 15:15,NATCOPHARM,Healthcare,Midcap
 2026-12-17 15:15,SYRMA,Consumer Discretionary,Largecap
 2026-12-18 09:15,ACE,Industrials,Midcap
 2026-12-18 09:15,ANANDRATHI,Financials,Largecap
@@ -5942,12 +5940,14 @@ candle,symbol,sector,cap
 2026-12-24 10:30,LAURUSLABS,Healthcare,Largecap
 2026-12-24 10:30,NAVINFLUOR,Chemicals,Largecap
 2026-12-24 10:30,SAILIFE,Healthcare,Largecap
+2026-12-24 10:45,GLAND,Healthcare,Largecap
 2026-12-24 10:45,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 10:45,INDUSINDBK,Bank,Largecap
 2026-12-24 10:45,JUBLINGREA,Chemicals,Midcap
 2026-12-24 10:45,LAURUSLABS,Healthcare,Largecap
 2026-12-24 10:45,NAVINFLUOR,Chemicals,Largecap
 2026-12-24 10:45,YESBANK,Bank,Largecap
+2026-12-24 11:00,GLAND,Healthcare,Largecap
 2026-12-24 11:00,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 11:00,INDUSINDBK,Bank,Largecap
 2026-12-24 11:00,JUBLINGREA,Chemicals,Midcap
@@ -5955,9 +5955,10 @@ candle,symbol,sector,cap
 2026-12-24 11:00,LAURUSLABS,Healthcare,Largecap
 2026-12-24 11:00,NAVINFLUOR,Chemicals,Largecap
 2026-12-24 11:00,YESBANK,Bank,Largecap
+2026-12-24 11:15,GLAND,Healthcare,Largecap
 2026-12-24 11:15,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 11:15,INDUSINDBK,Bank,Largecap
-2026-12-24 11:15,JUBLINGREA,Chemicals,Midcap
+2026-12-24 11:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-24 11:15,LAURUSLABS,Healthcare,Largecap
 2026-12-24 11:15,NAVINFLUOR,Chemicals,Largecap
 2026-12-24 11:15,YESBANK,Bank,Largecap

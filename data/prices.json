@@ -750,10 +750,10 @@
 "time": "2026-12-16 10:51"
 },
 "GLAND": {
-"chg": 0,
-"close": 3489.9,
+"chg": 1.27,
+"close": 3398,
 "name": "Gland Pharma Ltd",
-"time": "2026-12-10 09:21"
+"time": "2026-12-24 11:31"
 },
 "GLAXO": {
 "chg": 3.94,
@@ -768,10 +768,10 @@
 "time": "2026-12-17 13:11"
 },
 "GMDCLTD": {
-"chg": 11.52,
-"close": 479.3,
+"chg": 12.45,
+"close": 483.3,
 "name": "Gujarat Mineral Development Corporation Limited",
-"time": "2026-12-24 11:26"
+"time": "2026-12-24 11:31"
 },
 "GODREJCP": {
 "chg": 2.32,
@@ -972,10 +972,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 2.42,
-"close": 1017.35,
+"chg": 3.34,
+"close": 1026.5,
 "name": "Indusind Bank Limited",
-"time": "2026-12-24 11:26"
+"time": "2026-12-24 11:31"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 1.31,
-"close": 2919,
+"chg": 1.41,
+"close": 2922,
 "name": "Laurus Labs Limited",
-"time": "2026-12-24 11:26"
+"time": "2026-12-24 11:31"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1380,10 +1380,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 1.74,
-"close": 11983,
+"chg": 1.96,
+"close": 12009,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-24 11:26"
+"time": "2026-12-24 11:31"
 },
 "NBCC": {
 "chg": 3.33,
@@ -1464,10 +1464,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 1.33,
-"close": 351.25,
+"chg": 0.22,
+"close": 340.1,
 "name": "Petronet Lng Limited",
-"time": "2026-12-10 09:56"
+"time": "2026-12-24 11:31"
 },
 "PGEL": {
 "chg": 2.29,
@@ -2010,10 +2010,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 2.27,
-"close": 18.89,
+"chg": 2.22,
+"close": 18.88,
 "name": "Yes Bank Limited",
-"time": "2026-12-24 11:26"
+"time": "2026-12-24 11:31"
 },
 "ZEEL": {
 "chg": 3.53,
