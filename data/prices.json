@@ -72,10 +72,10 @@
 "time": "2026-12-24 09:36"
 },
 "AETHER": {
-"chg": 4.47,
-"close": 2104.6,
+"chg": 4.23,
+"close": 2099.7,
 "name": "Aether Industries Ltd",
-"time": "2026-12-24 12:36"
+"time": "2026-12-24 12:41"
 },
 "AFCONS": {
 "chg": 7.98,
@@ -1380,10 +1380,10 @@
 "time": "2026-12-09 11:26"
 },
 "NAVINFLUOR": {
-"chg": 1.85,
-"close": 11996,
+"chg": 1.81,
+"close": 11991,
 "name": "Navin Fluorine International Limited",
-"time": "2026-12-24 12:36"
+"time": "2026-12-24 12:41"
 },
 "NBCC": {
 "chg": 3.33,
@@ -2010,10 +2010,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 4.01,
-"close": 19.21,
+"chg": 5.79,
+"close": 19.54,
 "name": "Yes Bank Limited",
-"time": "2026-12-24 12:36"
+"time": "2026-12-24 12:41"
 },
 "ZEEL": {
 "chg": 3.53,
