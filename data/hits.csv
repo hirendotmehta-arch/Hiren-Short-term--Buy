@@ -5900,6 +5900,7 @@ candle,symbol,sector,cap
 2026-12-23 15:15,TIMKEN,Industrials,Largecap
 2026-12-23 15:15,ZENTEC,Aerospace & Defence,Midcap
 2026-12-24 09:15,AEGISVOPAK,Transportation,Largecap
+2026-12-24 09:15,AUBANK,Bank,Largecap
 2026-12-24 09:15,COROMANDEL,Chemicals,Largecap
 2026-12-24 09:15,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:15,INDUSINDBK,Bank,Largecap
@@ -5911,6 +5912,7 @@ candle,symbol,sector,cap
 2026-12-24 09:15,SYNGENE,Healthcare,Midcap
 2026-12-24 09:15,TIMKEN,Industrials,Largecap
 2026-12-24 09:15,YESBANK,Bank,Largecap
+2026-12-24 09:30,AUBANK,Bank,Largecap
 2026-12-24 09:30,COROMANDEL,Chemicals,Largecap
 2026-12-24 09:30,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:30,INDUSINDBK,Bank,Largecap
@@ -5921,6 +5923,7 @@ candle,symbol,sector,cap
 2026-12-24 09:30,SYNGENE,Healthcare,Midcap
 2026-12-24 09:30,TIMKEN,Industrials,Largecap
 2026-12-24 09:30,YESBANK,Bank,Largecap
+2026-12-24 09:45,AUBANK,Bank,Largecap
 2026-12-24 09:45,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:45,INDUSINDBK,Bank,Largecap
 2026-12-24 09:45,JUBLINGREA,Chemicals,Midcap
@@ -5928,10 +5931,13 @@ candle,symbol,sector,cap
 2026-12-24 09:45,POONAWALLA,Financials,Smallcap
 2026-12-24 09:45,SANSERA,Auto,Largecap
 2026-12-24 09:45,YESBANK,Bank,Largecap
+2026-12-24 10:00,AUBANK,Bank,Largecap
+2026-12-24 10:00,COROMANDEL,Chemicals,Largecap
 2026-12-24 10:00,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 10:00,INDUSINDBK,Bank,Largecap
 2026-12-24 10:00,JUBLINGREA,Chemicals,Midcap
 2026-12-24 10:00,MMTC,Services,Midcap
 2026-12-24 10:00,POONAWALLA,Financials,Smallcap
 2026-12-24 10:00,SANSERA,Auto,Largecap
+2026-12-24 10:00,TIMKEN,Industrials,Largecap
 2026-12-24 10:00,YESBANK,Bank,Largecap
