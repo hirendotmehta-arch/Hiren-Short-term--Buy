@@ -12,10 +12,10 @@
 "time": "2026-12-22 09:16"
 },
 "ABB": {
-"chg": 0.09,
-"close": 7580,
+"chg": 0.28,
+"close": 7594,
 "name": "Abb India Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "ABBOTINDIA": {
 "chg": 4.2,
@@ -504,10 +504,10 @@
 "time": "2026-12-23 10:21"
 },
 "COROMANDEL": {
-"chg": 1.4,
-"close": 2106,
+"chg": 1.92,
+"close": 2116.8,
 "name": "Coromandel International Limited",
-"time": "2026-12-24 09:36"
+"time": "2026-12-24 09:46"
 },
 "CPPLUS": {
 "chg": 1.78,
@@ -516,10 +516,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 6.07,
-"close": 13512,
+"chg": 1.94,
+"close": 13538,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-11 10:06"
+"time": "2026-12-24 09:46"
 },
 "CROMPTON": {
 "chg": 4.55,
@@ -816,10 +816,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 0.19,
-"close": 246.59,
+"chg": 0.13,
+"close": 243,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-21 09:21"
+"time": "2026-12-24 09:46"
 },
 "GRSE": {
 "chg": 2.4,
@@ -966,10 +966,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 1.03,
-"close": 1003.6,
+"chg": 1.02,
+"close": 1003.5,
 "name": "Indusind Bank Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1080,10 +1080,10 @@
 "time": "2026-12-18 14:21"
 },
 "JUBLINGREA": {
-"chg": 12.18,
-"close": 646.8,
+"chg": 12.89,
+"close": 650.85,
 "name": "Jubilant Ingrevia Ltd",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "JYOTICNC": {
 "chg": 2.55,
@@ -1152,10 +1152,10 @@
 "time": "2026-12-16 11:01"
 },
 "LAURUSLABS": {
-"chg": 0.19,
-"close": 2886.8,
+"chg": 0.34,
+"close": 2891,
 "name": "Laurus Labs Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "LEMONTREE": {
 "chg": 0.9,
@@ -1308,10 +1308,10 @@
 "time": "2026-12-21 09:31"
 },
 "MMTC": {
-"chg": 11.61,
-"close": 53.92,
+"chg": 12.54,
+"close": 54.37,
 "name": "Mmtc Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "MOTHERSON": {
 "chg": 1.51,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-21 12:16"
 },
 "POONAWALLA": {
-"chg": 1.15,
-"close": 547.4,
+"chg": 1.09,
+"close": 547.05,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "POWERGRID": {
 "chg": 0.63,
@@ -1621,9 +1621,9 @@
 },
 "SAILIFE": {
 "chg": 0.64,
-"close": 2232,
+"close": 2232.1,
 "name": "Sai Life Sciences Ltd",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "SAMMAANCAP": {
 "chg": 0.92,
@@ -1632,10 +1632,10 @@
 "time": "2026-12-15 12:36"
 },
 "SANSERA": {
-"chg": 0.78,
-"close": 5389.5,
+"chg": 0.85,
+"close": 5392.9,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-24 09:36"
+"time": "2026-12-24 09:46"
 },
 "SARDAEN": {
 "chg": 0.46,
@@ -1764,10 +1764,10 @@
 "time": "2026-12-16 14:56"
 },
 "SYNGENE": {
-"chg": 1.07,
-"close": 445.6,
+"chg": 1.22,
+"close": 446.3,
 "name": "Syngene International Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "SYRMA": {
 "chg": 1.68,
@@ -1836,10 +1836,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.21,
-"close": 3151.1,
+"chg": 0.32,
+"close": 3154.6,
 "name": "Timken India Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "TITAGARH": {
 "chg": 3.84,
@@ -2004,10 +2004,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 0.87,
-"close": 18.63,
+"chg": 1.03,
+"close": 18.66,
 "name": "Yes Bank Limited",
-"time": "2026-12-24 09:41"
+"time": "2026-12-24 09:46"
 },
 "ZEEL": {
 "chg": 3.53,
