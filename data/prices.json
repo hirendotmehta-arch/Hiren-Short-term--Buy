@@ -66,10 +66,10 @@
 "time": "2026-12-23 14:51"
 },
 "AEGISVOPAK": {
-"chg": 2.93,
-"close": 320,
+"chg": 0.34,
+"close": 321.1,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-23 22:19"
+"time": "2026-12-24 09:21"
 },
 "AETHER": {
 "chg": 4.39,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.73,
-"close": 2840,
+"chg": 0.4,
+"close": 2851.4,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-23 22:19"
+"time": "2026-12-24 09:21"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1278,10 +1278,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.8,
-"close": 1582.1,
+"chg": 0.06,
+"close": 1583,
 "name": "Global Health Ltd",
-"time": "2026-12-23 22:19"
+"time": "2026-12-24 09:21"
 },
 "MEESHO": {
 "chg": 0.15,
@@ -1632,10 +1632,10 @@
 "time": "2026-12-15 12:36"
 },
 "SANSERA": {
-"chg": 2.45,
-"close": 5347.7,
+"chg": 1.15,
+"close": 5409.2,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-23 22:19"
+"time": "2026-12-24 09:21"
 },
 "SARDAEN": {
 "chg": 0.46,
