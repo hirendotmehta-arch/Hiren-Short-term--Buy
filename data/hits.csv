@@ -5897,7 +5897,6 @@ candle,symbol,sector,cap
 2026-12-23 15:15,SANSERA,Auto,Largecap
 2026-12-23 15:15,TIMKEN,Industrials,Largecap
 2026-12-23 15:15,ZENTEC,Aerospace & Defence,Midcap
-2026-12-24 09:15,AEGISLOG,Services,Largecap
 2026-12-24 09:15,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:15,INDUSINDBK,Bank,Largecap
 2026-12-24 09:15,JUBLINGREA,Chemicals,Midcap
@@ -5990,4 +5989,3 @@ candle,symbol,sector,cap
 2026-12-24 13:00,IOC,Energy,Largecap
 2026-12-24 13:00,YESBANK,Bank,Largecap
 2026-12-24 13:15,IOC,Energy,Largecap
-2026-12-24 13:30,ASTERDM,Healthcare,Largecap
