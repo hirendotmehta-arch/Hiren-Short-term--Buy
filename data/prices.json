@@ -767,6 +767,12 @@
 "name": "Glenmark Pharmaceuticals Limited",
 "time": "2026-12-17 13:11"
 },
+"GMDCLTD": {
+"chg": 8.5,
+"close": 466.35,
+"name": "Gujarat Mineral Development Corporation Limited",
+"time": "2026-12-24 10:06"
+},
 "GODREJCP": {
 "chg": 2.32,
 "close": 944.95,
@@ -966,10 +972,10 @@
 "time": "2026-12-14 09:16"
 },
 "INDUSINDBK": {
-"chg": 1.17,
-"close": 1004.95,
+"chg": 1.31,
+"close": 1006.4,
 "name": "Indusind Bank Limited",
-"time": "2026-12-24 10:01"
+"time": "2026-12-24 10:06"
 },
 "INDUSTOWER": {
 "chg": 1.27,
@@ -1080,10 +1086,10 @@
 "time": "2026-12-18 14:21"
 },
 "JUBLINGREA": {
-"chg": 14.14,
-"close": 658.1,
+"chg": 15.5,
+"close": 665.9,
 "name": "Jubilant Ingrevia Ltd",
-"time": "2026-12-24 10:01"
+"time": "2026-12-24 10:06"
 },
 "JYOTICNC": {
 "chg": 2.55,
@@ -1308,10 +1314,10 @@
 "time": "2026-12-21 09:31"
 },
 "MMTC": {
-"chg": 12.38,
-"close": 54.29,
+"chg": 12.27,
+"close": 54.24,
 "name": "Mmtc Limited",
-"time": "2026-12-24 10:01"
+"time": "2026-12-24 10:06"
 },
 "MOTHERSON": {
 "chg": 1.51,
@@ -1512,10 +1518,10 @@
 "time": "2026-12-21 12:16"
 },
 "POONAWALLA": {
-"chg": 0.64,
-"close": 544.6,
+"chg": 0.6,
+"close": 544.4,
 "name": "Poonawalla Fincorp Ltd",
-"time": "2026-12-24 10:01"
+"time": "2026-12-24 10:06"
 },
 "POWERGRID": {
 "chg": 0.63,
@@ -1632,10 +1638,10 @@
 "time": "2026-12-15 12:36"
 },
 "SANSERA": {
-"chg": 0.85,
-"close": 5392.9,
+"chg": 1.54,
+"close": 5430,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-24 09:46"
+"time": "2026-12-24 10:06"
 },
 "SARDAEN": {
 "chg": 0.46,
@@ -2004,10 +2010,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 1.19,
-"close": 18.69,
+"chg": 1.3,
+"close": 18.71,
 "name": "Yes Bank Limited",
-"time": "2026-12-24 10:01"
+"time": "2026-12-24 10:06"
 },
 "ZEEL": {
 "chg": 3.53,
