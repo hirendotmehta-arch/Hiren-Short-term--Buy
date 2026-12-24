@@ -174,10 +174,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 2.35,
-"close": 880,
+"chg": 2.41,
+"close": 880.5,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-24 13:16"
+"time": "2026-12-24 13:21"
 },
 "ATHERENERG": {
 "chg": 3.24,
@@ -1008,10 +1008,10 @@
 "time": "2026-12-10 13:06"
 },
 "IOC": {
-"chg": 0.07,
-"close": 146.24,
+"chg": 0.17,
+"close": 146.39,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-24 09:36"
+"time": "2026-12-24 13:21"
 },
 "IRCON": {
 "chg": 9.19,
@@ -2010,10 +2010,10 @@
 "time": "2026-12-07 12:11"
 },
 "YESBANK": {
-"chg": 8.55,
-"close": 20.05,
+"chg": 8.39,
+"close": 20.02,
 "name": "Yes Bank Limited",
-"time": "2026-12-24 13:16"
+"time": "2026-12-24 13:21"
 },
 "ZEEL": {
 "chg": 3.53,
