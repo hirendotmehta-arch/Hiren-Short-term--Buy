@@ -5900,7 +5900,6 @@ candle,symbol,sector,cap
 2026-12-23 15:15,TIMKEN,Industrials,Largecap
 2026-12-23 15:15,ZENTEC,Aerospace & Defence,Midcap
 2026-12-24 09:15,AEGISLOG,Services,Largecap
-2026-12-24 09:15,COROMANDEL,Chemicals,Largecap
 2026-12-24 09:15,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:15,INDUSINDBK,Bank,Largecap
 2026-12-24 09:15,JUBLINGREA,Chemicals,Midcap
@@ -5909,7 +5908,6 @@ candle,symbol,sector,cap
 2026-12-24 09:15,SYNGENE,Healthcare,Midcap
 2026-12-24 09:15,TIMKEN,Industrials,Largecap
 2026-12-24 09:15,YESBANK,Bank,Largecap
-2026-12-24 09:30,COROMANDEL,Chemicals,Largecap
 2026-12-24 09:30,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:30,INDUSINDBK,Bank,Largecap
 2026-12-24 09:30,JUBLINGREA,Chemicals,Midcap
@@ -6000,3 +5998,6 @@ candle,symbol,sector,cap
 2026-12-24 14:30,ABDL,FMCG,Largecap
 2026-12-24 14:30,EXIDEIND,Auto,Largecap
 2026-12-24 14:30,VIJAYA,Healthcare,Midcap
+2026-12-24 14:45,ABDL,FMCG,Largecap
+2026-12-24 14:45,EXIDEIND,Auto,Largecap
+2026-12-24 14:45,VIJAYA,Healthcare,Midcap
