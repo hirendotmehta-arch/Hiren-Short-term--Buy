@@ -5785,27 +5785,20 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
-2026-12-23 10:30,BOSCHLTD,Auto,Midcap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
-2026-12-23 10:45,BOSCHLTD,Auto,Midcap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
-2026-12-23 11:00,BOSCHLTD,Auto,Midcap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
-2026-12-23 11:15,BOSCHLTD,Auto,Midcap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-23 11:30,BOSCHLTD,Auto,Midcap
-2026-12-23 11:45,BOSCHLTD,Auto,Midcap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
-2026-12-23 12:00,BOSCHLTD,Auto,Midcap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5898,7 +5891,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
-2026-12-23 15:15,BOSCHLTD,Auto,Midcap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6016,14 +6008,6 @@ candle,symbol,sector,cap
 2026-12-24 15:15,LICHSGFIN,Financials,Largecap
 2026-12-24 15:15,VIJAYA,Healthcare,Midcap
 2026-12-28 09:15,FIRSTCRY,Consumer Discretionary,Midcap
-2026-12-28 09:15,IOC,Energy,Largecap
-2026-12-28 09:15,LTF,Financials,Largecap
-2026-12-28 09:15,OLECTRA,Auto,Midcap
 2026-12-28 09:15,SHRIPISTON,Auto,Largecap
 2026-12-28 09:30,EXIDEIND,Auto,Largecap
-2026-12-28 09:30,FIRSTCRY,Consumer Discretionary,Midcap
-2026-12-28 09:30,FORTIS,Healthcare,Largecap
-2026-12-28 09:30,LTF,Financials,Largecap
-2026-12-28 09:30,OLECTRA,Auto,Midcap
 2026-12-28 09:30,SHRIPISTON,Auto,Largecap
-2026-12-28 09:30,TIMKEN,Industrials,Largecap
