@@ -5655,7 +5655,6 @@ candle,symbol,sector,cap
 2026-12-21 13:15,AVANTIFEED,FMCG,Midcap
 2026-12-21 13:30,AVANTIFEED,FMCG,Midcap
 2026-12-21 14:00,ABREL,Realty,Midcap
-2026-12-21 14:45,AFFLE,I.T,Largecap
 2026-12-21 14:45,CANFINHOME,Financials,Midcap
 2026-12-21 14:45,CLEANMAX,Power & Utilities,Midcap
 2026-12-21 14:45,TIMKEN,Industrials,Largecap
@@ -6030,7 +6029,6 @@ candle,symbol,sector,cap
 2026-12-28 10:15,IGL,Energy,Largecap
 2026-12-28 10:15,LTF,Financials,Largecap
 2026-12-28 10:15,TIMKEN,Industrials,Largecap
-2026-12-28 10:30,ENDURANCE,Auto,Largecap
 2026-12-28 10:30,ETERNAL,I.T,Largecap
 2026-12-28 10:30,IGL,Energy,Largecap
 2026-12-28 10:30,LTF,Financials,Largecap
@@ -6038,7 +6036,6 @@ candle,symbol,sector,cap
 2026-12-28 10:30,PHOENIXLTD,Realty,Largecap
 2026-12-28 10:30,SONACOMS,Auto,Largecap
 2026-12-28 10:30,TORNTPHARM,Healthcare,Largecap
-2026-12-28 10:45,ENDURANCE,Auto,Largecap
 2026-12-28 10:45,ETERNAL,I.T,Largecap
 2026-12-28 10:45,MANKIND,Healthcare,Largecap
 2026-12-28 10:45,PETRONET,Energy,Largecap
@@ -6046,8 +6043,6 @@ candle,symbol,sector,cap
 2026-12-28 10:45,SHRIPISTON,Auto,Largecap
 2026-12-28 10:45,SONACOMS,Auto,Largecap
 2026-12-28 10:45,TORNTPHARM,Healthcare,Largecap
-2026-12-28 11:00,AAVAS,Financials,Midcap
-2026-12-28 11:00,ENDURANCE,Auto,Largecap
 2026-12-28 11:00,ETERNAL,I.T,Largecap
 2026-12-28 11:00,FORTIS,Healthcare,Largecap
 2026-12-28 11:00,MANKIND,Healthcare,Largecap
@@ -6056,3 +6051,11 @@ candle,symbol,sector,cap
 2026-12-28 11:00,SHRIPISTON,Auto,Largecap
 2026-12-28 11:00,SONACOMS,Auto,Largecap
 2026-12-28 11:00,TORNTPHARM,Healthcare,Largecap
+2026-12-28 11:15,ETERNAL,I.T,Largecap
+2026-12-28 11:15,FORTIS,Healthcare,Largecap
+2026-12-28 11:15,MANKIND,Healthcare,Largecap
+2026-12-28 11:15,PETRONET,Energy,Largecap
+2026-12-28 11:15,PHOENIXLTD,Realty,Largecap
+2026-12-28 11:15,SHRIPISTON,Auto,Largecap
+2026-12-28 11:15,SONACOMS,Auto,Largecap
+2026-12-28 11:15,TORNTPHARM,Healthcare,Largecap
