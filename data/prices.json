@@ -1344,10 +1344,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.62,
-"close": 131300,
+"chg": 0.66,
+"close": 131350,
 "name": "Mrf Limited",
-"time": "2026-12-28 13:36"
+"time": "2026-12-28 13:41"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1488,10 +1488,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 1.88,
-"close": 2340,
+"chg": 1.89,
+"close": 2340.3,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-28 13:36"
+"time": "2026-12-28 13:41"
 },
 "PIDILITIND": {
 "chg": 0.61,
@@ -1620,10 +1620,10 @@
 "time": "2026-12-16 09:41"
 },
 "RKFORGE": {
-"chg": 3.23,
-"close": 906.85,
+"chg": 3.31,
+"close": 907.5,
 "name": "Ramkrishna Forgings Limited",
-"time": "2026-12-28 13:36"
+"time": "2026-12-28 13:41"
 },
 "RUBICON": {
 "chg": 3.11,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 10:36"
 },
 "TENNIND": {
-"chg": 13.16,
-"close": 516.5,
+"chg": 12.93,
+"close": 515.45,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-28 13:36"
+"time": "2026-12-28 13:41"
 },
 "TIMKEN": {
 "chg": 1.36,
