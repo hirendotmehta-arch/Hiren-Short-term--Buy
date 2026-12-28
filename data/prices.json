@@ -378,10 +378,10 @@
 "time": "2026-12-10 12:21"
 },
 "CANFINHOME": {
-"chg": 5.37,
-"close": 780.15,
+"chg": 1.41,
+"close": 766.5,
 "name": "Can Fin Homes Limited",
-"time": "2026-12-22 09:16"
+"time": "2026-12-28 11:06"
 },
 "CANHLIFE": {
 "chg": 5.85,
@@ -666,10 +666,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.86,
-"close": 410.65,
+"chg": 0.98,
+"close": 411.15,
 "name": "Eternal Ltd",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "EXIDEIND": {
 "chg": 0.73,
@@ -1249,9 +1249,9 @@
 },
 "MANKIND": {
 "chg": 1.17,
-"close": 2842.9,
+"close": 2843,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1470,10 +1470,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 0.63,
-"close": 342.05,
+"chg": 0.75,
+"close": 342.45,
 "name": "Petronet Lng Limited",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1482,10 +1482,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 1.2,
-"close": 2324.4,
+"chg": 1.51,
+"close": 2331.6,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "PIDILITIND": {
 "chg": 0.61,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.39,
-"close": 4592.9,
+"chg": 1.47,
+"close": 4596.9,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1722,10 +1722,10 @@
 "time": "2026-12-21 10:46"
 },
 "SONACOMS": {
-"chg": 2.38,
-"close": 997.15,
+"chg": 2.43,
+"close": 997.6,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "SRF": {
 "chg": 5.4,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-18 15:31"
 },
 "TORNTPHARM": {
-"chg": 1.17,
-"close": 5175,
+"chg": 1.04,
+"close": 5168,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-28 11:01"
+"time": "2026-12-28 11:06"
 },
 "TRENT": {
 "chg": 0.03,
