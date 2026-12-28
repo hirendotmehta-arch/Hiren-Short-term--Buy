@@ -666,16 +666,16 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 1.13,
-"close": 411.75,
+"chg": 0.81,
+"close": 410.45,
 "name": "Eternal Ltd",
-"time": "2026-12-28 10:46"
+"time": "2026-12-28 10:51"
 },
 "EXIDEIND": {
 "chg": 0.79,
 "close": 413,
 "name": "Exide Industries Limited",
-"time": "2026-12-28 10:41"
+"time": "2026-12-28 10:51"
 },
 "FACT": {
 "chg": 1.36,
@@ -1722,10 +1722,10 @@
 "time": "2026-12-21 10:46"
 },
 "SONACOMS": {
-"chg": 1.65,
-"close": 990,
+"chg": 2.48,
+"close": 998.1,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-28 10:46"
+"time": "2026-12-28 10:51"
 },
 "SRF": {
 "chg": 5.4,
@@ -1788,10 +1788,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.32,
-"close": 344.95,
+"chg": 0.77,
+"close": 339.6,
 "name": "Tata Capital Ltd",
-"time": "2026-12-18 15:31"
+"time": "2026-12-28 10:51"
 },
 "TATACHEM": {
 "chg": 2.62,
