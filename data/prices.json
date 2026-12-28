@@ -384,10 +384,10 @@
 "time": "2026-12-10 12:21"
 },
 "CANFINHOME": {
-"chg": 3.27,
-"close": 780.6,
+"chg": 3.12,
+"close": 779.4,
 "name": "Can Fin Homes Limited",
-"time": "2026-12-28 15:16"
+"time": "2026-12-28 15:21"
 },
 "CANHLIFE": {
 "chg": 5.85,
@@ -654,10 +654,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 3.71,
-"close": 2962.8,
+"chg": 5.3,
+"close": 3008.2,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-28 13:11"
+"time": "2026-12-28 15:21"
 },
 "ENGINERSIN": {
 "chg": 3.1,
@@ -678,10 +678,10 @@
 "time": "2026-12-28 11:41"
 },
 "EXIDEIND": {
-"chg": 1.26,
-"close": 414.9,
+"chg": 1.23,
+"close": 414.8,
 "name": "Exide Industries Limited",
-"time": "2026-12-28 15:16"
+"time": "2026-12-28 15:21"
 },
 "FACT": {
 "chg": 1.36,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-16 15:26"
 },
 "JAINREC": {
-"chg": 4,
-"close": 302.65,
+"chg": 4.33,
+"close": 303.6,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-28 15:16"
+"time": "2026-12-28 15:21"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1293,7 +1293,7 @@
 "chg": 1.79,
 "close": 1591.7,
 "name": "Global Health Ltd",
-"time": "2026-12-28 15:16"
+"time": "2026-12-28 15:21"
 },
 "MEESHO": {
 "chg": 0.15,
@@ -1344,10 +1344,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.67,
-"close": 131355,
+"chg": 0.73,
+"close": 131440,
 "name": "Mrf Limited",
-"time": "2026-12-28 15:11"
+"time": "2026-12-28 15:21"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1854,10 +1854,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.36,
-"close": 3193.5,
+"chg": 1.55,
+"close": 3199.6,
 "name": "Timken India Limited",
-"time": "2026-12-28 10:46"
+"time": "2026-12-28 15:21"
 },
 "TITAGARH": {
 "chg": 3.84,
