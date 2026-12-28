@@ -672,10 +672,10 @@
 "time": "2026-12-23 15:26"
 },
 "EXIDEIND": {
-"chg": 1.53,
-"close": 410.35,
+"chg": 0.83,
+"close": 413.15,
 "name": "Exide Industries Limited",
-"time": "2026-12-24 15:21"
+"time": "2026-12-28 09:41"
 },
 "FACT": {
 "chg": 1.36,
@@ -684,10 +684,10 @@
 "time": "2026-12-21 14:51"
 },
 "FIRSTCRY": {
-"chg": 2.12,
-"close": 175.51,
+"chg": 2.5,
+"close": 176.15,
 "name": "Brainbees Solutions Ltd",
-"time": "2026-12-28 09:36"
+"time": "2026-12-28 09:41"
 },
 "FLUOROCHEM": {
 "chg": 2.71,
@@ -702,10 +702,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 3.58,
-"close": 912.5,
+"chg": 0.7,
+"close": 913.95,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-23 13:26"
+"time": "2026-12-28 09:41"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-16 12:06"
 },
 "LTF": {
-"chg": 1.58,
-"close": 266.2,
+"chg": 1.47,
+"close": 265.9,
 "name": "L&T Finance Ltd",
-"time": "2026-12-28 09:31"
+"time": "2026-12-28 09:41"
 },
 "LTFOODS": {
 "chg": 0.59,
@@ -1445,6 +1445,12 @@
 "name": "Ola Electric Mobility Ltd",
 "time": "2026-12-10 09:56"
 },
+"OLECTRA": {
+"chg": 8.19,
+"close": 1048.75,
+"name": "Olectra Greentech Ltd",
+"time": "2026-12-28 09:41"
+},
 "PARADEEP": {
 "chg": 4.95,
 "close": 161.26,
@@ -1674,10 +1680,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.12,
-"close": 4580.9,
+"chg": 1.57,
+"close": 4601,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-28 09:36"
+"time": "2026-12-28 09:41"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1842,10 +1848,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.75,
-"close": 3174.2,
+"chg": 0.77,
+"close": 3175,
 "name": "Timken India Limited",
-"time": "2026-12-28 09:26"
+"time": "2026-12-28 09:41"
 },
 "TITAGARH": {
 "chg": 3.84,
