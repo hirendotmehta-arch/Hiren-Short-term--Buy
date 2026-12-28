@@ -672,10 +672,10 @@
 "time": "2026-12-23 15:26"
 },
 "EXIDEIND": {
-"chg": 0.54,
-"close": 411.95,
+"chg": 0.76,
+"close": 412.85,
 "name": "Exide Industries Limited",
-"time": "2026-12-28 09:51"
+"time": "2026-12-28 10:26"
 },
 "FACT": {
 "chg": 1.36,
@@ -948,10 +948,10 @@
 "time": "2026-12-23 12:06"
 },
 "IGL": {
-"chg": 2.52,
-"close": 149.58,
+"chg": 2.39,
+"close": 149.39,
 "name": "Indraprastha Gas Limited",
-"time": "2026-12-28 10:21"
+"time": "2026-12-28 10:26"
 },
 "INDHOTEL": {
 "chg": 3.02,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-16 12:06"
 },
 "LTF": {
-"chg": 1.83,
-"close": 266.85,
+"chg": 2.48,
+"close": 268.55,
 "name": "L&T Finance Ltd",
-"time": "2026-12-28 10:21"
+"time": "2026-12-28 10:26"
 },
 "LTFOODS": {
 "chg": 0.59,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.56,
-"close": 3168.4,
+"chg": 1.37,
+"close": 3193.8,
 "name": "Timken India Limited",
-"time": "2026-12-28 10:11"
+"time": "2026-12-28 10:26"
 },
 "TITAGARH": {
 "chg": 3.84,
