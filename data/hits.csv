@@ -6030,6 +6030,7 @@ candle,symbol,sector,cap
 2026-12-28 10:15,LTF,Financials,Largecap
 2026-12-28 10:15,TIMKEN,Industrials,Largecap
 2026-12-28 10:30,ETERNAL,I.T,Largecap
+2026-12-28 10:30,EXIDEIND,Auto,Largecap
 2026-12-28 10:30,IGL,Energy,Largecap
 2026-12-28 10:30,LTF,Financials,Largecap
 2026-12-28 10:30,PETRONET,Energy,Largecap
@@ -6054,7 +6055,6 @@ candle,symbol,sector,cap
 2026-12-28 11:15,ETERNAL,I.T,Largecap
 2026-12-28 11:15,FORTIS,Healthcare,Largecap
 2026-12-28 11:15,MANKIND,Healthcare,Largecap
-2026-12-28 11:15,PETRONET,Energy,Largecap
 2026-12-28 11:15,PHOENIXLTD,Realty,Largecap
 2026-12-28 11:15,SHRIPISTON,Auto,Largecap
 2026-12-28 11:15,SONACOMS,Auto,Largecap
