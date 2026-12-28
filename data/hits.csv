@@ -6024,7 +6024,6 @@ candle,symbol,sector,cap
 2026-12-28 10:30,ETERNAL,I.T,Largecap
 2026-12-28 10:30,EXIDEIND,Auto,Largecap
 2026-12-28 10:30,IGL,Energy,Largecap
-2026-12-28 10:30,LTF,Financials,Largecap
 2026-12-28 10:30,PETRONET,Energy,Largecap
 2026-12-28 10:30,PHOENIXLTD,Realty,Largecap
 2026-12-28 10:30,SONACOMS,Auto,Largecap
@@ -6036,7 +6035,6 @@ candle,symbol,sector,cap
 2026-12-28 10:45,SHRIPISTON,Auto,Largecap
 2026-12-28 10:45,SONACOMS,Auto,Largecap
 2026-12-28 10:45,TORNTPHARM,Healthcare,Largecap
-2026-12-28 11:00,AAVAS,Financials,Midcap
 2026-12-28 11:00,ETERNAL,I.T,Largecap
 2026-12-28 11:00,FORTIS,Healthcare,Largecap
 2026-12-28 11:00,MANKIND,Healthcare,Largecap
@@ -6051,9 +6049,6 @@ candle,symbol,sector,cap
 2026-12-28 11:15,PHOENIXLTD,Realty,Largecap
 2026-12-28 11:15,SONACOMS,Auto,Largecap
 2026-12-28 11:15,TORNTPHARM,Healthcare,Largecap
-2026-12-28 11:30,AAVAS,Financials,Midcap
 2026-12-28 11:30,FORTIS,Healthcare,Largecap
-2026-12-28 11:30,IGL,Energy,Largecap
 2026-12-28 11:30,MANKIND,Healthcare,Largecap
-2026-12-28 11:30,SONACOMS,Auto,Largecap
-2026-12-28 11:30,TORNTPHARM,Healthcare,Largecap
+2026-12-28 11:30,STARHEALTH,Financials,Largecap
