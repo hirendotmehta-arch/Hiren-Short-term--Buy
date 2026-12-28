@@ -1017,7 +1017,7 @@
 "chg": 0.2,
 "close": 146.98,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "IRCON": {
 "chg": 9.19,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-16 15:26"
 },
 "JAINREC": {
-"chg": 5.29,
-"close": 306.4,
+"chg": 4.12,
+"close": 303,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1290,10 +1290,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.59,
-"close": 1588.5,
+"chg": 1.78,
+"close": 1591.5,
 "name": "Global Health Ltd",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "MEESHO": {
 "chg": 0.15,
@@ -1344,10 +1344,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.78,
-"close": 131500,
+"chg": 0.69,
+"close": 131390,
 "name": "Mrf Limited",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1479,7 +1479,7 @@
 "chg": 1.44,
 "close": 344.8,
 "name": "Petronet Lng Limited",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1794,10 +1794,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.68,
-"close": 342.65,
+"chg": 1.14,
+"close": 340.85,
 "name": "Tata Capital Ltd",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "TATACHEM": {
 "chg": 2.62,
@@ -1857,7 +1857,7 @@
 "chg": 1.52,
 "close": 3198.5,
 "name": "Timken India Limited",
-"time": "2026-12-28 15:46"
+"time": "2026-12-28 16:14"
 },
 "TITAGARH": {
 "chg": 3.84,
