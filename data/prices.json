@@ -384,10 +384,10 @@
 "time": "2026-12-10 12:21"
 },
 "CANFINHOME": {
-"chg": 3.12,
-"close": 779.4,
+"chg": 2.87,
+"close": 777.55,
 "name": "Can Fin Homes Limited",
-"time": "2026-12-28 15:21"
+"time": "2026-12-28 15:31"
 },
 "CANHLIFE": {
 "chg": 5.85,
@@ -672,10 +672,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.98,
-"close": 411.15,
+"chg": 1.07,
+"close": 411.5,
 "name": "Eternal Ltd",
-"time": "2026-12-28 11:41"
+"time": "2026-12-28 15:31"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -930,10 +930,10 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 1.29,
-"close": 1651,
+"chg": 1.31,
+"close": 1651.4,
 "name": "Icici Bank Limited",
-"time": "2026-12-28 15:26"
+"time": "2026-12-28 15:31"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-16 15:26"
 },
 "JAINREC": {
-"chg": 4.43,
-"close": 303.9,
+"chg": 5.33,
+"close": 306.5,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-28 15:26"
+"time": "2026-12-28 15:31"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1290,10 +1290,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.78,
-"close": 1591.5,
+"chg": 1.68,
+"close": 1590,
 "name": "Global Health Ltd",
-"time": "2026-12-28 15:26"
+"time": "2026-12-28 15:31"
 },
 "MEESHO": {
 "chg": 0.15,
@@ -1476,10 +1476,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 0.91,
-"close": 343,
+"chg": 1.03,
+"close": 343.4,
 "name": "Petronet Lng Limited",
-"time": "2026-12-28 15:26"
+"time": "2026-12-28 15:31"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1854,10 +1854,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.6,
-"close": 3201.2,
+"chg": 1.5,
+"close": 3197.9,
 "name": "Timken India Limited",
-"time": "2026-12-28 15:26"
+"time": "2026-12-28 15:31"
 },
 "TITAGARH": {
 "chg": 3.84,
