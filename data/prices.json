@@ -672,10 +672,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 1.04,
-"close": 411.4,
+"chg": 0.98,
+"close": 411.15,
 "name": "Eternal Ltd",
-"time": "2026-12-28 11:36"
+"time": "2026-12-28 11:41"
 },
 "EXIDEIND": {
 "chg": 0.73,
@@ -708,10 +708,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.91,
-"close": 915.9,
+"chg": 0.93,
+"close": 916,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-28 11:36"
+"time": "2026-12-28 11:41"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.57,
-"close": 2854,
+"chg": 1.45,
+"close": 2850.8,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-28 11:36"
+"time": "2026-12-28 11:41"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1878,10 +1878,10 @@
 "time": "2026-12-18 15:31"
 },
 "TORNTPHARM": {
-"chg": 1.23,
-"close": 5178,
+"chg": 1.24,
+"close": 5178.5,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-28 11:36"
+"time": "2026-12-28 11:41"
 },
 "TRENT": {
 "chg": 0.03,
@@ -1896,10 +1896,10 @@
 "time": "2026-12-10 11:21"
 },
 "TRITURBINE": {
-"chg": 2.09,
-"close": 495.55,
+"chg": 0.56,
+"close": 498,
 "name": "Triveni Turbine Limited",
-"time": "2026-12-21 11:11"
+"time": "2026-12-28 11:41"
 },
 "TVSMOTOR": {
 "chg": 2.87,
