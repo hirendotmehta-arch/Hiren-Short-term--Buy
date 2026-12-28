@@ -12,10 +12,10 @@
 "time": "2026-12-24 15:11"
 },
 "AAVAS": {
-"chg": 0.65,
-"close": 1122,
+"chg": 1.06,
+"close": 1126.6,
 "name": "AAVAS Financiers Ltd",
-"time": "2026-12-28 11:11"
+"time": "2026-12-28 11:16"
 },
 "ABB": {
 "chg": 0.5,
@@ -672,10 +672,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.98,
-"close": 411.15,
+"chg": 0.99,
+"close": 411.2,
 "name": "Eternal Ltd",
-"time": "2026-12-28 11:11"
+"time": "2026-12-28 11:16"
 },
 "EXIDEIND": {
 "chg": 0.73,
@@ -708,10 +708,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.74,
-"close": 914.35,
+"chg": 1.13,
+"close": 917.9,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-28 11:11"
+"time": "2026-12-28 11:16"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.17,
-"close": 2843,
+"chg": 1.38,
+"close": 2848.7,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-28 11:06"
+"time": "2026-12-28 11:16"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1479,7 +1479,7 @@
 "chg": 0.75,
 "close": 342.45,
 "name": "Petronet Lng Limited",
-"time": "2026-12-28 11:11"
+"time": "2026-12-28 11:16"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1686,10 +1686,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.53,
-"close": 4599.6,
+"chg": 1.72,
+"close": 4607.9,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-28 11:11"
+"time": "2026-12-28 11:16"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1878,10 +1878,10 @@
 "time": "2026-12-18 15:31"
 },
 "TORNTPHARM": {
-"chg": 1.25,
-"close": 5179,
+"chg": 1.13,
+"close": 5173,
 "name": "Torrent Pharmaceuticals Limited",
-"time": "2026-12-28 11:11"
+"time": "2026-12-28 11:16"
 },
 "TRENT": {
 "chg": 0.03,
