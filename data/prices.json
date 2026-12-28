@@ -948,10 +948,10 @@
 "time": "2026-12-23 12:06"
 },
 "IGL": {
-"chg": 1.44,
-"close": 148.01,
+"chg": 1.58,
+"close": 148.21,
 "name": "Indraprastha Gas Limited",
-"time": "2026-12-28 10:06"
+"time": "2026-12-28 10:11"
 },
 "INDHOTEL": {
 "chg": 3.02,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-16 12:06"
 },
 "LTF": {
-"chg": 1.56,
-"close": 266.15,
+"chg": 1.51,
+"close": 266,
 "name": "L&T Finance Ltd",
-"time": "2026-12-28 10:01"
+"time": "2026-12-28 10:11"
 },
 "LTFOODS": {
 "chg": 0.59,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.55,
-"close": 3167.9,
+"chg": 0.56,
+"close": 3168.4,
 "name": "Timken India Limited",
-"time": "2026-12-28 10:01"
+"time": "2026-12-28 10:11"
 },
 "TITAGARH": {
 "chg": 3.84,
