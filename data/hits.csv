@@ -6075,7 +6075,6 @@ candle,symbol,sector,cap
 2026-12-28 12:45,FORTIS,Healthcare,Largecap
 2026-12-28 12:45,PHOENIXLTD,Realty,Largecap
 2026-12-28 12:45,TENNIND,Auto,Midcap
-2026-12-28 13:00,FORTIS,Healthcare,Largecap
 2026-12-28 13:00,GLAXO,Healthcare,Largecap
 2026-12-28 13:00,PHOENIXLTD,Realty,Largecap
 2026-12-28 13:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
@@ -6092,3 +6091,7 @@ candle,symbol,sector,cap
 2026-12-28 13:45,PHOENIXLTD,Realty,Largecap
 2026-12-28 13:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2026-12-28 13:45,TENNIND,Auto,Midcap
+2026-12-28 14:00,GLAXO,Healthcare,Largecap
+2026-12-28 14:00,PHOENIXLTD,Realty,Largecap
+2026-12-28 14:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2026-12-28 14:00,TENNIND,Auto,Midcap
