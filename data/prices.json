@@ -708,10 +708,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.93,
-"close": 916,
+"chg": 0.92,
+"close": 915.95,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-28 13:16"
+"time": "2026-12-28 13:21"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -1344,10 +1344,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.26,
-"close": 131625,
+"chg": 0.62,
+"close": 131300,
 "name": "Mrf Limited",
-"time": "2026-12-17 09:16"
+"time": "2026-12-28 13:21"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1488,10 +1488,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 1.88,
-"close": 2340.1,
+"chg": 1.95,
+"close": 2341.6,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-28 13:16"
+"time": "2026-12-28 13:21"
 },
 "PIDILITIND": {
 "chg": 0.61,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 10:36"
 },
 "TENNIND": {
-"chg": 13.1,
-"close": 516.25,
+"chg": 12.7,
+"close": 514.4,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-28 13:16"
+"time": "2026-12-28 13:21"
 },
 "TIMKEN": {
 "chg": 1.36,
