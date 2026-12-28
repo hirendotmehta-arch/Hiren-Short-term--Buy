@@ -672,10 +672,10 @@
 "time": "2026-12-23 15:26"
 },
 "EXIDEIND": {
-"chg": 0.46,
-"close": 411.65,
+"chg": 0.54,
+"close": 411.95,
 "name": "Exide Industries Limited",
-"time": "2026-12-28 09:46"
+"time": "2026-12-28 09:51"
 },
 "FACT": {
 "chg": 1.36,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-16 12:06"
 },
 "LTF": {
-"chg": 1.47,
-"close": 265.9,
+"chg": 1.51,
+"close": 266,
 "name": "L&T Finance Ltd",
-"time": "2026-12-28 09:41"
+"time": "2026-12-28 09:51"
 },
 "LTFOODS": {
 "chg": 0.59,
@@ -1680,10 +1680,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.23,
-"close": 4585.9,
+"chg": 1.06,
+"close": 4578.1,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-28 09:46"
+"time": "2026-12-28 09:51"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 0.77,
-"close": 3175,
+"chg": 0.45,
+"close": 3165,
 "name": "Timken India Limited",
-"time": "2026-12-28 09:41"
+"time": "2026-12-28 09:51"
 },
 "TITAGARH": {
 "chg": 3.84,
