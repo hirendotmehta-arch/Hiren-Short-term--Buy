@@ -666,10 +666,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 1.15,
-"close": 411.85,
+"chg": 1.13,
+"close": 411.75,
 "name": "Eternal Ltd",
-"time": "2026-12-28 10:41"
+"time": "2026-12-28 10:46"
 },
 "EXIDEIND": {
 "chg": 0.79,
@@ -948,10 +948,10 @@
 "time": "2026-12-23 12:06"
 },
 "IGL": {
-"chg": 2.31,
-"close": 149.28,
+"chg": 2.84,
+"close": 150.05,
 "name": "Indraprastha Gas Limited",
-"time": "2026-12-28 10:41"
+"time": "2026-12-28 10:46"
 },
 "INDHOTEL": {
 "chg": 3.02,
@@ -1206,10 +1206,10 @@
 "time": "2026-12-16 12:06"
 },
 "LTF": {
-"chg": 2.82,
-"close": 269.45,
+"chg": 2.92,
+"close": 269.7,
 "name": "L&T Finance Ltd",
-"time": "2026-12-28 10:36"
+"time": "2026-12-28 10:46"
 },
 "LTFOODS": {
 "chg": 0.59,
@@ -1470,10 +1470,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 0.22,
-"close": 340.1,
+"chg": 0.41,
+"close": 341.3,
 "name": "Petronet Lng Limited",
-"time": "2026-12-24 11:31"
+"time": "2026-12-28 10:46"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1512,10 +1512,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 1.57,
-"close": 1245.8,
+"chg": 1.5,
+"close": 1245,
 "name": "PB Fintech Ltd",
-"time": "2026-12-28 10:41"
+"time": "2026-12-28 10:46"
 },
 "POLYMED": {
 "chg": 5.57,
@@ -1722,10 +1722,10 @@
 "time": "2026-12-21 10:46"
 },
 "SONACOMS": {
-"chg": 2.92,
-"close": 1008.6,
+"chg": 1.65,
+"close": 990,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-15 13:56"
+"time": "2026-12-28 10:46"
 },
 "SRF": {
 "chg": 5.4,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-10 11:16"
 },
 "TIMKEN": {
-"chg": 1.42,
-"close": 3195.3,
+"chg": 1.36,
+"close": 3193.5,
 "name": "Timken India Limited",
-"time": "2026-12-28 10:36"
+"time": "2026-12-28 10:46"
 },
 "TITAGARH": {
 "chg": 3.84,
