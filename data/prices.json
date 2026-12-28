@@ -12,10 +12,10 @@
 "time": "2026-12-24 15:11"
 },
 "AAVAS": {
-"chg": 0.85,
-"close": 1124.3,
+"chg": 0.83,
+"close": 1124,
 "name": "AAVAS Financiers Ltd",
-"time": "2026-12-28 12:46"
+"time": "2026-12-28 12:51"
 },
 "ABB": {
 "chg": 0.5,
@@ -654,10 +654,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 3.71,
-"close": 2962.7,
+"chg": 3.89,
+"close": 2967.8,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-28 12:46"
+"time": "2026-12-28 12:51"
 },
 "ENGINERSIN": {
 "chg": 2.47,
@@ -708,10 +708,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.91,
-"close": 915.85,
+"chg": 0.9,
+"close": 915.75,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-28 12:46"
+"time": "2026-12-28 12:51"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -816,10 +816,10 @@
 "time": "2026-12-18 11:26"
 },
 "GRASIM": {
-"chg": 2.73,
-"close": 3225,
+"chg": 0.49,
+"close": 3138.8,
 "name": "Grasim Industries Limited",
-"time": "2026-12-10 09:36"
+"time": "2026-12-28 12:51"
 },
 "GRAVITA": {
 "chg": 1.79,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 10:36"
 },
 "TENNIND": {
-"chg": 13.44,
-"close": 517.8,
+"chg": 12.83,
+"close": 515,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-28 12:46"
+"time": "2026-12-28 12:51"
 },
 "TIMKEN": {
 "chg": 1.36,
