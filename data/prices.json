@@ -72,10 +72,10 @@
 "time": "2026-12-24 09:36"
 },
 "AEGISVOPAK": {
-"chg": 2.8,
-"close": 328.95,
+"chg": 2.6,
+"close": 327.2,
 "name": "Aegis Vopak Terminals Ltd",
-"time": "2026-12-24 09:36"
+"time": "2026-12-28 15:26"
 },
 "AETHER": {
 "chg": 4.55,
@@ -678,10 +678,10 @@
 "time": "2026-12-28 11:41"
 },
 "EXIDEIND": {
-"chg": 1.23,
-"close": 414.8,
+"chg": 1.17,
+"close": 414.55,
 "name": "Exide Industries Limited",
-"time": "2026-12-28 15:21"
+"time": "2026-12-28 15:26"
 },
 "FACT": {
 "chg": 1.36,
@@ -930,10 +930,10 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 1.26,
-"close": 1650.5,
+"chg": 1.29,
+"close": 1651,
 "name": "Icici Bank Limited",
-"time": "2026-12-28 15:16"
+"time": "2026-12-28 15:26"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1014,10 +1014,10 @@
 "time": "2026-12-10 13:06"
 },
 "IOC": {
-"chg": 0.13,
-"close": 146.88,
+"chg": 0.15,
+"close": 146.91,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-28 15:11"
+"time": "2026-12-28 15:26"
 },
 "IRCON": {
 "chg": 9.19,
@@ -1056,10 +1056,10 @@
 "time": "2026-12-16 15:26"
 },
 "JAINREC": {
-"chg": 4.33,
-"close": 303.6,
+"chg": 4.43,
+"close": 303.9,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-28 15:21"
+"time": "2026-12-28 15:26"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1290,10 +1290,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.79,
-"close": 1591.7,
+"chg": 1.78,
+"close": 1591.5,
 "name": "Global Health Ltd",
-"time": "2026-12-28 15:21"
+"time": "2026-12-28 15:26"
 },
 "MEESHO": {
 "chg": 0.15,
@@ -1476,10 +1476,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 1.06,
-"close": 343.5,
+"chg": 0.91,
+"close": 343,
 "name": "Petronet Lng Limited",
-"time": "2026-12-28 15:11"
+"time": "2026-12-28 15:26"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1854,10 +1854,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.55,
-"close": 3199.6,
+"chg": 1.6,
+"close": 3201.2,
 "name": "Timken India Limited",
-"time": "2026-12-28 15:21"
+"time": "2026-12-28 15:26"
 },
 "TITAGARH": {
 "chg": 3.84,
