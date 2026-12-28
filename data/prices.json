@@ -708,10 +708,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.81,
-"close": 914.95,
+"chg": 0.82,
+"close": 915,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-28 11:51"
+"time": "2026-12-28 11:56"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -930,10 +930,10 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 1.18,
-"close": 1649.3,
+"chg": 1.22,
+"close": 1649.9,
 "name": "Icici Bank Limited",
-"time": "2026-12-28 11:51"
+"time": "2026-12-28 11:56"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1254,10 +1254,10 @@
 "time": "2026-12-10 11:51"
 },
 "MANKIND": {
-"chg": 1.51,
-"close": 2852.3,
+"chg": 1.38,
+"close": 2848.7,
 "name": "Mankind Pharma Ltd",
-"time": "2026-12-28 11:46"
+"time": "2026-12-28 11:56"
 },
 "MARICO": {
 "chg": 1.53,
@@ -1740,10 +1740,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 1.53,
-"close": 649.55,
+"chg": 1.27,
+"close": 647.9,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2026-12-28 11:51"
+"time": "2026-12-28 11:56"
 },
 "SUMICHEM": {
 "chg": 0.07,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 10:36"
 },
 "TENNIND": {
-"chg": 5.13,
-"close": 479.85,
+"chg": 5.6,
+"close": 482,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-28 11:51"
+"time": "2026-12-28 11:56"
 },
 "TIMKEN": {
 "chg": 1.36,
