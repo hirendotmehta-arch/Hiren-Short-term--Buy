@@ -654,16 +654,16 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 3.73,
-"close": 2963.2,
+"chg": 4.02,
+"close": 2971.5,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-28 12:56"
+"time": "2026-12-28 13:01"
 },
 "ENGINERSIN": {
-"chg": 2.88,
-"close": 343.25,
+"chg": 3.12,
+"close": 344.05,
 "name": "Engineers India Limited",
-"time": "2026-12-28 12:56"
+"time": "2026-12-28 13:01"
 },
 "ENRIN": {
 "chg": 1.78,
@@ -708,10 +708,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.89,
-"close": 915.65,
+"chg": 0.9,
+"close": 915.75,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-28 12:56"
+"time": "2026-12-28 13:01"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -1848,10 +1848,10 @@
 "time": "2026-12-21 10:36"
 },
 "TENNIND": {
-"chg": 13.38,
-"close": 517.5,
+"chg": 12.67,
+"close": 514.3,
 "name": "Tenneco Clean Air India Ltd",
-"time": "2026-12-28 12:56"
+"time": "2026-12-28 13:01"
 },
 "TIMKEN": {
 "chg": 1.36,
