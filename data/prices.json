@@ -522,10 +522,10 @@
 "time": "2026-12-29 10:16"
 },
 "CRAFTSMAN": {
-"chg": 1.45,
-"close": 13569,
+"chg": 1.6,
+"close": 13589,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-29 10:06"
+"time": "2026-12-29 13:26"
 },
 "CROMPTON": {
 "chg": 4.55,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 5.67,
-"close": 2971.1,
+"chg": 5.62,
+"close": 2969.5,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 13:21"
+"time": "2026-12-29 13:26"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -1128,10 +1128,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 1.8,
-"close": 726.75,
+"chg": 1.83,
+"close": 726.95,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-29 13:21"
+"time": "2026-12-29 13:26"
 },
 "KFINTECH": {
 "chg": 1.3,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.36,
-"close": 133180,
+"chg": 1.41,
+"close": 133245,
 "name": "Mrf Limited",
-"time": "2026-12-29 13:21"
+"time": "2026-12-29 13:26"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.28,
-"close": 345.2,
+"chg": 1.16,
+"close": 344.8,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 13:21"
+"time": "2026-12-29 13:26"
 },
 "TATACHEM": {
 "chg": 2.62,
