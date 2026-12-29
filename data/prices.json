@@ -522,10 +522,10 @@
 "time": "2026-12-29 10:16"
 },
 "CRAFTSMAN": {
-"chg": 1.99,
-"close": 13641,
+"chg": 2.55,
+"close": 13716,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-29 14:01"
+"time": "2026-12-29 14:06"
 },
 "CROMPTON": {
 "chg": 2.97,
@@ -1032,10 +1032,10 @@
 "time": "2026-12-10 13:06"
 },
 "IOC": {
-"chg": 0.18,
-"close": 147.25,
+"chg": 0.29,
+"close": 147.4,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 14:06"
 },
 "IRCON": {
 "chg": 9.19,
@@ -1350,10 +1350,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 1.84,
-"close": 1319.4,
+"chg": 2.05,
+"close": 1322,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-29 14:01"
+"time": "2026-12-29 14:06"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.38,
-"close": 133200,
+"chg": 1.39,
+"close": 133210,
 "name": "Mrf Limited",
-"time": "2026-12-29 14:01"
+"time": "2026-12-29 14:06"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.22,
-"close": 345,
+"chg": 1.23,
+"close": 345.05,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 14:01"
+"time": "2026-12-29 14:06"
 },
 "TATACHEM": {
 "chg": 2.62,
