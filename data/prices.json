@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 10.06,
-"close": 1590.3,
+"chg": 0.54,
+"close": 1553,
 "name": "Affle India Ltd",
-"time": "2026-12-21 15:31"
+"time": "2026-12-29 09:31"
 },
 "AIIL": {
 "chg": 1.97,
@@ -522,10 +522,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 0.52,
-"close": 13444,
+"chg": 0.48,
+"close": 13439,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-29 09:26"
+"time": "2026-12-29 09:31"
 },
 "CROMPTON": {
 "chg": 4.55,
@@ -582,10 +582,10 @@
 "time": "2026-12-18 15:26"
 },
 "DIVISLAB": {
-"chg": 1,
-"close": 13084,
+"chg": 1.29,
+"close": 13121,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-29 09:26"
+"time": "2026-12-29 09:31"
 },
 "DIXON": {
 "chg": 2.09,
@@ -624,10 +624,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 0.95,
-"close": 8491,
+"chg": 0.2,
+"close": 8456.5,
 "name": "Eicher Motors Limited",
-"time": "2026-12-21 09:36"
+"time": "2026-12-29 09:31"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -936,10 +936,10 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 0.3,
-"close": 1651,
+"chg": 0.33,
+"close": 1651.4,
 "name": "Icici Bank Limited",
-"time": "2026-12-29 09:26"
+"time": "2026-12-29 09:31"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1062,10 +1062,10 @@
 "time": "2026-12-16 15:26"
 },
 "JAINREC": {
-"chg": 4.12,
-"close": 303,
+"chg": 0.69,
+"close": 305.1,
 "name": "Jain Resource Recycling Ltd",
-"time": "2026-12-29 09:16"
+"time": "2026-12-29 09:31"
 },
 "JINDALSTEL": {
 "chg": 3.04,
@@ -1860,10 +1860,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.67,
-"close": 3249.3,
+"chg": 0.6,
+"close": 3215.1,
 "name": "Timken India Limited",
-"time": "2026-12-29 09:26"
+"time": "2026-12-29 09:31"
 },
 "TITAGARH": {
 "chg": 3.84,
