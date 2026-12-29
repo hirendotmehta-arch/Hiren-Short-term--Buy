@@ -1,9 +1,9 @@
 {
 "360ONE": {
-"chg": 0.83,
-"close": 1280.5,
+"chg": 0.84,
+"close": 1280.7,
 "name": "360 ONE WAM Ltd",
-"time": "2026-12-29 10:21"
+"time": "2026-12-29 10:26"
 },
 "AARTIIND": {
 "chg": 2.3,
@@ -318,10 +318,10 @@
 "time": "2026-12-18 15:26"
 },
 "BIOCON": {
-"chg": 0.6,
-"close": 432.6,
+"chg": 0.66,
+"close": 432.85,
 "name": "Biocon Limited",
-"time": "2026-12-29 10:21"
+"time": "2026-12-29 10:26"
 },
 "BLS": {
 "chg": 1.46,
@@ -666,10 +666,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 0.54,
-"close": 3016.8,
+"chg": 1.19,
+"close": 3036.1,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-29 10:21"
+"time": "2026-12-29 10:26"
 },
 "ENGINERSIN": {
 "chg": 3.1,
@@ -840,10 +840,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 1.22,
-"close": 243.14,
+"chg": 1.94,
+"close": 244.85,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 10:06"
+"time": "2026-12-29 10:26"
 },
 "GRSE": {
 "chg": 2.4,
@@ -948,10 +948,10 @@
 "time": "2026-12-29 10:16"
 },
 "ICICIGI": {
-"chg": 0.73,
-"close": 1678.1,
+"chg": 0.68,
+"close": 1677.2,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 10:26"
 },
 "ICICILIFE": {
 "chg": 1.57,
