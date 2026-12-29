@@ -522,10 +522,10 @@
 "time": "2026-12-29 10:16"
 },
 "CRAFTSMAN": {
-"chg": 2.62,
-"close": 13725,
+"chg": 2.61,
+"close": 13724,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-29 14:11"
+"time": "2026-12-29 14:16"
 },
 "CROMPTON": {
 "chg": 2.97,
@@ -1350,10 +1350,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 2.13,
-"close": 1323.1,
+"chg": 1.94,
+"close": 1320.6,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-29 14:11"
+"time": "2026-12-29 14:16"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.26,
-"close": 345.15,
+"chg": 1.23,
+"close": 345.05,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 14:11"
+"time": "2026-12-29 14:16"
 },
 "TATACHEM": {
 "chg": 2.62,
