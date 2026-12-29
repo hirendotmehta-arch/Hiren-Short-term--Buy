@@ -1,9 +1,9 @@
 {
 "360ONE": {
-"chg": 0.77,
-"close": 1279.8,
+"chg": 0.83,
+"close": 1280.5,
 "name": "360 ONE WAM Ltd",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 10:21"
 },
 "AARTIIND": {
 "chg": 2.3,
@@ -318,10 +318,10 @@
 "time": "2026-12-18 15:26"
 },
 "BIOCON": {
-"chg": 0.7,
-"close": 433,
+"chg": 0.6,
+"close": 432.6,
 "name": "Biocon Limited",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 10:21"
 },
 "BLS": {
 "chg": 1.46,
@@ -654,10 +654,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMAMILTD": {
-"chg": 7.45,
-"close": 437.55,
+"chg": 8.19,
+"close": 440.55,
 "name": "Emami Limited",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 10:21"
 },
 "EMCURE": {
 "chg": 3.16,
@@ -666,10 +666,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 5.3,
-"close": 3008.2,
+"chg": 0.54,
+"close": 3016.8,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-28 15:21"
+"time": "2026-12-29 10:21"
 },
 "ENGINERSIN": {
 "chg": 3.1,
