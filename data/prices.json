@@ -522,10 +522,10 @@
 "time": "2026-12-10 09:36"
 },
 "CRAFTSMAN": {
-"chg": 1.54,
-"close": 13484,
+"chg": 0.52,
+"close": 13444,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-24 09:56"
+"time": "2026-12-29 09:26"
 },
 "CROMPTON": {
 "chg": 4.55,
@@ -582,10 +582,10 @@
 "time": "2026-12-18 15:26"
 },
 "DIVISLAB": {
-"chg": 0.6,
-"close": 12964,
+"chg": 1,
+"close": 13084,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-24 15:01"
+"time": "2026-12-29 09:26"
 },
 "DIXON": {
 "chg": 2.09,
@@ -678,10 +678,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 1.07,
-"close": 411.5,
+"chg": 0.15,
+"close": 412.75,
 "name": "Eternal Ltd",
-"time": "2026-12-28 15:31"
+"time": "2026-12-29 09:26"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -936,10 +936,10 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 1.31,
-"close": 1651.4,
+"chg": 0.3,
+"close": 1651,
 "name": "Icici Bank Limited",
-"time": "2026-12-28 15:31"
+"time": "2026-12-29 09:26"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1020,10 +1020,10 @@
 "time": "2026-12-10 13:06"
 },
 "IOC": {
-"chg": 0.2,
-"close": 146.98,
+"chg": 0.08,
+"close": 147.1,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-29 09:16"
+"time": "2026-12-29 09:26"
 },
 "IRCON": {
 "chg": 9.19,
@@ -1302,10 +1302,10 @@
 "time": "2026-12-29 09:21"
 },
 "MEESHO": {
-"chg": 0.15,
-"close": 271,
+"chg": 1.16,
+"close": 271.5,
 "name": "Meesho Ltd",
-"time": "2026-12-22 09:21"
+"time": "2026-12-29 09:26"
 },
 "MFSL": {
 "chg": 1.28,
@@ -1860,10 +1860,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 0.88,
-"close": 3224,
+"chg": 1.67,
+"close": 3249.3,
 "name": "Timken India Limited",
-"time": "2026-12-29 09:21"
+"time": "2026-12-29 09:26"
 },
 "TITAGARH": {
 "chg": 3.84,
@@ -1944,10 +1944,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 3.93,
-"close": 1387.4,
+"chg": 0.29,
+"close": 1394,
 "name": "Uno Minda Ltd",
-"time": "2026-12-28 15:01"
+"time": "2026-12-29 09:26"
 },
 "UPL": {
 "chg": 2.53,
