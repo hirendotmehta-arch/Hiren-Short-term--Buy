@@ -522,10 +522,10 @@
 "time": "2026-12-29 10:16"
 },
 "CRAFTSMAN": {
-"chg": 1.92,
-"close": 13632,
+"chg": 1.8,
+"close": 13616,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-29 13:46"
+"time": "2026-12-29 13:51"
 },
 "CROMPTON": {
 "chg": 4.55,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.23,
-"close": 345.05,
+"chg": 1.22,
+"close": 345,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 13:46"
+"time": "2026-12-29 13:51"
 },
 "TATACHEM": {
 "chg": 2.62,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 2.85,
-"close": 3287,
+"chg": 3.16,
+"close": 3297,
 "name": "Timken India Limited",
-"time": "2026-12-29 13:46"
+"time": "2026-12-29 13:51"
 },
 "TITAGARH": {
 "chg": 3.84,
