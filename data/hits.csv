@@ -6215,7 +6215,6 @@ candle,symbol,sector,cap
 2026-12-29 10:30,SHRIPISTON,Auto,Largecap
 2026-12-29 10:30,SYNGENE,Healthcare,Midcap
 2026-12-29 10:30,WELCORP,Industrials,Largecap
-2026-12-29 10:30,ZENSARTECH,I.T,Midcap
 2026-12-29 10:45,ABB,Industrials,Largecap
 2026-12-29 10:45,AFFLE,I.T,Largecap
 2026-12-29 10:45,ASTERDM,Healthcare,Largecap
@@ -6227,4 +6226,14 @@ candle,symbol,sector,cap
 2026-12-29 10:45,MEDANTA,Healthcare,Largecap
 2026-12-29 10:45,SYNGENE,Healthcare,Midcap
 2026-12-29 10:45,WELCORP,Industrials,Largecap
-2026-12-29 10:45,ZENSARTECH,I.T,Midcap
+2026-12-29 11:00,ABB,Industrials,Largecap
+2026-12-29 11:00,AFFLE,I.T,Largecap
+2026-12-29 11:00,ASTERDM,Healthcare,Largecap
+2026-12-29 11:00,BIOCON,Healthcare,Largecap
+2026-12-29 11:00,DIVISLAB,Healthcare,Largecap
+2026-12-29 11:00,GLAXO,Healthcare,Largecap
+2026-12-29 11:00,GROWW,Financials,Largecap
+2026-12-29 11:00,ICICIGI,Financials,Largecap
+2026-12-29 11:00,MEDANTA,Healthcare,Largecap
+2026-12-29 11:00,SYNGENE,Healthcare,Midcap
+2026-12-29 11:00,WELCORP,Industrials,Largecap
