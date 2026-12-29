@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:01"
 },
 "BHEL": {
-"chg": 0.65,
-"close": 456.35,
+"chg": 0.66,
+"close": 456.4,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:31"
 },
 "BIOCON": {
 "chg": 0.76,
@@ -666,10 +666,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 2.53,
-"close": 3076.4,
+"chg": 2.38,
+"close": 3071.9,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:31"
 },
 "ENGINERSIN": {
 "chg": 3.1,
@@ -720,10 +720,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.83,
-"close": 925.6,
+"chg": 0.75,
+"close": 924.9,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-29 12:21"
+"time": "2026-12-29 12:31"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 3.84,
-"close": 2919.7,
+"chg": 3.68,
+"close": 2915,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:31"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -843,7 +843,7 @@
 "chg": 2.26,
 "close": 245.63,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:31"
 },
 "GRSE": {
 "chg": 2.4,
@@ -1308,10 +1308,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.11,
-"close": 1609.2,
+"chg": 1.04,
+"close": 1608,
 "name": "Global Health Ltd",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:31"
 },
 "MEESHO": {
 "chg": 1.16,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.85,
-"close": 132505,
+"chg": 0.92,
+"close": 132600,
 "name": "Mrf Limited",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:31"
 },
 "MSUMI": {
 "chg": 1.03,
