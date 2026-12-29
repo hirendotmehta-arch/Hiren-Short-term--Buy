@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 0.54,
-"close": 1553,
+"chg": 0.56,
+"close": 1553.3,
 "name": "Affle India Ltd",
-"time": "2026-12-29 09:31"
+"time": "2026-12-29 09:36"
 },
 "AIIL": {
 "chg": 1.97,
@@ -186,10 +186,10 @@
 "time": "2026-12-24 13:46"
 },
 "ATHERENERG": {
-"chg": 3.24,
-"close": 2245.4,
+"chg": 1.77,
+"close": 2198.3,
 "name": "Ather Energy Ltd",
-"time": "2026-12-18 11:26"
+"time": "2026-12-29 09:36"
 },
 "AUBANK": {
 "chg": 0.56,
@@ -582,10 +582,10 @@
 "time": "2026-12-18 15:26"
 },
 "DIVISLAB": {
-"chg": 1.29,
-"close": 13121,
+"chg": 1.15,
+"close": 13103,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-29 09:31"
+"time": "2026-12-29 09:36"
 },
 "DIXON": {
 "chg": 2.09,
@@ -624,10 +624,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 0.2,
-"close": 8456.5,
+"chg": 0.4,
+"close": 8473,
 "name": "Eicher Motors Limited",
-"time": "2026-12-29 09:31"
+"time": "2026-12-29 09:36"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -882,10 +882,10 @@
 "time": "2026-12-15 14:01"
 },
 "HEGAM": {
-"chg": 0.06,
-"close": 362.3,
+"chg": 2,
+"close": 347.2,
 "name": "HEG Advanced Materials Ltd",
-"time": "2026-12-21 09:31"
+"time": "2026-12-29 09:36"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -936,10 +936,10 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 0.33,
-"close": 1651.4,
+"chg": 0.46,
+"close": 1653.5,
 "name": "Icici Bank Limited",
-"time": "2026-12-29 09:31"
+"time": "2026-12-29 09:36"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1032,10 +1032,10 @@
 "time": "2026-12-17 14:11"
 },
 "IREDA": {
-"chg": 8.37,
-"close": 118.97,
+"chg": 3.9,
+"close": 118.36,
 "name": "Indian Renewable Energy Development Agency Ltd",
-"time": "2026-12-23 10:51"
+"time": "2026-12-29 09:36"
 },
 "ITC": {
 "chg": 0.2,
@@ -1734,10 +1734,10 @@
 "time": "2026-12-21 10:46"
 },
 "SONACOMS": {
-"chg": 2.76,
-"close": 1000.8,
+"chg": 0.3,
+"close": 1008,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-28 12:11"
+"time": "2026-12-29 09:36"
 },
 "SRF": {
 "chg": 5.4,
@@ -1860,10 +1860,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 0.6,
-"close": 3215.1,
+"chg": 0.66,
+"close": 3217.2,
 "name": "Timken India Limited",
-"time": "2026-12-29 09:31"
+"time": "2026-12-29 09:36"
 },
 "TITAGARH": {
 "chg": 3.84,
@@ -1944,10 +1944,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 0.29,
-"close": 1394,
+"chg": 0.68,
+"close": 1399.4,
 "name": "Uno Minda Ltd",
-"time": "2026-12-29 09:26"
+"time": "2026-12-29 09:36"
 },
 "UPL": {
 "chg": 2.53,
