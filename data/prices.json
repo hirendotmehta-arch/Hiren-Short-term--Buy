@@ -1,9 +1,9 @@
 {
 "360ONE": {
-"chg": 1.06,
-"close": 1283.4,
+"chg": 1.21,
+"close": 1285.4,
 "name": "360 ONE WAM Ltd",
-"time": "2026-12-29 10:31"
+"time": "2026-12-29 10:36"
 },
 "AARTIIND": {
 "chg": 2.3,
@@ -180,10 +180,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 2.43,
-"close": 880.7,
+"chg": 1.87,
+"close": 885.35,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-24 13:46"
+"time": "2026-12-29 10:36"
 },
 "ATHERENERG": {
 "chg": 2.2,
@@ -318,10 +318,10 @@
 "time": "2026-12-18 15:26"
 },
 "BIOCON": {
-"chg": 0.66,
-"close": 432.85,
+"chg": 0.62,
+"close": 432.65,
 "name": "Biocon Limited",
-"time": "2026-12-29 10:26"
+"time": "2026-12-29 10:36"
 },
 "BLS": {
 "chg": 1.46,
@@ -666,10 +666,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 0.84,
-"close": 3025.7,
+"chg": 0.96,
+"close": 3029.3,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-29 10:31"
+"time": "2026-12-29 10:36"
 },
 "ENGINERSIN": {
 "chg": 3.1,
@@ -720,10 +720,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.45,
-"close": 922.15,
+"chg": 0.47,
+"close": 922.3,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-29 10:31"
+"time": "2026-12-29 10:36"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -840,10 +840,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 1.5,
-"close": 243.8,
+"chg": 1.45,
+"close": 243.69,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 10:31"
+"time": "2026-12-29 10:36"
 },
 "GRSE": {
 "chg": 2.4,
@@ -948,10 +948,10 @@
 "time": "2026-12-29 10:16"
 },
 "ICICIGI": {
-"chg": 0.85,
-"close": 1680,
+"chg": 0.92,
+"close": 1681.2,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-29 10:31"
+"time": "2026-12-29 10:36"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1902,10 +1902,10 @@
 "time": "2026-12-28 11:46"
 },
 "TRENT": {
-"chg": 1.3,
-"close": 3252.6,
+"chg": 1.16,
+"close": 3248.1,
 "name": "Trent Limited",
-"time": "2026-12-29 09:46"
+"time": "2026-12-29 10:36"
 },
 "TRIDENT": {
 "chg": 12.35,
