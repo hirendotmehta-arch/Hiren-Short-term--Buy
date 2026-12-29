@@ -30,10 +30,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABDL": {
-"chg": 2.35,
-"close": 856.55,
+"chg": 2.21,
+"close": 855.4,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "ABREL": {
 "chg": 2.45,
@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 1.56,
-"close": 1568.8,
+"chg": 1.52,
+"close": 1568.2,
 "name": "Affle India Ltd",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "AIIL": {
 "chg": 1.97,
@@ -666,10 +666,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 1.62,
-"close": 3049.1,
+"chg": 1.58,
+"close": 3048,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "ENGINERSIN": {
 "chg": 3.1,
@@ -720,10 +720,10 @@
 "time": "2026-12-22 14:26"
 },
 "FORTIS": {
-"chg": 0.96,
-"close": 926.8,
+"chg": 0.91,
+"close": 926.35,
 "name": "Fortis Healthcare Limited",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "FRACTAL": {
 "chg": 2.36,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 3.22,
-"close": 2902,
+"chg": 3.44,
+"close": 2908.4,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -840,10 +840,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 2.21,
-"close": 245.51,
+"chg": 2.19,
+"close": 245.45,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "GRSE": {
 "chg": 2.4,
@@ -948,10 +948,10 @@
 "time": "2026-12-29 10:16"
 },
 "ICICIGI": {
-"chg": 1.18,
-"close": 1685.5,
+"chg": 1.15,
+"close": 1685.1,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELCORP": {
-"chg": 2.96,
-"close": 2362.2,
+"chg": 2.97,
+"close": 2362.3,
 "name": "Welspun Corp Limited",
-"time": "2026-12-29 11:56"
+"time": "2026-12-29 12:01"
 },
 "WELSPUNLIV": {
 "chg": 5.01,
@@ -2059,9 +2059,9 @@
 },
 "ZENSARTECH": {
 "chg": 3.7,
-"close": 562.65,
+"close": 562.7,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-29 11:41"
+"time": "2026-12-29 12:01"
 },
 "ZENTEC": {
 "chg": 1.4,
