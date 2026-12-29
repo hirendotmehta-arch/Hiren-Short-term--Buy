@@ -1,9 +1,9 @@
 {
 "360ONE": {
-"chg": 0.44,
-"close": 1275.6,
+"chg": 0.77,
+"close": 1279.8,
 "name": "360 ONE WAM Ltd",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "AARTIIND": {
 "chg": 2.3,
@@ -18,10 +18,10 @@
 "time": "2026-12-28 12:56"
 },
 "ABB": {
-"chg": 0.9,
-"close": 7618,
+"chg": 0.92,
+"close": 7619.5,
 "name": "Abb India Limited",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "ABBOTINDIA": {
 "chg": 4.2,
@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 0.53,
-"close": 1552.9,
+"chg": 0.68,
+"close": 1555.2,
 "name": "Affle India Ltd",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "AIIL": {
 "chg": 1.97,
@@ -234,10 +234,10 @@
 "time": "2026-12-14 11:36"
 },
 "BAJAJHLDNG": {
-"chg": 1.02,
-"close": 11797,
+"chg": 0.88,
+"close": 11781,
 "name": "Bajaj Holdings & Investment Limited",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "BAJFINANCE": {
 "chg": 0.32,
@@ -318,10 +318,10 @@
 "time": "2026-12-18 15:26"
 },
 "BIOCON": {
-"chg": 0.67,
-"close": 432.9,
+"chg": 0.7,
+"close": 433,
 "name": "Biocon Limited",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "BLS": {
 "chg": 1.46,
@@ -516,10 +516,10 @@
 "time": "2026-12-24 10:16"
 },
 "CPPLUS": {
-"chg": 1.07,
-"close": 4460.8,
+"chg": 0.87,
+"close": 4451.8,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-29 10:06"
+"time": "2026-12-29 10:16"
 },
 "CRAFTSMAN": {
 "chg": 1.45,
@@ -654,10 +654,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMAMILTD": {
-"chg": 7.49,
-"close": 437.7,
+"chg": 7.45,
+"close": 437.55,
 "name": "Emami Limited",
-"time": "2026-12-29 10:06"
+"time": "2026-12-29 10:16"
 },
 "EMCURE": {
 "chg": 3.16,
@@ -888,10 +888,10 @@
 "time": "2026-12-15 14:01"
 },
 "HEGAM": {
-"chg": 3.45,
-"close": 352.15,
+"chg": 3.79,
+"close": 353.3,
 "name": "HEG Advanced Materials Ltd",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "HEROMOTOCO": {
 "chg": 3.07,
@@ -942,16 +942,16 @@
 "time": "2026-12-22 15:26"
 },
 "ICICIBANK": {
-"chg": 0.69,
-"close": 1657.4,
+"chg": 0.76,
+"close": 1658.5,
 "name": "Icici Bank Limited",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "ICICIGI": {
-"chg": 0.97,
-"close": 1682,
+"chg": 0.73,
+"close": 1678.1,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1032,10 +1032,10 @@
 "time": "2026-12-10 13:06"
 },
 "IOC": {
-"chg": 0.2,
-"close": 147.27,
+"chg": 0.18,
+"close": 147.25,
 "name": "Indian Oil Corporation Limited",
-"time": "2026-12-29 10:01"
+"time": "2026-12-29 10:16"
 },
 "IRCON": {
 "chg": 9.19,
@@ -1044,10 +1044,10 @@
 "time": "2026-12-17 14:11"
 },
 "IREDA": {
-"chg": 4.06,
-"close": 118.55,
+"chg": 4.2,
+"close": 118.7,
 "name": "Indian Renewable Energy Development Agency Ltd",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "ITC": {
 "chg": 0.2,
@@ -1308,10 +1308,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 0.5,
-"close": 1599.5,
+"chg": 0.41,
+"close": 1598.1,
 "name": "Global Health Ltd",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "MEESHO": {
 "chg": 1.16,
@@ -1344,10 +1344,10 @@
 "time": "2026-12-24 10:41"
 },
 "MOTHERSON": {
-"chg": 2.28,
-"close": 169.9,
+"chg": 2.09,
+"close": 169.6,
 "name": "Samvardhana Motherson International Ltd",
-"time": "2026-12-29 10:06"
+"time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
 "chg": 2.34,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 0.8,
-"close": 1248.9,
+"chg": 0.65,
+"close": 1247,
 "name": "PB Fintech Ltd",
-"time": "2026-12-29 10:06"
+"time": "2026-12-29 10:16"
 },
 "POLYMED": {
 "chg": 5.57,
@@ -1704,10 +1704,10 @@
 "time": "2026-12-09 14:26"
 },
 "SHRIPISTON": {
-"chg": 1.46,
-"close": 4691.8,
+"chg": 1.42,
+"close": 4690,
 "name": "Shriram Pistons & Rings Limited",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "SHYAMMETL": {
 "chg": 3.29,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.97,
-"close": 3259.1,
+"chg": 1.91,
+"close": 3257.1,
 "name": "Timken India Limited",
-"time": "2026-12-29 10:11"
+"time": "2026-12-29 10:16"
 },
 "TITAGARH": {
 "chg": 3.84,
