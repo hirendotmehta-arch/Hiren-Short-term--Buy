@@ -816,3 +816,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 815,FORTIS,Healthcare,Largecap,2026-12-29 11:51:05,2026-12-29 11:30,2026-12-29 11:56:05,926.80,53,,,,OPEN,,
 816,MRF,Auto,Largecap,2026-12-29 12:21:05,2026-12-29 12:00,2026-12-29 12:26:05,132505.00,1,,,,OPEN,,
 817,AUBANK,Bank,Largecap,2026-12-29 12:21:05,2026-12-29 12:00,2026-12-29 12:26:05,960.60,52,,,,OPEN,,
+818,ENDURANCE,Auto,Largecap,2026-12-29 12:36:05,2026-12-29 12:15,,,,,,,PENDING_BUY,,
