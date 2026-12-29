@@ -240,10 +240,10 @@
 "time": "2026-12-29 10:16"
 },
 "BAJFINANCE": {
-"chg": 0.32,
-"close": 1107,
+"chg": 0.12,
+"close": 1091,
 "name": "Bajaj Finance Limited",
-"time": "2026-12-15 09:36"
+"time": "2026-12-29 13:36"
 },
 "BALKRISIND": {
 "chg": 0,
@@ -1128,10 +1128,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 1.78,
-"close": 726.6,
+"chg": 1.64,
+"close": 725.6,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-29 13:31"
+"time": "2026-12-29 13:36"
 },
 "KFINTECH": {
 "chg": 1.3,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.37,
-"close": 133185,
+"chg": 1.42,
+"close": 133250,
 "name": "Mrf Limited",
-"time": "2026-12-29 13:31"
+"time": "2026-12-29 13:36"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.17,
-"close": 344.85,
+"chg": 1.22,
+"close": 345,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 13:31"
+"time": "2026-12-29 13:36"
 },
 "TATACHEM": {
 "chg": 2.62,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.93,
-"close": 3257.7,
+"chg": 2.48,
+"close": 3275.1,
 "name": "Timken India Limited",
-"time": "2026-12-29 11:36"
+"time": "2026-12-29 13:36"
 },
 "TITAGARH": {
 "chg": 3.84,
