@@ -6131,6 +6131,7 @@ candle,symbol,sector,cap
 2026-12-28 15:15,TATACAP,Financials,Largecap
 2026-12-28 15:15,TIMKEN,Industrials,Largecap
 2026-12-29 09:15,AFFLE,I.T,Largecap
+2026-12-29 09:15,ATHERENERG,Auto,Largecap
 2026-12-29 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-29 09:15,DIVISLAB,Healthcare,Largecap
 2026-12-29 09:15,EICHERMOT,Auto,Largecap
@@ -6145,10 +6146,10 @@ candle,symbol,sector,cap
 2026-12-29 09:15,UNOMINDA,Auto,Largecap
 2026-12-29 09:30,ABB,Industrials,Largecap
 2026-12-29 09:30,AFFLE,I.T,Largecap
+2026-12-29 09:30,ATHERENERG,Auto,Largecap
 2026-12-29 09:30,BAJAJHLDNG,Financials,Largecap
 2026-12-29 09:30,CPPLUS,Consumer Discretionary,Largecap
 2026-12-29 09:30,CRAFTSMAN,Auto,Largecap
-2026-12-29 09:30,CUMMINSIND,Industrials,Largecap
 2026-12-29 09:30,DIVISLAB,Healthcare,Largecap
 2026-12-29 09:30,EICHERMOT,Auto,Largecap
 2026-12-29 09:30,EMAMILTD,FMCG,Midcap
@@ -6170,17 +6171,16 @@ candle,symbol,sector,cap
 2026-12-29 09:45,ABB,Industrials,Largecap
 2026-12-29 09:45,AFFLE,I.T,Largecap
 2026-12-29 09:45,BAJAJHLDNG,Financials,Largecap
+2026-12-29 09:45,BIOCON,Healthcare,Largecap
 2026-12-29 09:45,CPPLUS,Consumer Discretionary,Largecap
 2026-12-29 09:45,CRAFTSMAN,Auto,Largecap
 2026-12-29 09:45,DIVISLAB,Healthcare,Largecap
 2026-12-29 09:45,EICHERMOT,Auto,Largecap
 2026-12-29 09:45,EMAMILTD,FMCG,Midcap
-2026-12-29 09:45,FORTIS,Healthcare,Largecap
 2026-12-29 09:45,GROWW,Financials,Largecap
 2026-12-29 09:45,HEGAM,Power & Utilities,Midcap
 2026-12-29 09:45,HSCL,Chemicals,Largecap
 2026-12-29 09:45,ICICIBANK,Bank,Largecap
-2026-12-29 09:45,IOC,Energy,Largecap
 2026-12-29 09:45,IREDA,Financials,Largecap
 2026-12-29 09:45,MANKIND,Healthcare,Largecap
 2026-12-29 09:45,MEDANTA,Healthcare,Largecap
