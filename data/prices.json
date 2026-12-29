@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 1.62,
-"close": 1569.7,
+"chg": 1.77,
+"close": 1572,
 "name": "Affle India Ltd",
-"time": "2026-12-29 12:26"
+"time": "2026-12-29 12:41"
 },
 "AIIL": {
 "chg": 1.97,
@@ -312,10 +312,10 @@
 "time": "2026-12-15 14:01"
 },
 "BHEL": {
-"chg": 0.64,
-"close": 456.3,
+"chg": 0.71,
+"close": 456.6,
 "name": "Bharat Heavy Electricals Limited",
-"time": "2026-12-29 12:36"
+"time": "2026-12-29 12:41"
 },
 "BIOCON": {
 "chg": 0.76,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 3.78,
-"close": 2918,
+"chg": 3.68,
+"close": 2915,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 12:36"
+"time": "2026-12-29 12:41"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.94,
-"close": 132630,
+"chg": 0.95,
+"close": 132635,
 "name": "Mrf Limited",
-"time": "2026-12-29 12:36"
+"time": "2026-12-29 12:41"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 0.67,
-"close": 343.15,
+"chg": 0.65,
+"close": 343.05,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 12:36"
+"time": "2026-12-29 12:41"
 },
 "TATACHEM": {
 "chg": 2.62,

@@ -6125,21 +6125,18 @@ candle,symbol,sector,cap
 2026-12-29 09:15,AFFLE,I.T,Largecap
 2026-12-29 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-29 09:15,DIVISLAB,Healthcare,Largecap
-2026-12-29 09:15,EICHERMOT,Auto,Largecap
 2026-12-29 09:15,EMAMILTD,FMCG,Midcap
 2026-12-29 09:15,GROWW,Financials,Largecap
 2026-12-29 09:15,HEGAM,Power & Utilities,Midcap
 2026-12-29 09:15,HSCL,Chemicals,Largecap
 2026-12-29 09:15,ICICIBANK,Bank,Largecap
 2026-12-29 09:15,IREDA,Financials,Largecap
-2026-12-29 09:15,SONACOMS,Auto,Largecap
 2026-12-29 09:15,TIMKEN,Industrials,Largecap
 2026-12-29 09:15,UNOMINDA,Auto,Largecap
 2026-12-29 09:30,ABB,Industrials,Largecap
 2026-12-29 09:30,AFFLE,I.T,Largecap
 2026-12-29 09:30,CRAFTSMAN,Auto,Largecap
 2026-12-29 09:30,DIVISLAB,Healthcare,Largecap
-2026-12-29 09:30,EICHERMOT,Auto,Largecap
 2026-12-29 09:30,EMAMILTD,FMCG,Midcap
 2026-12-29 09:30,FORTIS,Healthcare,Largecap
 2026-12-29 09:30,GROWW,Financials,Largecap
@@ -6151,7 +6148,6 @@ candle,symbol,sector,cap
 2026-12-29 09:30,MEDANTA,Healthcare,Largecap
 2026-12-29 09:30,MOTHERSON,Auto,Largecap
 2026-12-29 09:30,POLICYBZR,I.T,Largecap
-2026-12-29 09:30,SONACOMS,Auto,Largecap
 2026-12-29 09:30,TIMKEN,Industrials,Largecap
 2026-12-29 09:30,TRENT,Consumer Discretionary,Largecap
 2026-12-29 09:30,UNOMINDA,Auto,Largecap
@@ -6161,7 +6157,6 @@ candle,symbol,sector,cap
 2026-12-29 09:45,BIOCON,Healthcare,Largecap
 2026-12-29 09:45,CRAFTSMAN,Auto,Largecap
 2026-12-29 09:45,DIVISLAB,Healthcare,Largecap
-2026-12-29 09:45,EICHERMOT,Auto,Largecap
 2026-12-29 09:45,EMAMILTD,FMCG,Midcap
 2026-12-29 09:45,GROWW,Financials,Largecap
 2026-12-29 09:45,HEGAM,Power & Utilities,Midcap
@@ -6173,7 +6168,6 @@ candle,symbol,sector,cap
 2026-12-29 09:45,MRF,Auto,Largecap
 2026-12-29 09:45,POLICYBZR,I.T,Largecap
 2026-12-29 09:45,SHRIPISTON,Auto,Largecap
-2026-12-29 09:45,SONACOMS,Auto,Largecap
 2026-12-29 09:45,TIMKEN,Industrials,Largecap
 2026-12-29 09:45,TRENT,Consumer Discretionary,Largecap
 2026-12-29 09:45,UNOMINDA,Auto,Largecap
@@ -6258,7 +6252,6 @@ candle,symbol,sector,cap
 2026-12-29 11:45,FORTIS,Healthcare,Largecap
 2026-12-29 11:45,GLAXO,Healthcare,Largecap
 2026-12-29 11:45,GROWW,Financials,Largecap
-2026-12-29 11:45,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-29 11:45,MRF,Auto,Largecap
 2026-12-29 11:45,WELCORP,Industrials,Largecap
 2026-12-29 12:00,AFFLE,I.T,Largecap
@@ -6267,7 +6260,6 @@ candle,symbol,sector,cap
 2026-12-29 12:00,FORTIS,Healthcare,Largecap
 2026-12-29 12:00,GLAXO,Healthcare,Largecap
 2026-12-29 12:00,GROWW,Financials,Largecap
-2026-12-29 12:00,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-29 12:00,MRF,Auto,Largecap
 2026-12-29 12:00,WELCORP,Industrials,Largecap
 2026-12-29 12:15,BHEL,Industrials,Largecap
@@ -6275,6 +6267,9 @@ candle,symbol,sector,cap
 2026-12-29 12:15,FORTIS,Healthcare,Largecap
 2026-12-29 12:15,GLAXO,Healthcare,Largecap
 2026-12-29 12:15,GROWW,Financials,Largecap
-2026-12-29 12:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-29 12:15,MEDANTA,Healthcare,Largecap
 2026-12-29 12:15,MRF,Auto,Largecap
+2026-12-29 12:30,AFFLE,I.T,Largecap
+2026-12-29 12:30,BHEL,Industrials,Largecap
+2026-12-29 12:30,GLAXO,Healthcare,Largecap
+2026-12-29 12:30,TATACAP,Financials,Largecap
