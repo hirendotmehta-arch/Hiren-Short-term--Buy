@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 1.17,
-"close": 1562.8,
+"chg": 1.31,
+"close": 1564.9,
 "name": "Affle India Ltd",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "AIIL": {
 "chg": 1.97,
@@ -180,10 +180,10 @@
 "time": "2026-12-11 14:56"
 },
 "ASTERDM": {
-"chg": 2.18,
-"close": 888.05,
+"chg": 2.17,
+"close": 888,
 "name": "Aster DM Healthcare Ltd",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "ATHERENERG": {
 "chg": 2.2,
@@ -318,10 +318,10 @@
 "time": "2026-12-29 10:56"
 },
 "BIOCON": {
-"chg": 0.71,
-"close": 433.05,
+"chg": 0.76,
+"close": 433.25,
 "name": "Biocon Limited",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "BLS": {
 "chg": 1.46,
@@ -582,10 +582,10 @@
 "time": "2026-12-18 15:26"
 },
 "DIVISLAB": {
-"chg": 2.29,
-"close": 13251,
+"chg": 2.42,
+"close": 13268,
 "name": "Divi's Laboratories Limited",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "DIXON": {
 "chg": 2.09,
@@ -666,10 +666,10 @@
 "time": "2026-12-23 22:19"
 },
 "ENDURANCE": {
-"chg": 0.98,
-"close": 3029.9,
+"chg": 1.37,
+"close": 3041.5,
 "name": "Endurance Technologies Limited",
-"time": "2026-12-29 10:46"
+"time": "2026-12-29 11:16"
 },
 "ENGINERSIN": {
 "chg": 3.1,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 2.81,
-"close": 2890.6,
+"chg": 2.91,
+"close": 2893.5,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -840,10 +840,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 2.21,
-"close": 245.5,
+"chg": 2.17,
+"close": 245.42,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "GRSE": {
 "chg": 2.4,
@@ -951,7 +951,7 @@
 "chg": 0.85,
 "close": 1680.1,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1308,10 +1308,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 0.63,
-"close": 1601.5,
+"chg": 0.54,
+"close": 1600.1,
 "name": "Global Health Ltd",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "MEESHO": {
 "chg": 1.16,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 0.65,
-"close": 1247,
+"chg": 0.9,
+"close": 1250.2,
 "name": "PB Fintech Ltd",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 11:16"
 },
 "POLYMED": {
 "chg": 5.57,
@@ -1872,10 +1872,10 @@
 "time": "2026-12-28 15:06"
 },
 "TIMKEN": {
-"chg": 1.91,
-"close": 3257.1,
+"chg": 1.98,
+"close": 3259.2,
 "name": "Timken India Limited",
-"time": "2026-12-29 10:16"
+"time": "2026-12-29 11:16"
 },
 "TITAGARH": {
 "chg": 3.84,
@@ -2022,10 +2022,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELCORP": {
-"chg": 2.39,
-"close": 2349,
+"chg": 2.43,
+"close": 2350,
 "name": "Welspun Corp Limited",
-"time": "2026-12-29 11:11"
+"time": "2026-12-29 11:16"
 },
 "WELSPUNLIV": {
 "chg": 5.01,
