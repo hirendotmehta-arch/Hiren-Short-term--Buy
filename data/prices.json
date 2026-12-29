@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 2.93,
-"close": 1590,
+"chg": 3,
+"close": 1591,
 "name": "Affle India Ltd",
-"time": "2026-12-29 13:11"
+"time": "2026-12-29 13:16"
 },
 "AIIL": {
 "chg": 1.97,
@@ -726,10 +726,10 @@
 "time": "2026-12-29 12:31"
 },
 "FRACTAL": {
-"chg": 6.28,
-"close": 852.55,
+"chg": 6.11,
+"close": 851.2,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-29 13:11"
+"time": "2026-12-29 13:16"
 },
 "FSL": {
 "chg": 0.36,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 5.42,
-"close": 2964,
+"chg": 5.59,
+"close": 2968.9,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 13:11"
+"time": "2026-12-29 13:16"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -840,10 +840,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 2.29,
-"close": 245.7,
+"chg": 2.39,
+"close": 245.93,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 13:01"
+"time": "2026-12-29 13:16"
 },
 "GRSE": {
 "chg": 2.4,
@@ -1128,10 +1128,10 @@
 "time": "2026-12-03 15:26"
 },
 "KALYANKJIL": {
-"chg": 1.88,
-"close": 727.35,
+"chg": 1.79,
+"close": 726.7,
 "name": "Kalyan Jewellers India Ltd",
-"time": "2026-12-29 13:06"
+"time": "2026-12-29 13:16"
 },
 "KFINTECH": {
 "chg": 1.3,
@@ -1308,10 +1308,10 @@
 "time": "2026-12-18 11:56"
 },
 "MEDANTA": {
-"chg": 1.05,
-"close": 1608.2,
+"chg": 1.31,
+"close": 1612.4,
 "name": "Global Health Ltd",
-"time": "2026-12-29 12:36"
+"time": "2026-12-29 13:16"
 },
 "MEESHO": {
 "chg": 1.16,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.16,
-"close": 132915,
+"chg": 1.08,
+"close": 132805,
 "name": "Mrf Limited",
-"time": "2026-12-29 13:11"
+"time": "2026-12-29 13:16"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.32,
-"close": 345.35,
+"chg": 1.25,
+"close": 345.1,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 13:11"
+"time": "2026-12-29 13:16"
 },
 "TATACHEM": {
 "chg": 2.62,
