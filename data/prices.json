@@ -522,10 +522,10 @@
 "time": "2026-12-29 10:16"
 },
 "CRAFTSMAN": {
-"chg": 1.98,
-"close": 13640,
+"chg": 1.99,
+"close": 13641,
 "name": "Craftsman Automation Ltd",
-"time": "2026-12-29 13:56"
+"time": "2026-12-29 14:01"
 },
 "CROMPTON": {
 "chg": 2.97,
@@ -840,10 +840,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 2.37,
-"close": 245.9,
+"chg": 2.79,
+"close": 246.9,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-29 13:31"
+"time": "2026-12-29 14:01"
 },
 "GRSE": {
 "chg": 2.4,
@@ -1350,10 +1350,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 1.64,
-"close": 1316.8,
+"chg": 1.84,
+"close": 1319.4,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-29 13:56"
+"time": "2026-12-29 14:01"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.37,
-"close": 133190,
+"chg": 1.38,
+"close": 133200,
 "name": "Mrf Limited",
-"time": "2026-12-29 13:56"
+"time": "2026-12-29 14:01"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1815,7 +1815,7 @@
 "chg": 1.22,
 "close": 345,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 13:56"
+"time": "2026-12-29 14:01"
 },
 "TATACHEM": {
 "chg": 2.62,
