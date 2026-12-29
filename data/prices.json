@@ -90,10 +90,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 3,
-"close": 1591,
+"chg": 2.93,
+"close": 1590,
 "name": "Affle India Ltd",
-"time": "2026-12-29 13:06"
+"time": "2026-12-29 13:11"
 },
 "AIIL": {
 "chg": 1.97,
@@ -726,10 +726,10 @@
 "time": "2026-12-29 12:31"
 },
 "FRACTAL": {
-"chg": 6.06,
-"close": 850.75,
+"chg": 6.28,
+"close": 852.55,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-29 13:06"
+"time": "2026-12-29 13:11"
 },
 "FSL": {
 "chg": 0.36,
@@ -774,10 +774,10 @@
 "time": "2026-12-24 11:46"
 },
 "GLAXO": {
-"chg": 5.1,
-"close": 2955.1,
+"chg": 5.42,
+"close": 2964,
 "name": "Glaxosmithkline Pharmaceuticals Limited",
-"time": "2026-12-29 13:06"
+"time": "2026-12-29 13:11"
 },
 "GLENMARK": {
 "chg": 5.31,
@@ -1362,10 +1362,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.03,
-"close": 132740,
+"chg": 1.16,
+"close": 132915,
 "name": "Mrf Limited",
-"time": "2026-12-29 13:01"
+"time": "2026-12-29 13:11"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1812,10 +1812,10 @@
 "time": "2026-12-23 09:56"
 },
 "TATACAP": {
-"chg": 1.14,
-"close": 344.75,
+"chg": 1.32,
+"close": 345.35,
 "name": "Tata Capital Ltd",
-"time": "2026-12-29 13:06"
+"time": "2026-12-29 13:11"
 },
 "TATACHEM": {
 "chg": 2.62,
