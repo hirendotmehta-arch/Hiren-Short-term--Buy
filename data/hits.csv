@@ -5785,20 +5785,27 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
+2026-12-23 10:30,BOSCHLTD,Auto,Midcap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
+2026-12-23 10:45,BOSCHLTD,Auto,Midcap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
+2026-12-23 11:00,BOSCHLTD,Auto,Midcap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
+2026-12-23 11:15,BOSCHLTD,Auto,Midcap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
+2026-12-23 11:30,BOSCHLTD,Auto,Midcap
+2026-12-23 11:45,BOSCHLTD,Auto,Midcap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
+2026-12-23 12:00,BOSCHLTD,Auto,Midcap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5891,6 +5898,7 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,BOSCHLTD,Auto,Midcap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6147,6 +6155,7 @@ candle,symbol,sector,cap
 2026-12-29 09:30,HSCL,Chemicals,Largecap
 2026-12-29 09:30,ICICIBANK,Bank,Largecap
 2026-12-29 09:30,ICICIGI,Financials,Largecap
+2026-12-29 09:30,IOC,Energy,Largecap
 2026-12-29 09:30,IREDA,Financials,Largecap
 2026-12-29 09:30,MEDANTA,Healthcare,Largecap
 2026-12-29 09:30,MOTHERSON,Auto,Largecap
@@ -6184,6 +6193,7 @@ candle,symbol,sector,cap
 2026-12-29 10:00,ENDURANCE,Auto,Largecap
 2026-12-29 10:00,ICICIBANK,Bank,Largecap
 2026-12-29 10:00,ICICIGI,Financials,Largecap
+2026-12-29 10:00,IOC,Energy,Largecap
 2026-12-29 10:00,IREDA,Financials,Largecap
 2026-12-29 10:00,MEDANTA,Healthcare,Largecap
 2026-12-29 10:00,TIMKEN,Industrials,Largecap
@@ -6207,6 +6217,7 @@ candle,symbol,sector,cap
 2026-12-29 10:30,SHRIPISTON,Auto,Largecap
 2026-12-29 10:30,SYNGENE,Healthcare,Midcap
 2026-12-29 10:30,WELCORP,Industrials,Largecap
+2026-12-29 10:30,ZENSARTECH,I.T,Midcap
 2026-12-29 10:45,ABB,Industrials,Largecap
 2026-12-29 10:45,AFFLE,I.T,Largecap
 2026-12-29 10:45,ASTERDM,Healthcare,Largecap
@@ -6218,6 +6229,7 @@ candle,symbol,sector,cap
 2026-12-29 10:45,MEDANTA,Healthcare,Largecap
 2026-12-29 10:45,SYNGENE,Healthcare,Midcap
 2026-12-29 10:45,WELCORP,Industrials,Largecap
+2026-12-29 10:45,ZENSARTECH,I.T,Midcap
 2026-12-29 11:00,AFFLE,I.T,Largecap
 2026-12-29 11:00,ASTERDM,Healthcare,Largecap
 2026-12-29 11:00,AUROPHARMA,Healthcare,Largecap
@@ -6231,6 +6243,7 @@ candle,symbol,sector,cap
 2026-12-29 11:00,POLICYBZR,I.T,Largecap
 2026-12-29 11:00,SYNGENE,Healthcare,Midcap
 2026-12-29 11:00,WELCORP,Industrials,Largecap
+2026-12-29 11:00,ZENSARTECH,I.T,Midcap
 2026-12-29 11:15,AFFLE,I.T,Largecap
 2026-12-29 11:15,ASTERDM,Healthcare,Largecap
 2026-12-29 11:15,AUROPHARMA,Healthcare,Largecap
@@ -6245,3 +6258,17 @@ candle,symbol,sector,cap
 2026-12-29 11:15,POLICYBZR,I.T,Largecap
 2026-12-29 11:15,TIMKEN,Industrials,Largecap
 2026-12-29 11:15,WELCORP,Industrials,Largecap
+2026-12-29 11:15,ZENSARTECH,I.T,Midcap
+2026-12-29 11:30,ABDL,FMCG,Largecap
+2026-12-29 11:30,ASTERDM,Healthcare,Largecap
+2026-12-29 11:30,AUROPHARMA,Healthcare,Largecap
+2026-12-29 11:30,BIOCON,Healthcare,Largecap
+2026-12-29 11:30,ENDURANCE,Auto,Largecap
+2026-12-29 11:30,FORTIS,Healthcare,Largecap
+2026-12-29 11:30,GLAXO,Healthcare,Largecap
+2026-12-29 11:30,GROWW,Financials,Largecap
+2026-12-29 11:30,ICICIGI,Financials,Largecap
+2026-12-29 11:30,MEDANTA,Healthcare,Largecap
+2026-12-29 11:30,POLICYBZR,I.T,Largecap
+2026-12-29 11:30,WELCORP,Industrials,Largecap
+2026-12-29 11:30,ZENSARTECH,I.T,Midcap
