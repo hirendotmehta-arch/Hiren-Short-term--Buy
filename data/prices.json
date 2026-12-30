@@ -30,10 +30,10 @@
 "time": "2026-12-03 15:16"
 },
 "ABCAPITAL": {
-"chg": 2.22,
-"close": 412.2,
+"chg": 2.29,
+"close": 412.5,
 "name": "Aditya Birla Capital Ltd",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "ABDL": {
 "chg": 0.68,
@@ -54,10 +54,10 @@
 "time": "2026-12-30 10:01"
 },
 "ACE": {
-"chg": 2.02,
-"close": 1355.9,
+"chg": 2.25,
+"close": 1359,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "ACMESOLAR": {
 "chg": 1.94,
@@ -132,10 +132,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 3.57,
-"close": 2573.7,
+"chg": 3.84,
+"close": 2580.5,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "ANGELONE": {
 "chg": 0.32,
@@ -234,16 +234,16 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 0.74,
-"close": 10514,
+"chg": 0.77,
+"close": 10517,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "BAJAJFINSV": {
-"chg": 2.64,
-"close": 1861.7,
+"chg": 2.56,
+"close": 1860.3,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "BAJAJHLDNG": {
 "chg": 1.12,
@@ -252,10 +252,10 @@
 "time": "2026-12-30 09:56"
 },
 "BAJFINANCE": {
-"chg": 1.9,
-"close": 1111,
+"chg": 2.05,
+"close": 1112.7,
 "name": "Bajaj Finance Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "BALKRISIND": {
 "chg": 0,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 1.11,
-"close": 8493,
+"chg": 1.1,
+"close": 8492,
 "name": "Eicher Motors Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -843,7 +843,7 @@
 "chg": 1.41,
 "close": 3153.2,
 "name": "Grasim Industries Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "GRAVITA": {
 "chg": 1.79,
@@ -882,10 +882,10 @@
 "time": "2026-12-09 13:41"
 },
 "HDFCAMC": {
-"chg": 1.28,
-"close": 2705.1,
+"chg": 1.34,
+"close": 2706.8,
 "name": "HDFC Asset Management Company Ltd",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "HDFCBANK": {
 "chg": 0.54,
@@ -990,10 +990,10 @@
 "time": "2026-12-28 11:46"
 },
 "INDHOTEL": {
-"chg": 0.71,
-"close": 917.5,
+"chg": 0.76,
+"close": 917.95,
 "name": "The Indian Hotels Company Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:16"
 },
 "INDIANB": {
 "chg": 1.47,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 1.79,
-"close": 201.02,
+"chg": 1.91,
+"close": 201.25,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "ITI": {
 "chg": 1.05,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-21 09:21"
 },
 "JSWSTEEL": {
-"chg": 0.33,
-"close": 1323.2,
+"chg": 0.46,
+"close": 1325,
 "name": "Jsw Steel Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "JUBLFOOD": {
 "chg": 1.87,
@@ -1152,10 +1152,10 @@
 "time": "2026-12-30 09:36"
 },
 "KFINTECH": {
-"chg": 1.44,
-"close": 1005.25,
+"chg": 1.41,
+"close": 1005,
 "name": "KFin Technologies Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:16"
 },
 "KIMS": {
 "chg": 0.83,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-30 09:41"
 },
 "KOTAKBANK": {
-"chg": 1.49,
-"close": 523.7,
+"chg": 1.52,
+"close": 523.85,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "KPIL": {
 "chg": 0,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-29 09:26"
 },
 "MFSL": {
-"chg": 2.7,
-"close": 1444,
+"chg": 2.94,
+"close": 1447.4,
 "name": "Max Financial Services Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "MGL": {
 "chg": 3.42,
@@ -1770,16 +1770,16 @@
 "time": "2026-12-21 09:16"
 },
 "SOLARINDS": {
-"chg": 0.15,
-"close": 19910,
+"chg": 0,
+"close": 19880,
 "name": "Solar Industries India Limited",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "SONACOMS": {
-"chg": 1.07,
-"close": 1020.85,
+"chg": 1.37,
+"close": 1023.85,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-30 10:11"
+"time": "2026-12-30 10:16"
 },
 "SRF": {
 "chg": 5.4,
