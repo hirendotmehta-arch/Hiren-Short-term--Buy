@@ -858,3 +858,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 857,CPPLUS,Consumer Discretionary,Largecap,2026-12-30 11:51:05,2026-12-30 11:30,2026-12-30 11:56:05,4490.00,11,,,,OPEN,,
 858,LENSKART,FMCG,Largecap,2026-12-30 12:06:05,2026-12-30 11:45,2026-12-30 12:11:05,726.45,68,,,,OPEN,,
 859,ITCHOTELS,Services,Largecap,2026-12-30 12:06:05,2026-12-30 11:45,2026-12-30 12:11:05,202.64,246,,,,OPEN,,
+860,KIRLOSBROS,Industrials,Midcap,2026-12-30 12:21:05,2026-12-30 12:00,,,,,,,PENDING_BUY,,
