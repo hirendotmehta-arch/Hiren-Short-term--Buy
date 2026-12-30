@@ -24,10 +24,10 @@
 "time": "2026-12-29 11:06"
 },
 "ABBOTINDIA": {
-"chg": 1.83,
-"close": 27230,
+"chg": 1.85,
+"close": 27235,
 "name": "Abbott India Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "ABCAPITAL": {
 "chg": 2.29,
@@ -36,10 +36,10 @@
 "time": "2026-12-30 10:16"
 },
 "ABDL": {
-"chg": 0.86,
-"close": 861.75,
+"chg": 0.97,
+"close": 862.7,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "ABREL": {
 "chg": 2.45,
@@ -54,10 +54,10 @@
 "time": "2026-12-30 10:01"
 },
 "ACE": {
-"chg": 1.95,
-"close": 1355,
+"chg": 1.93,
+"close": 1354.7,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "ACMESOLAR": {
 "chg": 1.94,
@@ -840,10 +840,10 @@
 "time": "2026-12-18 11:26"
 },
 "GRASIM": {
-"chg": 1.39,
-"close": 3152.6,
+"chg": 1.28,
+"close": 3149.2,
 "name": "Grasim Industries Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "GRAVITA": {
 "chg": 1.79,
@@ -990,10 +990,10 @@
 "time": "2026-12-28 11:46"
 },
 "INDHOTEL": {
-"chg": 0.91,
-"close": 919.3,
+"chg": 0.93,
+"close": 919.5,
 "name": "The Indian Hotels Company Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "INDIANB": {
 "chg": 1.47,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 1.77,
-"close": 200.98,
+"chg": 2,
+"close": 201.43,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "ITI": {
 "chg": 1.05,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-21 09:21"
 },
 "JSWSTEEL": {
-"chg": 0.31,
-"close": 1323,
+"chg": 0.35,
+"close": 1323.5,
 "name": "Jsw Steel Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "JUBLFOOD": {
 "chg": 1.87,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-30 09:41"
 },
 "KOTAKBANK": {
-"chg": 1.47,
-"close": 523.6,
+"chg": 1.62,
+"close": 524.35,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "KPIL": {
 "chg": 0,
@@ -1212,10 +1212,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 1.17,
-"close": 723.85,
+"chg": 1.2,
+"close": 724.05,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:26"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-29 09:26"
 },
 "MFSL": {
-"chg": 3.2,
-"close": 1451,
+"chg": 3.06,
+"close": 1449,
 "name": "Max Financial Services Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "MGL": {
 "chg": 3.42,
@@ -1602,10 +1602,10 @@
 "time": "2026-12-24 11:51"
 },
 "PRESTIGE": {
-"chg": 2.39,
-"close": 1801,
+"chg": 2.69,
+"close": 1692.4,
 "name": "Prestige Estates Projects Limited",
-"time": "2026-12-14 10:36"
+"time": "2026-12-30 10:26"
 },
 "PRIVISCL": {
 "chg": 4.64,
@@ -1776,10 +1776,10 @@
 "time": "2026-12-30 10:16"
 },
 "SONACOMS": {
-"chg": 1.27,
-"close": 1022.8,
+"chg": 1.37,
+"close": 1023.85,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-30 10:21"
+"time": "2026-12-30 10:26"
 },
 "SRF": {
 "chg": 5.4,
