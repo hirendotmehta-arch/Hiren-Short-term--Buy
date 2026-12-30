@@ -24,10 +24,10 @@
 "time": "2026-12-29 11:06"
 },
 "ABBOTINDIA": {
-"chg": 1.8,
-"close": 27220,
+"chg": 1.65,
+"close": 27180,
 "name": "Abbott India Limited",
-"time": "2026-12-30 10:41"
+"time": "2026-12-30 10:46"
 },
 "ABCAPITAL": {
 "chg": 2.29,
@@ -990,10 +990,10 @@
 "time": "2026-12-28 11:46"
 },
 "INDHOTEL": {
-"chg": 1.76,
-"close": 927.05,
+"chg": 1.64,
+"close": 925.9,
 "name": "The Indian Hotels Company Limited",
-"time": "2026-12-30 10:41"
+"time": "2026-12-30 10:46"
 },
 "INDIANB": {
 "chg": 1.47,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-30 09:41"
 },
 "KOTAKBANK": {
-"chg": 1.72,
-"close": 524.9,
+"chg": 1.67,
+"close": 524.6,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-30 10:41"
+"time": "2026-12-30 10:46"
 },
 "KPIL": {
 "chg": 0,
@@ -1215,7 +1215,7 @@
 "chg": 1.14,
 "close": 723.65,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-30 10:41"
+"time": "2026-12-30 10:46"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-29 09:26"
 },
 "MFSL": {
-"chg": 2.82,
-"close": 1445.7,
+"chg": 2.99,
+"close": 1448,
 "name": "Max Financial Services Limited",
-"time": "2026-12-30 10:36"
+"time": "2026-12-30 10:46"
 },
 "MGL": {
 "chg": 3.42,
@@ -1698,10 +1698,10 @@
 "time": "2026-12-15 12:36"
 },
 "SANSERA": {
-"chg": 3.98,
-"close": 5475.8,
+"chg": 3.74,
+"close": 5463.2,
 "name": "Sansera Engineering Ltd",
-"time": "2026-12-30 10:41"
+"time": "2026-12-30 10:46"
 },
 "SARDAEN": {
 "chg": 0.46,
@@ -2067,7 +2067,7 @@
 "chg": 4.23,
 "close": 278.75,
 "name": "Welspun Living Ltd",
-"time": "2026-12-30 10:41"
+"time": "2026-12-30 10:46"
 },
 "WIPRO": {
 "chg": 1.03,
