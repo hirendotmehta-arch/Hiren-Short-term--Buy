@@ -6314,6 +6314,7 @@ candle,symbol,sector,cap
 2026-12-30 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
+2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
@@ -6331,6 +6332,7 @@ candle,symbol,sector,cap
 2026-12-30 09:30,ENDURANCE,Auto,Largecap
 2026-12-30 09:30,INDHOTEL,Services,Largecap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
+2026-12-30 09:30,KFINTECH,Financials,Midcap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
 2026-12-30 09:30,MOTILALOFS,Financials,Largecap
@@ -6343,6 +6345,7 @@ candle,symbol,sector,cap
 2026-12-30 09:45,ANANDRATHI,Financials,Largecap
 2026-12-30 09:45,INDHOTEL,Services,Largecap
 2026-12-30 09:45,ITCHOTELS,Services,Largecap
+2026-12-30 09:45,KFINTECH,Financials,Midcap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
 2026-12-30 09:45,MOTILALOFS,Financials,Largecap
@@ -6436,7 +6439,6 @@ candle,symbol,sector,cap
 2026-12-30 14:00,SUMICHEM,Chemicals,Midcap
 2026-12-30 14:00,UNOMINDA,Auto,Largecap
 2026-12-30 14:15,CPPLUS,Consumer Discretionary,Largecap
-2026-12-30 14:15,GABRIEL,Auto,Largecap
 2026-12-30 14:15,GLENMARK,Healthcare,Largecap
 2026-12-30 14:15,LENSKART,FMCG,Largecap
 2026-12-30 14:15,LODHA,Realty,Largecap
@@ -6446,7 +6448,6 @@ candle,symbol,sector,cap
 2026-12-30 14:15,SUMICHEM,Chemicals,Midcap
 2026-12-30 14:30,BIOCON,Healthcare,Largecap
 2026-12-30 14:30,COFORGE,I.T,Largecap
-2026-12-30 14:30,GABRIEL,Auto,Largecap
 2026-12-30 14:30,GLENMARK,Healthcare,Largecap
 2026-12-30 14:30,LODHA,Realty,Largecap
 2026-12-30 14:30,NYKAA,I.T,Largecap
@@ -6464,12 +6465,16 @@ candle,symbol,sector,cap
 2026-12-30 14:45,PHOENIXLTD,Realty,Largecap
 2026-12-30 14:45,UNOMINDA,Auto,Largecap
 2026-12-30 15:00,BIOCON,Healthcare,Largecap
+2026-12-30 15:00,CLEANMAX,Power & Utilities,Midcap
 2026-12-30 15:00,COFORGE,I.T,Largecap
 2026-12-30 15:00,FRACTAL,I.T,Midcap
+2026-12-30 15:00,GROWW,Financials,Largecap
+2026-12-30 15:00,LENSKART,FMCG,Largecap
 2026-12-30 15:00,LODHA,Realty,Largecap
 2026-12-30 15:00,PERSISTENT,I.T,Largecap
 2026-12-30 15:00,PETRONET,Energy,Largecap
 2026-12-30 15:00,PHOENIXLTD,Realty,Largecap
+2026-12-30 15:00,PRESTIGE,Realty,Largecap
 2026-12-30 15:00,SONACOMS,Auto,Largecap
 2026-12-30 15:00,UNOMINDA,Auto,Largecap
 2026-12-30 15:00,WELCORP,Industrials,Largecap

@@ -330,10 +330,10 @@
 "time": "2026-12-29 12:51"
 },
 "BIOCON": {
-"chg": 0.53,
-"close": 434.3,
+"chg": 0.58,
+"close": 434.5,
 "name": "Biocon Limited",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "BLS": {
 "chg": 4.27,
@@ -498,10 +498,10 @@
 "time": "2026-12-18 14:11"
 },
 "CLEANMAX": {
-"chg": 3.35,
-"close": 1309.5,
+"chg": 5.64,
+"close": 1338.5,
 "name": "Clean Max Enviro Energy Solutions Ltd",
-"time": "2026-12-30 09:36"
+"time": "2026-12-30 15:21"
 },
 "CMPDI": {
 "chg": 2.51,
@@ -510,10 +510,10 @@
 "time": "2026-12-18 10:31"
 },
 "COFORGE": {
-"chg": 2.3,
-"close": 2299.7,
+"chg": 2.43,
+"close": 2302.7,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "COHANCE": {
 "chg": 5.66,
@@ -738,10 +738,10 @@
 "time": "2026-12-30 09:46"
 },
 "FRACTAL": {
-"chg": 1.39,
-"close": 863.3,
+"chg": 1.42,
+"close": 863.6,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "FSL": {
 "chg": 0.36,
@@ -852,10 +852,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 1.74,
-"close": 249.58,
+"chg": 0.97,
+"close": 247.69,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-30 10:01"
+"time": "2026-12-30 15:21"
 },
 "GRSE": {
 "chg": 2.4,
@@ -1218,10 +1218,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 2.66,
-"close": 734.55,
+"chg": 2.96,
+"close": 736.65,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-30 14:46"
+"time": "2026-12-30 15:21"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 4.92,
-"close": 1259,
+"chg": 5.95,
+"close": 1271.4,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "LT": {
 "chg": 2.1,
@@ -1524,16 +1524,16 @@
 "time": "2026-12-04 09:41"
 },
 "PERSISTENT": {
-"chg": 2.65,
-"close": 6270,
+"chg": 2.46,
+"close": 6258.5,
 "name": "Persistent Systems Limited",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "PETRONET": {
-"chg": 1.01,
-"close": 346.6,
+"chg": 0.89,
+"close": 346.2,
 "name": "Petronet Lng Limited",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 3.8,
-"close": 2452.7,
+"chg": 4.44,
+"close": 2467.8,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "PIDILITIND": {
 "chg": 1.09,
@@ -1608,10 +1608,10 @@
 "time": "2026-12-24 11:51"
 },
 "PRESTIGE": {
-"chg": 2.53,
-"close": 1689.7,
+"chg": 2.94,
+"close": 1696.4,
 "name": "Prestige Estates Projects Limited",
-"time": "2026-12-30 11:06"
+"time": "2026-12-30 15:21"
 },
 "PRIVISCL": {
 "chg": 4.64,
@@ -1782,10 +1782,10 @@
 "time": "2026-12-30 10:16"
 },
 "SONACOMS": {
-"chg": 1.65,
-"close": 1026.7,
+"chg": 1.7,
+"close": 1027.15,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "SRF": {
 "chg": 5.4,
@@ -1998,10 +1998,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.71,
-"close": 1434.1,
+"chg": 1.81,
+"close": 1435.5,
 "name": "Uno Minda Ltd",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "UPL": {
 "chg": 2.53,
@@ -2064,10 +2064,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELCORP": {
-"chg": 1.02,
-"close": 2377,
+"chg": 0.9,
+"close": 2374.1,
 "name": "Welspun Corp Limited",
-"time": "2026-12-30 15:16"
+"time": "2026-12-30 15:21"
 },
 "WELSPUNLIV": {
 "chg": 4.23,
