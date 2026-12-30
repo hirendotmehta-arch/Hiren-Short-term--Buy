@@ -6321,6 +6321,7 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
 2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
@@ -6344,6 +6345,7 @@ candle,symbol,sector,cap
 2026-12-30 09:30,HINDPETRO,Energy,Largecap
 2026-12-30 09:30,INDHOTEL,Services,Largecap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
+2026-12-30 09:30,KFINTECH,Financials,Midcap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
 2026-12-30 09:30,MOTILALOFS,Financials,Largecap
@@ -6361,6 +6363,7 @@ candle,symbol,sector,cap
 2026-12-30 09:45,HDFCAMC,Financials,Largecap
 2026-12-30 09:45,INDHOTEL,Services,Largecap
 2026-12-30 09:45,ITCHOTELS,Services,Largecap
+2026-12-30 09:45,KFINTECH,Financials,Midcap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
 2026-12-30 09:45,MOTILALOFS,Financials,Largecap
@@ -6393,3 +6396,4 @@ candle,symbol,sector,cap
 2026-12-30 10:45,PHOENIXLTD,Realty,Largecap
 2026-12-30 10:45,SANSERA,Auto,Largecap
 2026-12-30 11:00,SANSERA,Auto,Largecap
+2026-12-30 11:15,SANSERA,Auto,Largecap
