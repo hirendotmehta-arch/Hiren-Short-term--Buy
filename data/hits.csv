@@ -6327,10 +6327,12 @@ candle,symbol,sector,cap
 2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
+2026-12-30 09:15,MOTILALOFS,Financials,Largecap
 2026-12-30 09:15,MRF,Auto,Largecap
 2026-12-30 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-30 09:15,POWERGRID,Power & Utilities,Largecap
 2026-12-30 09:15,PRESTIGE,Realty,Largecap
+2026-12-30 09:15,SHRIPISTON,Auto,Largecap
 2026-12-30 09:15,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:15,UNOMINDA,Auto,Largecap
 2026-12-30 09:30,ABCAPITAL,Financials,Largecap
@@ -6344,6 +6346,7 @@ candle,symbol,sector,cap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
+2026-12-30 09:30,MOTILALOFS,Financials,Largecap
 2026-12-30 09:30,POWERGRID,Power & Utilities,Largecap
 2026-12-30 09:30,PRESTIGE,Realty,Largecap
 2026-12-30 09:30,SONACOMS,Auto,Largecap
@@ -6357,6 +6360,7 @@ candle,symbol,sector,cap
 2026-12-30 09:45,ITCHOTELS,Services,Largecap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
+2026-12-30 09:45,MOTILALOFS,Financials,Largecap
 2026-12-30 09:45,POWERGRID,Power & Utilities,Largecap
 2026-12-30 09:45,PRESTIGE,Realty,Largecap
 2026-12-30 09:45,SONACOMS,Auto,Largecap
