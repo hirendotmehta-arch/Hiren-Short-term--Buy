@@ -6318,7 +6318,6 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
 2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
@@ -6326,6 +6325,7 @@ candle,symbol,sector,cap
 2026-12-30 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-30 09:15,POWERGRID,Power & Utilities,Largecap
 2026-12-30 09:15,PRESTIGE,Realty,Largecap
+2026-12-30 09:15,SHRIPISTON,Auto,Largecap
 2026-12-30 09:15,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:15,UNOMINDA,Auto,Largecap
 2026-12-30 09:30,ABSLAMC,Financials,Largecap
@@ -6338,7 +6338,6 @@ candle,symbol,sector,cap
 2026-12-30 09:30,HINDPETRO,Energy,Largecap
 2026-12-30 09:30,INDHOTEL,Services,Largecap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
-2026-12-30 09:30,KFINTECH,Financials,Midcap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
 2026-12-30 09:30,MOTILALOFS,Financials,Largecap
@@ -6353,7 +6352,6 @@ candle,symbol,sector,cap
 2026-12-30 09:45,GRASIM,Textiles,Largecap
 2026-12-30 09:45,INDHOTEL,Services,Largecap
 2026-12-30 09:45,ITCHOTELS,Services,Largecap
-2026-12-30 09:45,KFINTECH,Financials,Midcap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
 2026-12-30 09:45,MOTILALOFS,Financials,Largecap
@@ -6394,7 +6392,6 @@ candle,symbol,sector,cap
 2026-12-30 11:30,LENSKART,FMCG,Largecap
 2026-12-30 11:30,SANSERA,Auto,Largecap
 2026-12-30 11:45,CPPLUS,Consumer Discretionary,Largecap
-2026-12-30 11:45,ITCHOTELS,Services,Largecap
 2026-12-30 11:45,LENSKART,FMCG,Largecap
 2026-12-30 11:45,SANSERA,Auto,Largecap
 2026-12-30 12:00,ACMESOLAR,Realty,Largecap
@@ -6407,3 +6404,7 @@ candle,symbol,sector,cap
 2026-12-30 12:15,GABRIEL,Auto,Largecap
 2026-12-30 12:15,LENSKART,FMCG,Largecap
 2026-12-30 12:15,SANSERA,Auto,Largecap
+2026-12-30 12:30,CPPLUS,Consumer Discretionary,Largecap
+2026-12-30 12:30,GABRIEL,Auto,Largecap
+2026-12-30 12:30,LENSKART,FMCG,Largecap
+2026-12-30 12:30,SANSERA,Auto,Largecap
