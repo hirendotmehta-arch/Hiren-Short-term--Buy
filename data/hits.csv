@@ -6317,13 +6317,14 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ABCAPITAL,Financials,Largecap
 2026-12-30 09:15,ABDL,FMCG,Largecap
 2026-12-30 09:15,ABSLAMC,Financials,Largecap
+2026-12-30 09:15,ACE,Industrials,Midcap
 2026-12-30 09:15,ACMESOLAR,Realty,Largecap
 2026-12-30 09:15,AETHER,Chemicals,Largecap
 2026-12-30 09:15,ANANDRATHI,Financials,Largecap
 2026-12-30 09:15,BAJAJ-AUTO,Auto,Largecap
 2026-12-30 09:15,BAJAJFINSV,Financials,Largecap
-2026-12-30 09:15,BAJAJHLDNG,Financials,Largecap
 2026-12-30 09:15,BAJFINANCE,Financials,Largecap
+2026-12-30 09:15,BLS,I.T,Midcap
 2026-12-30 09:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-30 09:15,CRAFTSMAN,Auto,Largecap
 2026-12-30 09:15,GRASIM,Textiles,Largecap
@@ -6332,30 +6333,27 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ICICIGI,Financials,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JSWSTEEL,Metals & Mining,Largecap
-2026-12-30 09:15,JYOTICNC,Industrials,Largecap
-2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MEDANTA,Healthcare,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
-2026-12-30 09:15,MINDACORP,Auto,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
 2026-12-30 09:15,MRF,Auto,Largecap
-2026-12-30 09:15,PIDILITIND,Chemicals,Largecap
+2026-12-30 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-30 09:15,POWERGRID,Power & Utilities,Largecap
-2026-12-30 09:15,SANSERA,Auto,Largecap
 2026-12-30 09:15,SHRIPISTON,Auto,Largecap
 2026-12-30 09:15,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:15,UNOMINDA,Auto,Largecap
 2026-12-30 09:30,360ONE,Financials,Largecap
 2026-12-30 09:30,ABCAPITAL,Financials,Largecap
 2026-12-30 09:30,ABSLAMC,Financials,Largecap
+2026-12-30 09:30,ACE,Industrials,Midcap
 2026-12-30 09:30,ACMESOLAR,Realty,Largecap
 2026-12-30 09:30,ANANDRATHI,Financials,Largecap
 2026-12-30 09:30,BAJAJ-AUTO,Auto,Largecap
 2026-12-30 09:30,BAJAJFINSV,Financials,Largecap
-2026-12-30 09:30,BAJAJHLDNG,Financials,Largecap
 2026-12-30 09:30,BAJFINANCE,Financials,Largecap
+2026-12-30 09:30,BLS,I.T,Midcap
 2026-12-30 09:30,ENDURANCE,Auto,Largecap
 2026-12-30 09:30,GRASIM,Textiles,Largecap
 2026-12-30 09:30,GROWW,Financials,Largecap
@@ -6369,19 +6367,20 @@ candle,symbol,sector,cap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
 2026-12-30 09:30,MOTILALOFS,Financials,Largecap
-2026-12-30 09:30,PIDILITIND,Chemicals,Largecap
 2026-12-30 09:30,POWERGRID,Power & Utilities,Largecap
-2026-12-30 09:30,SANSERA,Auto,Largecap
 2026-12-30 09:30,SONACOMS,Auto,Largecap
 2026-12-30 09:30,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:30,UNOMINDA,Auto,Largecap
 2026-12-30 09:45,360ONE,Financials,Largecap
 2026-12-30 09:45,ABCAPITAL,Financials,Largecap
+2026-12-30 09:45,ACE,Industrials,Midcap
 2026-12-30 09:45,ACMESOLAR,Realty,Largecap
 2026-12-30 09:45,ANANDRATHI,Financials,Largecap
 2026-12-30 09:45,BAJAJ-AUTO,Auto,Largecap
 2026-12-30 09:45,BAJAJFINSV,Financials,Largecap
 2026-12-30 09:45,BAJFINANCE,Financials,Largecap
+2026-12-30 09:45,BLS,I.T,Midcap
+2026-12-30 09:45,EICHERMOT,Auto,Largecap
 2026-12-30 09:45,GRASIM,Textiles,Largecap
 2026-12-30 09:45,HDFCAMC,Financials,Largecap
 2026-12-30 09:45,INDHOTEL,Services,Largecap
@@ -6391,7 +6390,26 @@ candle,symbol,sector,cap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
 2026-12-30 09:45,MOTILALOFS,Financials,Largecap
-2026-12-30 09:45,PIDILITIND,Chemicals,Largecap
 2026-12-30 09:45,POWERGRID,Power & Utilities,Largecap
-2026-12-30 09:45,SANSERA,Auto,Largecap
+2026-12-30 09:45,SOLARINDS,Aerospace & Defence,Largecap
 2026-12-30 09:45,SONACOMS,Auto,Largecap
+2026-12-30 10:00,360ONE,Financials,Largecap
+2026-12-30 10:00,ABCAPITAL,Financials,Largecap
+2026-12-30 10:00,ABDL,FMCG,Largecap
+2026-12-30 10:00,ACE,Industrials,Midcap
+2026-12-30 10:00,ACMESOLAR,Realty,Largecap
+2026-12-30 10:00,ANANDRATHI,Financials,Largecap
+2026-12-30 10:00,BAJAJ-AUTO,Auto,Largecap
+2026-12-30 10:00,BAJAJFINSV,Financials,Largecap
+2026-12-30 10:00,BAJFINANCE,Financials,Largecap
+2026-12-30 10:00,BLS,I.T,Midcap
+2026-12-30 10:00,EICHERMOT,Auto,Largecap
+2026-12-30 10:00,GRASIM,Textiles,Largecap
+2026-12-30 10:00,HDFCAMC,Financials,Largecap
+2026-12-30 10:00,ICICIGI,Financials,Largecap
+2026-12-30 10:00,ITCHOTELS,Services,Largecap
+2026-12-30 10:00,JSWSTEEL,Metals & Mining,Largecap
+2026-12-30 10:00,KOTAKBANK,Bank,Largecap
+2026-12-30 10:00,MFSL,Financials,Largecap
+2026-12-30 10:00,SOLARINDS,Aerospace & Defence,Largecap
+2026-12-30 10:00,SONACOMS,Auto,Largecap

@@ -1,9 +1,9 @@
 {
 "360ONE": {
-"chg": 0.76,
-"close": 1304.9,
+"chg": 0.57,
+"close": 1302.4,
 "name": "360 ONE WAM Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "AARTIIND": {
 "chg": 2.3,
@@ -30,16 +30,16 @@
 "time": "2026-12-03 15:16"
 },
 "ABCAPITAL": {
-"chg": 2.13,
-"close": 411.85,
+"chg": 2.22,
+"close": 412.2,
 "name": "Aditya Birla Capital Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "ABDL": {
-"chg": 0.62,
-"close": 859.7,
+"chg": 0.68,
+"close": 860.2,
 "name": "Allied Blenders & Distillers Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "ABREL": {
 "chg": 2.45,
@@ -57,13 +57,13 @@
 "chg": 2.02,
 "close": 1355.9,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-30 10:01"
+"time": "2026-12-30 10:11"
 },
 "ACMESOLAR": {
-"chg": 2.02,
-"close": 412.3,
+"chg": 1.94,
+"close": 412,
 "name": "ACME Solar Holdings Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "ACUTAAS": {
 "chg": 1.87,
@@ -132,10 +132,10 @@
 "time": "2026-12-08 14:01"
 },
 "ANANDRATHI": {
-"chg": 3.26,
-"close": 2566.1,
+"chg": 3.57,
+"close": 2573.7,
 "name": "Anand Rathi Wealth Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "ANGELONE": {
 "chg": 0.32,
@@ -234,16 +234,16 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 0.7,
-"close": 10510,
+"chg": 0.74,
+"close": 10514,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "BAJAJFINSV": {
-"chg": 2.75,
-"close": 1863.7,
+"chg": 2.64,
+"close": 1861.7,
 "name": "Bajaj Finserv Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "BAJAJHLDNG": {
 "chg": 1.12,
@@ -252,10 +252,10 @@
 "time": "2026-12-30 09:56"
 },
 "BAJFINANCE": {
-"chg": 2.03,
-"close": 1112.4,
+"chg": 1.9,
+"close": 1111,
 "name": "Bajaj Finance Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "BALKRISIND": {
 "chg": 0,
@@ -336,10 +336,10 @@
 "time": "2026-12-30 10:01"
 },
 "BLS": {
-"chg": 4.08,
-"close": 287.76,
+"chg": 4.27,
+"close": 288.3,
 "name": "Bls International Services Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "BLUESTARCO": {
 "chg": 2.31,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 1.36,
-"close": 8514.5,
+"chg": 1.11,
+"close": 8493,
 "name": "Eicher Motors Limited",
-"time": "2026-12-30 10:01"
+"time": "2026-12-30 10:11"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -840,10 +840,10 @@
 "time": "2026-12-18 11:26"
 },
 "GRASIM": {
-"chg": 1.51,
-"close": 3156.2,
+"chg": 1.41,
+"close": 3153.2,
 "name": "Grasim Industries Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "GRAVITA": {
 "chg": 1.79,
@@ -882,10 +882,10 @@
 "time": "2026-12-09 13:41"
 },
 "HDFCAMC": {
-"chg": 1.45,
-"close": 2709.7,
+"chg": 1.28,
+"close": 2705.1,
 "name": "HDFC Asset Management Company Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "HDFCBANK": {
 "chg": 0.54,
@@ -960,10 +960,10 @@
 "time": "2026-12-30 09:41"
 },
 "ICICIGI": {
-"chg": 0.22,
-"close": 1708.7,
+"chg": 0.21,
+"close": 1708.5,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 1.87,
-"close": 201.17,
+"chg": 1.79,
+"close": 201.02,
 "name": "ITC Hotels Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "ITI": {
 "chg": 1.05,
@@ -1116,10 +1116,10 @@
 "time": "2026-12-21 09:21"
 },
 "JSWSTEEL": {
-"chg": 0.39,
-"close": 1324,
+"chg": 0.33,
+"close": 1323.2,
 "name": "Jsw Steel Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "JUBLFOOD": {
 "chg": 1.87,
@@ -1170,10 +1170,10 @@
 "time": "2026-12-30 09:41"
 },
 "KOTAKBANK": {
-"chg": 1.35,
-"close": 522.95,
+"chg": 1.49,
+"close": 523.7,
 "name": "Kotak Mahindra Bank Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "KPIL": {
 "chg": 0,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-29 09:26"
 },
 "MFSL": {
-"chg": 2.63,
-"close": 1443,
+"chg": 2.7,
+"close": 1444,
 "name": "Max Financial Services Limited",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "MGL": {
 "chg": 3.42,
@@ -1770,16 +1770,16 @@
 "time": "2026-12-21 09:16"
 },
 "SOLARINDS": {
-"chg": 2.38,
-"close": 20465,
+"chg": 0.15,
+"close": 19910,
 "name": "Solar Industries India Limited",
-"time": "2026-12-21 10:46"
+"time": "2026-12-30 10:11"
 },
 "SONACOMS": {
-"chg": 0.35,
-"close": 1013.55,
+"chg": 1.07,
+"close": 1020.85,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-30 10:06"
+"time": "2026-12-30 10:11"
 },
 "SRF": {
 "chg": 5.4,
