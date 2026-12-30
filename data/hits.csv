@@ -5481,6 +5481,7 @@ candle,symbol,sector,cap
 2026-12-18 15:00,TORNTPHARM,Healthcare,Largecap
 2026-12-18 15:15,AETHER,Chemicals,Largecap
 2026-12-18 15:15,ANTHEM,Healthcare,Largecap
+2026-12-18 15:15,ANURAS,Chemicals,Midcap
 2026-12-18 15:15,APARINDS,Industrials,Largecap
 2026-12-18 15:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-18 15:15,BALKRISIND,Auto,Largecap
@@ -6330,7 +6331,6 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ICICIGI,Financials,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
-2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MEDANTA,Healthcare,Largecap
@@ -6405,10 +6405,6 @@ candle,symbol,sector,cap
 2026-12-30 10:15,MFSL,Financials,Largecap
 2026-12-30 10:15,PRESTIGE,Realty,Largecap
 2026-12-30 10:30,ABBOTINDIA,Healthcare,Largecap
-2026-12-30 10:30,ACMESOLAR,Realty,Largecap
 2026-12-30 10:30,INDHOTEL,Services,Largecap
 2026-12-30 10:30,KOTAKBANK,Bank,Largecap
-2026-12-30 10:30,LENSKART,FMCG,Largecap
-2026-12-30 10:30,MFSL,Financials,Largecap
-2026-12-30 10:30,MRF,Auto,Largecap
 2026-12-30 10:30,SANSERA,Auto,Largecap
