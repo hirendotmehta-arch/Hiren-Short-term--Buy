@@ -6325,7 +6325,6 @@ candle,symbol,sector,cap
 2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
-2026-12-30 09:15,MEDANTA,Healthcare,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
 2026-12-30 09:15,MRF,Auto,Largecap
@@ -6397,15 +6396,12 @@ candle,symbol,sector,cap
 2026-12-30 10:15,KOTAKBANK,Bank,Largecap
 2026-12-30 10:15,MFSL,Financials,Largecap
 2026-12-30 10:15,PRESTIGE,Realty,Largecap
-2026-12-30 10:30,ABBOTINDIA,Healthcare,Largecap
 2026-12-30 10:30,INDHOTEL,Services,Largecap
-2026-12-30 10:30,KOTAKBANK,Bank,Largecap
 2026-12-30 10:30,LENSKART,FMCG,Largecap
-2026-12-30 10:30,PRESTIGE,Realty,Largecap
 2026-12-30 10:30,SANSERA,Auto,Largecap
-2026-12-30 10:45,ABBOTINDIA,Healthcare,Largecap
 2026-12-30 10:45,INDHOTEL,Services,Largecap
 2026-12-30 10:45,LENSKART,FMCG,Largecap
 2026-12-30 10:45,PHOENIXLTD,Realty,Largecap
-2026-12-30 10:45,PRESTIGE,Realty,Largecap
 2026-12-30 10:45,SANSERA,Auto,Largecap
+2026-12-30 11:00,LENSKART,FMCG,Largecap
+2026-12-30 11:00,SANSERA,Auto,Largecap
