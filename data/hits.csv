@@ -6305,6 +6305,7 @@ candle,symbol,sector,cap
 2026-12-29 14:45,TORNTPOWER,Power & Utilities,Largecap
 2026-12-29 15:00,TORNTPOWER,Power & Utilities,Largecap
 2026-12-29 15:15,360ONE,Financials,Largecap
+2026-12-30 09:15,360ONE,Financials,Largecap
 2026-12-30 09:15,ABCAPITAL,Financials,Largecap
 2026-12-30 09:15,ABDL,FMCG,Largecap
 2026-12-30 09:15,ABSLAMC,Financials,Largecap
@@ -6321,25 +6322,69 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ETERNAL,I.T,Largecap
 2026-12-30 09:15,FORTIS,Healthcare,Largecap
 2026-12-30 09:15,GRASIM,Textiles,Largecap
+2026-12-30 09:15,HDFCAMC,Financials,Largecap
 2026-12-30 09:15,HINDPETRO,Energy,Largecap
 2026-12-30 09:15,ICICIBANK,Bank,Largecap
 2026-12-30 09:15,ICICIGI,Financials,Largecap
-2026-12-30 09:15,JSWCEMENT,Building Materials,Midcap
 2026-12-30 09:15,JSWSTEEL,Metals & Mining,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
 2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KIRLOSBROS,Industrials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
+2026-12-30 09:15,LICHSGFIN,Financials,Largecap
 2026-12-30 09:15,MEDANTA,Healthcare,Largecap
 2026-12-30 09:15,MINDACORP,Auto,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
 2026-12-30 09:15,MRF,Auto,Largecap
 2026-12-30 09:15,NHPC,Power & Utilities,Largecap
 2026-12-30 09:15,PHOENIXLTD,Realty,Largecap
+2026-12-30 09:15,POLICYBZR,I.T,Largecap
 2026-12-30 09:15,POWERGRID,Power & Utilities,Largecap
 2026-12-30 09:15,PWL,Services,Largecap
+2026-12-30 09:15,SAILIFE,Healthcare,Largecap
+2026-12-30 09:15,SANSERA,Auto,Largecap
 2026-12-30 09:15,SHRIPISTON,Auto,Largecap
 2026-12-30 09:15,SIEMENS,Industrials,Largecap
 2026-12-30 09:15,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:15,UNOMINDA,Auto,Largecap
+2026-12-30 09:30,360ONE,Financials,Largecap
+2026-12-30 09:30,ABCAPITAL,Financials,Largecap
+2026-12-30 09:30,ABSLAMC,Financials,Largecap
+2026-12-30 09:30,ANANDRATHI,Financials,Largecap
+2026-12-30 09:30,ANTHEM,Healthcare,Largecap
+2026-12-30 09:30,BAJAJ-AUTO,Auto,Largecap
+2026-12-30 09:30,BAJAJFINSV,Financials,Largecap
+2026-12-30 09:30,BAJAJHLDNG,Financials,Largecap
+2026-12-30 09:30,BAJFINANCE,Financials,Largecap
+2026-12-30 09:30,CPPLUS,Consumer Discretionary,Largecap
+2026-12-30 09:30,CRAFTSMAN,Auto,Largecap
+2026-12-30 09:30,ENDURANCE,Auto,Largecap
+2026-12-30 09:30,ETERNAL,I.T,Largecap
+2026-12-30 09:30,FORTIS,Healthcare,Largecap
+2026-12-30 09:30,GRASIM,Textiles,Largecap
+2026-12-30 09:30,HDFCAMC,Financials,Largecap
+2026-12-30 09:30,HINDPETRO,Energy,Largecap
+2026-12-30 09:30,ICICIBANK,Bank,Largecap
+2026-12-30 09:30,ICICIGI,Financials,Largecap
+2026-12-30 09:30,INDHOTEL,Services,Largecap
+2026-12-30 09:30,KALYANKJIL,Consumer Discretionary,Largecap
+2026-12-30 09:30,KFINTECH,Financials,Midcap
+2026-12-30 09:30,KIRLOSBROS,Industrials,Midcap
+2026-12-30 09:30,KOTAKBANK,Bank,Largecap
+2026-12-30 09:30,LICHSGFIN,Financials,Largecap
+2026-12-30 09:30,MINDACORP,Auto,Largecap
+2026-12-30 09:30,MOTILALOFS,Financials,Largecap
+2026-12-30 09:30,NHPC,Power & Utilities,Largecap
+2026-12-30 09:30,PHOENIXLTD,Realty,Largecap
+2026-12-30 09:30,POLICYBZR,I.T,Largecap
+2026-12-30 09:30,POWERGRID,Power & Utilities,Largecap
+2026-12-30 09:30,PWL,Services,Largecap
+2026-12-30 09:30,SAILIFE,Healthcare,Largecap
+2026-12-30 09:30,SANSERA,Auto,Largecap
+2026-12-30 09:30,SHRIPISTON,Auto,Largecap
+2026-12-30 09:30,SIEMENS,Industrials,Largecap
+2026-12-30 09:30,SONACOMS,Auto,Largecap
+2026-12-30 09:30,SWIGGY,I.T,Largecap
+2026-12-30 09:30,TRENT,Consumer Discretionary,Largecap
+2026-12-30 09:30,UNOMINDA,Auto,Largecap
