@@ -60,10 +60,10 @@
 "time": "2026-12-30 10:41"
 },
 "ACMESOLAR": {
-"chg": 3.88,
-"close": 419.85,
+"chg": 3.84,
+"close": 419.65,
 "name": "ACME Solar Holdings Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "ACUTAAS": {
 "chg": 1.87,
@@ -511,9 +511,9 @@
 },
 "COFORGE": {
 "chg": 0.93,
-"close": 2269,
+"close": 2268.9,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "COHANCE": {
 "chg": 5.66,
@@ -528,10 +528,10 @@
 "time": "2026-12-24 10:16"
 },
 "CPPLUS": {
-"chg": 5.75,
-"close": 4654,
+"chg": 6.64,
+"close": 4693.4,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "CRAFTSMAN": {
 "chg": 3.71,
@@ -720,10 +720,10 @@
 "time": "2026-12-28 09:41"
 },
 "FLUOROCHEM": {
-"chg": 7.48,
-"close": 5647,
+"chg": 7.55,
+"close": 5650.7,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "FORCEMOT": {
 "chg": 2.31,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 2.83,
-"close": 1522.6,
+"chg": 2.9,
+"close": 1523.6,
 "name": "Gabriel India Limited",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "GAIL": {
 "chg": 1.78,
@@ -792,10 +792,10 @@
 "time": "2026-12-29 13:31"
 },
 "GLENMARK": {
-"chg": 1.54,
-"close": 3363.8,
+"chg": 1.38,
+"close": 3358.6,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "GMDCLTD": {
 "chg": 12.54,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:06"
 },
 "JMFINANCIL": {
-"chg": 2.3,
-"close": 111.87,
+"chg": 2.37,
+"close": 111.95,
 "name": "Jm Financial Limited",
-"time": "2026-12-30 14:26"
+"time": "2026-12-30 14:36"
 },
 "JSWCEMENT": {
 "chg": 1,
@@ -1218,10 +1218,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 2.42,
-"close": 732.85,
+"chg": 2.41,
+"close": 732.75,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 2.93,
-"close": 2432.1,
+"chg": 3.16,
+"close": 2437.6,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:36"
 },
 "PIDILITIND": {
 "chg": 1.09,
