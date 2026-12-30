@@ -60,10 +60,10 @@
 "time": "2026-12-30 10:41"
 },
 "ACMESOLAR": {
-"chg": 3.84,
-"close": 419.65,
+"chg": 4.03,
+"close": 420.45,
 "name": "ACME Solar Holdings Ltd",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "ACUTAAS": {
 "chg": 1.87,
@@ -78,10 +78,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 0.79,
-"close": 1586.6,
+"chg": 4.19,
+"close": 1626,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-24 09:36"
+"time": "2026-12-30 14:41"
 },
 "AEGISVOPAK": {
 "chg": 2.6,
@@ -510,10 +510,10 @@
 "time": "2026-12-18 10:31"
 },
 "COFORGE": {
-"chg": 0.93,
-"close": 2268.9,
+"chg": 0.97,
+"close": 2269.8,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "COHANCE": {
 "chg": 5.66,
@@ -720,10 +720,10 @@
 "time": "2026-12-28 09:41"
 },
 "FLUOROCHEM": {
-"chg": 7.55,
-"close": 5650.7,
+"chg": 7.61,
+"close": 5654,
 "name": "Gujarat Fluorochemicals Ltd",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
 "chg": 2.31,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 2.9,
-"close": 1523.6,
+"chg": 2.96,
+"close": 1524.6,
 "name": "Gabriel India Limited",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "GAIL": {
 "chg": 1.78,
@@ -792,10 +792,10 @@
 "time": "2026-12-29 13:31"
 },
 "GLENMARK": {
-"chg": 1.38,
-"close": 3358.6,
+"chg": 1.51,
+"close": 3362.9,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "GMDCLTD": {
 "chg": 12.54,
@@ -1218,10 +1218,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 2.41,
-"close": 732.75,
+"chg": 2.82,
+"close": 735.65,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1488,10 +1488,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 1.56,
-"close": 385,
+"chg": 2.55,
+"close": 383.55,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-21 09:16"
+"time": "2026-12-30 14:41"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1530,10 +1530,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 0.29,
-"close": 344.15,
+"chg": 0.22,
+"close": 343.9,
 "name": "Petronet Lng Limited",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:41"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 3.16,
-"close": 2437.6,
+"chg": 3.38,
+"close": 2442.8,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 14:36"
+"time": "2026-12-30 14:41"
 },
 "PIDILITIND": {
 "chg": 1.09,
@@ -1800,10 +1800,10 @@
 "time": "2026-12-28 12:11"
 },
 "SUMICHEM": {
-"chg": 7.35,
-"close": 358.4,
+"chg": 8.33,
+"close": 361.65,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-30 14:41"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1998,10 +1998,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.23,
-"close": 1427.3,
+"chg": 1.18,
+"close": 1426.6,
 "name": "Uno Minda Ltd",
-"time": "2026-12-30 14:21"
+"time": "2026-12-30 14:41"
 },
 "UPL": {
 "chg": 2.53,
