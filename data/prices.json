@@ -60,10 +60,10 @@
 "time": "2026-12-30 10:41"
 },
 "ACMESOLAR": {
-"chg": 2.42,
-"close": 413.95,
+"chg": 3.02,
+"close": 416.35,
 "name": "ACME Solar Holdings Ltd",
-"time": "2026-12-30 12:31"
+"time": "2026-12-30 14:11"
 },
 "ACUTAAS": {
 "chg": 1.87,
@@ -528,10 +528,10 @@
 "time": "2026-12-24 10:16"
 },
 "CPPLUS": {
-"chg": 4.69,
-"close": 4607.6,
+"chg": 4.93,
+"close": 4618,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:11"
 },
 "CRAFTSMAN": {
 "chg": 3.71,
@@ -753,7 +753,7 @@
 "chg": 2.65,
 "close": 1520,
 "name": "Gabriel India Limited",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:11"
 },
 "GAIL": {
 "chg": 1.78,
@@ -780,10 +780,10 @@
 "time": "2026-12-16 10:51"
 },
 "GLAND": {
-"chg": 2.91,
-"close": 3421.7,
+"chg": 2.75,
+"close": 3416.6,
 "name": "Gland Pharma Ltd",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:11"
 },
 "GLAXO": {
 "chg": 5.68,
@@ -792,10 +792,10 @@
 "time": "2026-12-29 13:31"
 },
 "GLENMARK": {
-"chg": 1,
-"close": 3346.1,
+"chg": 0.99,
+"close": 3345.8,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:11"
 },
 "GMDCLTD": {
 "chg": 12.54,
@@ -1332,10 +1332,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 1.16,
+"chg": 2.47,
 "close": 271.5,
 "name": "Meesho Ltd",
-"time": "2026-12-29 09:26"
+"time": "2026-12-30 14:11"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1536,10 +1536,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 2.44,
-"close": 2420.5,
+"chg": 2.34,
+"close": 2418.2,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:11"
 },
 "PIDILITIND": {
 "chg": 1.09,
@@ -1794,10 +1794,10 @@
 "time": "2026-12-28 12:11"
 },
 "SUMICHEM": {
-"chg": 6.22,
-"close": 354.6,
+"chg": 6.29,
+"close": 354.85,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:11"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
