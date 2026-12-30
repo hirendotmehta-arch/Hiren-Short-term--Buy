@@ -60,10 +60,10 @@
 "time": "2026-12-30 10:41"
 },
 "ACMESOLAR": {
-"chg": 3.12,
-"close": 416.75,
+"chg": 3.59,
+"close": 418.65,
 "name": "ACME Solar Holdings Ltd",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "ACUTAAS": {
 "chg": 1.87,
@@ -510,10 +510,10 @@
 "time": "2026-12-18 10:31"
 },
 "COFORGE": {
-"chg": 0.91,
-"close": 2268.5,
+"chg": 0.94,
+"close": 2269.2,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "COHANCE": {
 "chg": 5.66,
@@ -528,10 +528,10 @@
 "time": "2026-12-24 10:16"
 },
 "CPPLUS": {
-"chg": 5.45,
-"close": 4641,
+"chg": 5.79,
+"close": 4655.7,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "CRAFTSMAN": {
 "chg": 3.71,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 3.13,
-"close": 1527,
+"chg": 3.42,
+"close": 1531.3,
 "name": "Gabriel India Limited",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "GAIL": {
 "chg": 1.78,
@@ -780,10 +780,10 @@
 "time": "2026-12-16 10:51"
 },
 "GLAND": {
-"chg": 2.98,
-"close": 3424.2,
+"chg": 2.78,
+"close": 3417.5,
 "name": "Gland Pharma Ltd",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "GLAXO": {
 "chg": 5.68,
@@ -792,10 +792,10 @@
 "time": "2026-12-29 13:31"
 },
 "GLENMARK": {
-"chg": 1.34,
-"close": 3357.2,
+"chg": 1.32,
+"close": 3356.7,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "GMDCLTD": {
 "chg": 12.54,
@@ -1103,6 +1103,12 @@
 "name": "Jk Tyre & Industries Limited",
 "time": "2026-12-14 10:06"
 },
+"JMFINANCIL": {
+"chg": 2.73,
+"close": 112.35,
+"name": "Jm Financial Limited",
+"time": "2026-12-30 14:21"
+},
 "JSWCEMENT": {
 "chg": 1,
 "close": 124.78,
@@ -1212,10 +1218,10 @@
 "time": "2026-12-14 09:31"
 },
 "LENSKART": {
-"chg": 1.96,
-"close": 729.55,
+"chg": 2.52,
+"close": 733.5,
 "name": "Lenskart Solutions Ltd",
-"time": "2026-12-30 13:16"
+"time": "2026-12-30 14:21"
 },
 "LGEINDIA": {
 "chg": 1.75,
@@ -1524,10 +1530,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 0.35,
-"close": 344.35,
+"chg": 0.22,
+"close": 343.9,
 "name": "Petronet Lng Limited",
-"time": "2026-12-30 14:06"
+"time": "2026-12-30 14:21"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1536,10 +1542,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 2.51,
-"close": 2422.3,
+"chg": 2.6,
+"close": 2424.4,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "PIDILITIND": {
 "chg": 1.09,
@@ -1797,7 +1803,7 @@
 "chg": 6.9,
 "close": 356.9,
 "name": "Sumitomo Chemical India Ltd",
-"time": "2026-12-30 14:16"
+"time": "2026-12-30 14:21"
 },
 "SUNDARMFIN": {
 "chg": 3.16,
@@ -1992,10 +1998,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.16,
-"close": 1426.4,
+"chg": 1.23,
+"close": 1427.3,
 "name": "Uno Minda Ltd",
-"time": "2026-12-30 10:01"
+"time": "2026-12-30 14:21"
 },
 "UPL": {
 "chg": 2.53,
