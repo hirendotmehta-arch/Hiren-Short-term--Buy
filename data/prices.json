@@ -63,7 +63,7 @@
 "chg": 3.9,
 "close": 419.9,
 "name": "ACME Solar Holdings Ltd",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "ACUTAAS": {
 "chg": 1.87,
@@ -330,10 +330,10 @@
 "time": "2026-12-29 12:51"
 },
 "BIOCON": {
-"chg": 0.96,
-"close": 436.15,
+"chg": 1.46,
+"close": 438.3,
 "name": "Biocon Limited",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "BLS": {
 "chg": 4.27,
@@ -510,10 +510,10 @@
 "time": "2026-12-18 10:31"
 },
 "COFORGE": {
-"chg": 0.98,
-"close": 2270.1,
+"chg": 1.01,
+"close": 2270.8,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "COHANCE": {
 "chg": 5.66,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 3.15,
-"close": 1527.3,
+"chg": 3.19,
+"close": 1528,
 "name": "Gabriel India Limited",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-24 11:26"
 },
 "JYOTICNC": {
-"chg": 2.7,
-"close": 1216,
+"chg": 2.26,
+"close": 1210.7,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-30 09:36"
+"time": "2026-12-30 15:01"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-30 10:16"
 },
 "KIMS": {
-"chg": 3.55,
-"close": 779.7,
+"chg": 3.53,
+"close": 779.55,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "KIRLOSBROS": {
 "chg": 4.31,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 3.16,
-"close": 1237.9,
+"chg": 2.92,
+"close": 1235,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "LT": {
 "chg": 2.1,
@@ -1530,10 +1530,10 @@
 "time": "2026-12-15 15:46"
 },
 "PETRONET": {
-"chg": 0.25,
-"close": 344,
+"chg": 0.29,
+"close": 344.15,
 "name": "Petronet Lng Limited",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 3.69,
-"close": 2450,
+"chg": 3.65,
+"close": 2449.2,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "PIDILITIND": {
 "chg": 1.09,
@@ -1998,10 +1998,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.21,
-"close": 1427,
+"chg": 1.29,
+"close": 1428.2,
 "name": "Uno Minda Ltd",
-"time": "2026-12-30 14:56"
+"time": "2026-12-30 15:01"
 },
 "UPL": {
 "chg": 2.53,
@@ -2064,10 +2064,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELCORP": {
-"chg": 3.58,
-"close": 2376.4,
+"chg": 1.08,
+"close": 2378.5,
 "name": "Welspun Corp Limited",
-"time": "2026-12-29 12:21"
+"time": "2026-12-30 15:01"
 },
 "WELSPUNLIV": {
 "chg": 4.23,
