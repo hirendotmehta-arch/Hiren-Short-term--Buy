@@ -330,10 +330,10 @@
 "time": "2026-12-29 12:51"
 },
 "BIOCON": {
-"chg": 0.58,
-"close": 434.5,
+"chg": 0.71,
+"close": 435.05,
 "name": "Biocon Limited",
-"time": "2026-12-30 15:21"
+"time": "2026-12-30 15:26"
 },
 "BLS": {
 "chg": 4.27,
@@ -738,10 +738,10 @@
 "time": "2026-12-30 09:46"
 },
 "FRACTAL": {
-"chg": 1.42,
-"close": 863.6,
+"chg": 1.56,
+"close": 864.8,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-30 15:21"
+"time": "2026-12-30 15:26"
 },
 "FSL": {
 "chg": 0.36,
@@ -1782,10 +1782,10 @@
 "time": "2026-12-30 10:16"
 },
 "SONACOMS": {
-"chg": 1.7,
-"close": 1027.15,
+"chg": 1.75,
+"close": 1027.7,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-30 15:21"
+"time": "2026-12-30 15:26"
 },
 "SRF": {
 "chg": 5.4,
@@ -1842,10 +1842,10 @@
 "time": "2026-12-29 11:11"
 },
 "SYRMA": {
-"chg": 1.68,
-"close": 1718.6,
+"chg": 4.19,
+"close": 1689.9,
 "name": "Syrma SGS Technology Ltd",
-"time": "2026-12-23 09:56"
+"time": "2026-12-30 15:26"
 },
 "TATACAP": {
 "chg": 1.42,
@@ -1888,6 +1888,12 @@
 "close": 715.45,
 "name": "Tata Technologies Ltd",
 "time": "2026-12-15 11:16"
+},
+"TBOTEK": {
+"chg": 8.51,
+"close": 1603.4,
+"name": "TBO Tek Ltd",
+"time": "2026-12-30 15:26"
 },
 "TCS": {
 "chg": 2.55,
@@ -1998,10 +2004,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.81,
-"close": 1435.5,
+"chg": 1.82,
+"close": 1435.6,
 "name": "Uno Minda Ltd",
-"time": "2026-12-30 15:21"
+"time": "2026-12-30 15:26"
 },
 "UPL": {
 "chg": 2.53,
