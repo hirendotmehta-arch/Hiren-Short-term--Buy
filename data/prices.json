@@ -330,10 +330,10 @@
 "time": "2026-12-29 12:51"
 },
 "BIOCON": {
-"chg": 1.2,
-"close": 437.2,
+"chg": 0.53,
+"close": 434.3,
 "name": "Biocon Limited",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "BLS": {
 "chg": 4.27,
@@ -510,10 +510,10 @@
 "time": "2026-12-18 10:31"
 },
 "COFORGE": {
-"chg": 2.51,
-"close": 2304.4,
+"chg": 2.3,
+"close": 2299.7,
 "name": "Coforge (Niit Tech) Ltd",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "COHANCE": {
 "chg": 5.66,
@@ -738,10 +738,10 @@
 "time": "2026-12-30 09:46"
 },
 "FRACTAL": {
-"chg": 6.34,
-"close": 853,
+"chg": 1.39,
+"close": 863.3,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-29 13:21"
+"time": "2026-12-30 15:16"
 },
 "FSL": {
 "chg": 0.36,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 4.46,
-"close": 1253.5,
+"chg": 4.92,
+"close": 1259,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "LT": {
 "chg": 2.1,
@@ -1524,16 +1524,16 @@
 "time": "2026-12-04 09:41"
 },
 "PERSISTENT": {
-"chg": 2.4,
-"close": 6254.5,
+"chg": 2.65,
+"close": 6270,
 "name": "Persistent Systems Limited",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "PETRONET": {
-"chg": 0.83,
-"close": 346,
+"chg": 1.01,
+"close": 346.6,
 "name": "Petronet Lng Limited",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "PGEL": {
 "chg": 2.29,
@@ -1542,10 +1542,10 @@
 "time": "2026-12-18 09:36"
 },
 "PHOENIXLTD": {
-"chg": 3.82,
-"close": 2453.1,
+"chg": 3.8,
+"close": 2452.7,
 "name": "The Phoenix Mills Limited",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "PIDILITIND": {
 "chg": 1.09,
@@ -1782,10 +1782,10 @@
 "time": "2026-12-30 10:16"
 },
 "SONACOMS": {
-"chg": 1.69,
-"close": 1027.05,
+"chg": 1.65,
+"close": 1026.7,
 "name": "Sona BLW Precision Forgings Ltd",
-"time": "2026-12-30 14:46"
+"time": "2026-12-30 15:16"
 },
 "SRF": {
 "chg": 5.4,
@@ -1998,10 +1998,10 @@
 "time": "2026-12-08 11:21"
 },
 "UNOMINDA": {
-"chg": 1.62,
-"close": 1432.9,
+"chg": 1.71,
+"close": 1434.1,
 "name": "Uno Minda Ltd",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "UPL": {
 "chg": 2.53,
@@ -2064,10 +2064,10 @@
 "time": "2026-12-08 13:36"
 },
 "WELCORP": {
-"chg": 1.77,
-"close": 2394.6,
+"chg": 1.02,
+"close": 2377,
 "name": "Welspun Corp Limited",
-"time": "2026-12-30 15:11"
+"time": "2026-12-30 15:16"
 },
 "WELSPUNLIV": {
 "chg": 4.23,
