@@ -5481,7 +5481,6 @@ candle,symbol,sector,cap
 2026-12-18 15:00,TORNTPHARM,Healthcare,Largecap
 2026-12-18 15:15,AETHER,Chemicals,Largecap
 2026-12-18 15:15,ANTHEM,Healthcare,Largecap
-2026-12-18 15:15,ANURAS,Chemicals,Midcap
 2026-12-18 15:15,APARINDS,Industrials,Largecap
 2026-12-18 15:15,APOLLOHOSP,Healthcare,Largecap
 2026-12-18 15:15,BALKRISIND,Auto,Largecap
@@ -5786,27 +5785,20 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
-2026-12-23 10:30,BOSCHLTD,Auto,Midcap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
-2026-12-23 10:45,BOSCHLTD,Auto,Midcap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
-2026-12-23 11:00,BOSCHLTD,Auto,Midcap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
-2026-12-23 11:15,BOSCHLTD,Auto,Midcap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-23 11:30,BOSCHLTD,Auto,Midcap
-2026-12-23 11:45,BOSCHLTD,Auto,Midcap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
-2026-12-23 12:00,BOSCHLTD,Auto,Midcap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5899,7 +5891,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
-2026-12-23 15:15,BOSCHLTD,Auto,Midcap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6331,6 +6322,7 @@ candle,symbol,sector,cap
 2026-12-30 09:15,ICICIGI,Financials,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
+2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MEDANTA,Healthcare,Largecap
@@ -6408,3 +6400,8 @@ candle,symbol,sector,cap
 2026-12-30 10:30,INDHOTEL,Services,Largecap
 2026-12-30 10:30,KOTAKBANK,Bank,Largecap
 2026-12-30 10:30,SANSERA,Auto,Largecap
+2026-12-30 10:45,ABBOTINDIA,Healthcare,Largecap
+2026-12-30 10:45,INDHOTEL,Services,Largecap
+2026-12-30 10:45,KOTAKBANK,Bank,Largecap
+2026-12-30 10:45,PHOENIXLTD,Realty,Largecap
+2026-12-30 10:45,SANSERA,Auto,Largecap
