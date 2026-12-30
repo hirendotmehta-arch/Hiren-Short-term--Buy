@@ -6313,7 +6313,6 @@ candle,symbol,sector,cap
 2026-12-30 09:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-30 09:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-30 09:15,CRAFTSMAN,Auto,Largecap
-2026-12-30 09:15,HINDPETRO,Energy,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
@@ -6332,7 +6331,6 @@ candle,symbol,sector,cap
 2026-12-30 09:30,ANANDRATHI,Financials,Largecap
 2026-12-30 09:30,CPPLUS,Consumer Discretionary,Largecap
 2026-12-30 09:30,ENDURANCE,Auto,Largecap
-2026-12-30 09:30,HINDPETRO,Energy,Largecap
 2026-12-30 09:30,INDHOTEL,Services,Largecap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
@@ -6443,3 +6441,15 @@ candle,symbol,sector,cap
 2026-12-30 14:00,PHOENIXLTD,Realty,Largecap
 2026-12-30 14:00,SUMICHEM,Chemicals,Midcap
 2026-12-30 14:00,UNOMINDA,Auto,Largecap
+2026-12-30 14:15,ACMESOLAR,Realty,Largecap
+2026-12-30 14:15,COFORGE,I.T,Largecap
+2026-12-30 14:15,CPPLUS,Consumer Discretionary,Largecap
+2026-12-30 14:15,FLUOROCHEM,Chemicals,Largecap
+2026-12-30 14:15,GABRIEL,Auto,Largecap
+2026-12-30 14:15,GLAND,Healthcare,Largecap
+2026-12-30 14:15,GLENMARK,Healthcare,Largecap
+2026-12-30 14:15,JMFINANCIL,Financials,Midcap
+2026-12-30 14:15,LENSKART,FMCG,Largecap
+2026-12-30 14:15,PETRONET,Energy,Largecap
+2026-12-30 14:15,PHOENIXLTD,Realty,Largecap
+2026-12-30 14:15,SUMICHEM,Chemicals,Midcap
