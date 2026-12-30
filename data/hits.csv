@@ -5785,27 +5785,20 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
-2026-12-23 10:30,BOSCHLTD,Auto,Midcap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
-2026-12-23 10:45,BOSCHLTD,Auto,Midcap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
-2026-12-23 11:00,BOSCHLTD,Auto,Midcap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
-2026-12-23 11:15,BOSCHLTD,Auto,Midcap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-23 11:30,BOSCHLTD,Auto,Midcap
-2026-12-23 11:45,BOSCHLTD,Auto,Midcap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
-2026-12-23 12:00,BOSCHLTD,Auto,Midcap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5898,7 +5891,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
-2026-12-23 15:15,BOSCHLTD,Auto,Midcap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6328,8 +6320,6 @@ candle,symbol,sector,cap
 2026-12-30 09:15,HINDPETRO,Energy,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
-2026-12-30 09:15,KALYANKJIL,Consumer Discretionary,Largecap
-2026-12-30 09:15,KFINTECH,Financials,Midcap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
 2026-12-30 09:15,MOTILALOFS,Financials,Largecap
@@ -6339,7 +6329,6 @@ candle,symbol,sector,cap
 2026-12-30 09:15,PRESTIGE,Realty,Largecap
 2026-12-30 09:15,SHRIPISTON,Auto,Largecap
 2026-12-30 09:15,TRENT,Consumer Discretionary,Largecap
-2026-12-30 09:15,UNOMINDA,Auto,Largecap
 2026-12-30 09:30,ABCAPITAL,Financials,Largecap
 2026-12-30 09:30,ABSLAMC,Financials,Largecap
 2026-12-30 09:30,ACE,Industrials,Midcap
@@ -6353,7 +6342,6 @@ candle,symbol,sector,cap
 2026-12-30 09:30,HINDPETRO,Energy,Largecap
 2026-12-30 09:30,INDHOTEL,Services,Largecap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
-2026-12-30 09:30,KFINTECH,Financials,Midcap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
 2026-12-30 09:30,MOTILALOFS,Financials,Largecap
@@ -6361,7 +6349,6 @@ candle,symbol,sector,cap
 2026-12-30 09:30,PRESTIGE,Realty,Largecap
 2026-12-30 09:30,SONACOMS,Auto,Largecap
 2026-12-30 09:30,TRENT,Consumer Discretionary,Largecap
-2026-12-30 09:30,UNOMINDA,Auto,Largecap
 2026-12-30 09:45,ABCAPITAL,Financials,Largecap
 2026-12-30 09:45,ACE,Industrials,Midcap
 2026-12-30 09:45,ACMESOLAR,Realty,Largecap
@@ -6371,7 +6358,6 @@ candle,symbol,sector,cap
 2026-12-30 09:45,HDFCAMC,Financials,Largecap
 2026-12-30 09:45,INDHOTEL,Services,Largecap
 2026-12-30 09:45,ITCHOTELS,Services,Largecap
-2026-12-30 09:45,KFINTECH,Financials,Midcap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
 2026-12-30 09:45,MOTILALOFS,Financials,Largecap
@@ -6399,10 +6385,16 @@ candle,symbol,sector,cap
 2026-12-30 10:15,MFSL,Financials,Largecap
 2026-12-30 10:15,PRESTIGE,Realty,Largecap
 2026-12-30 10:30,INDHOTEL,Services,Largecap
+2026-12-30 10:30,LENSKART,FMCG,Largecap
 2026-12-30 10:30,SANSERA,Auto,Largecap
 2026-12-30 10:45,INDHOTEL,Services,Largecap
+2026-12-30 10:45,LENSKART,FMCG,Largecap
 2026-12-30 10:45,PHOENIXLTD,Realty,Largecap
 2026-12-30 10:45,SANSERA,Auto,Largecap
 2026-12-30 11:00,SANSERA,Auto,Largecap
 2026-12-30 11:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-30 11:15,SANSERA,Auto,Largecap
+2026-12-30 11:30,CPPLUS,Consumer Discretionary,Largecap
+2026-12-30 11:30,ITCHOTELS,Services,Largecap
+2026-12-30 11:30,LENSKART,FMCG,Largecap
+2026-12-30 11:30,SANSERA,Auto,Largecap
