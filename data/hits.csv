@@ -6307,55 +6307,44 @@ candle,symbol,sector,cap
 2026-12-29 15:15,360ONE,Financials,Largecap
 2026-12-30 09:15,ABDL,FMCG,Largecap
 2026-12-30 09:15,ABSLAMC,Financials,Largecap
-2026-12-30 09:15,ACE,Industrials,Midcap
 2026-12-30 09:15,ACMESOLAR,Realty,Largecap
 2026-12-30 09:15,AETHER,Chemicals,Largecap
 2026-12-30 09:15,ANANDRATHI,Financials,Largecap
 2026-12-30 09:15,CLEANMAX,Power & Utilities,Midcap
 2026-12-30 09:15,CPPLUS,Consumer Discretionary,Largecap
-2026-12-30 09:15,GRASIM,Textiles,Largecap
 2026-12-30 09:15,ITCHOTELS,Services,Largecap
 2026-12-30 09:15,JYOTICNC,Industrials,Largecap
 2026-12-30 09:15,KOTAKBANK,Bank,Largecap
 2026-12-30 09:15,MFSL,Financials,Largecap
-2026-12-30 09:15,MOTILALOFS,Financials,Largecap
 2026-12-30 09:15,MRF,Auto,Largecap
 2026-12-30 09:15,PHOENIXLTD,Realty,Largecap
 2026-12-30 09:15,PRESTIGE,Realty,Largecap
 2026-12-30 09:15,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:15,UNOMINDA,Auto,Largecap
 2026-12-30 09:30,ABSLAMC,Financials,Largecap
-2026-12-30 09:30,ACE,Industrials,Midcap
 2026-12-30 09:30,ACMESOLAR,Realty,Largecap
 2026-12-30 09:30,ANANDRATHI,Financials,Largecap
 2026-12-30 09:30,CPPLUS,Consumer Discretionary,Largecap
 2026-12-30 09:30,ENDURANCE,Auto,Largecap
-2026-12-30 09:30,GRASIM,Textiles,Largecap
 2026-12-30 09:30,INDHOTEL,Services,Largecap
 2026-12-30 09:30,ITCHOTELS,Services,Largecap
 2026-12-30 09:30,KOTAKBANK,Bank,Largecap
 2026-12-30 09:30,MFSL,Financials,Largecap
-2026-12-30 09:30,MOTILALOFS,Financials,Largecap
 2026-12-30 09:30,PRESTIGE,Realty,Largecap
 2026-12-30 09:30,SONACOMS,Auto,Largecap
 2026-12-30 09:30,TRENT,Consumer Discretionary,Largecap
 2026-12-30 09:30,UNOMINDA,Auto,Largecap
-2026-12-30 09:45,ACE,Industrials,Midcap
 2026-12-30 09:45,ACMESOLAR,Realty,Largecap
 2026-12-30 09:45,ANANDRATHI,Financials,Largecap
-2026-12-30 09:45,GRASIM,Textiles,Largecap
 2026-12-30 09:45,INDHOTEL,Services,Largecap
 2026-12-30 09:45,ITCHOTELS,Services,Largecap
 2026-12-30 09:45,KOTAKBANK,Bank,Largecap
 2026-12-30 09:45,MFSL,Financials,Largecap
-2026-12-30 09:45,MOTILALOFS,Financials,Largecap
 2026-12-30 09:45,PRESTIGE,Realty,Largecap
 2026-12-30 09:45,SONACOMS,Auto,Largecap
 2026-12-30 10:00,ABDL,FMCG,Largecap
 2026-12-30 10:00,ABSLAMC,Financials,Largecap
-2026-12-30 10:00,ACE,Industrials,Midcap
 2026-12-30 10:00,ANANDRATHI,Financials,Largecap
-2026-12-30 10:00,GRASIM,Textiles,Largecap
 2026-12-30 10:00,INDHOTEL,Services,Largecap
 2026-12-30 10:00,ITCHOTELS,Services,Largecap
 2026-12-30 10:00,KOTAKBANK,Bank,Largecap
@@ -6363,7 +6352,6 @@ candle,symbol,sector,cap
 2026-12-30 10:00,PRESTIGE,Realty,Largecap
 2026-12-30 10:00,SONACOMS,Auto,Largecap
 2026-12-30 10:15,ABDL,FMCG,Largecap
-2026-12-30 10:15,ACE,Industrials,Midcap
 2026-12-30 10:15,ACMESOLAR,Realty,Largecap
 2026-12-30 10:15,CPPLUS,Consumer Discretionary,Largecap
 2026-12-30 10:15,INDHOTEL,Services,Largecap
