@@ -330,10 +330,10 @@
 "time": "2026-12-29 12:51"
 },
 "BIOCON": {
-"chg": 0.71,
-"close": 435.05,
+"chg": 0.87,
+"close": 435.75,
 "name": "Biocon Limited",
-"time": "2026-12-30 15:26"
+"time": "2026-12-30 15:31"
 },
 "BLS": {
 "chg": 4.27,
@@ -738,10 +738,10 @@
 "time": "2026-12-30 09:46"
 },
 "FRACTAL": {
-"chg": 1.56,
-"close": 864.8,
+"chg": 1.74,
+"close": 866.3,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-30 15:26"
+"time": "2026-12-30 15:31"
 },
 "FSL": {
 "chg": 0.36,
@@ -948,10 +948,10 @@
 "time": "2026-12-29 10:06"
 },
 "ICICIAMC": {
-"chg": 0.96,
-"close": 2968.2,
+"chg": 1.41,
+"close": 2983.1,
 "name": "ICICI Prudential Asset Management Co Ltd",
-"time": "2026-12-22 15:26"
+"time": "2026-12-30 15:31"
 },
 "ICICIBANK": {
 "chg": 0.85,
@@ -1890,10 +1890,10 @@
 "time": "2026-12-15 11:16"
 },
 "TBOTEK": {
-"chg": 8.51,
-"close": 1603.4,
+"chg": 8.24,
+"close": 1599.4,
 "name": "TBO Tek Ltd",
-"time": "2026-12-30 15:26"
+"time": "2026-12-30 15:31"
 },
 "TCS": {
 "chg": 2.55,
