@@ -330,10 +330,10 @@
 "time": "2026-12-29 12:51"
 },
 "BIOCON": {
-"chg": 1.04,
-"close": 436.5,
+"chg": 0.97,
+"close": 436.2,
 "name": "Biocon Limited",
-"time": "2026-12-30 15:36"
+"time": "2026-12-30 15:41"
 },
 "BLS": {
 "chg": 4.27,
@@ -531,7 +531,7 @@
 "chg": 8.73,
 "close": 4785,
 "name": "Aditya Infotech Ltd",
-"time": "2026-12-30 15:36"
+"time": "2026-12-30 15:41"
 },
 "CRAFTSMAN": {
 "chg": 3.71,
@@ -612,10 +612,10 @@
 "time": "2026-12-15 15:46"
 },
 "DMART": {
-"chg": 2.68,
-"close": 3501,
+"chg": 2.8,
+"close": 3505,
 "name": "Avenue Supermarts Ltd",
-"time": "2026-12-30 15:36"
+"time": "2026-12-30 15:41"
 },
 "DOMS": {
 "chg": 0.02,
@@ -738,10 +738,10 @@
 "time": "2026-12-30 09:46"
 },
 "FRACTAL": {
-"chg": 1.02,
-"close": 860.2,
+"chg": 1,
+"close": 860,
 "name": "Fractal Analytics Ltd",
-"time": "2026-12-30 15:36"
+"time": "2026-12-30 15:41"
 },
 "FSL": {
 "chg": 0.36,
@@ -1683,7 +1683,7 @@
 "chg": 5.65,
 "close": 2199,
 "name": "Rubicon Research Ltd",
-"time": "2026-12-30 15:36"
+"time": "2026-12-30 15:41"
 },
 "SAGILITY": {
 "chg": 4.48,
@@ -1890,10 +1890,10 @@
 "time": "2026-12-15 11:16"
 },
 "TBOTEK": {
-"chg": 5.37,
-"close": 1557,
+"chg": 5.64,
+"close": 1561,
 "name": "TBO Tek Ltd",
-"time": "2026-12-30 15:36"
+"time": "2026-12-30 15:41"
 },
 "TCS": {
 "chg": 2.55,
