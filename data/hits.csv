@@ -6550,7 +6550,6 @@ candle,symbol,sector,cap
 2026-12-31 14:15,KIMS,Healthcare,Largecap
 2026-12-31 14:15,MEESHO,Transportation,Largecap
 2026-12-31 14:15,MRF,Auto,Largecap
-2026-12-31 14:15,URBANCO,I.T,Largecap
 2026-12-31 14:30,ACE,Industrials,Midcap
 2026-12-31 14:30,AEGISLOG,Services,Largecap
 2026-12-31 14:30,BAJAJHLDNG,Financials,Largecap
@@ -6561,7 +6560,6 @@ candle,symbol,sector,cap
 2026-12-31 14:30,KIMS,Healthcare,Largecap
 2026-12-31 14:30,MEESHO,Transportation,Largecap
 2026-12-31 14:30,MRF,Auto,Largecap
-2026-12-31 14:30,URBANCO,I.T,Largecap
 2026-12-31 14:45,ACE,Industrials,Midcap
 2026-12-31 14:45,BAJAJHLDNG,Financials,Largecap
 2026-12-31 14:45,BALRAMCHIN,FMCG,Midcap
@@ -6573,11 +6571,9 @@ candle,symbol,sector,cap
 2026-12-31 14:45,MEESHO,Transportation,Largecap
 2026-12-31 14:45,MRF,Auto,Largecap
 2026-12-31 14:45,NYKAA,I.T,Largecap
-2026-12-31 14:45,URBANCO,I.T,Largecap
 2026-12-31 15:00,ACE,Industrials,Midcap
 2026-12-31 15:00,BAJAJ-AUTO,Auto,Largecap
 2026-12-31 15:00,BAJAJHLDNG,Financials,Largecap
-2026-12-31 15:00,BALRAMCHIN,FMCG,Midcap
 2026-12-31 15:00,DEEPAKNTR,Chemicals,Largecap
 2026-12-31 15:00,ETERNAL,I.T,Largecap
 2026-12-31 15:00,GABRIEL,Auto,Largecap
@@ -6587,4 +6583,3 @@ candle,symbol,sector,cap
 2026-12-31 15:00,MEESHO,Transportation,Largecap
 2026-12-31 15:00,MRF,Auto,Largecap
 2026-12-31 15:00,NYKAA,I.T,Largecap
-2026-12-31 15:00,URBANCO,I.T,Largecap
