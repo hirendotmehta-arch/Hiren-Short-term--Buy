@@ -54,10 +54,10 @@
 "time": "2026-12-30 10:01"
 },
 "ACE": {
-"chg": 3.29,
-"close": 1361.5,
+"chg": 3.19,
+"close": 1360.2,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "ACMESOLAR": {
 "chg": 3.9,
@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 3.14,
-"close": 10727,
+"chg": 3.75,
+"close": 10790,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 6.19,
-"close": 690.2,
+"chg": 5.98,
+"close": 688.8,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -456,10 +456,10 @@
 "time": "2026-12-18 09:51"
 },
 "CGCL": {
-"chg": 5.9,
-"close": 259.55,
+"chg": 13.75,
+"close": 244.61,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-18 14:36"
+"time": "2026-12-31 15:31"
 },
 "CGPOWER": {
 "chg": 1.94,
@@ -696,10 +696,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.48,
-"close": 415.5,
+"chg": 0.54,
+"close": 415.75,
 "name": "Eternal Ltd",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-30 10:16"
 },
 "KIMS": {
-"chg": 2.99,
-"close": 793.05,
+"chg": 2.91,
+"close": 792.45,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "KIRLOSBROS": {
-"chg": 0.39,
-"close": 1666.6,
+"chg": 0.6,
+"close": 1670,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-31 15:11"
+"time": "2026-12-31 15:31"
 },
 "KOTAKBANK": {
 "chg": 1.43,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 3.52,
-"close": 1263,
+"chg": 3.25,
+"close": 1259.7,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "LT": {
 "chg": 2.1,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 1.91,
-"close": 279.6,
+"chg": 3.01,
+"close": 282.6,
 "name": "Meesho Ltd",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1386,10 +1386,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.06,
-"close": 135055,
+"chg": 0.98,
+"close": 134950,
 "name": "Mrf Limited",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -1488,10 +1488,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 0.47,
-"close": 385.6,
+"chg": 0.44,
+"close": 385.5,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2026-12-31 15:26"
+"time": "2026-12-31 15:31"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
