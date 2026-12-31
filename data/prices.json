@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.89,
-"close": 10597,
+"chg": 2.14,
+"close": 10623,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-31 11:46"
+"time": "2026-12-31 11:51"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 1.82,
-"close": 661.75,
+"chg": 1.78,
+"close": 661.5,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 11:46"
+"time": "2026-12-31 11:51"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-30 14:36"
 },
 "JSWCEMENT": {
-"chg": 1,
-"close": 124.78,
+"chg": 1.81,
+"close": 124.56,
 "name": "JSW Cement Ltd",
-"time": "2026-12-30 09:36"
+"time": "2026-12-31 11:51"
 },
 "JSWENERGY": {
 "chg": 0.28,
@@ -1950,10 +1950,10 @@
 "time": "2026-12-31 11:36"
 },
 "TRENT": {
-"chg": 2.62,
-"close": 3349.5,
+"chg": 1.3,
+"close": 3352.6,
 "name": "Trent Limited",
-"time": "2026-12-30 10:01"
+"time": "2026-12-31 11:51"
 },
 "TRIDENT": {
 "chg": 12.35,
