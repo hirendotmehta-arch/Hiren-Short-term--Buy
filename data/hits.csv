@@ -6543,7 +6543,6 @@ candle,symbol,sector,cap
 2026-12-31 14:00,KIMS,Healthcare,Largecap
 2026-12-31 14:15,ACE,Industrials,Midcap
 2026-12-31 14:15,AEGISLOG,Services,Largecap
-2026-12-31 14:15,BAJAJHLDNG,Financials,Largecap
 2026-12-31 14:15,GABRIEL,Auto,Largecap
 2026-12-31 14:15,ICICIGI,Financials,Largecap
 2026-12-31 14:15,JSWCEMENT,Building Materials,Midcap
@@ -6552,18 +6551,14 @@ candle,symbol,sector,cap
 2026-12-31 14:15,MRF,Auto,Largecap
 2026-12-31 14:30,ACE,Industrials,Midcap
 2026-12-31 14:30,AEGISLOG,Services,Largecap
-2026-12-31 14:30,BAJAJHLDNG,Financials,Largecap
 2026-12-31 14:30,BALRAMCHIN,FMCG,Midcap
-2026-12-31 14:30,DEEPAKNTR,Chemicals,Largecap
 2026-12-31 14:30,GABRIEL,Auto,Largecap
 2026-12-31 14:30,ICICIGI,Financials,Largecap
 2026-12-31 14:30,KIMS,Healthcare,Largecap
 2026-12-31 14:30,MEESHO,Transportation,Largecap
 2026-12-31 14:30,MRF,Auto,Largecap
 2026-12-31 14:45,ACE,Industrials,Midcap
-2026-12-31 14:45,BAJAJHLDNG,Financials,Largecap
 2026-12-31 14:45,BALRAMCHIN,FMCG,Midcap
-2026-12-31 14:45,DEEPAKNTR,Chemicals,Largecap
 2026-12-31 14:45,ETERNAL,I.T,Largecap
 2026-12-31 14:45,GABRIEL,Auto,Largecap
 2026-12-31 14:45,KIMS,Healthcare,Largecap
@@ -6573,8 +6568,6 @@ candle,symbol,sector,cap
 2026-12-31 14:45,NYKAA,I.T,Largecap
 2026-12-31 15:00,ACE,Industrials,Midcap
 2026-12-31 15:00,BAJAJ-AUTO,Auto,Largecap
-2026-12-31 15:00,BAJAJHLDNG,Financials,Largecap
-2026-12-31 15:00,DEEPAKNTR,Chemicals,Largecap
 2026-12-31 15:00,ETERNAL,I.T,Largecap
 2026-12-31 15:00,GABRIEL,Auto,Largecap
 2026-12-31 15:00,JYOTICNC,Industrials,Largecap
@@ -6583,3 +6576,13 @@ candle,symbol,sector,cap
 2026-12-31 15:00,MEESHO,Transportation,Largecap
 2026-12-31 15:00,MRF,Auto,Largecap
 2026-12-31 15:00,NYKAA,I.T,Largecap
+2026-12-31 15:15,ACE,Industrials,Midcap
+2026-12-31 15:15,BAJAJ-AUTO,Auto,Largecap
+2026-12-31 15:15,BALRAMCHIN,FMCG,Midcap
+2026-12-31 15:15,ETERNAL,I.T,Largecap
+2026-12-31 15:15,JYOTICNC,Industrials,Largecap
+2026-12-31 15:15,KIMS,Healthcare,Largecap
+2026-12-31 15:15,LODHA,Realty,Largecap
+2026-12-31 15:15,MEESHO,Transportation,Largecap
+2026-12-31 15:15,MRF,Auto,Largecap
+2026-12-31 15:15,NYKAA,I.T,Largecap
