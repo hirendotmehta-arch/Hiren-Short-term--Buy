@@ -886,3 +886,4 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 885,TBOTEK,I.T,Midcap,2026-12-31 12:51:05,2026-12-31 12:30,2026-12-31 12:56:05,1622.10,30,,,,OPEN,,
 886,MOTILALOFS,Financials,Largecap,2026-12-31 13:06:05,2026-12-31 12:45,2026-12-31 13:11:05,1352.50,36,,,,OPEN,,
 887,NH,Healthcare,Largecap,2026-12-31 13:06:05,2026-12-31 12:45,2026-12-31 13:11:05,2005.20,24,,,,OPEN,,
+888,VIJAYA,Healthcare,Midcap,2026-12-31 13:21:05,2026-12-31 13:00,,,,,,,PENDING_BUY,,

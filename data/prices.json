@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 2.87,
-"close": 668.6,
+"chg": 3.12,
+"close": 670.25,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 13:16"
+"time": "2026-12-31 13:21"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 2.15,
-"close": 1353.5,
+"chg": 2.17,
+"close": 1353.7,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-31 13:16"
+"time": "2026-12-31 13:21"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 6.78,
-"close": 891.9,
+"chg": 2.46,
+"close": 872.1,
 "name": "Natco Pharma Limited",
-"time": "2026-12-18 11:51"
+"time": "2026-12-31 13:21"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1458,10 +1458,10 @@
 "time": "2026-12-23 14:36"
 },
 "NH": {
-"chg": 5.13,
-"close": 2012.4,
+"chg": 5.19,
+"close": 2013.5,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-31 13:16"
+"time": "2026-12-31 13:21"
 },
 "NHPC": {
 "chg": 1.5,
@@ -1890,10 +1890,10 @@
 "time": "2026-12-15 11:16"
 },
 "TBOTEK": {
-"chg": 3.02,
-"close": 1625.3,
+"chg": 3.25,
+"close": 1629,
 "name": "TBO Tek Ltd",
-"time": "2026-12-31 13:16"
+"time": "2026-12-31 13:21"
 },
 "TCS": {
 "chg": 2.55,
@@ -2046,10 +2046,10 @@
 "time": "2026-12-07 09:36"
 },
 "VIJAYA": {
-"chg": 4.18,
-"close": 1598.4,
+"chg": 4.11,
+"close": 1597.2,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-31 13:16"
+"time": "2026-12-31 13:21"
 },
 "VOLTAS": {
 "chg": 0.42,
