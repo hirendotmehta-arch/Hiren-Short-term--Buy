@@ -54,10 +54,10 @@
 "time": "2026-12-30 10:01"
 },
 "ACE": {
-"chg": 3,
-"close": 1357.6,
+"chg": 2.91,
+"close": 1356.5,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-31 15:01"
+"time": "2026-12-31 15:11"
 },
 "ACMESOLAR": {
 "chg": 3.9,
@@ -246,10 +246,10 @@
 "time": "2026-12-30 10:16"
 },
 "BAJAJHLDNG": {
-"chg": 1.12,
-"close": 11763,
+"chg": 3.09,
+"close": 11905,
 "name": "Bajaj Holdings & Investment Limited",
-"time": "2026-12-30 09:56"
+"time": "2026-12-31 15:11"
 },
 "BAJFINANCE": {
 "chg": 1.96,
@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 5.51,
-"close": 685.75,
+"chg": 6.07,
+"close": 689.4,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 15:06"
+"time": "2026-12-31 15:11"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -696,10 +696,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.04,
-"close": 413.65,
+"chg": 0.16,
+"close": 414.15,
 "name": "Eternal Ltd",
-"time": "2026-12-31 15:06"
+"time": "2026-12-31 15:11"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 1.08,
-"close": 1548,
+"chg": 1.03,
+"close": 1547.2,
 "name": "Gabriel India Limited",
-"time": "2026-12-31 15:06"
+"time": "2026-12-31 15:11"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-24 11:26"
 },
 "JYOTICNC": {
-"chg": 1.86,
-"close": 1226.9,
+"chg": 2.28,
+"close": 1232,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-31 14:26"
+"time": "2026-12-31 15:11"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-30 10:16"
 },
 "KIMS": {
-"chg": 2.23,
-"close": 787.2,
+"chg": 2.46,
+"close": 789,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-31 15:06"
+"time": "2026-12-31 15:11"
 },
 "KIRLOSBROS": {
 "chg": 0.39,
 "close": 1666.6,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-31 15:01"
+"time": "2026-12-31 15:11"
 },
 "KOTAKBANK": {
 "chg": 1.43,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 2.39,
-"close": 1249.2,
+"chg": 2.19,
+"close": 1246.8,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-31 14:26"
+"time": "2026-12-31 15:11"
 },
 "LT": {
 "chg": 2.1,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 0.09,
-"close": 274.6,
+"chg": 0.24,
+"close": 275,
 "name": "Meesho Ltd",
-"time": "2026-12-31 15:06"
+"time": "2026-12-31 15:11"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1386,10 +1386,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 1.02,
-"close": 135000,
+"chg": 0.98,
+"close": 134950,
 "name": "Mrf Limited",
-"time": "2026-12-31 15:06"
+"time": "2026-12-31 15:11"
 },
 "MSUMI": {
 "chg": 1.03,
@@ -2016,10 +2016,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 2.45,
-"close": 204.59,
+"chg": 2.77,
+"close": 205.24,
 "name": "Urban Company Ltd",
-"time": "2026-12-31 14:46"
+"time": "2026-12-31 15:11"
 },
 "UTIAMC": {
 "chg": 0.46,
