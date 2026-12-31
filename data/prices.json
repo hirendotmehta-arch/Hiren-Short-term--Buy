@@ -57,7 +57,7 @@
 "chg": 3.25,
 "close": 1361,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "ACMESOLAR": {
 "chg": 3.9,
@@ -237,7 +237,7 @@
 "chg": 4.02,
 "close": 10818,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 6.01,
-"close": 689,
+"chg": 6,
+"close": 688.95,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -459,7 +459,7 @@
 "chg": 15.32,
 "close": 248,
 "name": "Capri Global Capital Limited",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "CGPOWER": {
 "chg": 1.94,
@@ -699,7 +699,7 @@
 "chg": 0.64,
 "close": 416.15,
 "name": "Eternal Ltd",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 1.08,
-"close": 1548,
+"chg": 0.43,
+"close": 1538,
 "name": "Gabriel India Limited",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-30 10:16"
 },
 "KIMS": {
-"chg": 2.97,
-"close": 792.9,
+"chg": 2.46,
+"close": 789,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "KIRLOSBROS": {
 "chg": 0.7,
 "close": 1671.8,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "KOTAKBANK": {
 "chg": 1.43,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 3.19,
-"close": 1259,
+"chg": 2.86,
+"close": 1255,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "LT": {
 "chg": 2.1,
@@ -1341,7 +1341,7 @@
 "chg": 2.7,
 "close": 281.75,
 "name": "Meesho Ltd",
-"time": "2026-12-31 15:36"
+"time": "2026-12-31 15:41"
 },
 "MFSL": {
 "chg": 2.99,
