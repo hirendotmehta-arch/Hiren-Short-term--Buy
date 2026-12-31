@@ -24,10 +24,10 @@
 "time": "2026-12-29 11:06"
 },
 "ABBOTINDIA": {
-"chg": 1.07,
-"close": 27390,
+"chg": 1.01,
+"close": 27375,
 "name": "Abbott India Limited",
-"time": "2026-12-31 10:11"
+"time": "2026-12-31 10:16"
 },
 "ABCAPITAL": {
 "chg": 2.29,
@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 0.71,
-"close": 10511,
+"chg": 1.64,
+"close": 10571,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-30 10:21"
+"time": "2026-12-31 10:16"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -960,10 +960,10 @@
 "time": "2026-12-30 09:41"
 },
 "ICICIGI": {
-"chg": 1.56,
-"close": 1709.3,
+"chg": 1.78,
+"close": 1713.1,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-31 10:11"
+"time": "2026-12-31 10:16"
 },
 "ICICILIFE": {
 "chg": 1.57,
