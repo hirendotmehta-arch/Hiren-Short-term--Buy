@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 2.48,
-"close": 10658,
+"chg": 2.6,
+"close": 10670,
 "name": "Bajaj Auto Limited",
-"time": "2026-12-31 13:11"
+"time": "2026-12-31 13:16"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 2.92,
-"close": 668.9,
+"chg": 2.87,
+"close": 668.6,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 13:11"
+"time": "2026-12-31 13:16"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -696,10 +696,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.44,
-"close": 414.15,
+"chg": 0.1,
+"close": 413.9,
 "name": "Eternal Ltd",
-"time": "2026-12-30 09:51"
+"time": "2026-12-31 13:16"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -963,7 +963,7 @@
 "chg": 3.21,
 "close": 1737.2,
 "name": "ICICI Lombard General Insurance Company Ltd",
-"time": "2026-12-31 13:06"
+"time": "2026-12-31 13:16"
 },
 "ICICILIFE": {
 "chg": 1.57,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 2.08,
-"close": 1352.5,
+"chg": 2.15,
+"close": 1353.5,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-31 13:11"
+"time": "2026-12-31 13:16"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1458,10 +1458,10 @@
 "time": "2026-12-23 14:36"
 },
 "NH": {
-"chg": 4.75,
-"close": 2005.2,
+"chg": 5.13,
+"close": 2012.4,
 "name": "Narayana Hrudayalaya Ltd.",
-"time": "2026-12-31 13:11"
+"time": "2026-12-31 13:16"
 },
 "NHPC": {
 "chg": 1.5,
@@ -1890,10 +1890,10 @@
 "time": "2026-12-15 11:16"
 },
 "TBOTEK": {
-"chg": 3.14,
-"close": 1627.2,
+"chg": 3.02,
+"close": 1625.3,
 "name": "TBO Tek Ltd",
-"time": "2026-12-31 13:06"
+"time": "2026-12-31 13:16"
 },
 "TCS": {
 "chg": 2.55,
@@ -1950,10 +1950,10 @@
 "time": "2026-12-31 12:31"
 },
 "TRENT": {
-"chg": 1.9,
-"close": 3372.5,
+"chg": 1.79,
+"close": 3368.9,
 "name": "Trent Limited",
-"time": "2026-12-31 13:11"
+"time": "2026-12-31 13:16"
 },
 "TRIDENT": {
 "chg": 12.35,
@@ -2046,10 +2046,10 @@
 "time": "2026-12-07 09:36"
 },
 "VIJAYA": {
-"chg": 4.09,
-"close": 1596.9,
+"chg": 4.18,
+"close": 1598.4,
 "name": "Vijaya Diagnostic Centre Ltd",
-"time": "2026-12-31 13:11"
+"time": "2026-12-31 13:16"
 },
 "VOLTAS": {
 "chg": 0.42,
