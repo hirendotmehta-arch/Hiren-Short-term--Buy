@@ -54,10 +54,10 @@
 "time": "2026-12-30 10:01"
 },
 "ACE": {
-"chg": 2.3,
-"close": 1359.7,
+"chg": 3.03,
+"close": 1358,
 "name": "Action Construction Equipment Limited",
-"time": "2026-12-30 10:41"
+"time": "2026-12-31 14:56"
 },
 "ACMESOLAR": {
 "chg": 3.9,
@@ -264,10 +264,10 @@
 "time": "2026-12-21 09:21"
 },
 "BALRAMCHIN": {
-"chg": 5.27,
-"close": 684.2,
+"chg": 5.26,
+"close": 684.15,
 "name": "Balrampur Chini Mills Limited",
-"time": "2026-12-31 14:51"
+"time": "2026-12-31 14:56"
 },
 "BANKBARODA": {
 "chg": 4.07,
@@ -696,10 +696,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.05,
-"close": 413.7,
+"chg": 0.02,
+"close": 413.6,
 "name": "Eternal Ltd",
-"time": "2026-12-31 14:26"
+"time": "2026-12-31 14:56"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -750,10 +750,10 @@
 "time": "2026-12-23 09:36"
 },
 "GABRIEL": {
-"chg": 0.74,
-"close": 1542.7,
+"chg": 0.82,
+"close": 1543.9,
 "name": "Gabriel India Limited",
-"time": "2026-12-31 14:51"
+"time": "2026-12-31 14:56"
 },
 "GAIL": {
 "chg": 1.78,
@@ -1164,16 +1164,16 @@
 "time": "2026-12-30 10:16"
 },
 "KIMS": {
-"chg": 2.46,
-"close": 789,
+"chg": 2.4,
+"close": 788.5,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-31 14:51"
+"time": "2026-12-31 14:56"
 },
 "KIRLOSBROS": {
-"chg": 4.31,
-"close": 1678,
+"chg": 0.52,
+"close": 1668.7,
 "name": "Kirloskar Brothers Limited",
-"time": "2026-12-30 12:31"
+"time": "2026-12-31 14:56"
 },
 "KOTAKBANK": {
 "chg": 1.43,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 3.32,
-"close": 273.75,
+"chg": 0.24,
+"close": 275,
 "name": "Meesho Ltd",
-"time": "2026-12-30 14:31"
+"time": "2026-12-31 14:56"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1386,10 +1386,10 @@
 "time": "2026-12-15 12:31"
 },
 "MRF": {
-"chg": 0.94,
-"close": 134895,
+"chg": 0.95,
+"close": 134900,
 "name": "Mrf Limited",
-"time": "2026-12-31 14:46"
+"time": "2026-12-31 14:56"
 },
 "MSUMI": {
 "chg": 1.03,
