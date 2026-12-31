@@ -78,10 +78,10 @@
 "time": "2026-12-08 10:36"
 },
 "AEGISLOG": {
-"chg": 1.76,
-"close": 1647.1,
+"chg": 2.04,
+"close": 1651.6,
 "name": "Aegis Logistics Ltd",
-"time": "2026-12-31 14:21"
+"time": "2026-12-31 14:26"
 },
 "AEGISVOPAK": {
 "chg": 2.6,
@@ -696,10 +696,10 @@
 "time": "2026-12-21 10:56"
 },
 "ETERNAL": {
-"chg": 0.1,
-"close": 413.9,
+"chg": 0.05,
+"close": 413.7,
 "name": "Eternal Ltd",
-"time": "2026-12-31 13:16"
+"time": "2026-12-31 14:26"
 },
 "EXIDEIND": {
 "chg": 1.17,
@@ -1110,10 +1110,10 @@
 "time": "2026-12-30 14:36"
 },
 "JSWCEMENT": {
-"chg": 4.54,
-"close": 127.91,
+"chg": 4.63,
+"close": 128.01,
 "name": "JSW Cement Ltd",
-"time": "2026-12-31 14:21"
+"time": "2026-12-31 14:26"
 },
 "JSWENERGY": {
 "chg": 0.28,
@@ -1140,10 +1140,10 @@
 "time": "2026-12-24 11:26"
 },
 "JYOTICNC": {
-"chg": 2.52,
-"close": 1234.9,
+"chg": 1.86,
+"close": 1226.9,
 "name": "Jyoti CNC Automation Ltd",
-"time": "2026-12-31 14:21"
+"time": "2026-12-31 14:26"
 },
 "KAJARIACER": {
 "chg": 1.43,
@@ -1164,10 +1164,10 @@
 "time": "2026-12-30 10:16"
 },
 "KIMS": {
-"chg": 2.01,
-"close": 785.5,
+"chg": 2.03,
+"close": 785.7,
 "name": "Krishna Institute of Medical Sciences Ltd",
-"time": "2026-12-31 14:21"
+"time": "2026-12-31 14:26"
 },
 "KIRLOSBROS": {
 "chg": 4.31,
@@ -1242,10 +1242,10 @@
 "time": "2026-12-15 15:46"
 },
 "LODHA": {
-"chg": 5.95,
-"close": 1271.4,
+"chg": 2.39,
+"close": 1249.2,
 "name": "Lodha Developers Ltd",
-"time": "2026-12-30 15:21"
+"time": "2026-12-31 14:26"
 },
 "LT": {
 "chg": 2.1,
