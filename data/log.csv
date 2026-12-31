@@ -1614,3 +1614,4 @@ run_time,candle,status,count,message
 2026-12-31 10:51:05,2026-12-31 10:30,OK,2,160 candles synced
 2026-12-31 10:56:05,2026-12-31 10:45,OK,2,160 candles synced
 2026-12-31 11:01:05,2026-12-31 10:45,OK,1,160 candles synced
+2026-12-31 11:06:05,2026-12-31 10:45,OK,0,160 candles synced
