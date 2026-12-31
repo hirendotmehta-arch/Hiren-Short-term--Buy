@@ -5655,6 +5655,7 @@ candle,symbol,sector,cap
 2026-12-21 13:15,AVANTIFEED,FMCG,Midcap
 2026-12-21 13:30,AVANTIFEED,FMCG,Midcap
 2026-12-21 14:00,ABREL,Realty,Midcap
+2026-12-21 14:30,TIMKEN,Industrials,Largecap
 2026-12-21 14:45,CANFINHOME,Financials,Midcap
 2026-12-21 14:45,CLEANMAX,Power & Utilities,Midcap
 2026-12-21 14:45,TIMKEN,Industrials,Largecap
@@ -5671,7 +5672,6 @@ candle,symbol,sector,cap
 2026-12-21 15:15,ENGINERSIN,Realty,Midcap
 2026-12-21 15:15,LODHA,Realty,Largecap
 2026-12-21 15:15,MEESHO,Transportation,Largecap
-2026-12-21 15:15,TIMKEN,Industrials,Largecap
 2026-12-22 09:15,ENGINERSIN,Realty,Midcap
 2026-12-22 09:15,ICICIAMC,Financials,Largecap
 2026-12-22 09:15,LAURUSLABS,Healthcare,Largecap
@@ -5785,20 +5785,27 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
+2026-12-23 10:30,BOSCHLTD,Auto,Midcap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
+2026-12-23 10:45,BOSCHLTD,Auto,Midcap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
+2026-12-23 11:00,BOSCHLTD,Auto,Midcap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
+2026-12-23 11:15,BOSCHLTD,Auto,Midcap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
+2026-12-23 11:30,BOSCHLTD,Auto,Midcap
+2026-12-23 11:45,BOSCHLTD,Auto,Midcap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
+2026-12-23 12:00,BOSCHLTD,Auto,Midcap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5891,6 +5898,7 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,BOSCHLTD,Auto,Midcap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -5912,12 +5920,12 @@ candle,symbol,sector,cap
 2026-12-24 09:30,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-24 09:30,SANSERA,Auto,Largecap
 2026-12-24 09:30,SYNGENE,Healthcare,Midcap
-2026-12-24 09:30,TIMKEN,Industrials,Largecap
 2026-12-24 09:30,YESBANK,Bank,Largecap
 2026-12-24 09:45,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 09:45,INDUSINDBK,Bank,Largecap
 2026-12-24 09:45,JUBLINGREA,Chemicals,Midcap
 2026-12-24 09:45,SANSERA,Auto,Largecap
+2026-12-24 09:45,TIMKEN,Industrials,Largecap
 2026-12-24 09:45,YESBANK,Bank,Largecap
 2026-12-24 10:00,EXIDEIND,Auto,Largecap
 2026-12-24 10:00,GMDCLTD,Metals & Mining,Midcap
@@ -5926,7 +5934,6 @@ candle,symbol,sector,cap
 2026-12-24 10:00,LAURUSLABS,Healthcare,Largecap
 2026-12-24 10:00,NAVINFLUOR,Chemicals,Largecap
 2026-12-24 10:00,SANSERA,Auto,Largecap
-2026-12-24 10:00,TIMKEN,Industrials,Largecap
 2026-12-24 10:00,YESBANK,Bank,Largecap
 2026-12-24 10:15,GMDCLTD,Metals & Mining,Midcap
 2026-12-24 10:15,INDUSINDBK,Bank,Largecap
@@ -6010,18 +6017,18 @@ candle,symbol,sector,cap
 2026-12-28 09:15,IOC,Energy,Largecap
 2026-12-28 09:15,LTF,Financials,Largecap
 2026-12-28 09:15,SHRIPISTON,Auto,Largecap
+2026-12-28 09:15,TIMKEN,Industrials,Largecap
 2026-12-28 09:30,EXIDEIND,Auto,Largecap
 2026-12-28 09:30,IGL,Energy,Midcap
 2026-12-28 09:30,LTF,Financials,Largecap
 2026-12-28 09:30,SHRIPISTON,Auto,Largecap
-2026-12-28 09:30,TIMKEN,Industrials,Largecap
 2026-12-28 09:45,IGL,Energy,Midcap
 2026-12-28 10:00,IGL,Energy,Midcap
 2026-12-28 10:00,LTF,Financials,Largecap
+2026-12-28 10:00,TIMKEN,Industrials,Largecap
 2026-12-28 10:15,EXIDEIND,Auto,Largecap
 2026-12-28 10:15,IGL,Energy,Midcap
 2026-12-28 10:15,LTF,Financials,Largecap
-2026-12-28 10:15,TIMKEN,Industrials,Largecap
 2026-12-28 10:30,ETERNAL,I.T,Largecap
 2026-12-28 10:30,EXIDEIND,Auto,Largecap
 2026-12-28 10:30,IGL,Energy,Midcap
@@ -6109,6 +6116,7 @@ candle,symbol,sector,cap
 2026-12-28 14:45,MRF,Auto,Largecap
 2026-12-28 14:45,PETRONET,Energy,Largecap
 2026-12-28 14:45,TENNIND,Auto,Largecap
+2026-12-28 14:45,TIMKEN,Industrials,Largecap
 2026-12-28 15:00,CANFINHOME,Financials,Midcap
 2026-12-28 15:00,ENDURANCE,Auto,Largecap
 2026-12-28 15:00,JAINREC,Metals & Mining,Midcap
@@ -6178,7 +6186,6 @@ candle,symbol,sector,cap
 2026-12-29 10:00,IOC,Energy,Largecap
 2026-12-29 10:00,IREDA,Financials,Largecap
 2026-12-29 10:00,MEDANTA,Healthcare,Largecap
-2026-12-29 10:00,TIMKEN,Industrials,Largecap
 2026-12-29 10:00,TORNTPOWER,Power & Utilities,Largecap
 2026-12-29 10:00,TRENT,Consumer Discretionary,Largecap
 2026-12-29 10:15,360ONE,Financials,Largecap
@@ -6218,6 +6225,7 @@ candle,symbol,sector,cap
 2026-12-29 11:00,ICICIGI,Financials,Largecap
 2026-12-29 11:00,MEDANTA,Healthcare,Largecap
 2026-12-29 11:00,POLICYBZR,I.T,Largecap
+2026-12-29 11:00,TIMKEN,Industrials,Largecap
 2026-12-29 11:00,WELCORP,Industrials,Largecap
 2026-12-29 11:15,AFFLE,I.T,Largecap
 2026-12-29 11:15,AUROPHARMA,Healthcare,Largecap
@@ -6230,7 +6238,6 @@ candle,symbol,sector,cap
 2026-12-29 11:15,ICICIGI,Financials,Largecap
 2026-12-29 11:15,MEDANTA,Healthcare,Largecap
 2026-12-29 11:15,POLICYBZR,I.T,Largecap
-2026-12-29 11:15,TIMKEN,Industrials,Largecap
 2026-12-29 11:15,WELCORP,Industrials,Largecap
 2026-12-29 11:30,ABDL,FMCG,Largecap
 2026-12-29 11:30,AFFLE,I.T,Largecap
@@ -6279,6 +6286,7 @@ candle,symbol,sector,cap
 2026-12-29 13:00,MEDANTA,Healthcare,Largecap
 2026-12-29 13:00,MRF,Auto,Largecap
 2026-12-29 13:00,TATACAP,Financials,Largecap
+2026-12-29 13:00,TIMKEN,Industrials,Largecap
 2026-12-29 13:15,GLAXO,Healthcare,Largecap
 2026-12-29 13:15,KALYANKJIL,Consumer Discretionary,Largecap
 2026-12-29 13:15,MRF,Auto,Largecap
@@ -6289,7 +6297,6 @@ candle,symbol,sector,cap
 2026-12-29 13:30,MOTILALOFS,Financials,Largecap
 2026-12-29 13:30,MRF,Auto,Largecap
 2026-12-29 13:30,TATACAP,Financials,Largecap
-2026-12-29 13:30,TIMKEN,Industrials,Largecap
 2026-12-29 13:45,CRAFTSMAN,Auto,Largecap
 2026-12-29 13:45,GROWW,Financials,Largecap
 2026-12-29 13:45,IOC,Energy,Largecap
@@ -6468,5 +6475,5 @@ candle,symbol,sector,cap
 2026-12-31 09:45,BAJAJ-AUTO,Auto,Largecap
 2026-12-31 10:00,BAJAJ-AUTO,Auto,Largecap
 2026-12-31 10:15,BAJAJ-AUTO,Auto,Largecap
-2026-12-31 10:30,BAJAJ-AUTO,Auto,Largecap
+2026-12-31 10:30,ABBOTINDIA,Healthcare,Largecap
 2026-12-31 10:30,TORNTPOWER,Power & Utilities,Largecap
