@@ -6607,8 +6607,10 @@ candle,symbol,sector,cap
 2027-01-01 09:30,KPRMILL,Readymade Garments/Apparels,Largecap
 2027-01-01 09:30,MCX,Financials,Largecap
 2027-01-01 09:30,MEESHO,Transportation,Largecap
+2027-01-01 09:30,TVSMOTOR,Auto,Largecap
 2027-01-01 09:45,AAVAS,Financials,Midcap
 2027-01-01 09:45,ABBOTINDIA,Healthcare,Largecap
+2027-01-01 09:45,ASAHIINDIA,Building Materials,Largecap
 2027-01-01 09:45,AUBANK,Bank,Largecap
 2027-01-01 09:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 09:45,DMART,Consumer Discretionary,Largecap
@@ -6619,3 +6621,17 @@ candle,symbol,sector,cap
 2027-01-01 09:45,MCX,Financials,Largecap
 2027-01-01 09:45,MEESHO,Transportation,Largecap
 2027-01-01 09:45,MOTILALOFS,Financials,Largecap
+2027-01-01 09:45,TVSMOTOR,Auto,Largecap
+2027-01-01 10:00,AAVAS,Financials,Midcap
+2027-01-01 10:00,ABBOTINDIA,Healthcare,Largecap
+2027-01-01 10:00,ASAHIINDIA,Building Materials,Largecap
+2027-01-01 10:00,DEEPAKNTR,Chemicals,Largecap
+2027-01-01 10:00,DMART,Consumer Discretionary,Largecap
+2027-01-01 10:00,EICHERMOT,Auto,Largecap
+2027-01-01 10:00,FORCEMOT,Auto,Largecap
+2027-01-01 10:00,GROWW,Financials,Largecap
+2027-01-01 10:00,KPRMILL,Readymade Garments/Apparels,Largecap
+2027-01-01 10:00,MCX,Financials,Largecap
+2027-01-01 10:00,MEESHO,Transportation,Largecap
+2027-01-01 10:00,MOTILALOFS,Financials,Largecap
+2027-01-01 10:00,TVSMOTOR,Auto,Largecap
