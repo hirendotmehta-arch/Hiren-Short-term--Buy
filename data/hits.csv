@@ -5895,6 +5895,7 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6864,6 +6865,8 @@ candle,symbol,sector,cap
 2027-01-01 14:45,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 15:00,CROMPTON,Consumer Discretionary,Midcap
 2027-01-01 15:00,EMAMILTD,FMCG,Midcap
+2027-01-01 15:00,GLENMARK,Healthcare,Largecap
 2027-01-01 15:00,IDFCFIRSTB,Bank,Largecap
 2027-01-01 15:00,NESTLEIND,FMCG,Largecap
+2027-01-01 15:00,TIMKEN,Industrials,Largecap
 2027-01-01 15:00,TRENT,Consumer Discretionary,Largecap
