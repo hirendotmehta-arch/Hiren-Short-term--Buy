@@ -540,10 +540,10 @@
 "time": "2026-12-30 10:31"
 },
 "CROMPTON": {
-"chg": 2.65,
-"close": 218.82,
+"chg": 2.66,
+"close": 218.84,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 15:01"
 },
 "CUMMINSIND": {
 "chg": 0.47,
@@ -666,10 +666,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMAMILTD": {
-"chg": 8.19,
-"close": 440.55,
+"chg": 2,
+"close": 445.55,
 "name": "Emami Limited",
-"time": "2026-12-29 10:21"
+"time": "2027-01-01 15:01"
 },
 "EMCURE": {
 "chg": 3.16,
@@ -970,6 +970,12 @@
 "close": 471.3,
 "name": "ICICI Life Insurance Ltd",
 "time": "2026-12-15 12:36"
+},
+"IDFCFIRSTB": {
+"chg": 1.24,
+"close": 81.8,
+"name": "IDFC First Bank Ltd",
+"time": "2027-01-01 15:01"
 },
 "IEX": {
 "chg": 1.95,
@@ -1440,10 +1446,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.67,
-"close": 1305.2,
+"chg": 1.74,
+"close": 1306.2,
 "name": "Nestle India Limited",
-"time": "2027-01-01 14:56"
+"time": "2027-01-01 15:01"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1572,10 +1578,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 1.14,
-"close": 1280.9,
+"chg": 1.06,
+"close": 1279.9,
 "name": "PB Fintech Ltd",
-"time": "2027-01-01 14:51"
+"time": "2027-01-01 15:01"
 },
 "POLYMED": {
 "chg": 3.05,
@@ -1914,10 +1920,10 @@
 "time": "2026-12-30 09:41"
 },
 "TIMKEN": {
-"chg": 2.22,
-"close": 3267.9,
+"chg": 2.2,
+"close": 3267.3,
 "name": "Timken India Limited",
-"time": "2027-01-01 14:56"
+"time": "2027-01-01 15:01"
 },
 "TITAGARH": {
 "chg": 1.8,
@@ -1950,10 +1956,10 @@
 "time": "2026-12-31 12:31"
 },
 "TRENT": {
-"chg": 0.8,
-"close": 3404.9,
+"chg": 0.81,
+"close": 3405.4,
 "name": "Trent Limited",
-"time": "2027-01-01 14:56"
+"time": "2027-01-01 15:01"
 },
 "TRIDENT": {
 "chg": 12.35,
