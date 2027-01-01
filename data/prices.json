@@ -252,10 +252,10 @@
 "time": "2026-12-31 15:21"
 },
 "BAJFINANCE": {
-"chg": 1.96,
-"close": 1111.7,
+"chg": 0.08,
+"close": 1105,
 "name": "Bajaj Finance Limited",
-"time": "2026-12-30 10:21"
+"time": "2027-01-01 15:11"
 },
 "BALKRISIND": {
 "chg": 0,
@@ -540,10 +540,10 @@
 "time": "2026-12-30 10:31"
 },
 "CROMPTON": {
-"chg": 2.87,
-"close": 219.29,
+"chg": 2.89,
+"close": 219.34,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "CUMMINSIND": {
 "chg": 0.47,
@@ -666,10 +666,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMAMILTD": {
-"chg": 2.21,
-"close": 446.45,
+"chg": 3.1,
+"close": 450.35,
 "name": "Emami Limited",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "EMCURE": {
 "chg": 3.16,
@@ -972,10 +972,10 @@
 "time": "2026-12-15 12:36"
 },
 "IDFCFIRSTB": {
-"chg": 1.58,
-"close": 82.08,
+"chg": 1.5,
+"close": 82.01,
 "name": "IDFC First Bank Ltd",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "IEX": {
 "chg": 1.95,
@@ -1446,10 +1446,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.85,
-"close": 1307.6,
+"chg": 1.82,
+"close": 1307.2,
 "name": "Nestle India Limited",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1608,10 +1608,10 @@
 "time": "2026-12-21 09:36"
 },
 "PPLPHARMA": {
-"chg": 2.73,
-"close": 277.8,
+"chg": 2.71,
+"close": 277.75,
 "name": "Piramal Pharma Ltd",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "PRESTIGE": {
 "chg": 2.94,
@@ -1920,10 +1920,10 @@
 "time": "2026-12-30 09:41"
 },
 "TIMKEN": {
-"chg": 2.26,
-"close": 3269.1,
+"chg": 2.15,
+"close": 3265.6,
 "name": "Timken India Limited",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "TITAGARH": {
 "chg": 1.8,
@@ -1956,10 +1956,10 @@
 "time": "2026-12-31 12:31"
 },
 "TRENT": {
-"chg": 0.89,
-"close": 3408,
+"chg": 0.95,
+"close": 3410,
 "name": "Trent Limited",
-"time": "2027-01-01 15:06"
+"time": "2027-01-01 15:11"
 },
 "TRIDENT": {
 "chg": 12.35,
