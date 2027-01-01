@@ -162,10 +162,10 @@
 "time": "2026-12-21 09:16"
 },
 "APOLLOHOSP": {
-"chg": 0.02,
-"close": 9630,
+"chg": 0.05,
+"close": 9622.5,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2026-12-21 09:21"
+"time": "2027-01-01 15:26"
 },
 "APOLLOTYRE": {
 "chg": 1.44,
@@ -252,10 +252,10 @@
 "time": "2026-12-31 15:21"
 },
 "BAJFINANCE": {
-"chg": 0.08,
-"close": 1105,
+"chg": 0.18,
+"close": 1106.1,
 "name": "Bajaj Finance Limited",
-"time": "2027-01-01 15:11"
+"time": "2027-01-01 15:26"
 },
 "BALKRISIND": {
 "chg": 0,
@@ -540,10 +540,10 @@
 "time": "2026-12-30 10:31"
 },
 "CROMPTON": {
-"chg": 3.5,
-"close": 220.64,
+"chg": 3.3,
+"close": 220.2,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2027-01-01 15:21"
+"time": "2027-01-01 15:26"
 },
 "CUMMINSIND": {
 "chg": 0.47,
@@ -666,10 +666,10 @@
 "time": "2026-12-15 10:11"
 },
 "EMAMILTD": {
-"chg": 2.87,
-"close": 449.35,
+"chg": 3.13,
+"close": 450.45,
 "name": "Emami Limited",
-"time": "2027-01-01 15:21"
+"time": "2027-01-01 15:26"
 },
 "EMCURE": {
 "chg": 3.16,
@@ -972,10 +972,10 @@
 "time": "2026-12-15 12:36"
 },
 "IDFCFIRSTB": {
-"chg": 1.65,
-"close": 82.13,
+"chg": 1.55,
+"close": 82.05,
 "name": "IDFC First Bank Ltd",
-"time": "2027-01-01 15:21"
+"time": "2027-01-01 15:26"
 },
 "IEX": {
 "chg": 1.95,
@@ -1446,10 +1446,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.81,
-"close": 1307,
+"chg": 2.12,
+"close": 1311,
 "name": "Nestle India Limited",
-"time": "2027-01-01 15:21"
+"time": "2027-01-01 15:26"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1584,10 +1584,10 @@
 "time": "2027-01-01 15:06"
 },
 "POLYMED": {
-"chg": 3.05,
-"close": 1994.6,
+"chg": 3.59,
+"close": 2004.9,
 "name": "Poly Medicure Limited",
-"time": "2027-01-01 14:01"
+"time": "2027-01-01 15:26"
 },
 "POONAWALLA": {
 "chg": 0.88,
@@ -1956,10 +1956,10 @@
 "time": "2026-12-31 12:31"
 },
 "TRENT": {
-"chg": 2.05,
-"close": 3447.3,
+"chg": 1.93,
+"close": 3443.3,
 "name": "Trent Limited",
-"time": "2027-01-01 15:21"
+"time": "2027-01-01 15:26"
 },
 "TRIDENT": {
 "chg": 12.35,
