@@ -6835,7 +6835,7 @@ candle,symbol,sector,cap
 2027-01-01 14:00,TITAGARH,Industrials,Midcap
 2027-01-01 14:00,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 14:15,BBOX,I.T,Midcap
-2027-01-01 14:15,CROMPTON,Consumer Discretionary,Midcap
+2027-01-01 14:15,GLENMARK,Healthcare,Largecap
 2027-01-01 14:15,HONASA,Services,Midcap
 2027-01-01 14:15,IGIL,Miscellaneous,Midcap
 2027-01-01 14:15,NATCOPHARM,Healthcare,Midcap
@@ -6844,10 +6844,8 @@ candle,symbol,sector,cap
 2027-01-01 14:15,TIMKEN,Industrials,Largecap
 2027-01-01 14:15,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 14:30,BBOX,I.T,Midcap
-2027-01-01 14:30,CROMPTON,Consumer Discretionary,Midcap
 2027-01-01 14:30,HONASA,Services,Midcap
 2027-01-01 14:30,NATCOPHARM,Healthcare,Midcap
 2027-01-01 14:30,NESTLEIND,FMCG,Largecap
 2027-01-01 14:30,POLICYBZR,I.T,Largecap
 2027-01-01 14:30,TIMKEN,Industrials,Largecap
-2027-01-01 14:30,VEDPOWER,Power & Utilities,Midcap

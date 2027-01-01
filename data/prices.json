@@ -282,10 +282,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 3.45,
-"close": 1058.7,
+"chg": 3.54,
+"close": 1059.6,
 "name": "Black Box Ltd",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 14:46"
 },
 "BDL": {
 "chg": 3.93,
@@ -792,10 +792,10 @@
 "time": "2026-12-29 13:31"
 },
 "GLENMARK": {
-"chg": 0.41,
-"close": 3375.1,
+"chg": 0.33,
+"close": 3372.3,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:46"
 },
 "GMDCLTD": {
 "chg": 12.54,
@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 3.67,
-"close": 603.35,
+"chg": 3.81,
+"close": 604.2,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 14:46"
 },
 "HSCL": {
 "chg": 0.11,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.31,
-"close": 883.5,
+"chg": 1.61,
+"close": 886.1,
 "name": "Natco Pharma Limited",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 14:46"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1443,7 +1443,7 @@
 "chg": 1.64,
 "close": 1304.8,
 "name": "Nestle India Limited",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 14:46"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1572,10 +1572,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 1.12,
-"close": 1280.7,
+"chg": 1.15,
+"close": 1281.1,
 "name": "PB Fintech Ltd",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 14:46"
 },
 "POLYMED": {
 "chg": 3.05,
@@ -1914,10 +1914,10 @@
 "time": "2026-12-30 09:41"
 },
 "TIMKEN": {
-"chg": 1.94,
-"close": 3259,
+"chg": 2.06,
+"close": 3262.6,
 "name": "Timken India Limited",
-"time": "2027-01-01 14:41"
+"time": "2027-01-01 14:46"
 },
 "TITAGARH": {
 "chg": 1.8,
