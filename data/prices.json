@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 6.12,
-"close": 1630.9,
+"chg": 5.89,
+"close": 1627.3,
 "name": "Affle India Ltd",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "AIIL": {
 "chg": 1.97,
@@ -138,10 +138,10 @@
 "time": "2026-12-30 10:21"
 },
 "ANGELONE": {
-"chg": 1.4,
-"close": 394.25,
+"chg": 1.47,
+"close": 394.5,
 "name": "Angel One Ltd",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "ANTHEM": {
 "chg": 2.14,
@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.37,
-"close": 10988,
+"chg": 1.54,
+"close": 11007,
 "name": "Bajaj Auto Limited",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -306,10 +306,10 @@
 "time": "2026-12-24 14:46"
 },
 "BEML": {
-"chg": 2.92,
-"close": 2451.5,
+"chg": 2.98,
+"close": 2452.9,
 "name": "Beml Limited",
-"time": "2027-01-01 11:21"
+"time": "2027-01-01 12:06"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -576,10 +576,10 @@
 "time": "2026-12-21 10:21"
 },
 "DEEPAKNTR": {
-"chg": 1.36,
-"close": 1619.3,
+"chg": 1.4,
+"close": 1619.9,
 "name": "Deepak Nitrite Limited",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 3.36,
-"close": 8770.5,
+"chg": 4.07,
+"close": 8831,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 3.25,
-"close": 28085,
+"chg": 3.07,
+"close": 28035,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:06"
 },
 "JMFINANCIL": {
-"chg": 1.53,
-"close": 113.12,
+"chg": 1.6,
+"close": 113.19,
 "name": "Jm Financial Limited",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:06"
 },
 "JSWCEMENT": {
 "chg": 4.48,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 2.96,
-"close": 1392,
+"chg": 2.94,
+"close": 1391.7,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2027-01-01 12:01"
+"time": "2027-01-01 12:06"
 },
 "MPHASIS": {
 "chg": 4.02,
