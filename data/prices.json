@@ -612,10 +612,10 @@
 "time": "2026-12-15 15:46"
 },
 "DMART": {
-"chg": 3.24,
-"close": 3520,
+"chg": 1.37,
+"close": 3527.8,
 "name": "Avenue Supermarts Ltd",
-"time": "2026-12-31 09:16"
+"time": "2027-01-01 09:26"
 },
 "DOMS": {
 "chg": 0.02,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 2.31,
-"close": 26570,
+"chg": 0.63,
+"close": 27370,
 "name": "Force Motors Ltd",
-"time": "2026-12-22 14:26"
+"time": "2027-01-01 09:26"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -942,10 +942,10 @@
 "time": "2026-12-23 12:31"
 },
 "HSCL": {
-"chg": 6.53,
-"close": 583.3,
+"chg": 0.11,
+"close": 567.6,
 "name": "Himadri Speciality Chemical Limited",
-"time": "2026-12-29 10:06"
+"time": "2027-01-01 09:26"
 },
 "ICICIAMC": {
 "chg": 1.41,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 2.65,
-"close": 1252.5,
+"chg": 0.67,
+"close": 1251.7,
 "name": "K.p.r. Mill Limited",
-"time": "2026-12-30 15:06"
+"time": "2027-01-01 09:26"
 },
 "LALPATHLAB": {
 "chg": 1.17,
@@ -1920,10 +1920,10 @@
 "time": "2026-12-29 13:51"
 },
 "TITAGARH": {
-"chg": 0,
-"close": 722,
+"chg": 0.14,
+"close": 723,
 "name": "Titagarh Rail Systems Ltd",
-"time": "2027-01-01 09:21"
+"time": "2027-01-01 09:26"
 },
 "TITAN": {
 "chg": 0.31,
