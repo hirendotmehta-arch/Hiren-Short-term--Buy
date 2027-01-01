@@ -282,10 +282,10 @@
 "time": "2026-12-09 12:06"
 },
 "BBOX": {
-"chg": 3.48,
-"close": 1059,
+"chg": 3.45,
+"close": 1058.7,
 "name": "Black Box Ltd",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:41"
 },
 "BDL": {
 "chg": 3.93,
@@ -540,10 +540,10 @@
 "time": "2026-12-30 10:31"
 },
 "CROMPTON": {
-"chg": 2.97,
-"close": 220.77,
+"chg": 2.65,
+"close": 218.82,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2026-12-29 13:56"
+"time": "2027-01-01 14:41"
 },
 "CUMMINSIND": {
 "chg": 0.47,
@@ -939,7 +939,7 @@
 "chg": 3.67,
 "close": 603.35,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:41"
 },
 "HSCL": {
 "chg": 0.11,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.39,
-"close": 884.25,
+"chg": 1.31,
+"close": 883.5,
 "name": "Natco Pharma Limited",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:41"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.57,
-"close": 1303.9,
+"chg": 1.64,
+"close": 1304.8,
 "name": "Nestle India Limited",
-"time": "2027-01-01 14:31"
+"time": "2027-01-01 14:41"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1572,10 +1572,10 @@
 "time": "2026-12-04 11:36"
 },
 "POLICYBZR": {
-"chg": 1.09,
-"close": 1280.3,
+"chg": 1.12,
+"close": 1280.7,
 "name": "PB Fintech Ltd",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:41"
 },
 "POLYMED": {
 "chg": 3.05,
@@ -1914,10 +1914,10 @@
 "time": "2026-12-30 09:41"
 },
 "TIMKEN": {
-"chg": 1.87,
-"close": 3256.7,
+"chg": 1.94,
+"close": 3259,
 "name": "Timken India Limited",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:41"
 },
 "TITAGARH": {
 "chg": 1.8,
@@ -2040,10 +2040,10 @@
 "time": "2026-12-17 12:36"
 },
 "VEDPOWER": {
-"chg": 4.67,
-"close": 34.95,
+"chg": 4.7,
+"close": 34.96,
 "name": "Vedanta Power Ltd",
-"time": "2027-01-01 14:36"
+"time": "2027-01-01 14:41"
 },
 "VIJAYA": {
 "chg": 4.28,
