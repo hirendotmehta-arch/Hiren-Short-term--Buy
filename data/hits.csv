@@ -5895,6 +5895,7 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6591,7 +6592,6 @@ candle,symbol,sector,cap
 2027-01-01 09:15,AUBANK,Bank,Largecap
 2027-01-01 09:15,DMART,Consumer Discretionary,Largecap
 2027-01-01 09:15,FORCEMOT,Auto,Largecap
-2027-01-01 09:15,GROWW,Financials,Largecap
 2027-01-01 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
 2027-01-01 09:15,MCX,Financials,Largecap
 2027-01-01 09:15,MEESHO,Transportation,Largecap
@@ -6599,7 +6599,6 @@ candle,symbol,sector,cap
 2027-01-01 09:30,AAVAS,Financials,Midcap
 2027-01-01 09:30,AUBANK,Bank,Largecap
 2027-01-01 09:30,FORCEMOT,Auto,Largecap
-2027-01-01 09:30,GROWW,Financials,Largecap
 2027-01-01 09:30,KPRMILL,Readymade Garments/Apparels,Largecap
 2027-01-01 09:30,MCX,Financials,Largecap
 2027-01-01 09:30,MEESHO,Transportation,Largecap
@@ -6612,7 +6611,6 @@ candle,symbol,sector,cap
 2027-01-01 09:45,DMART,Consumer Discretionary,Largecap
 2027-01-01 09:45,EICHERMOT,Auto,Largecap
 2027-01-01 09:45,FORCEMOT,Auto,Largecap
-2027-01-01 09:45,GROWW,Financials,Largecap
 2027-01-01 09:45,KPRMILL,Readymade Garments/Apparels,Largecap
 2027-01-01 09:45,MCX,Financials,Largecap
 2027-01-01 09:45,MEESHO,Transportation,Largecap
@@ -6624,7 +6622,6 @@ candle,symbol,sector,cap
 2027-01-01 10:00,AXISBANK,Bank,Largecap
 2027-01-01 10:00,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:00,FORCEMOT,Auto,Largecap
-2027-01-01 10:00,GROWW,Financials,Largecap
 2027-01-01 10:00,MCX,Financials,Largecap
 2027-01-01 10:00,MEESHO,Transportation,Largecap
 2027-01-01 10:00,MOTILALOFS,Financials,Largecap
@@ -6638,7 +6635,6 @@ candle,symbol,sector,cap
 2027-01-01 10:15,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:15,ETERNAL,I.T,Largecap
 2027-01-01 10:15,FORCEMOT,Auto,Largecap
-2027-01-01 10:15,GROWW,Financials,Largecap
 2027-01-01 10:15,HONASA,Services,Midcap
 2027-01-01 10:15,MEESHO,Transportation,Largecap
 2027-01-01 10:15,PERSISTENT,I.T,Largecap
@@ -6651,7 +6647,6 @@ candle,symbol,sector,cap
 2027-01-01 10:30,CARBORUNIV,Industrials,Midcap
 2027-01-01 10:30,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:30,FORCEMOT,Auto,Largecap
-2027-01-01 10:30,GROWW,Financials,Largecap
 2027-01-01 10:30,HONASA,Services,Midcap
 2027-01-01 10:30,ITCHOTELS,Services,Largecap
 2027-01-01 10:30,JMFINANCIL,Financials,Midcap
@@ -6668,7 +6663,6 @@ candle,symbol,sector,cap
 2027-01-01 10:45,BEML,Aerospace & Defence,Midcap
 2027-01-01 10:45,CARBORUNIV,Industrials,Midcap
 2027-01-01 10:45,DEEPAKNTR,Chemicals,Largecap
-2027-01-01 10:45,GROWW,Financials,Largecap
 2027-01-01 10:45,HONASA,Services,Midcap
 2027-01-01 10:45,ITCHOTELS,Services,Largecap
 2027-01-01 10:45,JMFINANCIL,Financials,Midcap
