@@ -5786,27 +5786,20 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
-2026-12-23 10:30,BOSCHLTD,Auto,Largecap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
-2026-12-23 10:45,BOSCHLTD,Auto,Largecap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
-2026-12-23 11:00,BOSCHLTD,Auto,Largecap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
-2026-12-23 11:15,BOSCHLTD,Auto,Largecap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-23 11:30,BOSCHLTD,Auto,Largecap
-2026-12-23 11:45,BOSCHLTD,Auto,Largecap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
-2026-12-23 12:00,BOSCHLTD,Auto,Largecap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5899,7 +5892,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
-2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6659,6 +6651,7 @@ candle,symbol,sector,cap
 2027-01-01 10:30,GROWW,Financials,Largecap
 2027-01-01 10:30,HONASA,Services,Midcap
 2027-01-01 10:30,ITCHOTELS,Services,Largecap
+2027-01-01 10:30,JMFINANCIL,Financials,Midcap
 2027-01-01 10:30,KFINTECH,Financials,Midcap
 2027-01-01 10:30,M&M,Auto,Largecap
 2027-01-01 10:30,MEESHO,Transportation,Largecap
@@ -6673,6 +6666,7 @@ candle,symbol,sector,cap
 2027-01-01 10:45,GROWW,Financials,Largecap
 2027-01-01 10:45,HONASA,Services,Midcap
 2027-01-01 10:45,ITCHOTELS,Services,Largecap
+2027-01-01 10:45,JMFINANCIL,Financials,Midcap
 2027-01-01 10:45,KFINTECH,Financials,Midcap
 2027-01-01 10:45,M&M,Auto,Largecap
 2027-01-01 10:45,MEESHO,Transportation,Largecap
@@ -6705,3 +6699,13 @@ candle,symbol,sector,cap
 2027-01-01 11:15,PPLPHARMA,Healthcare,Largecap
 2027-01-01 11:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 11:15,VEDPOWER,Power & Utilities,Midcap
+2027-01-01 11:30,ABCAPITAL,Financials,Largecap
+2027-01-01 11:30,ANGELONE,Financials,Largecap
+2027-01-01 11:30,EICHERMOT,Auto,Largecap
+2027-01-01 11:30,FORCEMOT,Auto,Largecap
+2027-01-01 11:30,HONASA,Services,Midcap
+2027-01-01 11:30,ITCHOTELS,Services,Largecap
+2027-01-01 11:30,MOTILALOFS,Financials,Largecap
+2027-01-01 11:30,POLYMED,Healthcare,Midcap
+2027-01-01 11:30,PPLPHARMA,Healthcare,Largecap
+2027-01-01 11:30,VEDPOWER,Power & Utilities,Midcap
