@@ -12,10 +12,10 @@
 "time": "2026-12-24 15:11"
 },
 "AAVAS": {
-"chg": 2.99,
-"close": 1147,
+"chg": 2.98,
+"close": 1146.9,
 "name": "AAVAS Financiers Ltd",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "ABB": {
 "chg": 1.34,
@@ -180,10 +180,10 @@
 "time": "2026-12-14 09:36"
 },
 "ASAHIINDIA": {
-"chg": 1.69,
-"close": 1169.4,
+"chg": 2.24,
+"close": 1175.8,
 "name": "Asahi India Glass Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "ASIANPAINT": {
 "chg": 2.42,
@@ -204,10 +204,10 @@
 "time": "2026-12-29 09:51"
 },
 "AUBANK": {
-"chg": 0.45,
-"close": 969.8,
+"chg": 0.47,
+"close": 970,
 "name": "AU Small Finance Bank Ltd",
-"time": "2027-01-01 10:06"
+"time": "2027-01-01 10:16"
 },
 "AUROPHARMA": {
 "chg": 1.08,
@@ -576,10 +576,10 @@
 "time": "2026-12-21 10:21"
 },
 "DEEPAKNTR": {
-"chg": 0.37,
-"close": 1603.4,
+"chg": 1.1,
+"close": 1615,
 "name": "Deepak Nitrite Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 0.79,
-"close": 8552.5,
+"chg": 0.77,
+"close": 8551,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 2.83,
-"close": 27970,
+"chg": 2.7,
+"close": 27935,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -852,10 +852,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 0.32,
-"close": 249.8,
+"chg": 0.37,
+"close": 249.93,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "GRSE": {
 "chg": 2.4,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 1.46,
-"close": 1261.6,
+"chg": 1.51,
+"close": 1262.2,
 "name": "K.p.r. Mill Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "LALPATHLAB": {
 "chg": 1.17,
@@ -1326,10 +1326,10 @@
 "time": "2026-12-21 11:16"
 },
 "MCX": {
-"chg": 3.88,
-"close": 4060,
+"chg": 3.82,
+"close": 4057.9,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "MEDANTA": {
 "chg": 2.34,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 3.76,
-"close": 288.4,
+"chg": 4.53,
+"close": 290.55,
 "name": "Meesho Ltd",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 1.02,
-"close": 1365.8,
+"chg": 1.28,
+"close": 1369.3,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1776,10 +1776,10 @@
 "time": "2026-12-21 09:16"
 },
 "SOLARINDS": {
-"chg": 0,
-"close": 19880,
+"chg": 0.07,
+"close": 20265,
 "name": "Solar Industries India Limited",
-"time": "2026-12-30 10:16"
+"time": "2027-01-01 10:16"
 },
 "SONACOMS": {
 "chg": 1.75,
@@ -1968,10 +1968,10 @@
 "time": "2026-12-28 11:41"
 },
 "TVSMOTOR": {
-"chg": 1.37,
-"close": 4387.4,
+"chg": 1.42,
+"close": 4389.5,
 "name": "Tvs Motor Company Limited",
-"time": "2027-01-01 10:11"
+"time": "2027-01-01 10:16"
 },
 "UBL": {
 "chg": 0.91,
@@ -2106,10 +2106,10 @@
 "time": "2026-12-14 09:41"
 },
 "ZENSARTECH": {
-"chg": 3.7,
-"close": 562.7,
+"chg": 1.53,
+"close": 566,
 "name": "Zensar Technologies Limited",
-"time": "2026-12-29 12:01"
+"time": "2027-01-01 10:16"
 },
 "ZENTEC": {
 "chg": 1.4,
