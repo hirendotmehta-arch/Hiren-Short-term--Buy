@@ -5900,7 +5900,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
 2026-12-23 15:15,BOSCHLTD,Auto,Largecap
-2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
 2026-12-23 15:15,SANSERA,Auto,Largecap
@@ -6598,8 +6597,10 @@ candle,symbol,sector,cap
 2027-01-01 09:15,FORCEMOT,Auto,Largecap
 2027-01-01 09:15,GROWW,Financials,Largecap
 2027-01-01 09:15,KPRMILL,Readymade Garments/Apparels,Largecap
+2027-01-01 09:15,M&M,Auto,Largecap
 2027-01-01 09:15,MCX,Financials,Largecap
 2027-01-01 09:15,MEESHO,Transportation,Largecap
+2027-01-01 09:15,PERSISTENT,I.T,Largecap
 2027-01-01 09:30,AAVAS,Financials,Midcap
 2027-01-01 09:30,AUBANK,Bank,Largecap
 2027-01-01 09:30,FORCEMOT,Auto,Largecap
@@ -6607,6 +6608,7 @@ candle,symbol,sector,cap
 2027-01-01 09:30,KPRMILL,Readymade Garments/Apparels,Largecap
 2027-01-01 09:30,MCX,Financials,Largecap
 2027-01-01 09:30,MEESHO,Transportation,Largecap
+2027-01-01 09:30,PERSISTENT,I.T,Largecap
 2027-01-01 09:30,TVSMOTOR,Auto,Largecap
 2027-01-01 09:45,AAVAS,Financials,Midcap
 2027-01-01 09:45,ABBOTINDIA,Healthcare,Largecap
@@ -6616,29 +6618,40 @@ candle,symbol,sector,cap
 2027-01-01 09:45,DMART,Consumer Discretionary,Largecap
 2027-01-01 09:45,EICHERMOT,Auto,Largecap
 2027-01-01 09:45,FORCEMOT,Auto,Largecap
+2027-01-01 09:45,GODREJIND,Chemicals,Largecap
 2027-01-01 09:45,GROWW,Financials,Largecap
 2027-01-01 09:45,KPRMILL,Readymade Garments/Apparels,Largecap
+2027-01-01 09:45,M&M,Auto,Largecap
 2027-01-01 09:45,MCX,Financials,Largecap
 2027-01-01 09:45,MEESHO,Transportation,Largecap
 2027-01-01 09:45,MOTILALOFS,Financials,Largecap
+2027-01-01 09:45,PERSISTENT,I.T,Largecap
 2027-01-01 09:45,PPLPHARMA,Healthcare,Largecap
+2027-01-01 09:45,SOLARINDS,Aerospace & Defence,Largecap
 2027-01-01 09:45,TVSMOTOR,Auto,Largecap
 2027-01-01 10:00,AXISBANK,Bank,Largecap
 2027-01-01 10:00,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:00,FORCEMOT,Auto,Largecap
+2027-01-01 10:00,GODREJIND,Chemicals,Largecap
 2027-01-01 10:00,GROWW,Financials,Largecap
+2027-01-01 10:00,M&M,Auto,Largecap
 2027-01-01 10:00,MCX,Financials,Largecap
 2027-01-01 10:00,MEESHO,Transportation,Largecap
 2027-01-01 10:00,MOTILALOFS,Financials,Largecap
+2027-01-01 10:00,PERSISTENT,I.T,Largecap
 2027-01-01 10:00,PPLPHARMA,Healthcare,Largecap
+2027-01-01 10:00,SOLARINDS,Aerospace & Defence,Largecap
 2027-01-01 10:00,TVSMOTOR,Auto,Largecap
 2027-01-01 10:15,AAVAS,Financials,Midcap
 2027-01-01 10:15,AXISBANK,Bank,Largecap
 2027-01-01 10:15,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:15,FORCEMOT,Auto,Largecap
+2027-01-01 10:15,GODREJIND,Chemicals,Largecap
 2027-01-01 10:15,GROWW,Financials,Largecap
 2027-01-01 10:15,HONASA,Services,Midcap
+2027-01-01 10:15,M&M,Auto,Largecap
 2027-01-01 10:15,MEESHO,Transportation,Largecap
-2027-01-01 10:15,MOTILALOFS,Financials,Largecap
+2027-01-01 10:15,PERSISTENT,I.T,Largecap
 2027-01-01 10:15,PPLPHARMA,Healthcare,Largecap
+2027-01-01 10:15,SOLARINDS,Aerospace & Defence,Largecap
 2027-01-01 10:15,TVSMOTOR,Auto,Largecap
