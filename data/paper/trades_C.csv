@@ -934,3 +934,5 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 933,TITAGARH,Industrials,Midcap,2027-01-01 13:06:05,2027-01-01 12:45,2027-01-01 13:11:05,731.85,68,,,,OPEN,,
 934,POLYMED,Healthcare,Midcap,2027-01-01 13:06:05,2027-01-01 12:45,2027-01-01 13:11:05,1988.00,25,,,,OPEN,,
 935,NATCOPHARM,Healthcare,Midcap,2027-01-01 13:21:05,2027-01-01 13:00,2027-01-01 13:26:05,881.90,56,,,,OPEN,,
+936,PWL,Services,Largecap,2027-01-01 13:36:05,2027-01-01 13:15,,,,,,,PENDING_BUY,,
+937,GABRIEL,Auto,Largecap,2027-01-01 13:36:05,2027-01-01 13:15,,,,,,,PENDING_BUY,,
