@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 8.28,
-"close": 1664.1,
+"chg": 8.41,
+"close": 1666,
 "name": "Affle India Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "AIIL": {
 "chg": 1.97,
@@ -138,10 +138,10 @@
 "time": "2026-12-30 10:21"
 },
 "ANGELONE": {
-"chg": 1.97,
-"close": 396.45,
+"chg": 1.74,
+"close": 395.55,
 "name": "Angel One Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "ANTHEM": {
 "chg": 2.14,
@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 1.48,
-"close": 11000,
+"chg": 1.41,
+"close": 10993,
 "name": "Bajaj Auto Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -306,10 +306,10 @@
 "time": "2026-12-24 14:46"
 },
 "BEML": {
-"chg": 4.05,
-"close": 2478.5,
+"chg": 4.15,
+"close": 2480.8,
 "name": "Beml Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -576,10 +576,10 @@
 "time": "2026-12-21 10:21"
 },
 "DEEPAKNTR": {
-"chg": 1.47,
-"close": 1621,
+"chg": 1.45,
+"close": 1620.7,
 "name": "Deepak Nitrite Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -639,7 +639,7 @@
 "chg": 4.4,
 "close": 8859,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 3.84,
-"close": 28245,
+"chg": 3.95,
+"close": 28275,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 2.38,
-"close": 595.85,
+"chg": 2.41,
+"close": 596,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "HSCL": {
 "chg": 0.11,
@@ -978,10 +978,10 @@
 "time": "2026-12-10 09:51"
 },
 "IGIL": {
-"chg": 1.86,
-"close": 466.35,
+"chg": 1.91,
+"close": 466.6,
 "name": "International Gemmological Institute (India) Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "IGL": {
 "chg": 2.87,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 1.94,
-"close": 204.95,
+"chg": 1.86,
+"close": 204.78,
 "name": "ITC Hotels Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "ITI": {
 "chg": 1.05,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:06"
 },
 "JMFINANCIL": {
-"chg": 1.69,
-"close": 113.29,
+"chg": 1.64,
+"close": 113.24,
 "name": "Jm Financial Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "JSWCEMENT": {
 "chg": 4.48,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 3.09,
-"close": 1393.8,
+"chg": 3.03,
+"close": 1393,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 0,
-"close": 1318.1,
+"chg": 1.36,
+"close": 1301.3,
 "name": "Nestle India Limited",
-"time": "2026-12-21 09:21"
+"time": "2027-01-01 12:31"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1605,7 +1605,7 @@
 "chg": 1.88,
 "close": 275.5,
 "name": "Piramal Pharma Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "PRESTIGE": {
 "chg": 2.94,
@@ -1677,7 +1677,7 @@
 "chg": 1.62,
 "close": 930,
 "name": "Ramkrishna Forgings Limited",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "RUBICON": {
 "chg": 3.09,
@@ -2016,10 +2016,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 0.74,
-"close": 205.88,
+"chg": 1.17,
+"close": 206.75,
 "name": "Urban Company Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 12:31"
 },
 "UTIAMC": {
 "chg": 0.46,
