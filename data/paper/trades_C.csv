@@ -902,3 +902,5 @@ id,symbol,sector,cap,signal_time,entry_candle,entry_time,entry_price,qty,exit_ca
 901,KPRMILL,Readymade Garments/Apparels,Largecap,2027-01-01 09:51:05,2027-01-01 09:30,2027-01-01 09:56:05,1264.00,39,,,,OPEN,,
 902,FORCEMOT,Auto,Largecap,2027-01-01 09:51:05,2027-01-01 09:30,2027-01-01 09:56:05,27865.00,1,,,,OPEN,,
 903,AUBANK,Bank,Largecap,2027-01-01 09:51:05,2027-01-01 09:30,2027-01-01 09:56:05,970.65,51,,,,OPEN,,
+904,AAVAS,Financials,Midcap,2027-01-01 10:06:05,2027-01-01 09:45,,,,,,,PENDING_BUY,,
+905,MCX,Financials,Largecap,2027-01-01 10:06:05,2027-01-01 09:45,,,,,,,PENDING_BUY,,
