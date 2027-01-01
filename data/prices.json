@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 6.31,
-"close": 1633.8,
+"chg": 4.82,
+"close": 1610.8,
 "name": "Affle India Ltd",
-"time": "2027-01-01 11:36"
+"time": "2027-01-01 11:46"
 },
 "AIIL": {
 "chg": 1.97,
@@ -138,10 +138,10 @@
 "time": "2026-12-30 10:21"
 },
 "ANGELONE": {
-"chg": 1.25,
-"close": 393.65,
+"chg": 1.53,
+"close": 394.75,
 "name": "Angel One Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "ANTHEM": {
 "chg": 2.14,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 1.8,
-"close": 8638,
+"chg": 3.16,
+"close": 8754,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 2.92,
-"close": 27995,
+"chg": 2.87,
+"close": 27980,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 1.93,
-"close": 593.25,
+"chg": 2.06,
+"close": 594,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "HSCL": {
 "chg": 0.11,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 2,
-"close": 205.07,
+"chg": 1.96,
+"close": 205,
 "name": "ITC Hotels Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "ITI": {
 "chg": 1.05,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 5.18,
-"close": 292.35,
+"chg": 6.42,
+"close": 295.8,
 "name": "Meesho Ltd",
-"time": "2027-01-01 11:06"
+"time": "2027-01-01 11:46"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1377,7 +1377,7 @@
 "chg": 3.03,
 "close": 1393,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1578,10 +1578,10 @@
 "time": "2026-12-30 14:06"
 },
 "POLYMED": {
-"chg": 1.96,
-"close": 1973.5,
+"chg": 2.06,
+"close": 1975.4,
 "name": "Poly Medicure Limited",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "POONAWALLA": {
 "chg": 0.88,
@@ -1602,10 +1602,10 @@
 "time": "2026-12-21 09:36"
 },
 "PPLPHARMA": {
-"chg": 1.77,
-"close": 275.2,
+"chg": 1.58,
+"close": 274.7,
 "name": "Piramal Pharma Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "PRESTIGE": {
 "chg": 2.94,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-16 09:41"
 },
 "RKFORGE": {
-"chg": 1.57,
-"close": 929.55,
+"chg": 1.42,
+"close": 928.15,
 "name": "Ramkrishna Forgings Limited",
-"time": "2027-01-01 11:36"
+"time": "2027-01-01 11:46"
 },
 "RUBICON": {
 "chg": 3.09,
@@ -2040,10 +2040,10 @@
 "time": "2026-12-17 12:36"
 },
 "VEDPOWER": {
-"chg": 3.32,
-"close": 34.5,
+"chg": 4.13,
+"close": 34.77,
 "name": "Vedanta Power Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 11:46"
 },
 "VIJAYA": {
 "chg": 4.28,
