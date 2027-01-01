@@ -6602,6 +6602,7 @@ candle,symbol,sector,cap
 2027-01-01 09:30,PERSISTENT,I.T,Largecap
 2027-01-01 09:30,TVSMOTOR,Auto,Largecap
 2027-01-01 09:45,AAVAS,Financials,Midcap
+2027-01-01 09:45,ABBOTINDIA,Healthcare,Largecap
 2027-01-01 09:45,AXISBANK,Bank,Largecap
 2027-01-01 09:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 09:45,DMART,Consumer Discretionary,Largecap
@@ -6718,16 +6719,16 @@ candle,symbol,sector,cap
 2027-01-01 11:30,PPLPHARMA,Healthcare,Largecap
 2027-01-01 11:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 11:30,VEDPOWER,Power & Utilities,Midcap
+2027-01-01 11:45,ABCAPITAL,Financials,Largecap
 2027-01-01 11:45,AFFLE,I.T,Largecap
 2027-01-01 11:45,ANGELONE,Financials,Largecap
 2027-01-01 11:45,BAJAJ-AUTO,Auto,Largecap
+2027-01-01 11:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 11:45,EICHERMOT,Auto,Largecap
 2027-01-01 11:45,FORCEMOT,Auto,Largecap
 2027-01-01 11:45,HONASA,Services,Midcap
 2027-01-01 11:45,ITCHOTELS,Services,Largecap
-2027-01-01 11:45,JMFINANCIL,Financials,Midcap
 2027-01-01 11:45,MOTILALOFS,Financials,Largecap
 2027-01-01 11:45,POLYMED,Healthcare,Midcap
-2027-01-01 11:45,PPLPHARMA,Healthcare,Largecap
 2027-01-01 11:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 11:45,VEDPOWER,Power & Utilities,Midcap

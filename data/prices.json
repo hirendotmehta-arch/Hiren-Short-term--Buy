@@ -30,10 +30,10 @@
 "time": "2027-01-01 10:11"
 },
 "ABCAPITAL": {
-"chg": 0.45,
-"close": 410.05,
+"chg": 0.96,
+"close": 412.1,
 "name": "Aditya Birla Capital Ltd",
-"time": "2027-01-01 11:41"
+"time": "2027-01-01 12:01"
 },
 "ABDL": {
 "chg": 0.88,
@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 6.06,
-"close": 1630,
+"chg": 6.12,
+"close": 1630.9,
 "name": "Affle India Ltd",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "AIIL": {
 "chg": 1.97,
@@ -138,10 +138,10 @@
 "time": "2026-12-30 10:21"
 },
 "ANGELONE": {
-"chg": 1.47,
-"close": 394.5,
+"chg": 1.4,
+"close": 394.25,
 "name": "Angel One Ltd",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "ANTHEM": {
 "chg": 2.14,
@@ -234,10 +234,10 @@
 "time": "2026-12-21 10:11"
 },
 "BAJAJ-AUTO": {
-"chg": 0.6,
-"close": 10905,
+"chg": 1.37,
+"close": 10988,
 "name": "Bajaj Auto Limited",
-"time": "2027-01-01 11:51"
+"time": "2027-01-01 12:01"
 },
 "BAJAJFINSV": {
 "chg": 2.56,
@@ -576,10 +576,10 @@
 "time": "2026-12-21 10:21"
 },
 "DEEPAKNTR": {
-"chg": 1.21,
-"close": 1616.8,
+"chg": 1.36,
+"close": 1619.3,
 "name": "Deepak Nitrite Limited",
-"time": "2027-01-01 11:36"
+"time": "2027-01-01 12:01"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 3.71,
-"close": 8800,
+"chg": 3.36,
+"close": 8770.5,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 3.01,
-"close": 28020,
+"chg": 3.25,
+"close": 28085,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 1.89,
-"close": 204.84,
+"chg": 1.88,
+"close": 204.83,
 "name": "ITC Hotels Ltd",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "ITI": {
 "chg": 1.05,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 3.03,
-"close": 1393,
+"chg": 2.96,
+"close": 1392,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "MPHASIS": {
 "chg": 4.02,
@@ -1605,7 +1605,7 @@
 "chg": 1.6,
 "close": 274.75,
 "name": "Piramal Pharma Ltd",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "PRESTIGE": {
 "chg": 2.94,
@@ -2040,10 +2040,10 @@
 "time": "2026-12-17 12:36"
 },
 "VEDPOWER": {
-"chg": 2.91,
-"close": 34.36,
+"chg": 2.99,
+"close": 34.39,
 "name": "Vedanta Power Ltd",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:01"
 },
 "VIJAYA": {
 "chg": 4.28,
