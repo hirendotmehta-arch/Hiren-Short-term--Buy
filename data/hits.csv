@@ -6655,6 +6655,7 @@ candle,symbol,sector,cap
 2027-01-01 10:30,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:30,FORCEMOT,Auto,Largecap
 2027-01-01 10:30,GROWW,Financials,Largecap
+2027-01-01 10:30,HDFCAMC,Financials,Largecap
 2027-01-01 10:30,HONASA,Services,Midcap
 2027-01-01 10:30,ITCHOTELS,Services,Largecap
 2027-01-01 10:30,JMFINANCIL,Financials,Midcap
@@ -6672,6 +6673,7 @@ candle,symbol,sector,cap
 2027-01-01 10:45,BEML,Aerospace & Defence,Midcap
 2027-01-01 10:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:45,GROWW,Financials,Largecap
+2027-01-01 10:45,HDFCAMC,Financials,Largecap
 2027-01-01 10:45,HONASA,Services,Midcap
 2027-01-01 10:45,ITCHOTELS,Services,Largecap
 2027-01-01 10:45,JMFINANCIL,Financials,Midcap
@@ -6737,3 +6739,13 @@ candle,symbol,sector,cap
 2027-01-01 11:45,MOTILALOFS,Financials,Largecap
 2027-01-01 11:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 11:45,VEDPOWER,Power & Utilities,Midcap
+2027-01-01 12:00,AFFLE,I.T,Largecap
+2027-01-01 12:00,ANGELONE,Financials,Largecap
+2027-01-01 12:00,BAJAJ-AUTO,Auto,Largecap
+2027-01-01 12:00,BEML,Aerospace & Defence,Midcap
+2027-01-01 12:00,EICHERMOT,Auto,Largecap
+2027-01-01 12:00,FORCEMOT,Auto,Largecap
+2027-01-01 12:00,HONASA,Services,Midcap
+2027-01-01 12:00,ITCHOTELS,Services,Largecap
+2027-01-01 12:00,MOTILALOFS,Financials,Largecap
+2027-01-01 12:00,PPLPHARMA,Healthcare,Largecap
