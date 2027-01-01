@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 3.39,
-"close": 601.75,
+"chg": 3.44,
+"close": 602,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 14:16"
+"time": "2027-01-01 14:21"
 },
 "HSCL": {
 "chg": 0.11,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.15,
-"close": 882.1,
+"chg": 1.18,
+"close": 882.35,
 "name": "Natco Pharma Limited",
-"time": "2027-01-01 14:16"
+"time": "2027-01-01 14:21"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.47,
-"close": 1302.7,
+"chg": 1.55,
+"close": 1303.7,
 "name": "Nestle India Limited",
-"time": "2027-01-01 14:16"
+"time": "2027-01-01 14:21"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1914,10 +1914,10 @@
 "time": "2026-12-30 09:41"
 },
 "TIMKEN": {
-"chg": 3.16,
-"close": 3297,
+"chg": 1.63,
+"close": 3249,
 "name": "Timken India Limited",
-"time": "2026-12-29 13:51"
+"time": "2027-01-01 14:21"
 },
 "TITAGARH": {
 "chg": 1.33,
