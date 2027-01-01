@@ -5895,6 +5895,7 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6838,7 +6839,6 @@ candle,symbol,sector,cap
 2027-01-01 14:00,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 14:15,BBOX,I.T,Midcap
 2027-01-01 14:15,CROMPTON,Consumer Discretionary,Midcap
-2027-01-01 14:15,GLENMARK,Healthcare,Largecap
 2027-01-01 14:15,HONASA,Services,Midcap
 2027-01-01 14:15,IGIL,Miscellaneous,Midcap
 2027-01-01 14:15,NATCOPHARM,Healthcare,Midcap
@@ -6849,7 +6849,6 @@ candle,symbol,sector,cap
 2027-01-01 14:15,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 14:30,BBOX,I.T,Midcap
 2027-01-01 14:30,CROMPTON,Consumer Discretionary,Midcap
-2027-01-01 14:30,GLENMARK,Healthcare,Largecap
 2027-01-01 14:30,HONASA,Services,Midcap
 2027-01-01 14:30,IDFCFIRSTB,Bank,Largecap
 2027-01-01 14:30,NATCOPHARM,Healthcare,Midcap
@@ -6862,5 +6861,7 @@ candle,symbol,sector,cap
 2027-01-01 14:45,IDFCFIRSTB,Bank,Largecap
 2027-01-01 14:45,NESTLEIND,FMCG,Largecap
 2027-01-01 14:45,POLICYBZR,I.T,Largecap
+2027-01-01 14:45,PPLPHARMA,Healthcare,Largecap
 2027-01-01 14:45,TIMKEN,Industrials,Largecap
 2027-01-01 14:45,TRENT,Consumer Discretionary,Largecap
+2027-01-01 14:45,VEDPOWER,Power & Utilities,Midcap
