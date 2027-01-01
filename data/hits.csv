@@ -6717,6 +6717,7 @@ candle,symbol,sector,cap
 2027-01-01 11:45,ABCAPITAL,Financials,Largecap
 2027-01-01 11:45,AFFLE,I.T,Largecap
 2027-01-01 11:45,ANGELONE,Financials,Largecap
+2027-01-01 11:45,BAJAJ-AUTO,Auto,Largecap
 2027-01-01 11:45,BEML,Aerospace & Defence,Midcap
 2027-01-01 11:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 11:45,EICHERMOT,Auto,Largecap
@@ -6727,6 +6728,7 @@ candle,symbol,sector,cap
 2027-01-01 11:45,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 12:00,AFFLE,I.T,Largecap
 2027-01-01 12:00,ANGELONE,Financials,Largecap
+2027-01-01 12:00,BAJAJ-AUTO,Auto,Largecap
 2027-01-01 12:00,BEML,Aerospace & Defence,Midcap
 2027-01-01 12:00,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 12:00,EICHERMOT,Auto,Largecap
@@ -6738,6 +6740,7 @@ candle,symbol,sector,cap
 2027-01-01 12:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 12:15,AFFLE,I.T,Largecap
 2027-01-01 12:15,ANGELONE,Financials,Largecap
+2027-01-01 12:15,BAJAJ-AUTO,Auto,Largecap
 2027-01-01 12:15,BEML,Aerospace & Defence,Midcap
 2027-01-01 12:15,EICHERMOT,Auto,Largecap
 2027-01-01 12:15,FORCEMOT,Auto,Largecap
@@ -6845,7 +6848,6 @@ candle,symbol,sector,cap
 2027-01-01 14:45,PPLPHARMA,Healthcare,Largecap
 2027-01-01 14:45,TIMKEN,Industrials,Largecap
 2027-01-01 14:45,TRENT,Consumer Discretionary,Largecap
-2027-01-01 15:00,BAJFINANCE,Financials,Largecap
 2027-01-01 15:00,CROMPTON,Consumer Discretionary,Midcap
 2027-01-01 15:00,EMAMILTD,FMCG,Midcap
 2027-01-01 15:00,IDFCFIRSTB,Bank,Largecap
@@ -6853,7 +6855,6 @@ candle,symbol,sector,cap
 2027-01-01 15:00,TIMKEN,Industrials,Largecap
 2027-01-01 15:00,TRENT,Consumer Discretionary,Largecap
 2027-01-01 15:15,APOLLOHOSP,Healthcare,Largecap
-2027-01-01 15:15,BAJFINANCE,Financials,Largecap
 2027-01-01 15:15,CROMPTON,Consumer Discretionary,Midcap
 2027-01-01 15:15,EMAMILTD,FMCG,Midcap
 2027-01-01 15:15,IDFCFIRSTB,Bank,Largecap

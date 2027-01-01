@@ -162,10 +162,10 @@
 "time": "2026-12-21 09:16"
 },
 "APOLLOHOSP": {
-"chg": 0.02,
-"close": 9619.5,
+"chg": 0.11,
+"close": 9628.5,
 "name": "Apollo Hospitals Enterprise Limited",
-"time": "2027-01-01 15:41"
+"time": "2027-01-01 15:46"
 },
 "APOLLOTYRE": {
 "chg": 1.44,
@@ -543,7 +543,7 @@
 "chg": 3.2,
 "close": 220,
 "name": "Crompton Greaves Consumer Electricals Limited",
-"time": "2027-01-01 15:41"
+"time": "2027-01-01 15:46"
 },
 "CUMMINSIND": {
 "chg": 0.47,
@@ -669,7 +669,7 @@
 "chg": 3.07,
 "close": 450.2,
 "name": "Emami Limited",
-"time": "2027-01-01 15:41"
+"time": "2027-01-01 15:46"
 },
 "EMCURE": {
 "chg": 3.16,
@@ -972,10 +972,10 @@
 "time": "2026-12-15 12:36"
 },
 "IDFCFIRSTB": {
-"chg": 1.58,
-"close": 82.08,
+"chg": 1.71,
+"close": 82.18,
 "name": "IDFC First Bank Ltd",
-"time": "2027-01-01 15:41"
+"time": "2027-01-01 15:46"
 },
 "IEX": {
 "chg": 1.95,
@@ -1446,10 +1446,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 2.03,
-"close": 1309.9,
+"chg": 2.04,
+"close": 1310,
 "name": "Nestle India Limited",
-"time": "2027-01-01 15:41"
+"time": "2027-01-01 15:46"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1587,7 +1587,7 @@
 "chg": 3.64,
 "close": 2006,
 "name": "Poly Medicure Limited",
-"time": "2027-01-01 15:41"
+"time": "2027-01-01 15:46"
 },
 "POONAWALLA": {
 "chg": 0.88,
