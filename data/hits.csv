@@ -5786,27 +5786,20 @@ candle,symbol,sector,cap
 2026-12-23 10:15,FIRSTCRY,Consumer Discretionary,Midcap
 2026-12-23 10:15,GESHIP,Transportation,Smallcap
 2026-12-23 10:30,ABDL,FMCG,Largecap
-2026-12-23 10:30,BOSCHLTD,Auto,Largecap
 2026-12-23 10:30,CYIENT,I.T,Midcap
 2026-12-23 10:30,NEULANDLAB,Healthcare,Largecap
 2026-12-23 10:45,ABDL,FMCG,Largecap
-2026-12-23 10:45,BOSCHLTD,Auto,Largecap
 2026-12-23 10:45,CYIENT,I.T,Midcap
 2026-12-23 10:45,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:00,ABDL,FMCG,Largecap
-2026-12-23 11:00,BOSCHLTD,Auto,Largecap
 2026-12-23 11:00,CYIENT,I.T,Midcap
 2026-12-23 11:00,NEULANDLAB,Healthcare,Largecap
 2026-12-23 11:15,ABDL,FMCG,Largecap
-2026-12-23 11:15,BOSCHLTD,Auto,Largecap
 2026-12-23 11:15,CYIENT,I.T,Midcap
 2026-12-23 11:15,NEULANDLAB,Healthcare,Largecap
-2026-12-23 11:30,BOSCHLTD,Auto,Largecap
-2026-12-23 11:45,BOSCHLTD,Auto,Largecap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
-2026-12-23 12:00,BOSCHLTD,Auto,Largecap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5899,7 +5892,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
-2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6593,6 +6585,7 @@ candle,symbol,sector,cap
 2026-12-31 15:15,KIRLOSBROS,Industrials,Midcap
 2026-12-31 15:15,LODHA,Realty,Largecap
 2026-12-31 15:15,MEESHO,Transportation,Largecap
+2027-01-01 09:15,AUBANK,Bank,Largecap
 2027-01-01 09:15,DMART,Consumer Discretionary,Largecap
 2027-01-01 09:15,FORCEMOT,Auto,Largecap
 2027-01-01 09:15,GROWW,Financials,Largecap
@@ -6602,6 +6595,7 @@ candle,symbol,sector,cap
 2027-01-01 09:15,MEESHO,Transportation,Largecap
 2027-01-01 09:15,PERSISTENT,I.T,Largecap
 2027-01-01 09:30,AAVAS,Financials,Midcap
+2027-01-01 09:30,AUBANK,Bank,Largecap
 2027-01-01 09:30,FORCEMOT,Auto,Largecap
 2027-01-01 09:30,GROWW,Financials,Largecap
 2027-01-01 09:30,KPRMILL,Readymade Garments/Apparels,Largecap
@@ -6610,6 +6604,7 @@ candle,symbol,sector,cap
 2027-01-01 09:30,PERSISTENT,I.T,Largecap
 2027-01-01 09:30,TVSMOTOR,Auto,Largecap
 2027-01-01 09:45,AAVAS,Financials,Midcap
+2027-01-01 09:45,AUBANK,Bank,Largecap
 2027-01-01 09:45,AXISBANK,Bank,Largecap
 2027-01-01 09:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 09:45,DMART,Consumer Discretionary,Largecap
@@ -6758,7 +6753,6 @@ candle,symbol,sector,cap
 2027-01-01 12:00,IGIL,Miscellaneous,Midcap
 2027-01-01 12:00,JMFINANCIL,Financials,Midcap
 2027-01-01 12:00,MOTILALOFS,Financials,Largecap
-2027-01-01 12:00,NESTLEIND,FMCG,Largecap
 2027-01-01 12:00,PPLPHARMA,Healthcare,Largecap
 2027-01-01 12:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 12:15,AFFLE,I.T,Largecap
@@ -6770,8 +6764,22 @@ candle,symbol,sector,cap
 2027-01-01 12:15,HONASA,Services,Midcap
 2027-01-01 12:15,IGIL,Miscellaneous,Midcap
 2027-01-01 12:15,JMFINANCIL,Financials,Midcap
-2027-01-01 12:15,NESTLEIND,FMCG,Largecap
 2027-01-01 12:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 12:15,SONACOMS,Auto,Largecap
 2027-01-01 12:15,STARHEALTH,Financials,Largecap
 2027-01-01 12:15,URBANCO,I.T,Largecap
+2027-01-01 12:30,ABCAPITAL,Financials,Largecap
+2027-01-01 12:30,AFFLE,I.T,Largecap
+2027-01-01 12:30,ANGELONE,Financials,Largecap
+2027-01-01 12:30,BAJAJ-AUTO,Auto,Largecap
+2027-01-01 12:30,BEML,Aerospace & Defence,Midcap
+2027-01-01 12:30,EICHERMOT,Auto,Largecap
+2027-01-01 12:30,HONASA,Services,Midcap
+2027-01-01 12:30,IGIL,Miscellaneous,Midcap
+2027-01-01 12:30,JMFINANCIL,Financials,Midcap
+2027-01-01 12:30,MOTILALOFS,Financials,Largecap
+2027-01-01 12:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2027-01-01 12:30,SONACOMS,Auto,Largecap
+2027-01-01 12:30,STARHEALTH,Financials,Largecap
+2027-01-01 12:30,TITAGARH,Industrials,Midcap
+2027-01-01 12:30,URBANCO,I.T,Largecap
