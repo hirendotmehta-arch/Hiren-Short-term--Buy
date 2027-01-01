@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 9.21,
-"close": 1678.4,
+"chg": 9.25,
+"close": 1679,
 "name": "Affle India Ltd",
-"time": "2027-01-01 14:01"
+"time": "2027-01-01 14:06"
 },
 "AIIL": {
 "chg": 1.97,
@@ -306,10 +306,10 @@
 "time": "2026-12-24 14:46"
 },
 "BEML": {
-"chg": 6.45,
-"close": 2535.7,
+"chg": 6.72,
+"close": 2542,
 "name": "Beml Limited",
-"time": "2027-01-01 14:01"
+"time": "2027-01-01 14:06"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 3.2,
-"close": 600.6,
+"chg": 3.33,
+"close": 601.4,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 13:51"
+"time": "2027-01-01 14:06"
 },
 "HSCL": {
 "chg": 0.11,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 1.16,
-"close": 882.2,
+"chg": 1.22,
+"close": 882.75,
 "name": "Natco Pharma Limited",
-"time": "2027-01-01 14:01"
+"time": "2027-01-01 14:06"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.39,
-"close": 1301.6,
+"chg": 1.61,
+"close": 1304.5,
 "name": "Nestle India Limited",
-"time": "2027-01-01 13:51"
+"time": "2027-01-01 14:06"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1488,10 +1488,10 @@
 "time": "2026-12-14 11:26"
 },
 "NYKAA": {
-"chg": 0.29,
-"close": 386.7,
+"chg": 0.67,
+"close": 388.2,
 "name": "FSN E-Commerce Ventures Ltd",
-"time": "2027-01-01 14:01"
+"time": "2027-01-01 14:06"
 },
 "OBEROIRLTY": {
 "chg": 2.42,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-16 09:41"
 },
 "RKFORGE": {
-"chg": 3.48,
-"close": 947,
+"chg": 3.58,
+"close": 947.95,
 "name": "Ramkrishna Forgings Limited",
-"time": "2027-01-01 14:01"
+"time": "2027-01-01 14:06"
 },
 "RUBICON": {
 "chg": 3.09,
@@ -2040,10 +2040,10 @@
 "time": "2026-12-17 12:36"
 },
 "VEDPOWER": {
-"chg": 2.97,
-"close": 34.38,
+"chg": 3.59,
+"close": 34.59,
 "name": "Vedanta Power Ltd",
-"time": "2027-01-01 12:26"
+"time": "2027-01-01 14:06"
 },
 "VIJAYA": {
 "chg": 4.28,
