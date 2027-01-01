@@ -6645,8 +6645,8 @@ candle,symbol,sector,cap
 2027-01-01 10:15,PERSISTENT,I.T,Largecap
 2027-01-01 10:15,PPLPHARMA,Healthcare,Largecap
 2027-01-01 10:15,TVSMOTOR,Auto,Largecap
-2027-01-01 10:30,360ONE,Financials,Largecap
 2027-01-01 10:30,AXISBANK,Bank,Largecap
+2027-01-01 10:30,BEML,Aerospace & Defence,Midcap
 2027-01-01 10:30,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:30,FORCEMOT,Auto,Largecap
 2027-01-01 10:30,GROWW,Financials,Largecap
@@ -6661,11 +6661,11 @@ candle,symbol,sector,cap
 2027-01-01 10:30,PERSISTENT,I.T,Largecap
 2027-01-01 10:30,PPLPHARMA,Healthcare,Largecap
 2027-01-01 10:30,RKFORGE,"Castings, Forgings & Fasteners",Midcap
-2027-01-01 10:45,360ONE,Financials,Largecap
 2027-01-01 10:45,AAVAS,Financials,Midcap
 2027-01-01 10:45,ABCAPITAL,Financials,Largecap
 2027-01-01 10:45,ANGELONE,Financials,Largecap
 2027-01-01 10:45,AXISBANK,Bank,Largecap
+2027-01-01 10:45,BEML,Aerospace & Defence,Midcap
 2027-01-01 10:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 10:45,GROWW,Financials,Largecap
 2027-01-01 10:45,HDFCAMC,Financials,Largecap
@@ -6679,3 +6679,15 @@ candle,symbol,sector,cap
 2027-01-01 10:45,PERSISTENT,I.T,Largecap
 2027-01-01 10:45,PPLPHARMA,Healthcare,Largecap
 2027-01-01 10:45,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2027-01-01 11:00,AXISBANK,Bank,Largecap
+2027-01-01 11:00,BEML,Aerospace & Defence,Midcap
+2027-01-01 11:00,DEEPAKNTR,Chemicals,Largecap
+2027-01-01 11:00,EICHERMOT,Auto,Largecap
+2027-01-01 11:00,GROWW,Financials,Largecap
+2027-01-01 11:00,HONASA,Services,Midcap
+2027-01-01 11:00,ITCHOTELS,Services,Largecap
+2027-01-01 11:00,JMFINANCIL,Financials,Midcap
+2027-01-01 11:00,KFINTECH,Financials,Midcap
+2027-01-01 11:00,PERSISTENT,I.T,Largecap
+2027-01-01 11:00,PPLPHARMA,Healthcare,Largecap
+2027-01-01 11:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
