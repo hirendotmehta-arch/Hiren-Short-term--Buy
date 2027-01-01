@@ -5895,6 +5895,7 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
+2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6842,13 +6843,20 @@ candle,symbol,sector,cap
 2027-01-01 14:15,IGIL,Miscellaneous,Midcap
 2027-01-01 14:15,NATCOPHARM,Healthcare,Midcap
 2027-01-01 14:15,NESTLEIND,FMCG,Largecap
-2027-01-01 14:15,POLICYBZR,I.T,Largecap
 2027-01-01 14:15,TIMKEN,Industrials,Largecap
+2027-01-01 14:15,TRENT,Consumer Discretionary,Largecap
 2027-01-01 14:15,VEDPOWER,Power & Utilities,Midcap
 2027-01-01 14:30,BBOX,I.T,Midcap
 2027-01-01 14:30,GLENMARK,Healthcare,Largecap
 2027-01-01 14:30,HONASA,Services,Midcap
 2027-01-01 14:30,NATCOPHARM,Healthcare,Midcap
 2027-01-01 14:30,NESTLEIND,FMCG,Largecap
-2027-01-01 14:30,POLICYBZR,I.T,Largecap
 2027-01-01 14:30,TIMKEN,Industrials,Largecap
+2027-01-01 14:30,TRENT,Consumer Discretionary,Largecap
+2027-01-01 14:45,BBOX,I.T,Midcap
+2027-01-01 14:45,GLENMARK,Healthcare,Largecap
+2027-01-01 14:45,HONASA,Services,Midcap
+2027-01-01 14:45,JMFINANCIL,Financials,Midcap
+2027-01-01 14:45,NESTLEIND,FMCG,Largecap
+2027-01-01 14:45,TIMKEN,Industrials,Largecap
+2027-01-01 14:45,TRENT,Consumer Discretionary,Largecap

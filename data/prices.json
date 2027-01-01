@@ -792,10 +792,10 @@
 "time": "2026-12-29 13:31"
 },
 "GLENMARK": {
-"chg": 0.32,
-"close": 3372.2,
+"chg": 0.27,
+"close": 3370.5,
 "name": "Glenmark Pharmaceuticals Limited",
-"time": "2027-01-01 14:51"
+"time": "2027-01-01 14:56"
 },
 "GMDCLTD": {
 "chg": 12.54,
@@ -1440,10 +1440,10 @@
 "time": "2026-12-14 09:36"
 },
 "NESTLEIND": {
-"chg": 1.59,
-"close": 1304.2,
+"chg": 1.67,
+"close": 1305.2,
 "name": "Nestle India Limited",
-"time": "2027-01-01 14:51"
+"time": "2027-01-01 14:56"
 },
 "NETWEB": {
 "chg": 3.29,
@@ -1914,10 +1914,10 @@
 "time": "2026-12-30 09:41"
 },
 "TIMKEN": {
-"chg": 2.21,
-"close": 3267.5,
+"chg": 2.22,
+"close": 3267.9,
 "name": "Timken India Limited",
-"time": "2027-01-01 14:51"
+"time": "2027-01-01 14:56"
 },
 "TITAGARH": {
 "chg": 1.8,
@@ -1950,10 +1950,10 @@
 "time": "2026-12-31 12:31"
 },
 "TRENT": {
-"chg": 1.79,
-"close": 3368.9,
+"chg": 0.8,
+"close": 3404.9,
 "name": "Trent Limited",
-"time": "2026-12-31 13:16"
+"time": "2027-01-01 14:56"
 },
 "TRIDENT": {
 "chg": 12.35,
