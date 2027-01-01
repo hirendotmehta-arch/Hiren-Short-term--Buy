@@ -204,10 +204,10 @@
 "time": "2026-12-29 09:51"
 },
 "AUBANK": {
-"chg": 0.33,
-"close": 963.6,
+"chg": 0.02,
+"close": 965.7,
 "name": "AU Small Finance Bank Ltd",
-"time": "2026-12-30 09:31"
+"time": "2027-01-01 09:36"
 },
 "AUROPHARMA": {
 "chg": 1.08,
@@ -612,10 +612,10 @@
 "time": "2026-12-15 15:46"
 },
 "DMART": {
-"chg": 1.51,
-"close": 3532.7,
+"chg": 1.95,
+"close": 3547.7,
 "name": "Avenue Supermarts Ltd",
-"time": "2027-01-01 09:31"
+"time": "2027-01-01 09:36"
 },
 "DOMS": {
 "chg": 0.02,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 1.62,
-"close": 27640,
+"chg": 1.27,
+"close": 27545,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 09:31"
+"time": "2027-01-01 09:36"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 0.67,
-"close": 1251.7,
+"chg": 0.71,
+"close": 1252.2,
 "name": "K.p.r. Mill Limited",
-"time": "2027-01-01 09:26"
+"time": "2027-01-01 09:36"
 },
 "LALPATHLAB": {
 "chg": 1.17,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 0.79,
-"close": 280.15,
+"chg": 0.99,
+"close": 280.7,
 "name": "Meesho Ltd",
-"time": "2027-01-01 09:31"
+"time": "2027-01-01 09:36"
 },
 "MFSL": {
 "chg": 2.99,
