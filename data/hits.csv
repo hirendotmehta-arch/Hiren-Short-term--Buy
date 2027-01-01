@@ -6803,6 +6803,7 @@ candle,symbol,sector,cap
 2027-01-01 13:00,STARHEALTH,Financials,Largecap
 2027-01-01 13:00,TITAGARH,Industrials,Midcap
 2027-01-01 13:00,URBANCO,I.T,Largecap
+2027-01-01 13:15,ABCAPITAL,Financials,Largecap
 2027-01-01 13:15,AFFLE,I.T,Largecap
 2027-01-01 13:15,ANGELONE,Financials,Largecap
 2027-01-01 13:15,BEML,Aerospace & Defence,Midcap
@@ -6810,11 +6811,12 @@ candle,symbol,sector,cap
 2027-01-01 13:15,ETERNAL,I.T,Largecap
 2027-01-01 13:15,GABRIEL,Auto,Largecap
 2027-01-01 13:15,HONASA,Services,Midcap
+2027-01-01 13:15,IGIL,Miscellaneous,Midcap
+2027-01-01 13:15,MOTILALOFS,Financials,Largecap
 2027-01-01 13:15,NATCOPHARM,Healthcare,Midcap
 2027-01-01 13:15,NESTLEIND,FMCG,Largecap
 2027-01-01 13:15,POLYMED,Healthcare,Midcap
 2027-01-01 13:15,PWL,Services,Largecap
 2027-01-01 13:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
 2027-01-01 13:15,STARHEALTH,Financials,Largecap
-2027-01-01 13:15,TITAGARH,Industrials,Midcap
 2027-01-01 13:15,URBANCO,I.T,Largecap
