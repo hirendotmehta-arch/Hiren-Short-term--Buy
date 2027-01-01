@@ -5803,7 +5803,6 @@ candle,symbol,sector,cap
 2026-12-23 11:45,EXIDEIND,Auto,Largecap
 2026-12-23 11:45,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 11:45,PWL,Services,Largecap
-2026-12-23 12:00,BOSCHLTD,Auto,Largecap
 2026-12-23 12:00,ECLERX,I.T,Midcap
 2026-12-23 12:00,FLUOROCHEM,Chemicals,Largecap
 2026-12-23 12:00,JYOTICNC,Industrials,Largecap
@@ -5896,7 +5895,6 @@ candle,symbol,sector,cap
 2026-12-23 15:00,TIMKEN,Industrials,Largecap
 2026-12-23 15:00,ZENTEC,Aerospace & Defence,Midcap
 2026-12-23 15:15,AEGISVOPAK,Transportation,Largecap
-2026-12-23 15:15,BOSCHLTD,Auto,Largecap
 2026-12-23 15:15,EMCURE,Healthcare,Largecap
 2026-12-23 15:15,MANKIND,Healthcare,Largecap
 2026-12-23 15:15,MEDANTA,Healthcare,Largecap
@@ -6608,7 +6606,6 @@ candle,symbol,sector,cap
 2027-01-01 09:30,PERSISTENT,I.T,Largecap
 2027-01-01 09:30,TVSMOTOR,Auto,Largecap
 2027-01-01 09:45,AAVAS,Financials,Midcap
-2027-01-01 09:45,ABBOTINDIA,Healthcare,Largecap
 2027-01-01 09:45,AUBANK,Bank,Largecap
 2027-01-01 09:45,AXISBANK,Bank,Largecap
 2027-01-01 09:45,DEEPAKNTR,Chemicals,Largecap
@@ -6837,6 +6834,7 @@ candle,symbol,sector,cap
 2027-01-01 14:00,POLICYBZR,I.T,Largecap
 2027-01-01 14:00,TITAGARH,Industrials,Midcap
 2027-01-01 14:00,VEDPOWER,Power & Utilities,Midcap
+2027-01-01 14:15,IGIL,Miscellaneous,Midcap
 2027-01-01 14:15,NATCOPHARM,Healthcare,Midcap
 2027-01-01 14:15,POLICYBZR,I.T,Largecap
 2027-01-01 14:15,TIMKEN,Industrials,Largecap
