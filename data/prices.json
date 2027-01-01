@@ -12,10 +12,10 @@
 "time": "2026-12-24 15:11"
 },
 "AAVAS": {
-"chg": 3.19,
-"close": 1149.2,
+"chg": 3.17,
+"close": 1149,
 "name": "AAVAS Financiers Ltd",
-"time": "2027-01-01 11:06"
+"time": "2027-01-01 11:16"
 },
 "ABB": {
 "chg": 1.34,
@@ -30,10 +30,10 @@
 "time": "2027-01-01 10:11"
 },
 "ABCAPITAL": {
-"chg": 0.51,
-"close": 410.3,
+"chg": 0.54,
+"close": 410.4,
 "name": "Aditya Birla Capital Ltd",
-"time": "2027-01-01 11:06"
+"time": "2027-01-01 11:16"
 },
 "ABDL": {
 "chg": 0.88,
@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 3,
-"close": 1591,
+"chg": 3.98,
+"close": 1598,
 "name": "Affle India Ltd",
-"time": "2026-12-29 13:16"
+"time": "2027-01-01 11:16"
 },
 "AIIL": {
 "chg": 1.97,
@@ -222,10 +222,10 @@
 "time": "2026-12-21 13:51"
 },
 "AXISBANK": {
-"chg": 1.33,
-"close": 1420.4,
+"chg": 1.31,
+"close": 1420,
 "name": "Axis Bank Limited",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "AZAD": {
 "chg": 7.22,
@@ -306,10 +306,10 @@
 "time": "2026-12-24 14:46"
 },
 "BEML": {
-"chg": 3,
-"close": 2453.4,
+"chg": 2.89,
+"close": 2450.8,
 "name": "Beml Limited",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -637,9 +637,9 @@
 },
 "EICHERMOT": {
 "chg": 0.71,
-"close": 8546,
+"close": 8545.5,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 2.67,
-"close": 27925,
+"chg": 3.07,
+"close": 28035,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 11:06"
+"time": "2027-01-01 11:16"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 1.99,
-"close": 593.6,
+"chg": 2.06,
+"close": 594,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "HSCL": {
 "chg": 0.11,
@@ -1068,10 +1068,10 @@
 "time": "2026-12-21 09:16"
 },
 "ITCHOTELS": {
-"chg": 1.56,
-"close": 204.19,
+"chg": 1.47,
+"close": 204,
 "name": "ITC Hotels Ltd",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "ITI": {
 "chg": 1.05,
@@ -1158,10 +1158,10 @@
 "time": "2026-12-30 09:36"
 },
 "KFINTECH": {
-"chg": 0.55,
-"close": 1000.5,
+"chg": 0.57,
+"close": 1000.7,
 "name": "KFin Technologies Ltd",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "KIMS": {
 "chg": 2.86,
@@ -1524,10 +1524,10 @@
 "time": "2026-12-04 09:41"
 },
 "PERSISTENT": {
-"chg": 1.99,
-"close": 6258,
+"chg": 2.01,
+"close": 6259.5,
 "name": "Persistent Systems Limited",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "PETRONET": {
 "chg": 0.89,
@@ -1602,10 +1602,10 @@
 "time": "2026-12-21 09:36"
 },
 "PPLPHARMA": {
-"chg": 1.47,
-"close": 274.4,
+"chg": 1.58,
+"close": 274.7,
 "name": "Piramal Pharma Ltd",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "PRESTIGE": {
 "chg": 2.94,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-16 09:41"
 },
 "RKFORGE": {
-"chg": 0.57,
-"close": 920.4,
+"chg": 0.66,
+"close": 921.15,
 "name": "Ramkrishna Forgings Limited",
-"time": "2027-01-01 11:11"
+"time": "2027-01-01 11:16"
 },
 "RUBICON": {
 "chg": 3.09,
