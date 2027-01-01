@@ -12,10 +12,10 @@
 "time": "2026-12-24 15:11"
 },
 "AAVAS": {
-"chg": 2.74,
-"close": 1144.2,
+"chg": 2.67,
+"close": 1143.4,
 "name": "AAVAS Financiers Ltd",
-"time": "2027-01-01 09:51"
+"time": "2027-01-01 09:56"
 },
 "ABB": {
 "chg": 1.34,
@@ -24,10 +24,10 @@
 "time": "2026-12-29 11:06"
 },
 "ABBOTINDIA": {
-"chg": 1.09,
-"close": 27395,
+"chg": 0.77,
+"close": 27600,
 "name": "Abbott India Limited",
-"time": "2026-12-31 11:01"
+"time": "2027-01-01 09:56"
 },
 "ABCAPITAL": {
 "chg": 2.29,
@@ -204,10 +204,10 @@
 "time": "2026-12-29 09:51"
 },
 "AUBANK": {
-"chg": 0.31,
-"close": 968.5,
+"chg": 0.53,
+"close": 970.65,
 "name": "AU Small Finance Bank Ltd",
-"time": "2027-01-01 09:51"
+"time": "2027-01-01 09:56"
 },
 "AUROPHARMA": {
 "chg": 1.08,
@@ -576,10 +576,10 @@
 "time": "2026-12-21 10:21"
 },
 "DEEPAKNTR": {
-"chg": 2.44,
-"close": 1597.8,
+"chg": 0.1,
+"close": 1599.1,
 "name": "Deepak Nitrite Limited",
-"time": "2026-12-31 15:21"
+"time": "2027-01-01 09:56"
 },
 "DELHIVERY": {
 "chg": 2.35,
@@ -612,10 +612,10 @@
 "time": "2026-12-15 15:46"
 },
 "DMART": {
-"chg": 2.1,
-"close": 3553,
+"chg": 2.23,
+"close": 3557.5,
 "name": "Avenue Supermarts Ltd",
-"time": "2027-01-01 09:41"
+"time": "2027-01-01 09:56"
 },
 "DOMS": {
 "chg": 0.02,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 1.1,
-"close": 8492,
+"chg": 0.57,
+"close": 8533.5,
 "name": "Eicher Motors Limited",
-"time": "2026-12-30 10:16"
+"time": "2027-01-01 09:56"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -726,10 +726,10 @@
 "time": "2026-12-30 14:41"
 },
 "FORCEMOT": {
-"chg": 2.52,
-"close": 27885,
+"chg": 2.44,
+"close": 27865,
 "name": "Force Motors Ltd",
-"time": "2027-01-01 09:51"
+"time": "2027-01-01 09:56"
 },
 "FORTIS": {
 "chg": 0.94,
@@ -852,10 +852,10 @@
 "time": "2026-12-14 13:11"
 },
 "GROWW": {
-"chg": 0.97,
-"close": 247.69,
+"chg": 0.28,
+"close": 249.69,
 "name": "Billionbrains Garage Ventures Ltd",
-"time": "2026-12-30 15:21"
+"time": "2027-01-01 09:56"
 },
 "GRSE": {
 "chg": 2.4,
@@ -1194,10 +1194,10 @@
 "time": "2026-12-09 14:01"
 },
 "KPRMILL": {
-"chg": 0.98,
-"close": 1255.6,
+"chg": 1.66,
+"close": 1264,
 "name": "K.p.r. Mill Limited",
-"time": "2027-01-01 09:51"
+"time": "2027-01-01 09:56"
 },
 "LALPATHLAB": {
 "chg": 1.17,
@@ -1326,10 +1326,10 @@
 "time": "2026-12-21 11:16"
 },
 "MCX": {
-"chg": 3.48,
-"close": 4044.7,
+"chg": 3.57,
+"close": 4048,
 "name": "Multi Commodity Exchange Of India Limited",
-"time": "2027-01-01 09:51"
+"time": "2027-01-01 09:56"
 },
 "MEDANTA": {
 "chg": 2.34,
@@ -1338,10 +1338,10 @@
 "time": "2026-12-30 09:36"
 },
 "MEESHO": {
-"chg": 2.88,
-"close": 285.95,
+"chg": 3.08,
+"close": 286.5,
 "name": "Meesho Ltd",
-"time": "2027-01-01 09:51"
+"time": "2027-01-01 09:56"
 },
 "MFSL": {
 "chg": 2.99,
@@ -1374,10 +1374,10 @@
 "time": "2026-12-29 10:16"
 },
 "MOTILALOFS": {
-"chg": 2.15,
-"close": 1353.5,
+"chg": 0.36,
+"close": 1356.8,
 "name": "Motilal Oswal Financial Services Limited",
-"time": "2026-12-31 13:26"
+"time": "2027-01-01 09:56"
 },
 "MPHASIS": {
 "chg": 4.02,
