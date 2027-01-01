@@ -6616,6 +6616,7 @@ candle,symbol,sector,cap
 2027-01-01 09:45,MOTILALOFS,Financials,Largecap
 2027-01-01 09:45,PERSISTENT,I.T,Largecap
 2027-01-01 09:45,PPLPHARMA,Healthcare,Largecap
+2027-01-01 09:45,SOLARINDS,Aerospace & Defence,Largecap
 2027-01-01 09:45,TVSMOTOR,Auto,Largecap
 2027-01-01 10:00,AXISBANK,Bank,Largecap
 2027-01-01 10:00,DEEPAKNTR,Chemicals,Largecap
@@ -6628,6 +6629,7 @@ candle,symbol,sector,cap
 2027-01-01 10:00,MOTILALOFS,Financials,Largecap
 2027-01-01 10:00,PERSISTENT,I.T,Largecap
 2027-01-01 10:00,PPLPHARMA,Healthcare,Largecap
+2027-01-01 10:00,SOLARINDS,Aerospace & Defence,Largecap
 2027-01-01 10:00,TVSMOTOR,Auto,Largecap
 2027-01-01 10:15,AAVAS,Financials,Midcap
 2027-01-01 10:15,AXISBANK,Bank,Largecap
@@ -6641,6 +6643,7 @@ candle,symbol,sector,cap
 2027-01-01 10:15,MEESHO,Transportation,Largecap
 2027-01-01 10:15,PERSISTENT,I.T,Largecap
 2027-01-01 10:15,PPLPHARMA,Healthcare,Largecap
+2027-01-01 10:15,SOLARINDS,Aerospace & Defence,Largecap
 2027-01-01 10:15,TVSMOTOR,Auto,Largecap
 2027-01-01 10:30,AFFLE,I.T,Largecap
 2027-01-01 10:30,AXISBANK,Bank,Largecap
@@ -6729,6 +6732,7 @@ candle,symbol,sector,cap
 2027-01-01 11:45,DEEPAKNTR,Chemicals,Largecap
 2027-01-01 11:45,EICHERMOT,Auto,Largecap
 2027-01-01 11:45,FORCEMOT,Auto,Largecap
+2027-01-01 11:45,IGIL,Miscellaneous,Midcap
 2027-01-01 11:45,ITCHOTELS,Services,Largecap
 2027-01-01 11:45,JMFINANCIL,Financials,Midcap
 2027-01-01 11:45,MOTILALOFS,Financials,Largecap
@@ -6742,7 +6746,23 @@ candle,symbol,sector,cap
 2027-01-01 12:00,EICHERMOT,Auto,Largecap
 2027-01-01 12:00,FORCEMOT,Auto,Largecap
 2027-01-01 12:00,HONASA,Services,Midcap
+2027-01-01 12:00,IGIL,Miscellaneous,Midcap
 2027-01-01 12:00,JMFINANCIL,Financials,Midcap
 2027-01-01 12:00,MOTILALOFS,Financials,Largecap
 2027-01-01 12:00,PPLPHARMA,Healthcare,Largecap
 2027-01-01 12:00,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2027-01-01 12:15,AFFLE,I.T,Largecap
+2027-01-01 12:15,ANGELONE,Financials,Largecap
+2027-01-01 12:15,BAJAJ-AUTO,Auto,Largecap
+2027-01-01 12:15,BEML,Aerospace & Defence,Midcap
+2027-01-01 12:15,EICHERMOT,Auto,Largecap
+2027-01-01 12:15,FORCEMOT,Auto,Largecap
+2027-01-01 12:15,HONASA,Services,Midcap
+2027-01-01 12:15,IGIL,Miscellaneous,Midcap
+2027-01-01 12:15,ITCHOTELS,Services,Largecap
+2027-01-01 12:15,JMFINANCIL,Financials,Midcap
+2027-01-01 12:15,MOTILALOFS,Financials,Largecap
+2027-01-01 12:15,PPLPHARMA,Healthcare,Largecap
+2027-01-01 12:15,RKFORGE,"Castings, Forgings & Fasteners",Midcap
+2027-01-01 12:15,URBANCO,I.T,Largecap
+2027-01-01 12:15,VEDPOWER,Power & Utilities,Midcap
