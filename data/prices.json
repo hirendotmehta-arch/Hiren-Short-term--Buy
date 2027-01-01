@@ -30,10 +30,10 @@
 "time": "2027-01-01 10:11"
 },
 "ABCAPITAL": {
-"chg": 0.81,
-"close": 411.5,
+"chg": 0.86,
+"close": 411.7,
 "name": "Aditya Birla Capital Ltd",
-"time": "2027-01-01 12:41"
+"time": "2027-01-01 12:51"
 },
 "ABDL": {
 "chg": 0.88,
@@ -102,10 +102,10 @@
 "time": "2026-12-08 12:16"
 },
 "AFFLE": {
-"chg": 7.81,
-"close": 1656.8,
+"chg": 9.19,
+"close": 1678.1,
 "name": "Affle India Ltd",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "AIIL": {
 "chg": 1.97,
@@ -138,10 +138,10 @@
 "time": "2026-12-30 10:21"
 },
 "ANGELONE": {
-"chg": 1.9,
-"close": 396.2,
+"chg": 1.85,
+"close": 396,
 "name": "Angel One Ltd",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "ANTHEM": {
 "chg": 2.14,
@@ -306,10 +306,10 @@
 "time": "2026-12-24 14:46"
 },
 "BEML": {
-"chg": 5.91,
-"close": 2522.8,
+"chg": 5.79,
+"close": 2520,
 "name": "Beml Limited",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "BERGEPAINT": {
 "chg": 0.62,
@@ -636,10 +636,10 @@
 "time": "2026-12-23 14:06"
 },
 "EICHERMOT": {
-"chg": 4.48,
-"close": 8866,
+"chg": 4.86,
+"close": 8898,
 "name": "Eicher Motors Limited",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "EIDPARRY": {
 "chg": 1.76,
@@ -936,10 +936,10 @@
 "time": "2026-12-08 09:36"
 },
 "HONASA": {
-"chg": 3.18,
-"close": 600.5,
+"chg": 2.99,
+"close": 599.4,
 "name": "Honasa Consumer Ltd",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "HSCL": {
 "chg": 0.11,
@@ -978,10 +978,10 @@
 "time": "2026-12-10 09:51"
 },
 "IGIL": {
-"chg": 2.04,
-"close": 467.2,
+"chg": 2,
+"close": 467,
 "name": "International Gemmological Institute (India) Ltd",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "IGL": {
 "chg": 2.87,
@@ -1104,10 +1104,10 @@
 "time": "2026-12-14 10:06"
 },
 "JMFINANCIL": {
-"chg": 1.9,
-"close": 113.53,
+"chg": 1.79,
+"close": 113.4,
 "name": "Jm Financial Limited",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "JSWCEMENT": {
 "chg": 4.48,
@@ -1410,10 +1410,10 @@
 "time": "2026-12-14 13:46"
 },
 "NATCOPHARM": {
-"chg": 2.52,
-"close": 872.65,
+"chg": 0.46,
+"close": 876.1,
 "name": "Natco Pharma Limited",
-"time": "2026-12-31 13:36"
+"time": "2027-01-01 12:51"
 },
 "NAUKRI": {
 "chg": 6.86,
@@ -1578,10 +1578,10 @@
 "time": "2026-12-30 14:06"
 },
 "POLYMED": {
-"chg": 2.14,
-"close": 1977,
+"chg": 2.09,
+"close": 1976,
 "name": "Poly Medicure Limited",
-"time": "2027-01-01 11:56"
+"time": "2027-01-01 12:51"
 },
 "POONAWALLA": {
 "chg": 0.88,
@@ -1674,10 +1674,10 @@
 "time": "2026-12-16 09:41"
 },
 "RKFORGE": {
-"chg": 2.03,
-"close": 933.75,
+"chg": 2.01,
+"close": 933.5,
 "name": "Ramkrishna Forgings Limited",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "RUBICON": {
 "chg": 3.09,
@@ -1776,10 +1776,10 @@
 "time": "2026-12-21 09:16"
 },
 "SOLARINDS": {
-"chg": 0,
-"close": 20250,
+"chg": 0.35,
+"close": 20320,
 "name": "Solar Industries India Limited",
-"time": "2027-01-01 10:41"
+"time": "2027-01-01 12:51"
 },
 "SONACOMS": {
 "chg": 0.21,
@@ -1794,10 +1794,10 @@
 "time": "2026-12-08 11:36"
 },
 "STARHEALTH": {
-"chg": 2.14,
-"close": 653.55,
+"chg": 2.29,
+"close": 654.5,
 "name": "Star Health & Allied Insurance Company Ltd",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "SUMICHEM": {
 "chg": 7.89,
@@ -1920,10 +1920,10 @@
 "time": "2026-12-29 13:51"
 },
 "TITAGARH": {
-"chg": 1.1,
-"close": 729.95,
+"chg": 1.09,
+"close": 729.9,
 "name": "Titagarh Rail Systems Ltd",
-"time": "2027-01-01 12:41"
+"time": "2027-01-01 12:51"
 },
 "TITAN": {
 "chg": 0.31,
@@ -2016,10 +2016,10 @@
 "time": "2026-12-08 14:46"
 },
 "URBANCO": {
-"chg": 3.08,
-"close": 210.66,
+"chg": 3.75,
+"close": 212.02,
 "name": "Urban Company Ltd",
-"time": "2027-01-01 12:46"
+"time": "2027-01-01 12:51"
 },
 "UTIAMC": {
 "chg": 0.46,
